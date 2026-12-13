@@ -1,0 +1,100 @@
+[
+  {
+    "no": 57,
+    "question_vi": "Trong các mô tả về tiếng ồn và rung động trong thi công xây dựng, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Với công việc phát sinh tiếng ồn, rung động lớn, cần lưu ý như lên kế hoạch bố trí công việc để có thể chọn mùa, khung giờ, địa điểm sao cho ảnh hưởng tới nhà dân là nhỏ nhất.",
+      "Máy xây dựng loại bánh xích thông thường có mức tiếng ồn và rung động nhỏ hơn so với máy loại bánh lốp.",
+      "Khi chờ việc, không vận hành máy xây dựng thì tắt máy… càng nhiều càng tốt để không phát sinh tiếng ồn, rung động.",
+      "Khi dùng máy ủi để đào và đẩy đất, tránh gây quá tải, tránh chạy lùi tốc độ cao và vận hành cẩn thận."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: nói ngược. Máy bánh xích (履帯式) có xích thép va đập với bánh dẫn, mặt đất nên thông thường có tiếng ồn và rung động LỚN hơn máy bánh lốp (車輪式). Vì vậy nếu điều kiện cho phép thì nên chọn loại bánh lốp.\n(1) Đúng: công việc gây ồn, rung lớn cần chọn thời điểm, địa điểm để giảm ảnh hưởng đến dân cư.\n(3) Đúng: tắt máy khi chờ việc (アイドリングストップ) giảm tiếng ồn, rung động và khí thải.\n(4) Đúng: máy ủi không nên chạy quá tải, chạy lùi tốc độ cao vì gây tiếng ồn, rung lớn.\nTừ vựng:\n• 騒音 (そうおん): Tiếng ồn\n• 振動 (しんどう): Rung động\n• 履帯式 (りたいしき): Bánh xích\n• 車輪式 (しゃりんしき): Bánh lốp\n• 押し土 (おしど): Đẩy đất"
+  },
+  {
+    "no": 58,
+    "question_vi": "Vật liệu nào thuộc \"vật liệu xây dựng đặc định\" được quy định trong \"Luật về tái chế vật liệu liên quan đến công trình xây dựng\" (Luật Tái chế Xây dựng)?",
+    "options_vi": [
+      "Nhựa phế thải",
+      "Dầu phế thải",
+      "Gỗ",
+      "Cao su vụn"
+    ],
+    "explanation_vi": "Đáp án (3) Gỗ là đúng.\nVật liệu xây dựng đặc định (特定建設資材) theo Luật Tái chế Xây dựng gồm 4 loại:\n① Bê tông (コンクリート)\n② Vật liệu xây dựng làm từ bê tông và sắt (コンクリート及び鉄から成る建設資材)\n③ Gỗ (木材)\n④ Bê tông nhựa (アスファルト・コンクリート)\n(1), (2), (4) Sai: nhựa phế thải, dầu phế thải, cao su vụn là chất thải công nghiệp nhưng không thuộc 特定建設資材 nên không bắt buộc phải phân loại phá dỡ và tái chế theo luật này.\nTừ vựng:\n• 建設リサイクル法 (けんせつリサイクルほう): Luật Tái chế Xây dựng\n• 特定建設資材 (とくていけんせつしざい): Vật liệu xây dựng đặc định\n• 再資源化 (さいしげんか): Tái chế\n• 廃プラスチック (はいプラスチック): Nhựa phế thải\n• 廃油 (はいゆ): Dầu phế thải\n• 木材 (もくざい): Gỗ"
+  },
+  {
+    "no": 59,
+    "question_vi": "Trong các mô tả ①～④ về hiệu suất làm việc của máy xây dựng trong kế hoạch thi công, số mô tả phù hợp là bao nhiêu?\n① Năng lực làm việc của máy xây dựng được thể hiện bằng khối lượng công việc trung bình mỗi giờ của máy đơn lẻ hoặc tổ hợp máy.\n② Workability là khả năng di chuyển của máy xây dựng, thường được đánh giá bằng chỉ số xuyên côn.\n③ Rippability là mức độ có thể làm việc bằng răng xới (ripper) lắp trên máy ủi cỡ lớn.\n④ Hiệu suất làm việc của xe ben thay đổi theo điều kiện hai bên đường vận chuyển, tình trạng mặt đường, ngày hay đêm…",
+    "options_vi": ["1", "2", "3", "4"],
+    "explanation_vi": "Đáp án (3) — có 3 mô tả phù hợp (①③④).\n② Sai: khả năng di chuyển của máy xây dựng trên nền đất gọi là trafficability (トラフィカビリティー), được đánh giá bằng chỉ số xuyên côn (コーン指数). Workability (ワーカビリティー) là tính công tác (dễ thi công) của bê tông tươi.\n① Đúng: năng lực làm việc = khối lượng công việc trung bình mỗi giờ (m³/h…) của máy hoặc tổ hợp máy.\n③ Đúng: rippability (リッパビリティー) là mức độ đá/đất có thể xới được bằng răng xới của máy ủi lớn, thường đánh giá bằng vận tốc truyền sóng đàn hồi.\n④ Đúng: hiệu suất xe ben phụ thuộc điều kiện đường (khu dân cư, giao thông), mặt đường, ban ngày/ban đêm…\nTừ vựng:\n• 作業効率 (さぎょうこうりつ): Hiệu suất làm việc\n• 作業能力 (さぎょうのうりょく): Năng lực làm việc\n• コーン指数 (コーンしすう): Chỉ số xuyên côn\n• リッパ: Răng xới\n• 運搬路 (うんぱんろ): Đường vận chuyển"
+  },
+  {
+    "no": 60,
+    "question_vi": "Tổ hợp từ ngữ điền vào ［イ］～［ニ］ trong đoạn văn về sổ cơ cấu tổ chức thi công và sơ đồ hệ thống thi công trong công trình công cộng, tổ hợp nào phù hợp?\n・Về nguyên tắc, phải nộp bản sao sổ cơ cấu tổ chức thi công cho ［イ］.\n・Sổ cơ cấu tổ chức thi công phải ghi ［ロ］.\n・Sơ đồ hệ thống thi công có thể xem như bản tóm tắt của ［ハ］, và bắt buộc phải lập.\n・Khi có thay đổi, sơ đồ hệ thống thi công phải được thay đổi ［ニ］.",
+    "options_vi": [
+      "イ: Nhà thầu chính　ロ: Tên nhà thầu phụ　ハ: Bản vẽ thiết kế　ニ: Trước khi kiểm tra hoàn thành công trình",
+      "イ: Chủ đầu tư (bên giao thầu)　ロ: Thành tích thi công của nhà thầu phụ　ハ: Bản vẽ thiết kế　ニ: Trước khi kiểm tra hoàn thành công trình",
+      "イ: Chủ đầu tư (bên giao thầu)　ロ: Tên nhà thầu phụ　ハ: Sổ cơ cấu tổ chức thi công　ニ: Ngay lập tức",
+      "イ: Nhà thầu chính　ロ: Thành tích thi công của nhà thầu phụ　ハ: Sổ cơ cấu tổ chức thi công　ニ: Ngay lập tức"
+    ],
+    "replace": [["。イロハニ", "。"]],
+    "cols": "イロハニ",
+    "explanation_vi": "Đáp án (3) là phù hợp.\nイ = 発注者 (bên giao thầu): trong công trình công cộng, nhà thầu chính phải nộp bản sao sổ cơ cấu tổ chức thi công cho bên giao thầu (Luật thúc đẩy đấu thầu hợp lý công trình công cộng).\nロ = 下請負人の名称 (tên nhà thầu phụ): sổ ghi tên, nội dung công việc, thời hạn thi công, kỹ sư chủ nhiệm… của nhà thầu phụ. \"Thành tích thi công\" không phải mục bắt buộc.\nハ = 施工体制台帳: sơ đồ hệ thống thi công (施工体系図) là bản tóm tắt của sổ cơ cấu tổ chức thi công, thể hiện quan hệ các nhà thầu dạng sơ đồ cây, phải treo ở nơi dễ thấy tại công trường.\nニ = 速やか (ngay lập tức): khi có thay đổi phải sửa sơ đồ ngay.\n→ (1), (2), (4) có ít nhất một vế sai.\nTừ vựng:\n• 施工体制台帳 (せこうたいせいだいちょう): Sổ cơ cấu tổ chức thi công\n• 施工体系図 (せこうたいけいず): Sơ đồ hệ thống thi công\n• 写し (うつし): Bản sao\n• 名称 (めいしょう): Tên gọi\n• 要約版 (ようやくばん): Bản tóm tắt"
+  },
+  {
+    "no": 61,
+    "question_vi": "Trong các mô tả về các loại biểu đồ tiến độ và đặc điểm của chúng, tổ hợp nào liệt kê đầy đủ và chỉ gồm các mô tả phù hợp?\n① Biểu đồ thanh ngang (bar chart) là biểu đồ thể hiện số ngày cần thiết của từng công việc bằng thanh ngang.\n② Biểu đồ Gantt là biểu đồ sắp xếp có hệ thống nội dung công việc, thể hiện mối liên hệ, thứ tự và số ngày giữa các công việc.\n③ Biểu đồ tiến độ dạng đồ thị là biểu đồ thể hiện tiến độ của từng hạng mục bằng đường xiên.\n④ Đường cong sản lượng luỹ kế là biểu đồ thể hiện luỹ kế tỉ lệ sản lượng của toàn công trình bằng đường cong.",
+    "options_vi": ["①②", "②③", "①③④", "②③④"],
+    "explanation_vi": "Đáp án (3) ①③④ là đúng.\n② Sai: biểu đồ thể hiện có hệ thống mối liên hệ, thứ tự và số ngày giữa các công việc là biểu đồ mạng (ネットワーク式工程表). Biểu đồ Gantt (ガントチャート) có trục đứng là các công việc, trục ngang là tỉ lệ hoàn thành (%) của từng công việc; không thấy được số ngày cần thiết hay quan hệ giữa các công việc.\n① Đúng: bar chart có trục ngang là thời gian (ngày), thể hiện thời gian từng công việc bằng thanh ngang, dễ hiểu.\n③ Đúng: biểu đồ dạng đồ thị (グラフ式) thể hiện tiến độ từng hạng mục bằng đường xiên (trục ngang thời gian, trục đứng tỉ lệ hoàn thành).\n④ Đúng: đường cong sản lượng luỹ kế (出来高累計曲線, đường cong chữ S) thể hiện luỹ kế tỉ lệ sản lượng của toàn công trình.\nTừ vựng:\n• 工程表 (こうていひょう): Biểu đồ tiến độ\n• バーチャート: Biểu đồ thanh ngang\n• ガントチャート: Biểu đồ Gantt\n• 斜線 (しゃせん): Đường xiên\n• 出来高 (できだか): Sản lượng (khối lượng đã hoàn thành)"
+  },
+  {
+    "no": 62,
+    "question_vi": "Tổ hợp từ ngữ điền vào ［イ］～［ニ］ trong đoạn văn về biểu đồ tiến độ dạng mạng ở hình dưới, tổ hợp nào đúng? Trong đó A～H giữa các sự kiện là nội dung công việc, các con số là số ngày làm việc.\n・［イ］ và ［ロ］ là công việc nằm trên đường găng.\n・Thời điểm bắt đầu sớm nhất của công việc H là ［ハ］.\n・Tổng thời gian thi công của toàn bộ tiến độ này là ［ニ］.",
+    "options_vi": [
+      "イ: Công việc B　ロ: Công việc F　ハ: 16 ngày　ニ: 20 ngày",
+      "イ: Công việc D　ロ: Công việc G　ハ: 15 ngày　ニ: 21 ngày",
+      "イ: Công việc B　ロ: Công việc F　ハ: 16 ngày　ニ: 21 ngày",
+      "イ: Công việc D　ロ: Công việc G　ハ: 15 ngày　ニ: 20 ngày"
+    ],
+    "replace": [["。イロハニ", "。"]],
+    "cols": "イロハニ",
+    "explanation_vi": "Đáp án (3) là đúng.\nTính thời điểm sớm nhất (最早開始時刻) của từng sự kiện:\n• Sự kiện ①: A = 5\n• Sự kiện ③: 5 + B(5) = 10\n• Sự kiện ②: 5 + D(7) = 12\n• Sự kiện ④: max(5 + C(4) = 9; 10 + dummy(0) = 10) = 10\n• Sự kiện ⑤: max(10 + E(5) = 15; 10 + F(6) = 16) = 16 → H bắt đầu sớm nhất ngày 16 (ハ)\n• Sự kiện ⑥: max(16 + H(5) = 21; 12 + G(8) = 20) = 21 → tổng thời gian 21 ngày (ニ)\nĐường găng (クリティカルパス): ⓪→①→③⇢④→⑤→⑥ = A → B → (dummy) → F → H = 5 + 5 + 0 + 6 + 5 = 21 ngày → B và F nằm trên đường găng (イ, ロ).\nD → G chỉ có 5 + 7 + 8 = 20 ngày nên không phải đường găng.\nTừ vựng:\n• ネットワーク式工程表: Biểu đồ tiến độ dạng mạng\n• クリティカルパス: Đường găng\n• 最早開始時刻 (さいそうかいしじこく): Thời điểm bắt đầu sớm nhất\n• 工期 (こうき): Thời gian thi công\n• ダミー: Công việc ảo (mũi tên nét đứt)"
+  },
+  {
+    "no": 63,
+    "question_vi": "Theo Luật An toàn và Vệ sinh Lao động, tổ hợp từ ngữ điền vào ［イ］～［ニ］ trong đoạn văn về hệ thống quản lý an toàn vệ sinh tại nơi làm việc có nhiều doanh nghiệp cùng làm việc, tổ hợp nào đúng?\n・Trong các doanh nghiệp, doanh nghiệp giao thầu một phần công việc thực hiện tại một địa điểm cho nhà thầu được gọi là ［イ］.\n・Trong ［イ］, doanh nghiệp làm ngành xây dựng… được gọi là ［ロ］.\n・ロ phải tổ chức vận hành ［ハ］ để phòng ngừa tai nạn lao động.\n・ロ phải tuần tra nơi làm việc ít nhất 1 lần ［ニ］.",
+    "options_vi": [
+      "イ: Doanh nghiệp đầu mối (元方事業者)　ロ: Doanh nghiệp đầu mối đặc định (特定元方事業者)　ハ: Tổ chức hiệp thương　ニ: Mỗi ngày làm việc",
+      "イ: Doanh nghiệp đầu mối đặc định　ロ: Doanh nghiệp đầu mối　ハ: Khoá đào tạo kỹ năng　ニ: Mỗi ngày làm việc",
+      "イ: Doanh nghiệp đầu mối　ロ: Doanh nghiệp đầu mối đặc định　ハ: Khoá đào tạo kỹ năng　ニ: Mỗi tuần",
+      "イ: Doanh nghiệp đầu mối đặc định　ロ: Doanh nghiệp đầu mối　ハ: Tổ chức hiệp thương　ニ: Mỗi tuần"
+    ],
+    "replace": [["。イロハニ", "。"]],
+    "cols": "イロハニ",
+    "explanation_vi": "Đáp án (1) là đúng.\nイ = 元方事業者 (doanh nghiệp đầu mối): doanh nghiệp giao thầu một phần công việc tại cùng một địa điểm cho nhà thầu khác (Điều 15).\nロ = 特定元方事業者 (doanh nghiệp đầu mối đặc định): doanh nghiệp đầu mối thuộc ngành xây dựng, đóng tàu.\nハ = 協議組織 (tổ chức hiệp thương): doanh nghiệp đầu mối đặc định phải thành lập và vận hành tổ chức hiệp thương có các nhà thầu tham gia (Điều 30).\nニ = 毎作業日に (mỗi ngày làm việc): tuần tra nơi làm việc ít nhất 1 lần mỗi ngày làm việc.\nCác nghĩa vụ khác của 特定元方事業者: liên lạc, điều phối công việc; hướng dẫn, hỗ trợ giáo dục an toàn của nhà thầu…\n→ (2), (4) đảo イ và ロ; (3), (4) sai ハ hoặc ニ.\nTừ vựng:\n• 元方事業者 (もとかたじぎょうしゃ): Doanh nghiệp đầu mối\n• 特定元方事業者 (とくていもとかたじぎょうしゃ): Doanh nghiệp đầu mối đặc định\n• 協議組織 (きょうぎそしき): Tổ chức hiệp thương\n• 巡視 (じゅんし): Tuần tra\n• 混在 (こんざい): Cùng làm việc lẫn lộn"
+  },
+  {
+    "no": 64,
+    "question_vi": "Theo Luật An toàn và Vệ sinh Lao động, tổ hợp từ ngữ điền vào ［イ］～［ニ］ trong đoạn văn về những việc người sử dụng lao động phải làm khi làm việc bằng máy xây dựng loại xe, tổ hợp nào đúng?\n・Kế hoạch công việc lập khi làm việc phải thể hiện loại và năng lực máy sử dụng, ［イ］, và phương pháp làm việc.\n・Ở nơi có nguy cơ gây nguy hiểm cho người lái do máy lật hoặc rơi, phải cố gắng không dùng máy xây dựng loại xe nào ngoài loại có kết cấu bảo vệ khi lật và có trang bị ［ロ］.\n・Khi bố trí người hướng dẫn cho việc lái máy, phải quy định tín hiệu nhất định và cho ［ハ］ ra tín hiệu đó.\n・Khi làm việc, phải kiểm tra chức năng phanh và ly hợp ［ニ］.",
+    "options_vi": [
+      "イ: Tuyến đường di chuyển　ロ: Khối an toàn (chèn)　ハ: Người lái　ニ: Trước khi bắt đầu làm việc trong ngày",
+      "イ: Chủ sở hữu máy　ロ: Dây an toàn　ハ: Người lái　ニ: Ngày hôm trước ngày làm việc",
+      "イ: Chủ sở hữu máy　ロ: Khối an toàn (chèn)　ハ: Người hướng dẫn　ニ: Ngày hôm trước ngày làm việc",
+      "イ: Tuyến đường di chuyển　ロ: Dây an toàn　ハ: Người hướng dẫn　ニ: Trước khi bắt đầu làm việc trong ngày"
+    ],
+    "replace": [["。イロハニ", "。"]],
+    "cols": "イロハニ",
+    "explanation_vi": "Đáp án (4) là đúng.\nイ = 運行経路 (tuyến đường di chuyển): kế hoạch công việc phải ghi loại, năng lực máy; tuyến đường di chuyển; phương pháp làm việc (Quy tắc ATVSLĐ, Điều 155).\nロ = シートベルト (dây an toàn): ở nơi có nguy cơ lật, rơi phải cố gắng dùng máy có kết cấu bảo vệ khi lật (ROPS) và có dây an toàn.\nハ = 誘導者 (người hướng dẫn): tín hiệu do người hướng dẫn ra, người lái phải làm theo tín hiệu đó (Điều 159).\nニ = その日の作業開始前 (trước khi bắt đầu làm việc trong ngày): kiểm tra phanh, ly hợp trước khi bắt đầu làm việc mỗi ngày (Điều 170).\n→ (1), (2), (3) có vế sai: \"chủ sở hữu máy\", \"khối an toàn\", \"người lái ra tín hiệu\", \"ngày hôm trước\".\nTừ vựng:\n• 車両系建設機械 (しゃりょうけいけんせつきかい): Máy xây dựng loại xe\n• 運行経路 (うんこうけいろ): Tuyến đường di chuyển\n• 転倒時保護構造 (てんとうじほごこうぞう): Kết cấu bảo vệ khi lật (ROPS)\n• 誘導者 (ゆうどうしゃ): Người hướng dẫn\n• 点検 (てんけん): Kiểm tra"
+  },
+  {
+    "no": 65,
+    "question_vi": "Trong các mô tả về biểu đồ tần suất (histogram) dùng trong quản lý chất lượng, tổ hợp nào liệt kê đầy đủ và chỉ gồm các mô tả phù hợp?\n① Histogram là phương pháp thống kê đơn giản và hiệu quả nhất để biết độ phân tán của giá trị đo.\n② Histogram là biểu đồ cột thể hiện dữ liệu có dạng phân bố như thế nào.\n③ Histogram có giá trị trung bình nằm ở giữa khoảng tiêu chuẩn và đối xứng trái phải thì quản lý chất lượng là tốt.\n④ Histogram có trục đứng là giá trị trung bình, trục ngang là giá trị đo.",
+    "options_vi": ["①④", "②③", "①②③", "②③④"],
+    "explanation_vi": "Đáp án (3) ①②③ là đúng.\n④ Sai: histogram có trục ngang là giá trị đo (chia thành các khoảng), trục đứng là TẦN SỐ (度数) — số lượng dữ liệu rơi vào mỗi khoảng, không phải giá trị trung bình.\n① Đúng: histogram là công cụ đơn giản, hiệu quả nhất để nắm được độ phân tán (ばらつき) của dữ liệu.\n② Đúng: histogram là biểu đồ cột (柱状図) thể hiện dạng phân bố của dữ liệu.\n③ Đúng: phân bố hình chuông, đối xứng, giá trị trung bình nằm giữa giới hạn trên và dưới của tiêu chuẩn, có đủ khoảng dư → trạng thái quản lý tốt.\nTừ vựng:\n• ヒストグラム: Biểu đồ tần suất\n• ばらつき: Độ phân tán\n• 柱状図 (ちゅうじょうず): Biểu đồ cột\n• 規格値 (きかくち): Giá trị tiêu chuẩn\n• 度数 (どすう): Tần số"
+  },
+  {
+    "no": 66,
+    "question_vi": "Trong các mô tả ①～④ về quản lý chất lượng đầm nén nền đắp, tổ hợp nào liệt kê đầy đủ và chỉ gồm các mô tả phù hợp?\n① Phương thức quy định phương pháp là ghi rõ chất lượng nền đắp trong chỉ dẫn kỹ thuật và giao phương pháp đầm nén cho nhà thầu.\n② Phương thức quy định chất lượng là quy định loại máy đầm, số lần đầm, chiều dày rải vật liệu đắp…\n③ Đầm nén nền đắp nhằm mục đích ổn định mái dốc, tăng sức chịu tải của đất…, và được thực hiện để đạt được đặc tính cường độ cần thiết.\n④ Công tác đất ICT là thi công hiệu quả, độ chính xác cao trong công trình xây dựng dân dụng bằng cách tận dụng thông tin điện tử.",
+    "options_vi": ["①②", "③④", "①②③", "②③④"],
+    "explanation_vi": "Đáp án (2) ③④ là đúng.\n① Sai: mô tả này là của phương thức quy định CHẤT LƯỢNG (品質規定方式): quy định chất lượng nền đắp (độ chặt, độ ẩm…) trong chỉ dẫn kỹ thuật, còn phương pháp đầm giao cho nhà thầu.\n② Sai: mô tả này là của phương thức quy định PHƯƠNG PHÁP (工法規定方式): quy định loại máy đầm, số lần đầm, chiều dày rải… (thường quản lý bằng GNSS/TS).\n→ ① và ② đã bị đảo tên.\n③ Đúng: mục đích đầm nén là ổn định mái dốc, tăng sức chịu tải, giảm lún và tính thấm.\n④ Đúng: ICT土工 dùng khảo sát bằng UAV/máy quét laser, máy thi công điều khiển bằng ICT, mô hình 3D… để thi công hiệu quả, chính xác cao.\nTừ vựng:\n• 工法規定方式 (こうほうきていほうしき): Phương thức quy định phương pháp\n• 品質規定方式 (ひんしつきていほうしき): Phương thức quy định chất lượng\n• 締固め回数 (しめかためかいすう): Số lần đầm\n• 支持力 (しじりょく): Sức chịu tải\n• ICT土工 (ICTどこう): Công tác đất ứng dụng ICT"
+  }
+]

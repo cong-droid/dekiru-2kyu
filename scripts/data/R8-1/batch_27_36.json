@@ -1,0 +1,114 @@
+[
+  {
+    "no": 27,
+    "question_vi": "Trong các mô tả về thi công mặt đường bê tông xi măng thông thường, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Rải bê tông với lượng đắp dư (gia tải) thích hợp để toàn bộ tấm có khối lượng thể tích đồng đều nhất có thể.",
+      "Tấm bê tông sau khi hoàn thiện bề mặt được giữ ở trạng thái khô cho đến khi đạt cường độ quy định.",
+      "Rải giấy lót móng… trên lớp móng để tấm bê tông có thể giãn nở – co ngót theo thay đổi nhiệt độ.",
+      "Rãnh khe nối cắt bằng máy cắt được cắt thẳng đứng tại đúng vị trí, đủ bề rộng và chiều sâu yêu cầu."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: sau khi hoàn thiện bề mặt, tấm bê tông phải được bảo dưỡng ẨM (湿潤養生: phủ màng, thảm ướt, tưới nước…) cho đến khi đạt cường độ quy định. Để khô sẽ gây nứt co ngót dẻo, co ngót khô và giảm cường độ.\n(1) Đúng: rải với độ đắp dư (余盛) thích hợp để sau khi đầm, bê tông chặt đều và đạt cao độ thiết kế.\n(3) Đúng: giấy lót móng (路盤紙) hoặc màng mỏng giảm ma sát giữa tấm và lớp móng, giúp tấm co giãn tự do, đồng thời ngăn lớp móng hút nước của bê tông.\n(4) Đúng: khe cắt (カッタ目地) phải cắt thẳng đứng đúng vị trí, đủ rộng và sâu để vết nứt xảy ra đúng tại khe.\nTừ vựng:\n• コンクリート舗装 (ほそう): Mặt đường bê tông xi măng\n• 余盛 (よもり): Đắp dư\n• 乾燥 (かんそう): Khô\n• 路盤紙 (ろばんし): Giấy lót móng\n• 目地 (めじ): Khe nối"
+  },
+  {
+    "no": 28,
+    "question_vi": "Trong các mô tả về thi công đập đất đá (fill dam), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Với đập đá đổ lõi giữa, thông thường dùng vật liệu đất chống thấm ở phần giữa thân đập.",
+      "Vật liệu đắp đập dễ kiếm ngay gần đập nên cự ly vận chuyển ngắn, cung ứng vật liệu kinh tế.",
+      "Vì chủ yếu là công tác đất bằng máy lớn nên chi phí thiết bị tạm như trạm trộn bê tông ít hơn so với đập bê tông.",
+      "Thông thường, so với đập bê tông, đập đất đá có thể tích thân đập lớn hơn và đòi hỏi cường độ nền đá móng lớn hơn."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: đập đất đá có thể tích thân đập lớn hơn (đúng) nhưng mái thoải, tải trọng phân bố trên diện rộng nên YÊU CẦU cường độ nền móng THẤP HƠN đập bê tông; có thể xây trên nền tương đối yếu. Đập bê tông (nhất là đập trọng lực) mới cần nền đá cứng.\n(1) Đúng: đập đá đổ lõi giữa (中央コア型) có lõi đất sét chống thấm ở giữa, hai bên là lớp lọc và đá đổ.\n(2) Đúng: vật liệu đất, đá lấy được ở gần tuyến đập nên chi phí vận chuyển thấp.\n(3) Đúng: thi công chủ yếu bằng máy đào, xe tải, xe lu nên ít cần trạm trộn bê tông lớn.\nTừ vựng:\n• フィルダム: Đập đất đá\n• 遮水 (しゃすい): Chống thấm\n• 盛立 (もりたて): Đắp\n• 堤体積 (ていたいせき): Thể tích thân đập\n• 基礎岩盤 (きそがんばん): Nền đá móng"
+  },
+  {
+    "no": 29,
+    "question_vi": "Trong các mô tả về đào hầm theo phương pháp đào hầm trong núi (NATM), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Đào bằng nổ mìn được dùng khi địa chất là đá cứng…",
+      "Đào bằng máy có ưu điểm như lượng đào lẹm (vượt biên) ít…",
+      "Phương pháp đào hầm dẫn trước là phương pháp đào toàn bộ mặt cắt hầm một lần.",
+      "Phương pháp đào bậc thang (bench cut) thường chia mặt cắt hầm thành nửa trên và nửa dưới để đào."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\n(3) Sai: phương pháp đào hầm dẫn trước (導坑先進工法) là đào trước một hầm nhỏ (hầm dẫn, 導坑) để khảo sát địa chất, thoát nước…, sau đó mới mở rộng ra toàn mặt cắt. Đào toàn bộ mặt cắt một lần là phương pháp đào toàn mặt cắt (全断面工法).\n(1) Đúng: nổ mìn hiệu quả với đá cứng, đá trung bình.\n(2) Đúng: đào bằng máy (máy đào đầu cắt, búa phá…) ít làm xáo động đá xung quanh, ít đào lẹm, ít rung và tiếng ồn.\n(4) Đúng: đào bậc thang (ベンチカット工法) chia mặt cắt thành phần trên và phần dưới (hoặc nhiều bậc), dùng phổ biến khi đất đá khó tự đứng ổn định với toàn mặt cắt.\nTừ vựng:\n• 山岳工法 (さんがくこうほう): Phương pháp đào hầm trong núi\n• 発破 (はっぱ): Nổ mìn\n• 余掘り (よぼり): Đào lẹm, đào vượt\n• 導坑 (どうこう): Hầm dẫn\n• 全断面 (ぜんだんめん): Toàn mặt cắt"
+  },
+  {
+    "no": 30,
+    "question_vi": "Trong các mô tả về công trình tiêu sóng bằng khối bê tông dị hình (khối tiêu sóng) ở bờ biển, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Xếp ngẫu nhiên lắp đặt dễ hơn xếp theo lớp, và khi lắp đặt có độ ổn định tốt.",
+      "Xếp ngẫu nhiên bị lún mỗi lần chịu sóng lớn, các khối dần cài vào nhau tốt hơn và ổn định.",
+      "Xếp theo lớp tốn công lắp đặt hơn xếp ngẫu nhiên, khó thi công ở các đoạn bờ cong…",
+      "Xếp theo lớp là cách xếp có quy luật, các khối thẳng hàng ngay ngắn, đẹp và ổn định tốt."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: xếp ngẫu nhiên (乱積み) dễ lắp đặt (đúng) nhưng NGAY KHI LẮP ĐẶT các khối chưa cài chặt vào nhau nên độ ổn định KÉM; chỉ sau khi chịu sóng, lún xuống thì mới ổn định dần (như ý (2)).\n(2) Đúng: đây là đặc điểm của xếp ngẫu nhiên — lún dần và cài khớp tốt hơn sau nhiều lần chịu sóng lớn.\n(3) Đúng: xếp theo lớp (層積み) phải đặt từng khối theo quy luật nên tốn công, khó làm ở đoạn bờ cong.\n(4) Đúng: xếp theo lớp ngay ngắn, đẹp, ổn định tốt ngay từ đầu.\nTừ vựng:\n• 消波ブロック (しょうは): Khối tiêu sóng\n• 乱積み (らんづみ): Xếp ngẫu nhiên\n• 層積み (そうづみ): Xếp theo lớp\n• 据付け (すえつけ): Lắp đặt\n• かみ合わせ: Cài khớp"
+  },
+  {
+    "no": 31,
+    "question_vi": "Trong các mô tả về thi công bằng tàu nạo vét gầu ngoạm (grab), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Nạo vét dư (đào sâu thêm) được thực hiện để không để sót chỗ nông hơn độ sâu nước thiết kế.",
+      "Đo kiểm tra hình dạng hoàn thành được thực hiện bằng máy đo sâu hồi âm… trong khi tàu nạo vét gầu ngoạm còn ở công trường.",
+      "Đoàn tàu tiêu chuẩn của tàu nạo vét gầu ngoạm gồm: tàu nạo vét gầu ngoạm, tàu kéo, sà lan chở đất, tàu nhổ neo.",
+      "Tàu nạo vét gầu ngoạm không thể dùng để nạo vét trước mặt các công trình như tường bến, hoặc nạo vét ở nơi chật hẹp."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: tàu gầu ngoạm (グラブ浚渫船) thả gầu thẳng đứng nên nạo vét chính xác được ngay sát trước tường bến, kè… và ở nơi chật hẹp — đây là ưu điểm của nó.\n(1) Đúng: nạo vét dư (余掘) để đảm bảo không còn chỗ nào nông hơn độ sâu thiết kế, vì đáy nạo vét không thể bằng phẳng tuyệt đối.\n(2) Đúng: đo kiểm tra hoàn thành khi tàu còn ở hiện trường để nếu còn chỗ nông thì nạo vét bổ sung ngay.\n(3) Đúng: tàu gầu ngoạm không tự hành nên đoàn tàu gồm tàu nạo vét, tàu kéo (引船), sà lan chở đất (土運船), tàu nhổ neo (揚びょう船).\nTừ vựng:\n• 浚渫 (しゅんせつ): Nạo vét\n• 余掘 (よぼり): Nạo vét dư\n• 出来形 (できがた): Hình dạng hoàn thành\n• 音響測深機 (おんきょうそくしんき): Máy đo sâu hồi âm\n• 岸壁 (がんぺき): Tường bến"
+  },
+  {
+    "no": 32,
+    "question_vi": "Trong các mô tả về thi công đường ray trong công trình đường sắt, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Tà vẹt được chọn loại đủ cường độ để đỡ tải trọng tàu và có tuổi thọ dài.",
+      "Để nhanh chóng thoát nước trong lớp đá ba lát, mặt nền đường được hoàn thiện nằm ngang.",
+      "Đá dăm dùng cho lớp ba lát phải chọn loại cứng, chống mài mòn tốt và được đầm nén kỹ.",
+      "Việc điều chỉnh khe hở tại mối nối ray được thực hiện trước mùa hè và mùa đông là lúc ray co giãn mạnh."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: để thoát nhanh nước thấm xuống từ lớp ba lát (道床), mặt nền đường (路盤面) phải được hoàn thiện có độ dốc ngang (khoảng 3%) về hai bên, không làm nằm ngang.\n(1) Đúng: tà vẹt (マクラギ) phải đủ cường độ đỡ tải trọng tàu truyền từ ray và có độ bền lâu.\n(3) Đúng: đá ba lát phải cứng, chịu mài mòn để không bị vỡ vụn, và được đầm chặt để đường ray ổn định.\n(4) Đúng: khe hở mối nối (遊間) được chỉnh trước mùa hè (ray giãn — tránh xô ray) và mùa đông (ray co — tránh khe quá rộng, gãy bu lông).\nTừ vựng:\n• 軌道 (きどう): Đường ray (kết cấu tầng trên)\n• マクラギ: Tà vẹt\n• 道床 (どうしょう): Lớp đá ba lát\n• 路盤 (ろばん): Nền đường\n• 遊間 (ゆうかん): Khe hở mối nối ray"
+  },
+  {
+    "no": 33,
+    "question_vi": "Trong các mô tả về biện pháp an toàn khi thi công trong phạm vi và gần tuyến đường sắt đang khai thác (tuyến thường), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Khi dùng máy móc hạng nặng, từ lúc tàu đến gần cho tới khi tàu đi qua hết thì làm việc thận trọng.",
+      "Người quản lý thi công được bố trí chuyên trách, thường trực ở mỗi công trường; khi cần thì bố trí nhiều người.",
+      "Khi không đảm bảo được tầm nhìn, bố trí người canh gác trung chuyển ở vị trí đảm bảo được tầm nhìn.",
+      "Khi có nguy cơ cản trở chạy tàu do sự cố…, phải lập tức thực hiện biện pháp phòng vệ tàu."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: khi dùng máy móc hạng nặng, từ lúc tàu đến gần cho tới khi tàu đi qua hết phải TẠM DỪNG thi công (作業を一時中止), không phải \"làm việc thận trọng\". Máy có thể lấn vào giới hạn kiến trúc, gây tai nạn nghiêm trọng.\n(2) Đúng: người quản lý thi công (工事管理者) phải chuyên trách, có mặt thường xuyên ở từng công trường.\n(3) Đúng: khi người canh gác (見張員) không nhìn xa đủ, phải bố trí thêm người canh gác trung chuyển (中継見張員) để báo tin tàu đến kịp thời.\n(4) Đúng: khi có sự cố có thể cản trở chạy tàu phải lập tức phòng vệ tàu (列車防護: báo hiệu dừng tàu…).\nTừ vựng:\n• 営業線 (えいぎょうせん): Tuyến đang khai thác\n• 近接 (きんせつ): Gần kề\n• 工事管理者 (こうじかんりしゃ): Người quản lý thi công\n• 見張員 (みはりいん): Người canh gác\n• 列車防護 (れっしゃぼうご): Phòng vệ tàu"
+  },
+  {
+    "no": 34,
+    "question_vi": "Trong các mô tả về phương pháp khiên đào (shield), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Khiên kín như loại cân bằng áp lực đất, loại vữa sét… có phần chụp đầu và phần dầm được ngăn cách bằng vách ngăn.",
+      "Khiên vữa sét vận chuyển đất đào dạng dòng chảy nên cần thiết bị xử lý vữa sét.",
+      "Khi đào khiên, chú ý thay đổi địa chất, chiều dày lớp phủ… và giữ ổn định gương đào để không lấy quá nhiều đất đào.",
+      "Sau khi đào khiên, do sinh ra khe rỗng ở chu vi ngoài của tấm vỏ hầm (segment) nên bơm vữa sau khi nền đã ổn định."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: khe rỗng ở ngoài vỏ hầm (テールボイド) phải được bơm vữa lấp sau lưng (裏込め注入) ĐỒNG THỜI hoặc NGAY SAU khi khiên tiến lên, để không cho đất xung quanh sụt vào gây lún mặt đất. Chờ nền ổn định mới bơm là quá muộn.\n(1) Đúng: khiên kín có vách ngăn (隔壁) giữa buồng đào phía trước (フード部) và phần dầm (ガーダー部), giữ áp lực ở buồng đào để ổn định gương.\n(2) Đúng: khiên vữa sét (泥水式) bơm đất đào ra ngoài dạng bùn qua ống nên cần trạm xử lý tách bùn.\n(3) Đúng: lấy quá nhiều đất sẽ làm mất ổn định gương đào và gây lún mặt đất, nên phải quản lý lượng đất đào.\nTừ vựng:\n• シールド工法: Phương pháp khiên đào\n• 泥水 (でいすい): Vữa sét (bùn)\n• 切羽 (きりは): Gương đào\n• セグメント: Tấm vỏ hầm\n• 空隙 (くうげき): Khe rỗng"
+  },
+  {
+    "no": 35,
+    "question_vi": "Trong các mô tả về lắp đặt đường ống cấp nước, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Khi lắp đặt ống, về nguyên tắc thực hiện từ chỗ thấp lên chỗ cao.",
+      "Lắp đặt ống thép: để bảo vệ thân ống, rải đá dăm tốt làm lớp móng.",
+      "Lấp đất: chú ý tránh lấp lệch một bên, đầm để đạt độ chặt bằng hoặc cao hơn nền tự nhiên.",
+      "Khi bảo quản ống PVC xếp nằm ngang, xếp trên nền phẳng và chú ý để không bị đổ."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: móng đặt ống thép phải dùng CÁT tốt (良質な砂) rải phẳng. Đá dăm có cạnh sắc sẽ làm hỏng lớp sơn, lớp bọc chống ăn mòn của ống thép.\n(1) Đúng: lắp từ chỗ thấp lên chỗ cao (đầu nối thường hướng lên dốc) để thuận lợi thoát nước, xả khí và ống ổn định.\n(3) Đúng: lấp đều hai bên ống (tránh lấp lệch làm ống xê dịch) và đầm chặt từng lớp.\n(4) Đúng: ống PVC nhẹ, dễ lăn và dễ biến dạng nên phải xếp trên nền phẳng, có chèn chống lăn, không xếp quá cao.\nTừ vựng:\n• 上水道 (じょうすいどう): Cấp nước\n• 布設 (ふせつ): Lắp đặt (đường ống)\n• 鋼管 (こうかん): Ống thép\n• 埋戻し (うめもどし): Lấp đất\n• 片埋め (かたうめ): Lấp lệch một bên"
+  },
+  {
+    "no": 36,
+    "question_vi": "Tổ hợp nào giữa mô tả イ, ロ về phương pháp cải tạo (phục hồi) cống thoát nước và tên phương pháp là phù hợp?\nイ: Kéo luồn vào cống hiện hữu một ống thành phẩm chế tạo sẵn tại nhà máy có đường kính nhỏ hơn, rồi bơm vữa… vào khe hở để tạo ống cống phục hồi.\nロ: Kéo vật liệu ngấm nhựa đóng rắn hoặc vật liệu tạo hình từ nhựa nhiệt dẻo từ hố ga vào, tạo áp lực để giãn nở – ép sát, sau đó đóng rắn hoặc làm nguội đông cứng để tạo ống cống phục hồi.",
+    "options_vi": [
+      "イ: Phương pháp ống lồng　ロ: Phương pháp chế tạo ống tại chỗ",
+      "イ: Phương pháp tạo hình　ロ: Phương pháp chế tạo ống tại chỗ",
+      "イ: Phương pháp chế tạo ống tại chỗ　ロ: Phương pháp tạo hình",
+      "イ: Phương pháp ống lồng　ロ: Phương pháp tạo hình"
+    ],
+    "replace": [["。イ　", "。\nイ　"], ["。ロ　", "。\nロ　"], ["。イロ", "。"]],
+    "cols": "イロ",
+    "explanation_vi": "Đáp án (4) là tổ hợp phù hợp.\nイ = Phương pháp ống lồng (さや管工法): luồn ống thành phẩm (ống nhựa, ống composite…) có đường kính nhỏ hơn vào trong cống cũ, rồi bơm vữa lấp khe hở giữa hai ống.\nロ = Phương pháp tạo hình (形成工法): kéo ống mềm ngấm nhựa đóng rắn (hoặc ống nhựa nhiệt dẻo) vào cống cũ, dùng áp lực khí/nước làm phồng ép sát vào thành cống, rồi đóng rắn bằng nhiệt, tia UV hoặc làm nguội.\nPhương pháp chế tạo ống tại chỗ (製管工法): quấn dải nhựa có gân thành ống xoắn ngay trong cống cũ, rồi bơm vữa vào khe hở — không khớp với mô tả イ (ống thành phẩm nhà máy) hay ロ.\n→ (1), (2), (3) đều có ít nhất một vế dùng 製管工法 hoặc đảo vị trí nên sai.\nTừ vựng:\n• 管渠 (かんきょ): Cống thoát nước\n• 更生工法 (こうせいこうほう): Phương pháp phục hồi (cải tạo) ống\n• さや管 (さやかん): Ống lồng\n• 含浸 (がんしん): Ngấm\n• 熱可塑性樹脂 (ねつかそせいじゅし): Nhựa nhiệt dẻo"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "no": 37,
+    "question_vi": "Theo Luật Tiêu chuẩn Lao động, trong các mô tả về thời gian làm việc, nghỉ giải lao và nghỉ phép, mô tả nào SAI?",
+    "options_vi": [
+      "Về nguyên tắc, người sử dụng lao động có thể cho nghỉ giải lao giữa giờ làm việc với thời điểm bắt đầu khác nhau cho từng người lao động.",
+      "Với người lao động làm việc liên tục 6 tháng kể từ ngày tuyển dụng và đi làm từ 80% tổng số ngày làm việc trở lên, người sử dụng lao động phải cho 10 ngày nghỉ phép có lương.",
+      "Khi có nhu cầu tạm thời do thiên tai hoặc lý do bất khả kháng khác, người sử dụng lao động có thể kéo dài thời gian làm việc quy định theo luật sau khi được cơ quan hành chính cho phép.",
+      "Về nguyên tắc, người sử dụng lao động không được bắt người lao động làm việc quá 40 giờ một tuần, không tính thời gian nghỉ giải lao."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: về nguyên tắc, thời gian nghỉ giải lao phải được cho ĐỒNG LOẠT (一斉に) cho tất cả người lao động (Điều 34 Luật Tiêu chuẩn Lao động). Chỉ khi có thoả thuận bằng văn bản với công đoàn/đại diện người lao động thì mới được cho nghỉ lệch giờ.\n(2) Đúng: điều kiện phát sinh nghỉ phép năm có lương: làm liên tục 6 tháng + đi làm ≥ 80% → 10 ngày (Điều 39).\n(3) Đúng: trường hợp thiên tai… có thể kéo dài giờ làm, làm ngày nghỉ khi được cơ quan hành chính cho phép (nếu quá gấp thì báo cáo sau) (Điều 33).\n(4) Đúng: giờ làm việc theo luật: không quá 40 giờ/tuần, 8 giờ/ngày (Điều 32).\nTừ vựng:\n• 労働基準法 (ろうどうきじゅんほう): Luật Tiêu chuẩn Lao động\n• 使用者 (しようしゃ): Người sử dụng lao động\n• 休憩時間 (きゅうけいじかん): Thời gian nghỉ giải lao\n• 有給休暇 (ゆうきゅうきゅうか): Nghỉ phép có lương\n• 行政官庁 (ぎょうせいかんちょう): Cơ quan hành chính"
+  },
+  {
+    "no": 38,
+    "question_vi": "Theo Luật Tiêu chuẩn Lao động, trong các mô tả về bồi thường tai nạn lao động, mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Nếu người lao động đang nhận bồi thường điều trị mà sau một số năm quy định kể từ khi bắt đầu điều trị vẫn chưa khỏi bệnh, người sử dụng lao động có thể không phải bồi thường gì sau đó nữa.",
+      "Khi người lao động bị thương do công việc đã khỏi nhưng còn khuyết tật trên cơ thể, người sử dụng lao động chỉ phải bồi thường khuyết tật khi khuyết tật đó nặng.",
+      "Quyền được nhận bồi thường khi người lao động bị thương hoặc mắc bệnh do công việc không được chuyển nhượng hoặc bị kê biên.",
+      "Nếu người lao động bị thương do công việc vì lỗi nặng của mình và người sử dụng lao động đã báo cáo lỗi đó với cơ quan hành chính thì người sử dụng lao động có thể không phải bồi thường khuyết tật."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả ĐÚNG.\n(3) Đúng: quyền nhận bồi thường không được chuyển nhượng hay kê biên, và cũng không thay đổi khi người lao động nghỉ việc (Điều 83).\n(1) Sai: nếu sau 3 năm kể từ khi bắt đầu điều trị mà chưa khỏi, người sử dụng lao động có thể trả bồi thường một lần (打切補償, 1.200 ngày lương bình quân) thì sau đó không phải bồi thường nữa. Không phải tự nhiên được miễn mọi bồi thường (Điều 81).\n(2) Sai: bồi thường khuyết tật (障害補償) được trả theo mức độ khuyết tật quy định trong bảng phân cấp, không chỉ khi khuyết tật nặng (Điều 77).\n(4) Sai: khi người lao động có lỗi nặng và người sử dụng lao động được cơ quan hành chính CÔNG NHẬN (認定) lỗi đó thì có thể không phải bồi thường nghỉ việc (休業補償) hoặc bồi thường khuyết tật. Chỉ \"báo cáo\" (届出) thì không đủ (Điều 78).\nTừ vựng:\n• 災害補償 (さいがいほしょう): Bồi thường tai nạn lao động\n• 療養補償 (りょうようほしょう): Bồi thường điều trị\n• 障害補償 (しょうがいほしょう): Bồi thường khuyết tật\n• 譲渡 (じょうと): Chuyển nhượng\n• 差し押え (さしおさえ): Kê biên"
+  },
+  {
+    "no": 39,
+    "question_vi": "Theo Luật An toàn và Vệ sinh Lao động, trong các mô tả về công việc cần phải chỉ định người chỉ huy công việc (作業主任者), mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Công việc đào đất tự nhiên có chiều cao mặt đào từ 1 m trở lên",
+      "Công việc lắp đặt hoặc tháo dỡ thanh chống ngang hoặc dầm vành (waling) của hệ chống đỡ chắn đất",
+      "Công việc lắp dựng, phá dỡ hoặc thay đổi kết cấu phần dưới của cầu được cấu tạo bằng cấu kiện kim loại",
+      "Công việc đóng cọc bê tông đúc sẵn"
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả ĐÚNG.\n(2) Đúng: lắp đặt/tháo dỡ thanh chống (切りばり) hoặc dầm vành (腹起し) của hệ chống đỡ chắn đất phải chỉ định 「土止め支保工作業主任者」.\n(1) Sai: phải chỉ định người chỉ huy đào đất (地山の掘削作業主任者) khi chiều cao mặt đào từ 2 m trở lên, không phải 1 m.\n(3) Sai: lắp dựng… cầu thép cần người chỉ huy khi là kết cấu PHẦN TRÊN (上部構造) của cầu bằng kim loại, có chiều cao từ 5 m trở lên hoặc nhịp cầu từ 30 m trở lên.\n(4) Sai: đóng cọc bê tông đúc sẵn không phải là công việc bắt buộc chỉ định người chỉ huy công việc.\nTừ vựng:\n• 労働安全衛生法 (ろうどうあんぜんえいせいほう): Luật An toàn và Vệ sinh Lao động\n• 作業主任者 (さぎょうしゅにんしゃ): Người chỉ huy công việc\n• 地山 (じやま): Đất tự nhiên\n• 切りばり (きりばり): Thanh chống ngang\n• 腹起し (はらおこし): Dầm vành (waling)"
+  },
+  {
+    "no": 40,
+    "question_vi": "Theo Luật Xây dựng (建設業法), trong các mô tả về nghĩa vụ của nhà thầu chính và đảm bảo kỹ thuật thi công, mô tả nào SAI?",
+    "options_vi": [
+      "Khi quyết định phương pháp thi công, nhà thầu chính phải hỏi ý kiến nhà thầu phụ trước.",
+      "Với công trình quan trọng liên quan đến công trình công cộng, bất kể giá trị hợp đồng, nhà thầu chính phải bố trí kỹ sư chủ nhiệm hoặc kỹ sư giám sát chuyên trách tại mỗi công trường.",
+      "Người tham gia thi công công trình xây dựng phải tuân theo chỉ đạo do kỹ sư chủ nhiệm hoặc kỹ sư giám sát thực hiện trong phạm vi nhiệm vụ của họ.",
+      "Doanh nghiệp xây dựng phải nỗ lực đào tạo, đảm bảo nguồn nhân lực xây dựng và đảm bảo kỹ thuật thi công khác."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: với công trình quan trọng liên quan đến công trình công cộng, kỹ sư chủ nhiệm (主任技術者) hoặc kỹ sư giám sát (監理技術者) chỉ phải CHUYÊN TRÁCH (専任) khi giá trị hợp đồng từ 45 triệu yên trở lên (công trình nhà ở trọn gói từ 90 triệu yên) — không phải \"bất kể giá trị hợp đồng\".\n(1) Đúng: nhà thầu chính phải hỏi ý kiến nhà thầu phụ trước khi quyết định các việc cần thiết cho thi công như quy trình, phương pháp thi công (Điều 24-2).\n(3) Đúng: người tham gia thi công phải tuân theo chỉ đạo của kỹ sư chủ nhiệm/giám sát (Điều 26-4).\n(4) Đúng: doanh nghiệp xây dựng phải nỗ lực đào tạo, đảm bảo nhân lực và kỹ thuật thi công (Điều 25-27).\nTừ vựng:\n• 建設業法 (けんせつぎょうほう): Luật Xây dựng (Luật kinh doanh xây dựng)\n• 元請負人 (もとうけおいにん): Nhà thầu chính\n• 下請負人 (したうけおいにん): Nhà thầu phụ\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ sư chủ nhiệm\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ sư giám sát\n• 専任 (せんにん): Chuyên trách"
+  },
+  {
+    "no": 41,
+    "question_vi": "Theo Luật Xây dựng, trong các mô tả về nhiệm vụ của kỹ sư chủ nhiệm và kỹ sư giám sát tại công trường, mô tả nào SAI?",
+    "options_vi": [
+      "Phải chỉ đạo, giám sát về mặt kỹ thuật đối với người tham gia thi công công trình đó.",
+      "Phải quản lý tiến độ của công trình đó.",
+      "Phải lập văn bản hợp đồng thầu phụ của công trình đó.",
+      "Phải quản lý chất lượng của công trình đó."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: lập hợp đồng thầu phụ (下請契約書) là công việc của doanh nghiệp (bộ phận hợp đồng, người đại diện), không phải nhiệm vụ của kỹ sư chủ nhiệm/giám sát theo luật.\nTheo Điều 26-4 Luật Xây dựng, nhiệm vụ của kỹ sư chủ nhiệm và kỹ sư giám sát gồm: lập kế hoạch thi công, quản lý tiến độ (工程管理), quản lý chất lượng (品質管理) và các quản lý kỹ thuật khác, cùng với chỉ đạo, giám sát kỹ thuật (技術上の指導監督) cho người tham gia thi công.\n→ (1), (2), (4) Đúng.\nTừ vựng:\n• 職務 (しょくむ): Nhiệm vụ\n• 指導監督 (しどうかんとく): Chỉ đạo, giám sát\n• 工程管理 (こうていかんり): Quản lý tiến độ\n• 品質管理 (ひんしつかんり): Quản lý chất lượng\n• 下請契約 (したうけけいやく): Hợp đồng thầu phụ"
+  },
+  {
+    "no": 42,
+    "question_vi": "Theo Luật Sông ngòi, trong khu vực sông, việc nào KHÔNG cần giấy phép của cơ quan quản lý sông?",
+    "options_vi": [
+      "Loại bỏ đất cát bồi lắng gần cửa lấy nước tại công trình nông nghiệp trong khu vực sông để duy trì chức năng",
+      "Khai thác đất cát bồi lắng trên đất tư nhân trong khu vực sông",
+      "Xây mới ống thoát nước thải băng qua sông dưới lòng đất khu vực sông bằng phương pháp kích đẩy ống",
+      "Kéo dây tải điện băng qua sông trên không phận khu vực sông"
+    ],
+    "explanation_vi": "Đáp án (1) là việc KHÔNG cần giấy phép.\n(1) Đúng (không cần phép): việc loại bỏ đất cát bồi lắng ở cửa lấy nước để duy trì chức năng của công trình đã được cấp phép được xem là công việc bảo trì thông thường, không cần xin phép khai thác đất cát.\n(2) Cần phép: khai thác đất cát trong khu vực sông (kể cả trên đất tư nhân) cần giấy phép khai thác đất cát… (Điều 25).\n(3) Cần phép: chiếm dụng đất (dưới lòng đất) và xây mới công trình trong khu vực sông cần giấy phép chiếm dụng đất (Điều 24) và giấy phép xây dựng công trình (Điều 26).\n(4) Cần phép: không phận phía trên khu vực sông cũng thuộc phạm vi quản lý; dây điện băng qua sông cần giấy phép chiếm dụng đất và xây dựng công trình.\nTừ vựng:\n• 河川法 (かせんほう): Luật Sông ngòi\n• 河川区域 (かせんくいき): Khu vực sông\n• 河川管理者 (かせんかんりしゃ): Cơ quan quản lý sông\n• 堆積土砂 (たいせきどしゃ): Đất cát bồi lắng\n• 推進工法 (すいしんこうほう): Phương pháp kích đẩy ống"
+  },
+  {
+    "no": 43,
+    "question_vi": "Trong các mô tả về thuật ngữ của Luật Tiêu chuẩn Xây dựng (建築基準法), mô tả nào SAI?",
+    "options_vi": [
+      "Hệ số sử dụng đất (容積率) là tỉ lệ của diện tích khu đất so với tổng diện tích sàn của công trình.",
+      "Công trình kiến trúc là công trình gắn liền với đất, có mái và cột hoặc tường, cùng cổng hoặc hàng rào đi kèm…",
+      "Thiết bị công trình là các thiết bị điện, gas, cấp nước, thoát nước, thông gió, sưởi, làm lạnh, chữa cháy, hút khói, xử lý chất thải hoặc ống khói, thang máy, cột thu lôi lắp trong công trình.",
+      "Xây dựng là việc xây mới, mở rộng, cải tạo hoặc di dời công trình kiến trúc."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: nói ngược. Hệ số sử dụng đất (容積率) là tỉ lệ TỔNG DIỆN TÍCH SÀN (延べ面積) của công trình so với DIỆN TÍCH KHU ĐẤT (敷地面積): 容積率 = 延べ面積 ÷ 敷地面積.\n(2) Đúng: định nghĩa 建築物 (Điều 2, khoản 1).\n(3) Đúng: định nghĩa 建築設備 (Điều 2, khoản 3).\n(4) Đúng: định nghĩa 建築 gồm 4 hành vi: 新築, 増築, 改築, 移転 (Điều 2, khoản 13).\nTừ vựng:\n• 建築基準法 (けんちくきじゅんほう): Luật Tiêu chuẩn Xây dựng\n• 容積率 (ようせきりつ): Hệ số sử dụng đất (FAR)\n• 敷地面積 (しきちめんせき): Diện tích khu đất\n• 延べ面積 (のべめんせき): Tổng diện tích sàn\n• 建築設備 (けんちくせつび): Thiết bị công trình"
+  },
+  {
+    "no": 44,
+    "question_vi": "Theo Luật Đường bộ, liên quan đến giấy phép chiếm dụng đường, nội dung nào KHÔNG thuộc các mục phải ghi trong đơn xin phép nộp cho cơ quan quản lý đường?",
+    "options_vi": [
+      "Mục đích chiếm dụng đường",
+      "Vị trí chiếm dụng đường",
+      "Phương pháp thi công",
+      "Số giấy phép kinh doanh xây dựng"
+    ],
+    "explanation_vi": "Đáp án (4) là nội dung KHÔNG phải ghi.\n(4) Không cần: số giấy phép kinh doanh xây dựng (建設業の許可番号) không phải mục ghi trong đơn xin chiếm dụng đường.\nTheo Điều 32 Luật Đường bộ, đơn xin chiếm dụng đường ghi: ① mục đích chiếm dụng, ② thời hạn chiếm dụng, ③ vị trí chiếm dụng, ④ cấu tạo của công trình, vật thể, ⑤ phương pháp thi công (工事実施の方法), ⑥ thời kỳ thi công, ⑦ phương pháp khôi phục mặt đường.\n→ (1), (2), (3) đều là mục phải ghi.\nTừ vựng:\n• 道路法 (どうろほう): Luật Đường bộ\n• 占用 (せんよう): Chiếm dụng\n• 道路管理者 (どうろかんりしゃ): Cơ quan quản lý đường\n• 申請書 (しんせいしょ): Đơn xin\n• 許可番号 (きょかばんごう): Số giấy phép"
+  },
+  {
+    "no": 45,
+    "question_vi": "Theo Luật Kiểm soát Tiếng ồn, trong các mô tả về tiêu chuẩn quy định đối với công việc xây dựng đặc định trong khu vực chỉ định, mô tả nào SAI?",
+    "options_vi": [
+      "Độ lớn tiếng ồn tại ranh giới khu đất thi công công việc xây dựng đặc định không được vượt quá 75 dB.",
+      "Khung giờ cấm làm việc ban đêm, khuya về nguyên tắc là từ 7 giờ tối đến 7 giờ sáng hôm sau.",
+      "Thời gian làm việc một ngày về nguyên tắc không được vượt quá 10 giờ.",
+      "Công việc xây dựng đặc định về nguyên tắc không được vượt quá 6 ngày liên tục tại cùng một địa điểm."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: tiêu chuẩn tiếng ồn tại ranh giới khu đất là không vượt quá 85 dB (không phải 75 dB). (Chú ý: 75 dB là tiêu chuẩn của Luật Kiểm soát Rung động.)\n(2) Đúng: khu vực số 1: cấm từ 19:00 đến 7:00 hôm sau (khu vực số 2: 22:00 – 6:00).\n(3) Đúng: khu vực số 1: không quá 10 giờ/ngày (khu vực số 2: 14 giờ/ngày).\n(4) Đúng: không quá 6 ngày liên tục tại cùng địa điểm; ngoài ra không làm vào Chủ nhật, ngày lễ.\nTừ vựng:\n• 騒音規制法 (そうおんきせいほう): Luật Kiểm soát Tiếng ồn\n• 特定建設作業 (とくていけんせつさぎょう): Công việc xây dựng đặc định\n• 指定地域 (していちいき): Khu vực chỉ định\n• 敷地の境界線 (しきちのきょうかいせん): Ranh giới khu đất\n• 規制基準 (きせいきじゅん): Tiêu chuẩn quy định"
+  },
+  {
+    "no": 46,
+    "question_vi": "Theo Luật Kiểm soát Rung động, máy xây dựng nào là đối tượng của công việc xây dựng đặc định? Trong đó, loại trừ công việc kết thúc ngay trong ngày bắt đầu, và là công việc có khoảng cách di chuyển lớn nhất giữa 2 điểm trong một ngày không vượt quá 50 m.",
+    "options_vi": [
+      "Máy ủi",
+      "Lu rung",
+      "Máy đào gầu nghịch (backhoe)",
+      "Búa phá đá cỡ lớn (giant breaker)"
+    ],
+    "explanation_vi": "Đáp án (4) là máy thuộc đối tượng.\n(4) Đúng: công việc dùng búa phá (ブレーカー, loại không phải cầm tay) là công việc xây dựng đặc định theo Luật Kiểm soát Rung động (với điều kiện khoảng cách di chuyển tối đa giữa 2 điểm trong ngày ≤ 50 m).\nCông việc xây dựng đặc định theo Luật Kiểm soát Rung động gồm 4 loại: ① máy đóng cọc, nhổ cọc (trừ búa thả rơi, búa hơi…); ② phá dỡ bằng bi sắt (鋼球); ③ hoạt động đầm phá mặt đường (舗装版破砕機); ④ dùng búa phá (ブレーカー, trừ loại cầm tay).\n(1), (2), (3) Sai: máy ủi, lu rung, máy đào gầu nghịch không thuộc đối tượng của Luật Kiểm soát Rung động. (Máy ủi, máy đào gầu nghịch thuộc đối tượng của Luật Kiểm soát Tiếng ồn khi có công suất từ mức quy định trở lên.)\nTừ vựng:\n• 振動規制法 (しんどうきせいほう): Luật Kiểm soát Rung động\n• 建設機械 (けんせつきかい): Máy xây dựng\n• ブルドーザ: Máy ủi\n• 振動ローラ: Lu rung\n• ブレーカ: Búa phá"
+  }
+]

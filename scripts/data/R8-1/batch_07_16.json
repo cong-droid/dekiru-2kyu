@@ -1,0 +1,112 @@
+[
+  {
+    "no": 7,
+    "question_vi": "Trong các tổ hợp giữa \"tên thí nghiệm\" và \"ứng dụng của kết quả thí nghiệm\" trong thí nghiệm đất, tổ hợp nào KHÔNG phù hợp?\n[Tên thí nghiệm] [Ứng dụng của kết quả]",
+    "options_vi": [
+      "Thí nghiệm CBR … Thiết kế mặt đường bê tông nhựa (asphalt)",
+      "Thí nghiệm thấm của đất … Đánh giá khả năng hoá lỏng của nền",
+      "Thí nghiệm cố kết của đất … Dự tính độ lún của nền đất dính",
+      "Thí nghiệm đầm nén đất bằng chày … Quản lý đầm nén nền đắp"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp KHÔNG phù hợp.\n(2) Sai: thí nghiệm thấm (透水試験) cho ra hệ số thấm $k$, dùng để đánh giá tính thấm của đất, tính lượng nước chảy vào hố đào, thiết kế hạ mực nước ngầm. Đánh giá hoá lỏng (液状化の判定) dùng kết quả thí nghiệm thành phần hạt (粒度試験) và giá trị N của thí nghiệm xuyên tiêu chuẩn (標準貫入試験).\n(1) Đúng: giá trị CBR của nền đường (設計CBR) dùng để xác định chiều dày các lớp mặt đường bê tông nhựa.\n(3) Đúng: thí nghiệm cố kết cho hệ số nén, hệ số cố kết → dự tính độ lún và thời gian lún của nền đất dính (sét).\n(4) Đúng: thí nghiệm đầm nén cho khối lượng thể tích khô lớn nhất và độ ẩm tối ưu → làm chuẩn quản lý độ chặt khi thi công nền đắp.\nTừ vựng:\n• 透水試験 (とうすいしけん): Thí nghiệm thấm\n• 液状化 (えきじょうか): Hoá lỏng\n• 圧密試験 (あつみつしけん): Thí nghiệm cố kết\n• 沈下量 (ちんかりょう): Độ lún\n• 締固め (しめかため): Đầm nén"
+  },
+  {
+    "no": 8,
+    "question_vi": "Trong các mô tả về thi công nền đắp của đường bộ, mô tả nào phù hợp?",
+    "options_vi": [
+      "Ở lớp nền đường (路床), thông thường chiều dày hoàn thiện mỗi lớp sau khi đầm là 30 cm trở xuống.",
+      "Ở thân nền đắp (路体), thông thường chiều dày hoàn thiện mỗi lớp sau khi đầm là 50 cm trở xuống.",
+      "Thi công nền đắp: rải vật liệu đắp thành lớp nằm ngang và đầm nén đều.",
+      "Khi độ ẩm tự nhiên của vật liệu đắp nằm ngoài phạm vi độ ẩm thi công thì cần điều chỉnh cấp phối hạt."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả phù hợp.\n(3) Đúng: vật liệu đắp phải được san rải thành từng lớp nằm ngang, chiều dày đều và đầm nén đồng đều để nền đắp chặt đều, tránh lún lệch.\n(1) Sai: với lớp nền đường (路床), chiều dày hoàn thiện mỗi lớp sau đầm thông thường là 20 cm trở xuống (không phải 30 cm).\n(2) Sai: với thân nền đắp (路体), chiều dày hoàn thiện mỗi lớp sau đầm thông thường là 30 cm trở xuống (không phải 50 cm).\n(4) Sai: khi độ ẩm tự nhiên nằm ngoài phạm vi độ ẩm thi công thì phải điều chỉnh độ ẩm (含水比調整): phơi khô, xới đất cho bay hơi (ばっ気乾燥) khi quá ướt, hoặc tưới nước (散水) khi quá khô — không phải điều chỉnh cấp phối hạt.\nTừ vựng:\n• 盛土 (もりど): Nền đắp\n• 路床 (ろしょう): Lớp nền đường (lớp đất ngay dưới kết cấu mặt đường, dày khoảng 1 m)\n• 路体 (ろたい): Thân nền đắp (phần nằm dưới lớp nền đường)\n• 敷き均し (しきならし): San rải\n• 含水比 (がんすいひ): Độ ẩm"
+  },
+  {
+    "no": 9,
+    "question_vi": "Trong các mô tả về các phương pháp cải tạo nền đất yếu, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Trong nhóm phương pháp xử lý lớp mặt có phương pháp đệm cát (sand mat) là trộn vôi hoặc xi măng vào lớp đất mặt.",
+      "Trong nhóm phương pháp thay thế có phương pháp đào thay thế: đào bỏ đất yếu rồi thay bằng vật liệu tốt.",
+      "Trong nhóm phương pháp thoát nước có phương pháp giếng sâu (deep well): bơm hút nước bằng bơm chìm…",
+      "Trong nhóm phương pháp gia cố (đông kết) có phương pháp trộn sâu: trộn chất ổn định với đất yếu ngay trong lòng đất."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: phương pháp đệm cát (サンドマット工法) là rải một lớp cát dày khoảng 0,5–1,2 m lên mặt nền yếu để làm lớp thoát nước phía trên và đảm bảo cho máy thi công di chuyển. Còn trộn vôi hoặc xi măng vào lớp đất mặt là phương pháp trộn gia cố lớp mặt (表層混合処理工法).\n(2) Đúng: đào thay thế (掘削置換工法) là đào bỏ lớp đất yếu và thay bằng vật liệu có chất lượng tốt.\n(3) Đúng: giếng sâu (ディープウェル工法) dùng bơm chìm hút nước trong giếng để hạ mực nước ngầm, làm tăng ứng suất hữu hiệu, giúp nền cố kết.\n(4) Đúng: phương pháp trộn sâu (深層混合処理工法) trộn chất ổn định (xi măng, vôi) với đất yếu trong lòng đất để tạo cọc/khối đất gia cố.\nTừ vựng:\n• 軟弱地盤 (なんじゃくじばん): Nền đất yếu\n• 表層処理工法 (ひょうそうしょりこうほう): Phương pháp xử lý lớp mặt\n• 置換工法 (ちかんこうほう): Phương pháp thay thế\n• 脱水工法 (だっすいこうほう): Phương pháp thoát nước\n• 固結工法 (こけつこうほう): Phương pháp gia cố (đông kết)"
+  },
+  {
+    "no": 10,
+    "question_vi": "Trong các phụ gia dùng cho bê tông, phụ gia nào tạo ra đồng đều một lượng lớn bọt khí nhỏ, độc lập trong bê tông?",
+    "options_vi": [
+      "Phụ gia giảm nước",
+      "Phụ gia giảm co ngót",
+      "Phụ gia cuốn khí (AE)",
+      "Phụ gia siêu dẻo hoá lỏng (phụ gia tăng độ chảy)"
+    ],
+    "explanation_vi": "Đáp án (3) là phù hợp.\n(3) Đúng: phụ gia cuốn khí (AE剤) tạo ra đồng đều vô số bọt khí nhỏ, độc lập (エントレインドエア). Các bọt khí này như những viên bi nhỏ giúp tăng tính công tác (ワーカビリティー) và tăng mạnh khả năng chống đóng băng – tan băng (凍結融解抵抗性).\n(1) Sai: phụ gia giảm nước (減水剤) làm phân tán hạt xi măng nên giảm được lượng nước trộn với cùng độ sụt; nó không phải là chất tạo bọt khí.\n(2) Sai: phụ gia giảm co ngót (収縮低減剤) giảm sức căng bề mặt của nước trong lỗ rỗng để giảm co ngót khô, hạn chế nứt.\n(4) Sai: phụ gia tăng độ chảy (流動化剤) được thêm vào bê tông đã trộn để tăng độ chảy (tăng độ sụt) tạm thời.\nTừ vựng:\n• 混和剤 (こんわざい): Phụ gia (hoá học)\n• 気泡 (きほう): Bọt khí\n• 減水剤 (げんすいざい): Phụ gia giảm nước\n• 収縮 (しゅうしゅく): Co ngót\n• 流動化剤 (りゅうどうかざい): Phụ gia tăng độ chảy"
+  },
+  {
+    "no": 11,
+    "question_vi": "Trong các mô tả về công tác đổ bê tông, mô tả nào phù hợp?",
+    "options_vi": [
+      "Bê tông đã đổ vào được dịch chuyển ngang bên trong ván khuôn.",
+      "Trước khi đổ, kiểm tra việc bố trí cốt thép, ván khuôn và tình trạng vệ sinh…",
+      "Chiều cao từ miệng xả của ống bơm… đến bề mặt đổ bê tông là 2,0 m trở xuống.",
+      "Khi đổ chia thành 2 lớp trở lên, chiều cao đổ mỗi lớp là 1,0 m trở xuống."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả phù hợp.\n(2) Đúng: trước khi đổ phải kiểm tra vị trí, khoảng cách cốt thép, ván khuôn có đúng bản vẽ không và trong ván khuôn có sạch (không có rác, nước đọng…) không.\n(1) Sai: không được dùng đầm dùi… để dịch chuyển ngang bê tông trong ván khuôn vì sẽ gây phân tầng (材料分離). Phải đổ gần vị trí cuối cùng.\n(3) Sai: chiều cao rơi từ miệng xả của ống bơm, máng, phễu đến bề mặt đổ tiêu chuẩn là 1,5 m trở xuống để tránh phân tầng.\n(4) Sai: khi đổ theo lớp, chiều dày mỗi lớp tiêu chuẩn là 40–50 cm trở xuống (để đầm dùi đầm kỹ được), không phải 1,0 m.\nTừ vựng:\n• 打込み (うちこみ): Đổ bê tông\n• 型枠 (かたわく): Ván khuôn\n• 鉄筋 (てっきん): Cốt thép\n• 吐出口 (はきだしぐち): Miệng xả\n• 材料分離 (ざいりょうぶんり): Phân tầng vật liệu"
+  },
+  {
+    "no": 12,
+    "question_vi": "Trong các mô tả về các loại bê tông, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Với bê tông khối lớn, cần chú ý vết nứt do ứng suất nén sinh ra bởi nhiệt thuỷ hoá của xi măng.",
+      "Bê tông nở là loại nhờ hiệu quả giãn nở để ngăn phát sinh và mở rộng vết nứt do thay đổi thể tích.",
+      "Thi công bê tông mùa lạnh được áp dụng khi dự kiến nhiệt độ không khí trung bình ngày từ 4℃ trở xuống.",
+      "Bê tông tăng độ chảy là bê tông tươi đã trộn sẵn được thêm phụ gia tăng độ chảy để tăng tính chảy; độ sụt về nguyên tắc từ 18 cm trở xuống."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: ở bê tông khối lớn (マスコンクリート), nhiệt thuỷ hoá làm phần trong nóng hơn bề mặt; chênh lệch nhiệt độ và sự co lại khi nguội bị kiềm chế sinh ra ứng suất KÉO (引張応力) — đây là nguyên nhân gây nứt nhiệt (温度ひび割れ). Bê tông chịu nén tốt nên ứng suất nén không gây nứt.\n(2) Đúng: bê tông nở dùng chất nở (膨張材) để bù co ngót, ngăn nứt do thay đổi thể tích.\n(3) Đúng: khi nhiệt độ trung bình ngày dự kiến từ 4℃ trở xuống thì phải thi công theo chế độ bê tông mùa lạnh (寒中コンクリート) để tránh bê tông bị đóng băng sớm.\n(4) Đúng: bê tông tăng độ chảy (流動化コンクリート) có độ sụt sau khi tăng độ chảy về nguyên tắc từ 18 cm trở xuống.\nTừ vựng:\n• マスコンクリート: Bê tông khối lớn\n• 水和熱 (すいわねつ): Nhiệt thuỷ hoá\n• 圧縮応力 (あっしゅくおうりょく): Ứng suất nén\n• 膨張 (ぼうちょう): Giãn nở\n• 寒中コンクリート (かんちゅう): Bê tông mùa lạnh"
+  },
+  {
+    "no": 13,
+    "question_vi": "Trong các mô tả về bảo dưỡng bê tông, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Trong thời gian bảo dưỡng, bảo vệ bê tông để không chịu ứng suất hay biến dạng có hại.",
+      "Số ngày tiêu chuẩn bảo dưỡng ẩm của xi măng Portland thường dài hơn so với xi măng hỗn hợp.",
+      "Giữ bê tông ở trạng thái ẩm để phản ứng thuỷ hoá diễn ra đầy đủ.",
+      "Để giữ bê tông ở trạng thái ẩm, dùng biện pháp tưới nước, phủ thảm bảo dưỡng…"
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: xi măng hỗn hợp (混合セメント: xi măng xỉ lò cao, xi măng tro bay loại B) phát triển cường độ chậm hơn nên cần bảo dưỡng ẩm LÂU HƠN. Thời gian tiêu chuẩn (nhiệt độ trung bình ngày từ 15℃): xi măng Portland thường 5 ngày, xi măng hỗn hợp loại B 7 ngày, xi măng đông kết nhanh 3 ngày. Mô tả đã nói ngược.\n(1) Đúng: trong thời gian bảo dưỡng phải tránh rung động, va đập, chất tải… gây ứng suất, biến dạng có hại.\n(3) Đúng: bảo dưỡng ẩm giữ nước cho phản ứng thuỷ hoá của xi măng diễn ra đầy đủ, bê tông đạt cường độ và độ bền.\n(4) Đúng: các biện pháp giữ ẩm gồm tưới nước, phủ thảm bảo dưỡng, bao tải ướt, ngâm nước, phun hợp chất bảo dưỡng.\nTừ vựng:\n• 養生 (ようじょう): Bảo dưỡng\n• 湿潤養生 (しつじゅんようじょう): Bảo dưỡng ẩm\n• 混合セメント: Xi măng hỗn hợp\n• 普通ポルトランドセメント: Xi măng Portland thường\n• 散水 (さんすい): Tưới nước"
+  },
+  {
+    "no": 14,
+    "question_vi": "Trong các mô tả về phương pháp thi công cọc đúc sẵn bằng cách khoan trong lòng cọc (中掘り杭工法), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Vừa dùng mũi khoan xoắn (earth auger) khoan đất bên trong lòng cọc đúc sẵn vừa hạ cọc xuống.",
+      "Phương pháp xử lý mũi cọc có: phương thức đóng lần cuối và phương thức phun trộn vữa xi măng.",
+      "So với phương pháp đóng, rung thì đạt được sức chịu tải lớn hơn.",
+      "So với phương pháp đóng, rung thì tiếng ồn và rung động khi thi công nhỏ hơn."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\n(3) Sai: khi khoan trong lòng cọc, đất xung quanh và dưới mũi cọc bị xáo trộn, lỏng ra nên sức chịu tải thường NHỎ HƠN so với cọc đóng (đóng búa, rung) vốn nén chặt đất xung quanh. Vì vậy cần xử lý mũi cọc để đảm bảo sức chịu tải.\n(1) Đúng: đây chính là nguyên lý của phương pháp 中掘り — khoan đất trong lòng cọc rỗng (cọc ống thép, cọc bê tông ly tâm) bằng mũi khoan xoắn, vừa lấy đất ra vừa hạ cọc.\n(2) Đúng: xử lý mũi cọc gồm: đóng búa lần cuối (最終打撃方式), phun trộn vữa xi măng (セメントミルク噴出攪拌方式), đổ bê tông mũi cọc.\n(4) Đúng: vì không đóng búa nên tiếng ồn và rung động nhỏ, phù hợp khu đô thị.\nTừ vựng:\n• 既製杭 (きせいぐい): Cọc đúc sẵn\n• 中掘り (なかぼり): Khoan trong lòng cọc\n• 貫入 (かんにゅう): Xuyên, hạ cọc\n• 支持力 (しじりょく): Sức chịu tải\n• 騒音 (そうおん)・振動 (しんどう): Tiếng ồn, rung động"
+  },
+  {
+    "no": 15,
+    "question_vi": "Trong các tổ hợp giữa \"tên phương pháp\" và \"vật tư/thiết bị chính bảo vệ thành hố\" của cọc khoan nhồi, tổ hợp nào phù hợp?\n[Tên phương pháp] [Vật tư bảo vệ thành hố chính]",
+    "options_vi": [
+      "Phương pháp khoan gầu (earth drill) … Ống đứng (stand pipe)",
+      "Phương pháp đào giếng sâu thủ công (深礎) … Vật liệu chắn đất (tấm liner plate)",
+      "Phương pháp ống vách toàn phần (all casing) … Dung dịch ổn định (nước bentonite)",
+      "Phương pháp tuần hoàn ngược (reverse circulation) … Ống vách (casing tube)"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp phù hợp.\n(2) Đúng: phương pháp 深礎 đào bằng thủ công/máy nhỏ, vừa đào vừa lắp tấm thép lượn sóng hình vòng (ライナープレート) để giữ thành hố.\n(1) Sai: khoan gầu (アースドリル工法) giữ thành hố bằng ống vách ngắn ở miệng hố (表層ケーシング) và dung dịch ổn định (bentonite).\n(3) Sai: ống vách toàn phần (オールケーシング工法) giữ thành hố bằng ống vách (ケーシングチューブ) suốt chiều sâu hố.\n(4) Sai: tuần hoàn ngược (リバースサーキュレーション工法) giữ thành hố bằng ống đứng (スタンドパイプ) ở miệng hố và áp lực nước tĩnh (cột nước trong hố cao hơn mực nước ngầm ≥ 2 m).\nTừ vựng:\n• 場所打ち杭 (ばしょうちぐい): Cọc khoan nhồi\n• 孔壁 (こうへき): Thành hố khoan\n• 安定液 (あんていえき): Dung dịch ổn định (bentonite)\n• 土留め (どどめ): Chắn đất\n• ケーシング: Ống vách"
+  },
+  {
+    "no": 16,
+    "question_vi": "Trong các tổ hợp giữa \"loại\" và \"đặc điểm\" của tường chắn đất (hố đào), tổ hợp nào phù hợp?\n[Loại] [Đặc điểm]",
+    "options_vi": [
+      "Tường cọc hàng (cọc xi măng đất liên tiếp) … Độ cứng lớn, thích hợp cho hố đào sâu.",
+      "Tường trong đất liên tục (tường barrette) … Áp dụng được cho mọi loại nền, kinh tế hơn các loại khác.",
+      "Cừ thép (cừ Larsen) … Độ võng khi đào nhỏ, thi công dễ.",
+      "Cọc chống và ván ngang (H-beam + ván gỗ) … Tính ngăn nước cao, thích hợp cho nền có mực nước ngầm cao."
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp phù hợp.\n(1) Đúng: tường cọc hàng (柱列杭, vd. tường cọc xi măng đất trộn tại chỗ có lõi thép H) có độ cứng lớn, ngăn nước tốt, dùng được cho hố đào sâu.\n(2) Sai: tường trong đất liên tục (連続地中壁) có độ cứng và tính ngăn nước rất cao, áp dụng cho nhiều loại nền và hố rất sâu, nhưng chi phí CAO — không kinh tế hơn các loại khác.\n(3) Sai: cừ thép (鋼矢板) có tính ngăn nước tốt, thi công tương đối dễ nhưng độ cứng nhỏ nên độ võng khi đào LỚN.\n(4) Sai: cọc chống + ván ngang (親杭・横矢板) có khe hở giữa các tấm ván nên KHÔNG có tính ngăn nước, không thích hợp cho nền có mực nước ngầm cao (dễ trôi đất, cát).\nTừ vựng:\n• 土留め壁 (どどめかべ): Tường chắn đất\n• 剛性 (ごうせい): Độ cứng\n• 鋼矢板 (こうやいた): Cừ thép\n• たわみ: Độ võng\n• 遮水性 (しゃすいせい): Tính ngăn nước"
+  }
+]

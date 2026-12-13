@@ -1,69 +1,119 @@
-import Image from "next/image";
+"use client";
+
+import Link from "next/link";
+import { useSyncExternalStore, type ReactNode } from "react";
+import { CalendarDays, ChevronRight, Layers, RotateCcw, Zap } from "lucide-react";
+import { progressSnapshot, statsFromSnapshot, subscribeProgress } from "@/lib/progress";
+import { useAuth } from "@/components/AuthProvider";
 
 export default function Home() {
+  const snap = useSyncExternalStore(subscribeProgress, progressSnapshot, () => null);
+  const stats = statsFromSnapshot(snap);
+  const { user } = useAuth();
+  const rate = stats.answered ? Math.round((stats.correct / stats.answered) * 100) : 0;
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className="flex flex-col gap-5 px-4 py-5">
+      <section className="relative overflow-hidden rounded-3xl bg-charcoal p-5 text-white shadow-lg dark:ring-1 dark:ring-line">
+        <div className="hazard-stripe absolute -top-6 -right-10 h-14 w-48 rotate-12 opacity-80" />
+        <p className="text-xs font-bold tracking-widest text-safety uppercase">2級土木施工管理技士 · 第一次検定</p>
+        <h1 className="mt-1 text-2xl leading-tight font-extrabold">
+          Ôn thi mỗi ngày,
+          <br />
+          <span className="text-safety">đỗ ngay</span> lần đầu! 💪
+        </h1>
+        <div className="mt-4 grid grid-cols-3 gap-2 text-center">
+          <Stat value={stats.answered} label="Câu đã làm" />
+          <Stat value={`${rate}%`} label="Tỉ lệ đúng" />
+          <Stat value={stats.wrong} label="Câu hay sai" accent />
+        </div>
+        {!user && (
+          <p className="mt-3 text-xs text-white/60">Tiến độ đang lưu trên máy này. Đăng nhập Google để lưu vào tài khoản.</p>
+        )}
+      </section>
+
+      <section className="grid grid-cols-1 gap-3">
+        <h2 className="text-sm font-bold tracking-wider text-muted uppercase">Chế độ luyện tập</h2>
+        <ModeCard
+          href="/exams"
+          icon={<CalendarDays className="size-7" />}
+          title="Luyện theo Năm / Kỳ thi"
+          desc="Đề thật 前期・後期 qua các năm"
+          tone="safety"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+        <ModeCard
+          href="/topics"
+          icon={<Layers className="size-7" />}
+          title="Luyện theo Chuyên đề"
+          desc="土木一般 · 専門土木 · 法規 · 施工管理"
+          tone="safety"
+        />
+        <ModeCard
+          href="/quiz?source=random&style=practice"
+          icon={<Zap className="size-7" />}
+          title="Luyện nhanh 10 câu"
+          desc="Ngẫu nhiên từ toàn bộ ngân hàng đề"
+          tone="warning"
+        />
+        <ModeCard
+          href="/wrong"
+          icon={<RotateCcw className="size-7" />}
+          title="Kho câu hay sai"
+          desc={stats.wrong ? `${stats.wrong} câu đang chờ bạn làm lại` : "Câu làm sai sẽ tự động vào đây"}
+          tone="warning"
+          badge={stats.wrong || undefined}
+        />
+      </section>
     </div>
+  );
+}
+
+function Stat({ value, label, accent }: { value: ReactNode; label: string; accent?: boolean }) {
+  return (
+    <div className="rounded-xl bg-white/5 px-2 py-2.5 ring-1 ring-white/10">
+      <p className={`text-xl font-extrabold ${accent ? "text-warning" : "text-white"}`}>{value}</p>
+      <p className="text-[11px] text-white/60">{label}</p>
+    </div>
+  );
+}
+
+function ModeCard({
+  href,
+  icon,
+  title,
+  desc,
+  tone,
+  badge,
+}: {
+  href: string;
+  icon: ReactNode;
+  title: string;
+  desc: string;
+  tone: "safety" | "warning";
+  badge?: number;
+}) {
+  return (
+    <Link
+      href={href}
+      className="group flex min-h-20 items-center gap-4 rounded-2xl border border-line bg-card p-4 shadow-sm transition active:scale-[0.98]"
+    >
+      <span
+        className={`relative grid size-14 shrink-0 place-items-center rounded-2xl ${
+          tone === "safety" ? "bg-safety text-charcoal" : "bg-warning text-white"
+        }`}
+      >
+        {icon}
+        {badge !== undefined && (
+          <span className="absolute -top-1.5 -right-1.5 grid h-6 min-w-6 place-items-center rounded-full border-2 border-card bg-ng px-1 text-xs font-bold text-white">
+            {badge}
+          </span>
+        )}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-bold">{title}</span>
+        <span className="block text-sm leading-snug text-muted">{desc}</span>
+      </span>
+      <ChevronRight className="size-5 text-muted transition group-hover:translate-x-0.5" />
+    </Link>
   );
 }

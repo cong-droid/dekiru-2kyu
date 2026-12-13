@@ -1,0 +1,138 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { AlertTriangle, ChevronLeft, ListChecks, Timer, X } from "lucide-react";
+import type { ReactNode } from "react";
+
+export function PageTitle({ title, subtitle, back = "/" }: { title: string; subtitle?: string; back?: string }) {
+  return (
+    <div className="flex items-center gap-2 px-4 pt-4 pb-2">
+      <Link
+        href={back}
+        aria-label="Quay lại"
+        className="grid size-10 shrink-0 place-items-center rounded-xl border border-line bg-card active:scale-95"
+      >
+        <ChevronLeft className="size-5" />
+      </Link>
+      <div className="min-w-0">
+        <h1 className="truncate text-xl font-extrabold">{title}</h1>
+        {subtitle && <p className="truncate text-sm text-muted">{subtitle}</p>}
+      </div>
+    </div>
+  );
+}
+
+export function DemoBanner({ error, compact }: { error?: string; compact?: boolean }) {
+  if (compact) {
+    return (
+      <p className="mx-4 mt-3 flex items-center gap-2 rounded-lg bg-warning/10 px-3 py-1.5 text-xs font-semibold text-warning">
+        <AlertTriangle className="size-3.5 shrink-0" /> Dữ liệu mẫu — chưa đọc được đề từ Supabase
+      </p>
+    );
+  }
+  return (
+    <div className="mx-4 my-2 flex gap-2 rounded-xl border border-warning/40 bg-warning/10 p-3 text-sm">
+      <AlertTriangle className="mt-0.5 size-4 shrink-0 text-warning" />
+      <div>
+        <p className="font-semibold text-warning">Đang dùng dữ liệu mẫu</p>
+        <p className="text-muted">
+          Chưa đọc được đề từ Supabase{error ? ` (${error})` : ""}. Chạy <code>supabase/setup.sql</code> để cấp quyền đọc.
+        </p>
+      </div>
+    </div>
+  );
+}
+
+export function Spinner({ label = "Đang tải…" }: { label?: string }) {
+  return (
+    <div className="flex flex-1 flex-col items-center justify-center gap-3 py-16 text-muted">
+      <div className="size-10 animate-spin rounded-full border-4 border-safety/30 border-t-safety" />
+      <p className="text-sm">{label}</p>
+    </div>
+  );
+}
+
+/** Bottom sheet chọn chế độ: Luyện từng câu / Thi thử bấm giờ. */
+export function ModePicker({
+  open,
+  title,
+  subtitle,
+  baseQuery,
+  minutes,
+  onClose,
+}: {
+  open: boolean;
+  title: string;
+  subtitle?: string;
+  baseQuery: string;
+  minutes: number;
+  onClose: () => void;
+}) {
+  const router = useRouter();
+  if (!open) return null;
+  const go = (style: string) => router.push(`/quiz?${baseQuery}&style=${style}`);
+  return (
+    <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true">
+      <button className="absolute inset-0 bg-black/50" aria-label="Đóng" onClick={onClose} />
+      <div className="animate-sheet relative w-full max-w-xl rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl">
+        <div className="mx-auto mb-4 h-1.5 w-12 rounded-full bg-line" />
+        <div className="mb-4 flex items-start gap-3">
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-semibold tracking-wider text-safety uppercase">Chọn chế độ</p>
+            <h2 className="text-lg leading-snug font-bold">{title}</h2>
+            {subtitle && <p className="text-sm text-muted">{subtitle}</p>}
+          </div>
+          <button onClick={onClose} aria-label="Đóng" className="grid size-10 place-items-center rounded-xl bg-surface">
+            <X className="size-5" />
+          </button>
+        </div>
+        <div className="grid grid-cols-1 gap-3">
+          <SheetOption
+            icon={<ListChecks className="size-6" />}
+            title="Luyện từng câu"
+            desc="Chấm ngay sau mỗi câu, hiện giải thích tiếng Việt"
+            onClick={() => go("practice")}
+            primary
+          />
+          <SheetOption
+            icon={<Timer className="size-6" />}
+            title="Thi thử bấm giờ"
+            desc={`Làm hết rồi nộp bài · ${minutes} phút · chấm điểm cuối`}
+            onClick={() => go("timed")}
+          />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function SheetOption({
+  icon,
+  title,
+  desc,
+  onClick,
+  primary,
+}: {
+  icon: ReactNode;
+  title: string;
+  desc: string;
+  onClick: () => void;
+  primary?: boolean;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`flex min-h-16 items-center gap-4 rounded-2xl border-2 p-4 text-left transition active:scale-[0.98] ${
+        primary ? "border-safety bg-safety text-charcoal" : "border-warning/60 bg-warning/10 text-fg"
+      }`}
+    >
+      <span className={primary ? "" : "text-warning"}>{icon}</span>
+      <span>
+        <span className="block font-bold">{title}</span>
+        <span className={`block text-sm ${primary ? "text-charcoal/75" : "text-muted"}`}>{desc}</span>
+      </span>
+    </button>
+  );
+}

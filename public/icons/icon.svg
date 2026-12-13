@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="hz" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="48" height="48" fill="#111827"/><rect width="24" height="48" fill="#F59E0B"/>
+    </pattern>
+    <clipPath id="bg"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#bg)">
+    <rect width="512" height="512" fill="#111827"/>
+    <g transform="translate(256 256) scale(1) translate(-256 -256)">
+      <rect x="0" y="392" width="512" height="56" fill="url(#hz)"/>
+      <path d="M118 300 A138 138 0 0 1 394 300 Z" fill="#F59E0B"/>
+      <rect x="232" y="158" width="48" height="142" rx="14" fill="#D97706"/>
+      <path d="M150 300 A106 106 0 0 1 190 216" stroke="#FCD34D" stroke-width="16" stroke-linecap="round" fill="none"/>
+      <rect x="80" y="296" width="352" height="40" rx="20" fill="#EA580C"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+/* eslint-disable @next/next/no-img-element -- ảnh tĩnh 6KB, không cần next/image */
+
+// Chân trang dùng chung. Ở màn hình làm bài có thanh thao tác cố định ở đáy ([data-quiz-nav]),
+// nên chừa thêm khoảng trống phía dưới để footer không bị thanh đó che.
+export function Footer() {
+  return (
+    <footer className="mx-auto w-full max-w-xl px-4 pt-6 pb-[calc(1.25rem+env(safe-area-inset-bottom))] [body:has([data-quiz-nav])_&]:pb-[calc(9.5rem+env(safe-area-inset-bottom))]">
+      <div className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 border-t border-line pt-4 text-xs text-muted">
+        <span>
+          Dekiru <span className="font-semibold text-safety">2kyu</span> • Crafted by
+        </span>
+        <a
+          href="https://www.facebook.com/congkysu"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Minh Công trên Facebook (mở tab mới)"
+          className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-line bg-card py-1 pr-3 pl-1 font-semibold text-fg transition-colors hover:border-safety hover:text-safety focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety"
+        >
+          <img
+            src="/avatar.jpg"
+            alt=""
+            width={24}
+            height={24}
+            className="size-6 rounded-full object-cover ring-1 ring-line"
+          />
+          Minh Công
+        </a>
+      </div>
+    </footer>
+  );
+}

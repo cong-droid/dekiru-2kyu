@@ -1,0 +1,73 @@
+@AGENTS.md
+
+# Dekiru 2kyu — ghi nhớ dự án
+
+App web (PWA, mobile-first) giúp kỹ sư / tokutei người Việt tại Nhật ôn thi
+**2級土木施工管理技士 第一次検定**. Câu hỏi tiếng Nhật (có Furigana `<ruby>`),
+bản dịch + giải thích tiếng Việt.
+
+## Stack
+- Next.js 16 (App Router, `src/`, TypeScript, `cacheComponents: true`) — đọc
+  `node_modules/next/dist/docs/` trước khi dùng API mới (xem AGENTS.md).
+- Tailwind CSS v4 (cấu hình trong `src/app/globals.css`, không có tailwind.config).
+- `@supabase/supabase-js` (gọi thẳng từ client bằng anon/publishable key), `lucide-react` cho icon.
+- Biến môi trường trong `.env.local`: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+
+## Kiến trúc
+- Toàn bộ dữ liệu lấy phía client (`"use client"`), không có API route riêng.
+  Trang dùng `useSearchParams` phải được bọc `<Suspense>` trong `page.tsx` (yêu cầu của cacheComponents).
+  Không gọi `Math.random()` / `Date.now()` / `localStorage` trong lúc render — chỉ trong effect / handler.
+- `src/lib/supabase.ts` — client Supabase duy nhất (singleton).
+- `src/lib/data.ts` — mọi truy vấn đề/câu hỏi + `normalizeQuestion()` chuẩn hoá dữ liệu
+  (options có thể là mảng chuỗi, mảng object `{ja, vi}`, hoặc chuỗi JSON; `correct_answer` trong DB là chỉ số mảng
+  **đánh số từ 0** → app đổi sang số thứ tự từ 1; `user_progress.selected_answer` cũng lưu từ 0).
+  Nếu Supabase lỗi/trống → dùng `src/lib/sampleData.ts` (5 câu mẫu, có banner báo "dữ liệu mẫu").
+- `src/lib/progress.ts` — tiến độ: luôn lưu localStorage (khách vẫn có "Kho câu hay sai");
+  khi đăng nhập thì ghi thêm vào bảng `user_progress` (select → update/insert, không phụ thuộc unique index).
+- `src/components/AuthProvider.tsx` — context session Supabase, đăng nhập Google OAuth
+  (`redirectTo = window.location.origin`), upsert `profiles` sau khi đăng nhập.
+- Mọi nội dung câu hỏi / đáp án / bản dịch / giải thích PHẢI render qua `<RichText>` (`src/components/RichText.tsx`):
+  hỗ trợ cùng lúc `<ruby>`, KaTeX `$...$` / `$$...$$`, chuẩn hoá NFC, `\n` dạng chữ → xuống dòng, `\\frac` → `\frac`
+  (logic ở `src/lib/richText.ts`; xem trước dạng chữ thuần dùng `toPlainText`). CSS KaTeX import trong `layout.tsx`.
+- `src/lib/sanitize.ts` — HTML câu hỏi chỉ cho phép `ruby rt rp br b strong i em u sub sup span`, bỏ mọi attribute.
+- Ảnh: `<QuestionImage>` — `image_url` là URL đầy đủ hoặc chỉ tên file (vd `R8_1_Q1.webp`) ghép với
+  `NEXT_PUBLIC_IMAGE_BASE_URL` (mặc định `/images` = `public/images/`). Rỗng/lỗi tải → không render khung ảnh.
+- Hình đề thi: `scripts/extract_figures.py --exam R8-1 [--upload]` (Python venv `scripts/.venv`, PyMuPDF) crop hình
+  từ PDF trong `2KYU ĐỀ THI/` → `scripts/output/<đề>/qNN.png` → bucket public `question-images/<đề>/` →
+  ghi URL public đầy đủ vào `questions.image_url` (cần `service_role` có quyền, xem `supabase/setup.sql`).
+- Nạp câu hỏi: `scripts/parse_exam.py --exam R8-1 [--from N --to M] [--plain]` đọc PDF đề + đáp án → `scripts/output/<đề>/draft.json` (ruby từng Kanji, `<strong>` từ khoá hỏi, `［　］`, đáp án 0-based). Nội dung tiếng Việt viết tay ở `scripts/data/<đề>/batch_*.json` (`question_vi`, `options_vi`, `explanation_vi`, tuỳ chọn `replace`/`cols`/ghi đè ja), rồi `scripts/push_questions.py --exam R8-1 <batch.json> [--dry]` kiểm tra + UPDATE/INSERT theo `exam_id` + `question_number`.
+- PWA: `src/app/manifest.json`, icon trong `public/icons/` (tạo bằng `node scripts/generate-icons.mjs`),
+  service worker `public/sw.js` (chỉ đăng ký ở production).
+
+## Routes
+| Route | Nội dung |
+|---|---|
+| `/` | 4 chế độ: Theo Năm/Kỳ thi · Theo Chuyên đề · Nhanh 10 câu · Kho câu hay sai |
+| `/exams` | Danh sách đề (nhóm theo `year_label`) → bottom sheet chọn "Luyện từng câu" / "Thi thử bấm giờ" |
+| `/topics` | 4 chuyên đề (土木一般, 専門土木, 法規, 施工管理) → chọn chế độ |
+| `/wrong` | Kho câu hay sai (sắp theo số lần sai) |
+| `/quiz?source=exam&id=…&style=practice\|timed` · `source=topic&cat=…` · `source=random` · `source=wrong` | Màn hình làm bài |
+
+## Supabase — 4 bảng (đã có sẵn, KHÔNG đổi tên cột)
+- `exams`: `id`, `title`, `year_label`, `total_questions`, `time_limit_minutes`, `order_index`, `grade`, `exam_stage`, `is_free`, `created_at`
+- `questions`: `id`, `exam_id` → exams.id, `question_number`, `category` (土木一般 / 専門土木 / 法規 / 施工管理),
+  `question_ja` (HTML, có `<ruby>` + KaTeX `$…$`), `question_vi`, `options` (jsonb `[{ja, vi}]`), `correct_answer` (0-based),
+  `explanation_vi`, `image_url` (URL public Storage hoặc tên file), `created_at`
+- `user_progress`: `id`, `user_id` → auth.users.id, `question_id`, `selected_answer`, `is_correct`,
+  `wrong_count`, `mode` (`practice` | `timed`), `updated_at`
+- `profiles`: `id` (= auth.users.id), `email`, `full_name`, `created_at`
+- Quyền + RLS: `supabase/setup.sql` (anon đọc exams/questions; user chỉ đọc/ghi progress & profile của mình).
+
+## Quy tắc giao diện
+- Font: Be Vietnam Pro (subset vietnamese, `--font-ui`) → Noto Sans JP (`--font-jp`) → font hệ thống; khai báo trong `layout.tsx` + `--font-sans` ở `globals.css`.
+- Phong cách "công trường": Vàng bảo hộ `#F59E0B` (primary), Cam cảnh báo `#EA580C` (accent/nguy hiểm),
+  nền Than `#111827` (dark) / `#F9FAFB` (light). Dùng token Tailwind đã khai báo trong `globals.css`:
+  `bg-safety`, `text-warning`, `bg-charcoal`, `bg-surface`, `bg-card`, `border-line`, `text-muted`…
+  Không hard-code màu khác; xanh lá/đỏ chỉ dùng cho đúng/sai.
+- Dark mode theo class `.dark` trên `<html>` (custom variant `dark:`), lưu `localStorage.theme`,
+  script chống nháy trong `layout.tsx`. Nút đổi Sáng/Tối ở góc trên bên phải header.
+- Mobile-first: thiết kế cho 360–430px trước, nội dung giới hạn `max-w-xl` trên màn hình lớn.
+- Màn hình làm bài: thao tác chính (đáp án, Trước/Sau, nộp bài) nằm ở nửa dưới, vùng chạm ≥ 48px,
+  thanh điều hướng dính đáy có `pb-[env(safe-area-inset-bottom)]`.
+- Văn bản giao diện bằng tiếng Việt; nội dung đề giữ tiếng Nhật. Hoạ tiết sọc vàng-đen (`.hazard-stripe`) dùng tiết chế.
+- Không bắt đăng nhập để làm bài; nút "Đăng nhập bằng Google" ở header.

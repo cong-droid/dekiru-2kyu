@@ -1,26 +1,106 @@
 @import "tailwindcss";
 
+/* Dark mode theo class .dark trên <html> (nút gạt Sáng/Tối) */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f9fafb;
+  --card: #ffffff;
+  --surface: #f3f4f6;
+  --fg: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #111827;
+  --card: #1f2937;
+  --surface: #0b1220;
+  --fg: #f9fafb;
+  --muted: #9ca3af;
+  --line: #374151;
+  color-scheme: dark;
+}
+
+@theme {
+  --color-safety: #f59e0b; /* Vàng bảo hộ */
+  --color-safety-deep: #d97706;
+  --color-warning: #ea580c; /* Cam cảnh báo */
+  --color-charcoal: #111827; /* Than tối */
+  --color-ok: #16a34a;
+  --color-ng: #dc2626;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  /* Tiếng Việt: Be Vietnam Pro → Tiếng Nhật: Noto Sans JP → font hệ thống */
+  --font-sans: var(--font-ui), var(--font-jp), "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+    "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html,
+body {
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hoạ tiết sọc cảnh báo vàng – đen */
+.hazard-stripe {
+  background-image: repeating-linear-gradient(-45deg, #f59e0b 0 12px, #111827 12px 24px);
+}
+
+/* Văn bản tiếng Nhật: dòng thoáng để chừa chỗ cho Furigana */
+.jp {
+  line-height: 2.1;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+.jp rt {
+  font-size: 0.55em;
+  color: var(--muted);
+  font-weight: 400;
+}
+.furi-off rt,
+.furi-off rp {
+  display: none;
+}
+.furi-off .jp,
+.furi-off.jp {
+  line-height: 1.8;
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
   }
 }
+.animate-sheet {
+  animation: sheet-up 0.22s ease-out;
+}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Văn bản giàu định dạng (RichText): KaTeX + ruby */
+.rich .katex {
+  font-size: 1.08em;
+  /* Không ngắt dòng giữa công thức nội tuyến */
+  white-space: nowrap;
+}
+.rich .katex-display {
+  margin: 0.5em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25em 0;
+}
+/* Công thức trong dòng tiếng Nhật (giãn dòng rộng cho Furigana) */
+.jp .katex {
+  line-height: 1.2;
 }

@@ -1,0 +1,110 @@
+[
+  {
+    "no": 47,
+    "question_vi": "Theo Luật Quy tắc Cảng (港則法), trong các mô tả về xin cấp phép, mô tả nào SAI?",
+    "options_vi": [
+      "Người định thi công hoặc làm việc trong cảng đặc định hoặc gần ranh giới cảng đặc định phải báo cáo (khai báo) với Giám đốc cảng.",
+      "Tàu thuyền muốn xếp, chuyển tải hoặc dỡ hàng nguy hiểm trong cảng đặc định phải được Giám đốc cảng cho phép.",
+      "Người định dỡ tre, gỗ từ tàu xuống mặt nước trong cảng đặc định phải được Giám đốc cảng cho phép.",
+      "Tàu thuyền khi vào cảng đặc định hoặc khi định rời cảng đặc định phải báo cáo với Giám đốc cảng."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: thi công hoặc làm việc trong cảng đặc định hoặc gần ranh giới cảng đặc định phải được Giám đốc cảng CHO PHÉP (許可), không chỉ là khai báo (届出) (Điều 31 Luật Quy tắc Cảng).\n(2) Đúng: xếp, chuyển tải, dỡ hàng nguy hiểm trong cảng đặc định cần giấy phép của Giám đốc cảng (Điều 22).\n(3) Đúng: dỡ tre, gỗ từ tàu xuống mặt nước cần giấy phép của Giám đốc cảng (Điều 33).\n(4) Đúng: vào cảng, rời cảng đặc định chỉ cần khai báo (届出) với Giám đốc cảng (Điều 4).\nMẹo nhớ: \"vào/rời cảng\" → 届出; \"thi công, hàng nguy hiểm, thả tre gỗ\" → 許可.\nTừ vựng:\n• 港則法 (こうそくほう): Luật Quy tắc Cảng\n• 特定港 (とくていこう): Cảng đặc định\n• 港長 (こうちょう): Giám đốc cảng\n• 届け出 (とどけで): Khai báo, báo cáo\n• 危険物 (きけんぶつ): Hàng nguy hiểm"
+  },
+  {
+    "no": 48,
+    "question_vi": "Để tìm cao độ của điểm mới B, từ điểm mới B dùng máy toàn đạc điện tử (TS) đo góc đứng và khoảng cách tới tâm gương phản xạ đặt tại điểm đã biết A, thu được kết quả quan trắc như bảng dưới. Cao độ của điểm mới B là bao nhiêu? Biết cao độ điểm đã biết A là 50,00 m, cả hai điểm A, B không có độ lệch tâm, và không xét sai số tổng hợp do độ cong Trái Đất và khúc xạ (両差). Ngoài ra $\\sin(-30^\\circ) = -0.5$.\n(Bảng: góc đứng $\\alpha_B = -30^\\circ 00' 00''$; khoảng cách nghiêng $L_B = 200.00$ m; chiều cao gương tại A $f_A = 1.30$ m; chiều cao máy tại B $i_B = 1.50$ m)",
+    "options_vi": ["147,20 m", "149,80 m", "150,20 m", "152,80 m"],
+    "replace": [["sin（－30°）＝－0.5", "$\\sin(-30^\\circ) = -0.5$"]],
+    "explanation_vi": "Đáp án (2) 149,80 m là đúng.\nLập phương trình cao độ của tâm gương tại A nhìn từ B:\n$H_B + i_B + L_B \\sin\\alpha_B = H_A + f_A$\nChênh cao theo đường ngắm: $L_B \\sin\\alpha_B = 200.00 \\times (-0.5) = -100.00$ m (nhìn xuống A).\n$H_B = H_A + f_A - i_B - L_B \\sin\\alpha_B$\n$H_B = 50.00 + 1.30 - 1.50 + 100.00 = 149.80$ m\n(1) 147,20 m: cộng/trừ ngược cả $f_A$ và $i_B$ rồi lại sai dấu.\n(3) 150,20 m: đảo vị trí $f_A$ và $i_B$ ($50 - 1.30 + 1.50 + 100$).\n(4) 152,80 m: cộng cả $f_A$ và $i_B$.\nMẹo: B cao hơn A (góc nhìn xuống âm) nên $H_B \\approx 50 + 100 = 150$; sau đó cộng chiều cao gương $f_A$, trừ chiều cao máy $i_B$.\nTừ vựng:\n• 標高 (ひょうこう): Cao độ\n• 既知点 (きちてん): Điểm đã biết\n• 鉛直角 (えんちょくかく)・高低角 (こうていかく): Góc đứng\n• 斜距離 (しゃきょり): Khoảng cách nghiêng\n• 器械高 (きかいだか): Chiều cao máy\n• 測標高 (そくひょうだか): Chiều cao gương (tiêu)"
+  },
+  {
+    "no": 49,
+    "question_vi": "Trong các mô tả về Điều kiện hợp đồng mẫu cho công trình công cộng, mô tả nào SAI?",
+    "options_vi": [
+      "Nếu điều kiện hợp đồng và hồ sơ thiết kế không quy định đặc biệt, bên nhận thầu tự chịu trách nhiệm quyết định công trình tạm, biện pháp thi công và mọi phương tiện cần thiết khác để hoàn thành công trình.",
+      "Khi thi công, nếu phát hiện hồ sơ thiết kế ghi không rõ ràng, bên nhận thầu phải lập tức thông báo cho giám sát viên và yêu cầu xác nhận.",
+      "Khi cần thiết, bên nhận thầu có thể thông báo nội dung thay đổi cho bên giao thầu và thay đổi hồ sơ thiết kế.",
+      "Khi phần thi công không phù hợp với hồ sơ thiết kế và giám sát viên yêu cầu sửa chữa thì bên nhận thầu phải tuân theo yêu cầu đó."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: quyền thay đổi hồ sơ thiết kế thuộc về BÊN GIAO THẦU (発注者). Khi cần, bên giao thầu thông báo nội dung thay đổi cho bên nhận thầu và thay đổi hồ sơ thiết kế (Điều 19). Bên nhận thầu không thể tự thay đổi chỉ bằng cách thông báo.\n(1) Đúng: nguyên tắc \"tự chủ thi công\" — biện pháp thi công, công trình tạm do bên nhận thầu tự quyết và tự chịu trách nhiệm (Điều 1).\n(2) Đúng: khi phát hiện hồ sơ thiết kế không rõ, sai khác với hiện trường… phải thông báo ngay cho giám sát viên và yêu cầu xác nhận (Điều 18).\n(4) Đúng: phần thi công không phù hợp với hồ sơ thiết kế thì phải sửa chữa theo yêu cầu của giám sát viên (Điều 17).\nTừ vựng:\n• 公共工事標準請負契約約款 (こうきょうこうじひょうじゅんうけおいけいやくやっかん): Điều kiện hợp đồng mẫu công trình công cộng\n• 受注者 (じゅちゅうしゃ): Bên nhận thầu\n• 発注者 (はっちゅうしゃ): Bên giao thầu\n• 設計図書 (せっけいとしょ): Hồ sơ thiết kế\n• 監督員 (かんとくいん): Giám sát viên"
+  },
+  {
+    "no": 50,
+    "question_vi": "Hình dưới thể hiện mặt cắt tường chắn kiểu tựa (もたれ式擁壁) tiêu chuẩn đặt trên mái đào. Phương án nào có cả 2 cặp \"tên gọi\" và \"ký hiệu\" của các bộ phận tường chắn đều phù hợp?",
+    "options_vi": [
+      "Chiều cao tường chắn: H1; bản mũi (toe): B1",
+      "Chiều cao tường chắn: H1; gót bản đáy (heel): B1",
+      "Chiều cao tường chắn: H2; bản mũi (toe): B2",
+      "Chiều cao tường chắn: H2; gót bản đáy (heel): B2"
+    ],
+    "explanation_vi": "Đáp án (1) là phù hợp.\n• Chiều cao tường chắn (擁壁高) là chiều cao từ mặt đáy (đáy bản móng) đến đỉnh tường = H1. H2 chỉ là chiều cao từ mặt đất phía trước đến đỉnh (chiều cao lộ ra), không phải chiều cao tường.\n• B1 là phần bản đáy nhô ra phía trước mặt tường (phía mặt đất trước tường) = bản mũi (つま先版, toe).\n• B2 là góc sau của đáy tường, phía đất đắp/đất tự nhiên = gót bản đáy (底版かかと, heel).\n→ Cặp đúng: 擁壁高 H1 và つま先版 B1.\n(2) Sai: B1 không phải gót mà là mũi.\n(3), (4) Sai: chiều cao tường chắn là H1, không phải H2.\nTừ vựng:\n• もたれ式擁壁 (もたれしきようへき): Tường chắn kiểu tựa (tựa vào mái đất)\n• 切土法面 (きりどのりめん): Mái đào\n• つま先版 (つまさきばん): Bản mũi (toe)\n• かかと: Gót (heel)\n• 天端幅 (てんばはば): Bề rộng đỉnh\n• 裏込め材 (うらごめざい): Vật liệu đắp lưng tường"
+  },
+  {
+    "no": 51,
+    "question_vi": "Trong các tổ hợp giữa \"tên máy\" và \"chỉ tiêu thể hiện tính năng\" của máy xây dựng, tổ hợp nào KHÔNG phù hợp?\n[Tên máy] [Chỉ tiêu tính năng]",
+    "options_vi": [
+      "Búa phá bê tông … Khối lượng [kg]",
+      "Xe bơm bê tông … Năng suất bơm [$\\mathrm{m}^3/\\mathrm{h}$]",
+      "Máy rải bê tông nhựa … Bề rộng rải [m]",
+      "Cần trục … Chiều dài cần [m]"
+    ],
+    "replace": [["m_{3}/h", "$\\mathrm{m}^3/\\mathrm{h}$"]],
+    "explanation_vi": "Đáp án (4) là tổ hợp KHÔNG phù hợp.\n(4) Sai: tính năng của cần trục (クレーン) được thể hiện bằng sức nâng lớn nhất (つり上げ荷重 [t]), không phải chiều dài cần.\n(1) Đúng: búa phá bê tông (コンクリートブレーカ) thể hiện bằng khối lượng [kg].\n(2) Đúng: xe bơm bê tông thể hiện bằng năng suất bơm [$\\mathrm{m}^3/\\mathrm{h}$].\n(3) Đúng: máy rải bê tông nhựa (アスファルトフィニッシャ) thể hiện bằng bề rộng rải [m].\nThêm: máy đào gầu nghịch – dung tích gầu [$\\mathrm{m}^3$]; máy ủi – khối lượng [t]; lu – khối lượng [t]; xe ben – tải trọng [t].\nTừ vựng:\n• 性能表示 (せいのうひょうじ): Chỉ tiêu tính năng\n• 質量 (しつりょう): Khối lượng\n• 打込み能力 (うちこみのうりょく): Năng suất bơm/đổ\n• 施工幅 (せこうはば): Bề rộng thi công\n• つり上げ荷重 (つりあげかじゅう): Sức nâng"
+  },
+  {
+    "no": 52,
+    "question_vi": "Trong các mô tả về lập kế hoạch thi công cho công trình xây dựng, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Khảo sát trước: xem xét điều kiện hợp đồng, nội dung bản vẽ thiết kế và chỉ dẫn kỹ thuật, xác nhận khối lượng công việc.",
+      "Trong kế hoạch kỹ thuật thi công, kế hoạch tiến độ tính khối lượng công việc mỗi ngày của máy, thiết bị, nhân lực… và quyết định thời điểm bắt đầu, kết thúc của từng hạng mục.",
+      "Kế hoạch công trình tạm: tính toán kết cấu theo mục đích và thời gian sử dụng công trình tạm, sao cho phù hợp với kế hoạch quản lý chất lượng.",
+      "Kế hoạch quản lý: lập biện pháp đối phó với ô nhiễm, giao thông… để không ảnh hưởng đến môi trường xung quanh công trường."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\n(3) Sai: kế hoạch công trình tạm (仮設備計画) phải tính toán kết cấu theo mục đích, thời gian sử dụng và phải tuân thủ các QUY ĐỊNH PHÁP LUẬT về an toàn như Luật An toàn và Vệ sinh Lao động (労働安全衛生規則等の法令に合致). Không phải \"phù hợp với kế hoạch quản lý chất lượng\".\n(1) Đúng: khảo sát trước bao gồm kiểm tra hợp đồng, bản vẽ, chỉ dẫn kỹ thuật và khối lượng, cùng điều kiện hiện trường.\n(2) Đúng: kế hoạch tiến độ dựa trên năng suất mỗi ngày để định thời gian từng hạng mục.\n(4) Đúng: kế hoạch quản lý bao gồm biện pháp môi trường: tiếng ồn, rung động, giao thông…\nTừ vựng:\n• 施工計画 (せこうけいかく): Kế hoạch thi công\n• 事前調査 (じぜんちょうさ): Khảo sát trước\n• 仕様書 (しようしょ): Chỉ dẫn kỹ thuật\n• 工程計画 (こうていけいかく): Kế hoạch tiến độ\n• 仮設備 (かせつび): Công trình/thiết bị tạm\n• 公害 (こうがい): Ô nhiễm môi trường"
+  },
+  {
+    "no": 53,
+    "question_vi": "Theo Luật An toàn và Vệ sinh Lao động, trong các mô tả về biện pháp người sử dụng lao động phải thực hiện đối với sàn công tác đặt trên giàn giáo cao từ 2 m trở lên (trừ giàn giáo treo), mô tả nào SAI?",
+    "options_vi": [
+      "Khe hở giữa tấm sàn và cột giàn giáo về nguyên tắc nhỏ hơn 12 cm.",
+      "Bề rộng sàn công tác từ 30 cm trở lên.",
+      "Khe hở giữa các tấm sàn từ 3 cm trở xuống.",
+      "Chiều cao tấm chắn chân để ngăn vật rơi khỏi sàn công tác về nguyên tắc từ 10 cm trở lên."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: bề rộng sàn công tác phải từ 40 cm trở lên (không phải 30 cm) (Quy tắc An toàn và Vệ sinh Lao động, Điều 563).\n(1) Đúng: khe hở giữa tấm sàn và cột (建地) nhỏ hơn 12 cm.\n(3) Đúng: khe hở giữa các tấm sàn từ 3 cm trở xuống.\n(4) Đúng: tấm chắn chân (幅木) cao từ 10 cm trở lên khi có nguy cơ vật rơi.\nCác số cần nhớ: rộng ≥ 40 cm; khe sàn ≤ 3 cm; khe sàn–cột < 12 cm; lan can cao ≥ 85 cm; thanh giữa 35–50 cm; tấm chắn chân ≥ 10 cm.\nTừ vựng:\n• 足場 (あしば): Giàn giáo\n• 作業床 (さぎょうしょう): Sàn công tác\n• 床材 (ゆかざい): Tấm sàn\n• 建地 (たてじ): Cột giàn giáo\n• 幅木 (はばき): Tấm chắn chân"
+  },
+  {
+    "no": 54,
+    "question_vi": "Theo Luật An toàn và Vệ sinh Lao động, trong các mô tả về những việc người sử dụng lao động phải làm để phòng ngừa nguy hiểm khi phá dỡ công trình bê tông cao từ 5 m trở lên, mô tả nào SAI?",
+    "options_vi": [
+      "Khi làm công việc kéo đổ tường ngoài, cột…, phải quy định tín hiệu nhất định cho việc kéo đổ và phổ biến cho người lao động liên quan.",
+      "Khi làm việc bằng máy phá dỡ, không được cho người khác ngoài người chỉ huy công việc vào nơi có nguy cơ nguy hiểm do vật văng…",
+      "Khi dự báo có nguy hiểm do thời tiết xấu như gió mạnh, mưa to, tuyết lớn… thì phải dừng công việc.",
+      "Để phòng ngừa nguy hiểm cho người lao động do công trình đổ sập, vật văng hoặc rơi…, phải khảo sát trước hình dạng… của công trình, lập kế hoạch công việc và làm việc theo kế hoạch đó."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: khi dùng máy phá dỡ, nơi có nguy cơ vật văng… phải CẤM MỌI NGƯỜI LAO ĐỘNG vào (労働者を立ち入らせてはならない). Không có ngoại lệ cho người chỉ huy công việc (作業主任者) — người chỉ huy cũng không được vào vùng nguy hiểm.\n(1) Đúng: kéo đổ tường, cột phải có tín hiệu thống nhất và phổ biến cho người liên quan.\n(3) Đúng: thời tiết xấu có nguy hiểm thì phải dừng công việc.\n(4) Đúng: phải khảo sát trước và lập kế hoạch công việc (作業計画), làm việc theo kế hoạch.\nTừ vựng:\n• 解体 (かいたい): Phá dỡ\n• 工作物 (こうさくぶつ): Công trình\n• 引倒し (ひきたおし): Kéo đổ\n• 合図 (あいず): Tín hiệu\n• 飛来 (ひらい): Vật văng tới\n• 悪天候 (あくてんこう): Thời tiết xấu"
+  },
+  {
+    "no": 55,
+    "question_vi": "Trong các mô tả về đặc tính chất lượng và phương pháp thí nghiệm của mặt đường bê tông nhựa, mô tả nào phù hợp?",
+    "options_vi": [
+      "Để xác nhận độ kéo dài của nhựa đường, thực hiện thí nghiệm độ ổn định Marshall.",
+      "Để kiểm tra độ cứng của nhựa đường, thực hiện thí nghiệm mài mòn.",
+      "Để xác nhận độ bằng phẳng của mặt đường bê tông nhựa, thực hiện thí nghiệm lu thử (proof rolling).",
+      "Để đánh giá cường độ của lớp nền đường dưới mặt đường bê tông nhựa, thực hiện thí nghiệm CBR."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả phù hợp.\n(4) Đúng: cường độ (sức chịu tải) của lớp nền đường (路床) được đánh giá bằng thí nghiệm CBR, dùng để thiết kế chiều dày mặt đường.\n(1) Sai: độ kéo dài (伸度) của nhựa đường được kiểm tra bằng thí nghiệm độ kéo dài (伸度試験). Thí nghiệm Marshall dùng để thiết kế/kiểm tra độ ổn định của hỗn hợp bê tông nhựa.\n(2) Sai: độ cứng của nhựa đường được kiểm tra bằng thí nghiệm độ kim lún (針入度試験). Thí nghiệm mài mòn (すり減り試験) dùng cho cốt liệu, hoặc kiểm tra khả năng chống mài mòn của hỗn hợp.\n(3) Sai: độ bằng phẳng được kiểm tra bằng thước đo độ bằng phẳng 3 m (3mプロフィルメータ). Lu thử (プルーフローリング) dùng để kiểm tra độ lún, biến dạng của nền đường, lớp móng.\nTừ vựng:\n• 品質特性 (ひんしつとくせい): Đặc tính chất lượng\n• 伸度 (しんど): Độ kéo dài\n• 針入度 (しんにゅうど): Độ kim lún\n• 平坦性 (へいたんせい): Độ bằng phẳng\n• マーシャル安定度試験: Thí nghiệm độ ổn định Marshall"
+  },
+  {
+    "no": 56,
+    "question_vi": "Trong các mô tả về kiểm tra nghiệm thu bê tông trộn sẵn (JIS A 5308), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Với bê tông có độ sụt 12 cm, giá trị giới hạn trên cho phép của độ sụt là 15,0 cm.",
+      "Hàm lượng clorua, tính theo lượng ion clorua, về nguyên tắc từ $0.30\\ \\mathrm{kg/m^3}$ trở xuống.",
+      "Với bê tông có hàm lượng khí 4,5%, giới hạn trên cho phép của hàm lượng khí là 6,0%.",
+      "Kết quả một lần thí nghiệm cường độ nén phải từ 85% trở lên so với cường độ danh định do bên mua chỉ định."
+    ],
+    "replace": [["0.30 kg/m_{3}", "$0.30\\ \\mathrm{kg/m^3}$"]],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: dung sai độ sụt: độ sụt 8 cm ~ 18 cm cho phép ±2,5 cm. Với độ sụt 12 cm, giới hạn trên là $12 + 2.5 = 14.5$ cm, không phải 15,0 cm.\n(2) Đúng: hàm lượng ion clorua tại nơi giao nhận về nguyên tắc ≤ $0.30\\ \\mathrm{kg/m^3}$ (được người mua chấp thuận thì có thể ≤ $0.60\\ \\mathrm{kg/m^3}$).\n(3) Đúng: dung sai hàm lượng khí là ±1,5%. Với 4,5% thì giới hạn trên là $4.5 + 1.5 = 6.0$%.\n(4) Đúng: cường độ nén: một lần thử ≥ 85% cường độ danh định, và trung bình 3 lần thử ≥ cường độ danh định.\nCác số cần nhớ — dung sai độ sụt: 2,5 cm → ±1; 5 ~ 6,5 cm → ±1,5; 8 ~ 18 cm → ±2,5; 21 cm → ±1,5.\nTừ vựng:\n• レディーミクストコンクリート: Bê tông trộn sẵn (thương phẩm)\n• 受入検査 (うけいれけんさ): Kiểm tra nghiệm thu\n• 許容 (きょよう): Cho phép\n• 塩化物イオン (えんかぶつイオン): Ion clorua\n• 空気量 (くうきりょう): Hàm lượng khí\n• 呼び強度 (よびきょうど): Cường độ danh định"
+  }
+]
