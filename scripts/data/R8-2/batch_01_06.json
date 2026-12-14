@@ -1,0 +1,97 @@
+[
+  {
+    "no": 1,
+    "question_ja": "<ruby>土<rt>つち</rt></ruby>の<ruby>構<rt>こう</rt></ruby><ruby>成<rt>せい</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>した<ruby>模<rt>も</rt></ruby><ruby>式<rt>しき</rt></ruby><ruby>図<rt>ず</rt></ruby>の<ruby>記<rt>き</rt></ruby><ruby>号<rt>ごう</rt></ruby>を<ruby>用<rt>もち</rt></ruby>いて「<ruby>含<rt>がん</rt></ruby><ruby>水<rt>すい</rt></ruby><ruby>比<rt>ひ</rt></ruby> $w$」を<ruby>求<rt>もと</rt></ruby>める<ruby>式<rt>しき</rt></ruby>として，<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>はどれか。",
+    "options_ja": [
+      "$w = \\frac{m_w}{m_s} \\times 100$",
+      "$w = \\frac{m_w}{V_s} \\times 100$",
+      "$w = \\frac{V_w}{V} \\times 100$",
+      "$w = \\frac{V_w}{V_s} \\times 100$"
+    ],
+    "question_vi": "Dùng các ký hiệu trong sơ đồ mô hình cấu tạo của đất, công thức nào ĐÚNG để tính \"độ ẩm $w$\" (含水比)?",
+    "options_vi": [
+      "$w = \\frac{m_w}{m_s} \\times 100$ (khối lượng nước / khối lượng hạt đất)",
+      "$w = \\frac{m_w}{V_s} \\times 100$ (khối lượng nước / thể tích hạt đất)",
+      "$w = \\frac{V_w}{V} \\times 100$ (thể tích nước / thể tích tổng)",
+      "$w = \\frac{V_w}{V_s} \\times 100$ (thể tích nước / thể tích hạt đất)"
+    ],
+    "explanation_vi": "Đáp án (1) là công thức đúng.\n(1) Đúng: độ ẩm (含水比) là tỉ số giữa khối lượng nước $m_w$ và khối lượng hạt đất khô $m_s$, tính theo %: $w = \\frac{m_w}{m_s} \\times 100$ (%).\n(2) Sai: $\\frac{m_w}{V_s}$ là khối lượng chia thể tích (có đơn vị g/cm³), không phải tỉ số không thứ nguyên nên không phải độ ẩm.\n(3) Sai: $\\frac{V_w}{V} \\times 100$ là độ ẩm theo thể tích (体積含水率), không phải 含水比.\n(4) Sai: $\\frac{V_w}{V_s}$ là tỉ số thể tích nước / thể tích hạt, không dùng để định nghĩa độ ẩm. Lưu ý các công thức hay gặp: hệ số rỗng $e = \\frac{V_v}{V_s}$, độ bão hoà $S_r = \\frac{V_w}{V_v} \\times 100$.\nTừ vựng:\n• 含水比 (がんすいひ): Độ ẩm (theo khối lượng)\n• 土粒子 (どりゅうし): Hạt đất\n• 間隙比 (かんげきひ): Hệ số rỗng\n• 飽和度 (ほうわど): Độ bão hoà\n• 模式図 (もしきず): Sơ đồ mô hình"
+  },
+  {
+    "no": 2,
+    "question_ja": "<ruby>下<rt>か</rt></ruby><ruby>図<rt>ず</rt></ruby>の<ruby>土<rt>ど</rt></ruby><ruby>粒<rt>りゅう</rt></ruby><ruby>子<rt>し</rt></ruby>の<ruby>粒<rt>りゅう</rt></ruby><ruby>度<rt>ど</rt></ruby><ruby>区<rt>く</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の［　］のイ～ニに<ruby>当<rt>あ</rt></ruby>てはまる<ruby>語<rt>ご</rt></ruby><ruby>句<rt>く</rt></ruby>と<ruby>数<rt>すう</rt></ruby><ruby>値<rt>ち</rt></ruby>の<ruby>組<rt>くみ</rt></ruby><ruby>合<rt>あわ</rt></ruby>せとして，<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>はどれか。",
+    "cols": "イロハニ",
+    "question_vi": "Tổ hợp từ ngữ và số liệu điền vào các ô trống (イ)～(ニ) trong sơ đồ phân loại cỡ hạt đất dưới đây, tổ hợp nào ĐÚNG?",
+    "options_vi": [
+      "(イ) Sét　(ロ) Bụi (silt)　(ハ) 3　(ニ) 100",
+      "(イ) Bụi (silt)　(ロ) Sét　(ハ) 2　(ニ) 75",
+      "(イ) Sét　(ロ) Bụi (silt)　(ハ) 2　(ニ) 75",
+      "(イ) Bụi (silt)　(ロ) Sét　(ハ) 3　(ニ) 100"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp đúng.\nPhân loại cỡ hạt đất (地盤材料の粒度区分, Hội Địa kỹ thuật Nhật Bản):\n• Sét 粘土: nhỏ hơn 0.005 mm → (イ) = 粘土\n• Bụi シルト: 0.005 ～ 0.075 mm → (ロ) = シルト\n• Cát 砂: 0.075 ～ 2 mm (cát mịn 0.075～0.25, cát trung 0.25～0.85, cát thô 0.85～2) → (ハ) = 2\n• Sỏi 礫: 2 ～ 75 mm (sỏi nhỏ 2～4.75, sỏi trung 4.75～19, sỏi thô 19～75) → (ニ) = 75\n• Đá 石: lớn hơn 75 mm (đá thô 75～300, đá tảng trên 300)\nSét và bụi gộp lại là phần hạt mịn (細粒分, < 0.075 mm); cát và sỏi là phần hạt thô (粗粒分, 0.075～75 mm).\n(1), (2), (4) Sai: đảo thứ tự sét/bụi hoặc dùng sai mốc 3 mm, 100 mm.\nTừ vựng:\n• 粒度区分 (りゅうどくぶん): Phân loại cỡ hạt\n• 粘土 (ねんど): Sét\n• シルト: Bụi (silt)\n• 礫 (れき): Sỏi\n• 粒径 (りゅうけい): Đường kính hạt"
+  },
+  {
+    "no": 3,
+    "question_ja": "<ruby>下<rt>か</rt></ruby><ruby>図<rt>ず</rt></ruby>の<ruby>単<rt>たん</rt></ruby><ruby>純<rt>じゅん</rt></ruby><ruby>梁<rt>ばり</rt></ruby>に<ruby>等<rt>とう</rt></ruby><ruby>分<rt>ぶん</rt></ruby><ruby>布<rt>ぷ</rt></ruby><ruby>荷<rt>か</rt></ruby><ruby>重<rt>じゅう</rt></ruby> $w$ が<ruby>作<rt>さ</rt></ruby><ruby>用<rt>よう</rt></ruby>した<ruby>場<rt>ば</rt></ruby><ruby>合<rt>あい</rt></ruby>のせん<ruby>断<rt>だん</rt></ruby><ruby>力<rt>りょく</rt></ruby><ruby>図<rt>ず</rt></ruby>として，<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>はどれか。\nただし，<ruby>梁<rt>はり</rt></ruby>の<ruby>自<rt>じ</rt></ruby><ruby>重<rt>じゅう</rt></ruby>は<ruby>考<rt>こう</rt></ruby><ruby>慮<rt>りょ</rt></ruby>しないものとする。",
+    "options_ja": [
+      "<ruby>図<rt>ず</rt></ruby>⑴",
+      "<ruby>図<rt>ず</rt></ruby>⑵",
+      "<ruby>図<rt>ず</rt></ruby>⑶",
+      "<ruby>図<rt>ず</rt></ruby>⑷"
+    ],
+    "question_vi": "Biểu đồ lực cắt khi tải trọng phân bố đều $w$ tác dụng lên dầm đơn giản trong hình dưới, biểu đồ nào ĐÚNG?\nBiết rằng không xét trọng lượng bản thân của dầm.",
+    "options_vi": [
+      "Hình (1): tam giác dương, lớn nhất ở giữa nhịp",
+      "Hình (2): đường cong parabol dương, lớn nhất ở giữa nhịp",
+      "Hình (3): hai hình chữ nhật, dương nửa trái và âm nửa phải",
+      "Hình (4): đường thẳng chéo từ dương ở A xuống âm ở B, bằng 0 ở giữa nhịp"
+    ],
+    "explanation_vi": "Đáp án (4) là biểu đồ đúng.\n(4) Đúng: với dầm đơn giản nhịp $L$ chịu tải phân bố đều $w$, phản lực $R_A = R_B = \\frac{wL}{2}$. Lực cắt tại mặt cắt cách A một đoạn $x$: $S_x = \\frac{wL}{2} - wx$ → biến thiên bậc nhất (đường thẳng), từ $+\\frac{wL}{2}$ tại A, bằng 0 ở giữa nhịp, đến $-\\frac{wL}{2}$ tại B.\n(1) Sai: tam giác là biểu đồ mô men uốn của dầm chịu một tải tập trung ở giữa nhịp.\n(2) Sai: parabol là biểu đồ mô men uốn của dầm chịu tải phân bố đều (mô men lớn nhất $M_{max} = \\frac{wL^2}{8}$ ở giữa nhịp).\n(3) Sai: dạng bậc thang hình chữ nhật là biểu đồ lực cắt của dầm chịu một tải tập trung ở giữa nhịp.\nTừ vựng:\n• 単純梁 (たんじゅんばり): Dầm đơn giản\n• 等分布荷重 (とうぶんぷかじゅう): Tải trọng phân bố đều\n• せん断力図 (せんだんりょくず): Biểu đồ lực cắt\n• 曲げモーメント図 (まげモーメントず): Biểu đồ mô men uốn\n• 自重 (じじゅう): Trọng lượng bản thân"
+  },
+  {
+    "no": 4,
+    "question_ja": "<ruby>下<rt>か</rt></ruby><ruby>図<rt>ず</rt></ruby>においてシーソーが<ruby>釣<rt>つ</rt></ruby>り<ruby>合<rt>あ</rt></ruby>うとき，<ruby>力<rt>りき</rt></ruby><ruby>点<rt>てん</rt></ruby>の<ruby>荷<rt>か</rt></ruby><ruby>重<rt>じゅう</rt></ruby> $P_2$ として，<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>はどれか。",
+    "options_ja": [
+      "$P_2 = 15$ kN",
+      "$P_2 = 20$ kN",
+      "$P_2 = 25$ kN",
+      "$P_2 = 30$ kN"
+    ],
+    "question_vi": "Trong hình dưới, khi chiếc bập bênh cân bằng, tải trọng $P_2$ tại điểm đặt lực bằng bao nhiêu?",
+    "options_vi": [
+      "$P_2 = 15$ kN",
+      "$P_2 = 20$ kN",
+      "$P_2 = 25$ kN",
+      "$P_2 = 30$ kN"
+    ],
+    "explanation_vi": "Đáp án (2) $P_2 = 20$ kN là đúng.\nLấy cân bằng mô men quanh điểm tựa (支点): tổng mô men quay trái = tổng mô men quay phải.\n• $P_1 = 10$ kN cách điểm tựa 3 + 3 = 6 m (bên trái)\n• $P_2$ cách điểm tựa 3 m (bên trái)\n• $P_3 = 40$ kN cách điểm tựa 3 m (bên phải)\n$10 \\times 6 + P_2 \\times 3 = 40 \\times 3$ → $60 + 3P_2 = 120$ → $P_2 = 20$ kN.\n(Kiểm tra: phản lực $R = 10 + 20 + 40 = 70$ kN.)\n(1), (3), (4) Sai: không thoả điều kiện cân bằng mô men.\nTừ vựng:\n• 釣り合う (つりあう): Cân bằng\n• 支点 (してん): Điểm tựa\n• 力点 (りきてん): Điểm đặt lực\n• 作用点 (さようてん): Điểm tác dụng\n• 荷重 (かじゅう): Tải trọng"
+  },
+  {
+    "no": 5,
+    "options_ja": [
+      "35 m　…　0.280 m",
+      "35 m　…　3.571 m",
+      "50 m　…　0.280 m",
+      "50 m　…　3.571 m"
+    ],
+    "question_vi": "Trong kênh dẫn nước có dòng chảy ổn định như hình dưới, tổ hợp \"chu vi ướt\" và \"bán kính thuỷ lực\" nào ĐÚNG?\n[Chu vi ướt] [Bán kính thuỷ lực]",
+    "options_vi": [
+      "35 m … 0.280 m",
+      "35 m … 3.571 m",
+      "50 m … 0.280 m",
+      "50 m … 3.571 m"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp đúng.\n• Chu vi ướt (潤辺) $S$: tổng chiều dài thành và đáy kênh tiếp xúc với nước (không tính mặt thoáng).\nĐi từ trái sang phải: thành trái 5 m + bậc ngang 5 m + bậc đứng 5 m + đáy 10 m + thành phải 5 + 5 = 10 m\n$S = 5 + 5 + 5 + 10 + 10 = 35$ m.\n• Diện tích mặt cắt ướt (流水断面積) $A$:\nphần trên: $(5 + 10) \\times 5 = 75$ m²; phần dưới: $10 \\times 5 = 50$ m² → $A = 125$ m².\n• Bán kính thuỷ lực (径深) $R = \\frac{A}{S} = \\frac{125}{35} \\approx 3.571$ m.\n(1), (3) Sai: 0.280 m là $\\frac{S}{A} = \\frac{35}{125}$ (lấy ngược).\n(3), (4) Sai: 50 m là đã cộng cả bề rộng mặt thoáng 15 m vào chu vi ướt.\nTừ vựng:\n• 潤辺 (じゅんぺん): Chu vi ướt\n• 径深 (けいしん): Bán kính thuỷ lực\n• 定常流 (ていじょうりゅう): Dòng chảy ổn định\n• 流水断面積 (りゅうすいだんめんせき): Diện tích mặt cắt ướt\n• 水路 (すいろ): Kênh dẫn nước"
+  },
+  {
+    "no": 6,
+    "question_vi": "Trong các tổ hợp giữa \"loại công tác đất\" và \"máy sử dụng\", tổ hợp nào KHÔNG phù hợp?\n[Loại công tác] [Máy sử dụng]",
+    "options_vi": [
+      "Phát quang, nhổ gốc cây … Máy ủi lưỡi cào (rake dozer)",
+      "Xúc đất lên xe … Máy xúc lật (tractor shovel)",
+      "Vận chuyển … Băng tải (belt conveyor)",
+      "Điều chỉnh độ ẩm … Máy đào rãnh (trencher)"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp KHÔNG phù hợp.\n(4) Sai: máy đào rãnh (トレンチャ) dùng để đào rãnh hẹp, sâu (đặt ống, cáp…), không dùng để điều chỉnh độ ẩm. Điều chỉnh độ ẩm (含水量調節) dùng máy cày xới (プラウ), bừa (ハロー), máy trộn ổn định (スタビライザ) để phơi/xới làm khô, hoặc xe tưới nước (散水車) khi cần tăng độ ẩm.\n(1) Đúng: máy ủi gắn lưỡi cào (レーキドーザ) dùng để phát quang, nhổ gốc cây, gom rễ cây (伐開除根; trong đề in là 伐開徐根).\n(2) Đúng: máy xúc lật (トラクターショベル) dùng để xúc đất, vật liệu lên xe tải.\n(3) Đúng: băng tải (ベルトコンベヤ) dùng để vận chuyển đất liên tục cự ly ngắn.\nTừ vựng:\n• 土工作業 (どこうさぎょう): Công tác đất\n• 伐開除根 (ばっかいじょこん): Phát quang, nhổ gốc\n• 積込み (つみこみ): Xúc lên xe\n• 運搬 (うんぱん): Vận chuyển\n• 含水量調節 (がんすいりょうちょうせつ): Điều chỉnh độ ẩm"
+  }
+]
