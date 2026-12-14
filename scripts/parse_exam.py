@@ -37,6 +37,25 @@ COL_LABELS = "イロハニ"
 
 RUBY_MAX_SIZE = 7.5
 
+# Một số PDF nhúng font subset có bảng ToUnicode sai → chữ số / nhãn ra ký tự rác.
+# Bảng giải mã xác định bằng cách render từng glyph (xem scripts/QUY_TRINH.md). Khoá: đề → tên font (PyMuPDF).
+FONT_FIXES: dict[str, dict[str, dict[str, str]]] = {
+    "R7-1": {
+        "RyuminPr6N-Reg.": {"8": "1", "`": "2", "h": "3", "a": "4", ">": "5", "k": "7", "_": "8"},
+    },
+    "R7-2": {
+        # "T" (x5, trang 7) có vẻ là số mũ ² trong mm² — chưa chắc nên không giải mã, sửa tay bằng KaTeX.
+        "RyuminPr6N-Reg.": {"8": "1", "j": "3", "S": "4", "_": "5", "^": "6", "`": "7", "]": "8",
+                            "+": "イ", ",": "ロ", "-": "ハ", "h": "ニ"},
+        "GothicMB101Pr6N-Medium.": {"\x04": "9", "\x05": "6", "\x06": "7"},
+    },
+}
+# Ký tự đặc biệt dùng chung: dấu dẫn (……) trong font riêng; ngoặc 「」 mất mã — CHỈ ở font KozMin
+# (trong font Gothic đậm, \x02 / \x03 lại là chữ số → giải mã theo đề trong FONT_FIXES).
+CHAR_FIXES = {"\ue050": "…"}
+KOZMIN_FIXES = {"\x02": "「", "\x03": "」"}
+_font_fix: dict[str, dict[str, str]] = {}
+
 
 def category_of(no: int) -> str:
     if no <= 16:
@@ -103,6 +122,10 @@ def page_rows(page: pymupdf.Page, skip_rects: list[pymupdf.Rect]) -> list[Row]:
                     if any(sr.contains(r) for sr in skip_rects):
                         continue
                     c = ch["c"]
+                    c = _font_fix.get(s["font"], {}).get(c, c)
+                    c = CHAR_FIXES.get(c, c)
+                    if s["font"].startswith("KozMin"):
+                        c = KOZMIN_FIXES.get(c, c)
                     if small and c.strip():
                         c = f"_{{{c}}}"  # chỉ số dưới (vd D60, Uc) — đánh dấu để sửa tay sang LaTeX
                     base.append(Ch(c, r.x0, r.x1, r.y0, r.y1, bold))
@@ -287,6 +310,8 @@ def parse_answers(pdf: Path, kind: str = "土木") -> dict[int, list[int]]:
 
 
 def parse(exam: str) -> dict[int, dict]:
+    global _font_fix
+    _font_fix = FONT_FIXES.get(exam, {})
     pdf = ef.PDF_DIR / ef.EXAM_PDFS[exam]
     with tempfile.TemporaryDirectory() as tmp:
         figs = ef.extract(pdf, Path(tmp))

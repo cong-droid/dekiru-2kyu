@@ -42,6 +42,8 @@ bản dịch + giải thích tiếng Việt.
   hoặc `scripts/export_sql.py --exam R8-2 <batch.json…>` cùng bộ kiểm tra → xuất `supabase/<đề>_qNN_MM.sql` (tạo đề nếu chưa có,
   chỉ INSERT câu chưa có) để chạy tay trong SQL Editor. Mã đề: `R<năm>-1` = 前期, `R<năm>-2` = 後期 (`EXAM_PDFS` trong
   `extract_figures.py`). Đáp án chỉ lấy bảng 種別：土木 (PDF 後期 có thêm 鋼構造物塗装 / 薬液注入). Lô 10 câu / lần.
+  Quy trình đầy đủ cho một đề mới + mẫu lời dặn cho phiên làm lô: `scripts/QUY_TRINH.md`. Sau khi chạy SQL:
+  `scripts/verify_db.py --exam <đề>` (chỉ đọc) so DB với file lô + 正答肢 + ảnh.
 - PWA: `src/app/manifest.json`, icon trong `public/icons/` (tạo bằng `node scripts/generate-icons.mjs`),
   service worker `public/sw.js` (chỉ đăng ký ở production).
 
