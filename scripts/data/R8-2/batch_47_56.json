@@ -1,0 +1,123 @@
+[
+  {
+    "no": 47,
+    "question_vi": "Theo Luật Cảng biển (港則法), trong các mô tả về luồng tàu và cách điều khiển tàu thuyền, mô tả nào SAI?",
+    "options_vi": [
+      "Trong luồng tàu, tàu thuyền không được đi song song (hàng ngang) với nhau.",
+      "Trong phạm vi cảng, khi tàu thuyền đi mà để đầu mút đê chắn sóng, bến cảng hoặc công trình khác, hay tàu đang neo đậu ở phía mạn phải thì phải đi càng sát chúng càng tốt.",
+      "Trong luồng tàu, khi gặp tàu thuyền khác đi ngược chiều thì phải đi về phía bên trái.",
+      "Tàu thuyền đi từ ngoài vào luồng tàu, hoặc từ luồng tàu đi ra ngoài, phải tránh đường đi của các tàu thuyền khác đang đi trong luồng tàu."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: theo 港則法, khi gặp tàu khác đi ngược chiều trong luồng tàu thì phải đi về phía BÊN PHẢI (右側航行), không phải bên trái.\n(1) Đúng: trong luồng tàu cấm đi song song (並列航行の禁止).\n(2) Đúng: khi để đầu đê chắn sóng, bến hay tàu neo ở mạn phải thì đi sát vào chúng (右小回り); ngược lại khi để ở mạn trái thì đi tránh xa ra (左大回り).\n(4) Đúng: tàu đi vào hoặc đi ra khỏi luồng phải nhường đường cho tàu đang đi trong luồng (航路航行船優先).\nTừ vựng:\n• 港則法 (こうそくほう): Luật Cảng biển (quy tắc trong cảng)\n• 航路 (こうろ): Luồng tàu\n• 並列 (へいれつ): Song song, dàn hàng ngang\n• 右げん (うげん): Mạn phải (của tàu)\n• 行き会う (いきあう): Gặp nhau (đi ngược chiều)"
+  },
+  {
+    "no": 48,
+    "replace": [
+      ["</ruby> B", "</ruby>B"],
+      ["</ruby> A", "</ruby>A"],
+      ["。ただし，", "。\nただし，"],
+      ["なお，sin 30°＝0.5", "なお，$\\sin 30^\\circ = 0.5$"]
+    ],
+    "question_vi": "Để xác định cao độ của điểm mới B, từ điểm đã biết A người ta dùng máy toàn đạc TS (total station) đo góc đứng và khoảng cách tới tâm gương phản xạ đặt tại điểm mới B, thu được kết quả đo như bảng và hình dưới. Cao độ của điểm mới B là bao nhiêu (chọn đáp án ĐÚNG)?\nBiết cao độ điểm A là 40,00 m, cả hai điểm A, B đều không có độ lệch tâm, bỏ qua sai số tổng hợp do độ cong Trái Đất và khúc xạ khí quyển (両差). Cho $\\sin 30^\\circ = 0.5$.",
+    "options_vi": [
+      "187,20 m",
+      "189,80 m",
+      "190,20 m",
+      "192,80 m"
+    ],
+    "explanation_vi": "Đáp án (3) là đáp án đúng: 190,20 m.\nCông thức: $H_B = H_A + i_A + L_A \\sin\\alpha_A - f_B$\n$= 40.00 + 1.50 + 300.00 \\times 0.5 - 1.30 = 190.20$ m.\n(1) Sai: 187,20 m – kết quả khi trừ cả chiều cao máy và chiều cao gương (40,00 − 1,50 + 150,00 − 1,30).\n(2) Sai: 189,80 m – kết quả khi đảo dấu, trừ $i_A$ và cộng $f_B$ (40,00 − 1,50 + 150,00 + 1,30).\n(3) Đúng: 40,00 + 1,50 + 150,00 − 1,30 = 190,20 m.\n(4) Sai: 192,80 m – kết quả khi cộng cả $i_A$ và $f_B$ (40,00 + 1,50 + 150,00 + 1,30).\nGhi nhớ: chênh cao đo được = $L \\sin\\alpha$ là từ tâm máy (cao $i_A$ trên A) đến tâm gương (cao $f_B$ trên B), nên cộng chiều cao máy, trừ chiều cao gương.\nTừ vựng:\n• 標高 (ひょうこう): Cao độ\n• 既知点 (きちてん): Điểm đã biết (mốc)\n• 高低角 (こうていかく): Góc đứng (góc cao thấp)\n• 斜距離 (しゃきょり): Khoảng cách nghiêng\n• 器械高 (きかいだか): Chiều cao máy\n• 測標高 (そくひょうだか): Chiều cao gương (tiêu đo)"
+  },
+  {
+    "no": 49,
+    "question_vi": "Trong công trình công cộng, tài liệu nào KHÔNG thuộc hồ sơ thiết kế (設計図書) do chủ đầu tư đưa ra?",
+    "options_vi": [
+      "Bản thuyết minh hiện trường",
+      "Văn bản trả lời câu hỏi về buổi thuyết minh hiện trường",
+      "Bản kế hoạch thi công",
+      "Chỉ dẫn kỹ thuật riêng (特記仕様書)"
+    ],
+    "explanation_vi": "Đáp án (3) là tài liệu KHÔNG thuộc hồ sơ thiết kế.\n(3) Đúng (là đáp án): bản kế hoạch thi công (施工計画書) do NHÀ THẦU lập và nộp cho giám sát của chủ đầu tư, không phải tài liệu chủ đầu tư đưa ra.\n(1) Sai (thuộc 設計図書): bản thuyết minh hiện trường do chủ đầu tư phát hành.\n(2) Sai (thuộc 設計図書): văn bản trả lời câu hỏi về thuyết minh hiện trường.\n(4) Sai (thuộc 設計図書): chỉ dẫn kỹ thuật riêng.\nTheo hợp đồng thi công công trình công cộng (公共工事標準請負契約約款), 設計図書 gồm: bản vẽ (図面), chỉ dẫn kỹ thuật (仕様書: 共通仕様書 + 特記仕様書), thuyết minh hiện trường (現場説明書) và văn bản trả lời câu hỏi (質問回答書).\nTừ vựng:\n• 設計図書 (せっけいとしょ): Hồ sơ thiết kế\n• 発注者 (はっちゅうしゃ): Chủ đầu tư (bên đặt hàng)\n• 現場説明書 (げんばせつめいしょ): Bản thuyết minh hiện trường\n• 質問回答書 (しつもんかいとうしょ): Văn bản trả lời câu hỏi\n• 特記仕様書 (とっきしようしょ): Chỉ dẫn kỹ thuật riêng"
+  },
+  {
+    "no": 50,
+    "replace": [
+      ["。イロハニ", "。"],
+      ["</ruby>　<ruby>", "</ruby><ruby>"]
+    ],
+    "cols": "イロハニ",
+    "question_vi": "Hình dưới thể hiện cấu tạo thông thường của cầu đường bộ bằng thép. Tổ hợp tên gọi các cấu kiện (イ)～(ニ) của cầu, tổ hợp nào PHÙ HỢP?",
+    "options_vi": [
+      "(イ) Hệ liên kết ngang (対傾構)　(ロ) Bản cánh dưới　(ハ) Sườn tăng cứng　(ニ) Dầm ngang",
+      "(イ) Sườn tăng cứng　(ロ) Gối cầu　(ハ) Dầm chủ　(ニ) Thanh biên trên",
+      "(イ) Hệ liên kết ngang (対傾構)　(ロ) Gối cầu　(ハ) Dầm chủ　(ニ) Thanh biên trên",
+      "(イ) Dầm ngang　(ロ) Bản cánh dưới　(ハ) Hệ liên kết ngang (対傾構)　(ニ) Dầm chủ"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp phù hợp.\n(イ) = 対傾構 (hệ liên kết ngang/khung chéo): các thanh chéo hình chữ X/V nối giữa các dầm chủ, giữ cho mặt cắt ngang không bị vặn méo.\n(ロ) = 支承 (gối cầu): đặt trên đỉnh trụ/mố, truyền tải trọng từ kết cấu nhịp xuống trụ và cho phép chuyển vị, xoay.\n(ハ) = 主桁 (dầm chủ): dầm thép chạy dọc cầu, đỡ bản mặt cầu, là cấu kiện chịu lực chính.\n(ニ) = 上弦材 (thanh biên trên): thanh nằm ngang phía trên của hệ liên kết ngang (対傾構).\n(1) Sai: (ロ) không phải bản cánh dưới, (ハ) không phải sườn tăng cứng, (ニ) không phải dầm ngang.\n(2) Sai: (イ) là 対傾構, không phải sườn tăng cứng (補剛材 là tấm thép đứng hàn vào bản bụng dầm).\n(3) Đúng: cả 4 vế đều đúng.\n(4) Sai: (イ) không phải dầm ngang, (ロ) không phải bản cánh dưới, (ハ) là dầm chủ chứ không phải 対傾構.\nCác cấu kiện khác trong hình: 床版 (bản mặt cầu), 壁高欄 (lan can tường), 地覆 (gờ chắn bánh), 橋脚 (trụ cầu), ガセット (bản nút).\nTừ vựng:\n• 鋼道路橋 (こうどうろきょう): Cầu đường bộ bằng thép\n• 対傾構 (たいけいこう): Hệ liên kết ngang (khung chống vặn)\n• 支承 (ししょう): Gối cầu\n• 主桁 (しゅげた): Dầm chủ\n• 上弦材 (じょうげんざい): Thanh biên trên\n• 補剛材 (ほごうざい): Sườn tăng cứng"
+  },
+  {
+    "no": 51,
+    "question_vi": "Trong các mô tả về đặc điểm của máy xây dựng, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Cần cẩu địa hình (rough terrain crane) điều khiển việc di chuyển và thao tác cẩu từ cùng một cabin, trang bị lốp cỡ lớn và dẫn động tất cả các bánh nên có thể di chuyển cả trên nền không bằng phẳng, đồng thời cơ động tốt ở nơi chật hẹp.",
+      "Rơ-moóc (trailer) là máy vận chuyển trên đường bộ dùng để chở hàng hoá có khối lượng lớn như thép, cọc, máy xây dựng; có loại sơ-mi rơ-moóc (semi trailer) và rơ-moóc toàn phần (full trailer).",
+      "Máy rải bê tông nhựa (asphalt finisher) dùng trong thi công mặt đường để rải và san phẳng hỗn hợp bê tông nhựa nóng.",
+      "Máy đào hầm TBM (tunnel boring machine) dùng dao cắt quay để cắt hoặc phá vỡ đá liên tục, đào tiết diện hầm bằng cách chia toàn bộ tiết diện thành nhiều phần."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: TBM dùng đầu cắt quay đào TOÀN BỘ tiết diện hầm cùng một lúc (全断面掘削), không chia nhỏ tiết diện. Chia tiết diện để đào từng phần là đặc trưng của máy đào từng phần (自由断面掘削機 – road header) hoặc phương pháp đào chia bậc.\n(1) Đúng: ラフテレーンクレーン có 1 cabin cho cả lái và cẩu, lốp lớn, dẫn động 4 bánh (4WD) và lái 4 bánh → đi được nền xấu, xoay trở tốt nơi hẹp.\n(2) Đúng: トレーラー chở vật nặng, gồm sơ-mi rơ-moóc (một phần tải trọng đặt lên đầu kéo) và rơ-moóc toàn phần.\n(3) Đúng: アスファルトフィニッシャ nhận hỗn hợp từ xe ben, rải và đầm sơ bộ, san phẳng bằng tấm là (screed).\nTừ vựng:\n• 建設機械 (けんせつきかい): Máy xây dựng\n• 全輪駆動 (ぜんりんくどう): Dẫn động tất cả các bánh\n• 敷均し (しきならし): Rải và san phẳng\n• 切削 (せっさく): Cắt gọt\n• 全断面 (ぜんだんめん): Toàn bộ tiết diện"
+  },
+  {
+    "no": 52,
+    "question_vi": "Trong các mô tả về những điểm cần lưu ý khi lập kế hoạch thi công, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Lập kế hoạch thi công vừa đảm bảo chất lượng chủ đầu tư yêu cầu, vừa đặt an toàn lên hàng đầu.",
+      "Tiến độ do chủ đầu tư đưa ra là tối ưu, nên điều quan trọng là lập kế hoạch thi công theo đúng tiến độ đó.",
+      "Điều quan trọng là vừa tham khảo các công trình cùng loại đã làm trước đây, vừa thử áp dụng phương pháp mới và cải tiến.",
+      "Không chỉ lập một kế hoạch duy nhất mà cần nghĩ ra các phương án thay thế, so sánh và chọn kế hoạch tốt nhất."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: tiến độ chủ đầu tư đưa ra chưa chắc đã là tối ưu. Nhà thầu cần tự nghiên cứu, xem xét tiến độ kinh tế nhất trong phạm vi thời hạn hợp đồng (bao gồm cả khả năng rút ngắn) dựa trên năng lực, kỹ thuật của mình.\n(1) Đúng: kế hoạch thi công phải đáp ứng chất lượng yêu cầu và ưu tiên an toàn.\n(3) Đúng: tham khảo kinh nghiệm công trình tương tự, đồng thời áp dụng công nghệ mới, cải tiến.\n(4) Đúng: lập nhiều phương án (代替案), so sánh rồi chọn phương án tối ưu.\nTừ vựng:\n• 施工計画 (せこうけいかく): Kế hoạch thi công\n• 要求品質 (ようきゅうひんしつ): Chất lượng yêu cầu\n• 工程 (こうてい): Tiến độ\n• 代替案 (だいたいあん): Phương án thay thế\n• 比較検討 (ひかくけんとう): So sánh, xem xét"
+  },
+  {
+    "no": 53,
+    "question_vi": "Theo Luật An toàn và Vệ sinh lao động (労働安全衛生法), trong các mô tả về sàn thao tác đặt trên giàn giáo cao từ 2 m trở lên (trừ giàn giáo treo), biện pháp nào mà người sử dụng lao động phải thực hiện là SAI?",
+    "options_vi": [
+      "Thanh giằng giữa (中さん) đặt ở mép hở của sàn thao tác, về nguyên tắc phải có chiều cao từ 35 cm đến 50 cm.",
+      "Chiều rộng sàn thao tác từ 40 cm trở lên.",
+      "Khe hở giữa các tấm sàn từ 5 cm trở xuống.",
+      "Lan can (tay vịn) đặt ở mép hở của sàn thao tác, về nguyên tắc phải có chiều cao từ 85 cm trở lên."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: khe hở giữa các tấm sàn phải từ 3 cm trở xuống (床材間の隙間は3 cm以下), không phải 5 cm.\n(1) Đúng: thanh giằng giữa (中さん) cao 35～50 cm.\n(2) Đúng: chiều rộng sàn thao tác ≥ 40 cm.\n(4) Đúng: lan can (手すり) cao ≥ 85 cm.\nNgoài ra: khe hở giữa sàn thao tác và kết cấu ≤ 12 cm; tấm chắn chân (幅木) cao ≥ 10 cm khi có nguy cơ rơi vật.\nTừ vựng:\n• 足場 (あしば): Giàn giáo\n• 作業床 (さぎょうゆか): Sàn thao tác\n• 中さん (なかさん): Thanh giằng giữa (lan can giữa)\n• 手すり (てすり): Lan can, tay vịn\n• 隙間 (すきま): Khe hở"
+  },
+  {
+    "no": 54,
+    "question_vi": "Theo Luật An toàn và Vệ sinh lao động (労働安全衛生法), trong các mô tả về những việc người sử dụng lao động phải thực hiện để phòng ngừa nguy hiểm khi phá dỡ công trình bê tông cao từ 5 m trở lên, mô tả nào SAI?",
+    "options_vi": [
+      "Khi dự báo có nguy hiểm trong việc thực hiện công việc do thời tiết xấu như gió mạnh, mưa to, tuyết dày…, phải kiểm tra lại kế hoạch thi công và cho tiến hành công việc dưới sự chỉ huy của người phụ trách công việc (作業主任者).",
+      "Kế hoạch công việc phải thể hiện phương pháp và trình tự công việc, cũng như chủng loại và năng lực của máy móc… sử dụng.",
+      "Khi nâng lên hoặc hạ xuống dụng cụ, công cụ…, phải cho người lao động sử dụng dây treo, túi treo….",
+      "Cấm những người không liên quan đến công việc đi vào khu vực đang tiến hành phá dỡ."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: khi thời tiết xấu (gió mạnh, mưa to, tuyết dày…) và dự báo có nguy hiểm thì phải ĐÌNH CHỈ công việc (作業を中止), không được tiếp tục dù có người phụ trách chỉ huy.\n(2) Đúng: kế hoạch công việc phải ghi phương pháp, trình tự, loại và năng lực máy móc, biện pháp phòng ngừa nguy hiểm.\n(3) Đúng: nâng/hạ dụng cụ phải dùng dây treo, túi treo, không được ném.\n(4) Đúng: cấm người không liên quan vào khu vực phá dỡ.\nNgoài ra: công việc phá dỡ công trình bê tông cao ≥ 5 m phải chọn người phụ trách công việc (コンクリート造の工作物の解体等作業主任者).\nTừ vựng:\n• 解体 (かいたい): Phá dỡ\n• 悪天候 (あくてんこう): Thời tiết xấu\n• 作業主任者 (さぎょうしゅにんしゃ): Người phụ trách công việc\n• つり綱 (つりづな): Dây treo\n• 立入禁止 (たちいりきんし): Cấm vào"
+  },
+  {
+    "no": 55,
+    "question_vi": "Trong quản lý chất lượng công trình xây dựng, tổ hợp \"Hạng mục công việc・Đặc tính chất lượng\" và \"Phương pháp thí nghiệm\" nào PHÙ HỢP?\n[Hạng mục・Đặc tính chất lượng] [Phương pháp thí nghiệm]",
+    "options_vi": [
+      "Mặt đường bê tông nhựa・Độ ổn định … Thí nghiệm bàn nén (nén tấm phẳng)",
+      "Mặt đường bê tông nhựa・Độ chặt của mặt đường … Thí nghiệm CBR",
+      "Công tác đất・Độ chặt của nền đắp … Thí nghiệm phân tích thành phần hạt (sàng)",
+      "Công tác đất・Độ ẩm tối ưu … Thí nghiệm đầm nén đất (bằng chày đầm)"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp phù hợp.\n(4) Đúng: thí nghiệm đầm nén (突固めによる土の締固め試験) vẽ đường cong đầm nén → cho độ ẩm tối ưu $w_{opt}$ và khối lượng thể tích khô lớn nhất.\n(1) Sai: độ ổn định (安定度) của bê tông nhựa được xác định bằng thí nghiệm Marshall (マーシャル安定度試験). Thí nghiệm bàn nén (平板載荷試験) xác định hệ số nền K của nền/móng đường.\n(2) Sai: độ chặt mặt đường xác định bằng lấy mẫu khoan (切取りコア) để đo khối lượng thể tích. Thí nghiệm CBR dùng để đánh giá sức chịu tải nền đường.\n(3) Sai: độ chặt nền đắp xác định bằng thí nghiệm rót cát (砂置換法) hoặc phương pháp phóng xạ (RI計器). Thí nghiệm sàng (ふるい分け試験) xác định thành phần cỡ hạt.\nTừ vựng:\n• 品質特性 (ひんしつとくせい): Đặc tính chất lượng\n• 安定度 (あんていど): Độ ổn định\n• 平板載荷試験 (へいばんさいかしけん): Thí nghiệm bàn nén\n• 最適含水比 (さいてきがんすいひ): Độ ẩm tối ưu\n• 突固め (つきかため): Đầm nén (bằng chày)"
+  },
+  {
+    "no": 56,
+    "question_vi": "Trong các mô tả về quản lý chất lượng bê tông trộn sẵn (JIS A 5308), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Kiểm tra nghiệm thu bê tông trộn sẵn được thực hiện tại thời điểm dỡ hàng (xả bê tông).",
+      "Khi mua bê tông trộn sẵn, bên mua chỉ định loại bê tông, loại xi măng….",
+      "Kết quả mỗi lần thí nghiệm cường độ nén phải đạt từ 85% trở lên so với cường độ danh định do bên mua chỉ định.",
+      "Các hạng mục quản lý chất lượng gồm 3 hạng mục: cường độ nén, độ sụt hoặc độ chảy xoè, hàm lượng khí."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: theo JIS A 5308, các hạng mục chất lượng gồm 4 hạng mục: cường độ (強度), độ sụt hoặc độ chảy xoè (スランプ／スランプフロー), hàm lượng khí (空気量) và hàm lượng clorua (塩化物含有量). Mô tả thiếu hàm lượng clorua.\n(1) Đúng: kiểm tra nghiệm thu thực hiện tại điểm dỡ hàng (荷卸し地点).\n(2) Đúng: bên mua chỉ định loại bê tông, cường độ danh định, độ sụt, kích thước cốt liệu lớn nhất, loại xi măng….\n(3) Đúng: mỗi lần thí nghiệm ≥ 85% cường độ danh định; trung bình 3 lần ≥ cường độ danh định.\nTừ vựng:\n• レディーミクストコンクリート: Bê tông trộn sẵn (bê tông thương phẩm)\n• 受入れ検査 (うけいれけんさ): Kiểm tra nghiệm thu\n• 荷卸し (におろし): Dỡ hàng\n• 呼び強度 (よびきょうど): Cường độ danh định\n• 塩化物含有量 (えんかぶつがんゆうりょう): Hàm lượng clorua"
+  }
+]
