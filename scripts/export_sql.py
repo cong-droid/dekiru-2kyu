@@ -43,7 +43,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--exam", required=True)
     ap.add_argument("batch", type=Path, nargs="+")
-    ap.add_argument("--out", type=Path, help="mặc định supabase/<đề>_qNN_MM.sql")
+    ap.add_argument("--out", type=Path, help="mặc định supabase/<đề>_qNN_MM.sql (--update: <đề>_fix_qNN_MM.sql)")
+    ap.add_argument("--update", action="store_true",
+                    help="ghi đè các câu đã có (UPDATE theo exam + question_number) thay vì chỉ INSERT câu chưa có")
     args = ap.parse_args()
 
     exam = args.exam
@@ -64,13 +66,16 @@ def main():
     order_index = list(ef.EXAM_PDFS).index(exam) + 1
     answers = ", ".join(f"No.{r['question_number']}→{r['correct_answer'] + 1}" for r in rows)
     figs = [f"No.{r['question_number']}" for r in rows if r["image_url"]]
+    mode_note = ("UPDATE: ghi đè các câu đã có của đề (giữ nguyên id → tiến độ người dùng vẫn gắn đúng câu)."
+                 if args.update else
+                 "INSERT: đề chỉ tạo nếu chưa có; câu chỉ thêm nếu (exam_id, question_number) chưa tồn tại.")
     out = [f"""-- =====================================================================
 -- Dekiru 2kyu — {exam_title(exam)} · {exam} · No.{nos[0]} ～ No.{nos[-1]}
 -- Nguồn: {ef.EXAM_PDFS[exam]} + {ef.EXAM_PDFS[exam].replace('-mondai', '-seitou')}
 -- 正答肢 (種別：土木, đánh số từ 1): {answers}
 -- correct_answer trong DB đánh số từ 0.
--- Chạy trong Supabase Dashboard → SQL Editor. Chạy lại nhiều lần vẫn an toàn: đề chỉ tạo nếu chưa có,
---   câu chỉ INSERT nếu (exam_id, question_number) chưa tồn tại. Không đụng đề khác.
+-- Chạy trong Supabase Dashboard → SQL Editor. Chạy lại nhiều lần vẫn an toàn. Không đụng đề khác.
+-- {mode_note}
 -- Ảnh: {', '.join(figs) or '—'} → cần upload (extract_figures.py --exam {exam} --upload).
 -- File sinh bởi scripts/export_sql.py — sửa nội dung ở file lô JSON rồi xuất lại, đừng sửa tay.
 -- =====================================================================
@@ -83,6 +88,20 @@ where not exists (select 1 from public.exams where year_label = {lit(exam)});
 """]
     for r in rows:
         n = r["question_number"]
+        if args.update:
+            out.append(f"""-- No.{n}
+update public.questions q set
+  category = {lit(r['category'])},
+  question_ja = {lit(r['question_ja'])},
+  question_vi = {lit(r['question_vi'])},
+  options = {lit(json.dumps(r['options'], ensure_ascii=False))}::jsonb,
+  correct_answer = {r['correct_answer']},
+  explanation_vi = {lit(r['explanation_vi'])},
+  image_url = {lit(r['image_url'])}
+from public.exams e
+where q.exam_id = e.id and e.year_label = {lit(exam)} and q.question_number = {n};
+""")
+            continue
         out.append(f"""-- No.{n}
 insert into public.questions
   (exam_id, question_number, category, question_ja, question_vi, options, correct_answer, explanation_vi, image_url)
@@ -97,13 +116,26 @@ from public.exams e
 where e.year_label = {lit(exam)}
   and not exists (select 1 from public.questions q where q.exam_id = e.id and q.question_number = {n});
 """)
+    # Dán SQL qua trình soạn thảo trên Windows có thể biến xuống dòng thành CRLF → đưa về LF (chỉ đề này).
+    out.append(f"""-- Chuẩn hoá xuống dòng CRLF → LF cho đề {exam}
+update public.questions q set
+  question_ja = replace(q.question_ja, chr(13), ''),
+  question_vi = replace(q.question_vi, chr(13), ''),
+  explanation_vi = replace(q.explanation_vi, chr(13), ''),
+  options = (select jsonb_agg(jsonb_build_object('ja', replace(o->>'ja', chr(13), ''),
+                                                 'vi', replace(o->>'vi', chr(13), '')) order by i)
+             from jsonb_array_elements(q.options) with ordinality t(o, i))
+from public.exams e
+where q.exam_id = e.id and e.year_label = {lit(exam)} and jsonb_typeof(q.options) = 'array';
+""")
     out.append(f"""commit;
 
 -- Kiểm tra:
 -- select question_number, category, correct_answer, image_url from public.questions
 --  where exam_id = (select id from public.exams where year_label = {lit(exam)}) order by question_number;
 """)
-    dst = args.out or ROOT / "supabase" / f"{exam.lower()}_q{nos[0]:02d}_{nos[-1]:02d}.sql"
+    stem = f"{exam.lower()}_{'fix_' if args.update else ''}q{nos[0]:02d}_{nos[-1]:02d}.sql"
+    dst = args.out or ROOT / "supabase" / stem
     dst.write_text("\n".join(out), encoding="utf-8", newline="\n")
     print(f"OK: {len(rows)} câu → {dst.relative_to(ROOT) if dst.is_relative_to(ROOT) else dst}")
 
