@@ -55,6 +55,48 @@ def check(no: int, row: dict) -> list[str]:
     return errs
 
 
+def build_row(it: dict, d: dict) -> dict:
+    """Ghép 1 mục của file lô với bản nháp draft.json → dòng questions (chưa có exam_id)."""
+    no = it["no"]
+    q_ja = it.get("question_ja", d["question_ja"])
+    o_ja = it.get("options_ja", d["options_ja"])
+    for old, new in it.get("replace", []):
+        if "question_ja" not in it:
+            q_ja = q_ja.replace(old, new)
+        if "options_ja" not in it:
+            o_ja = [o.replace(old, new) for o in o_ja]
+    if it.get("cols") and "options_ja" not in it:
+        # "A　…　B" → "イ：A　ロ：B" cho đáp án tổ hợp nhiều cột không có tiêu đề (イ)(ロ)…
+        labs = it["cols"]
+        o_ja = ["　".join(f"{labs[i]}：{part}" for i, part in enumerate(o.split("　…　"))) for o in o_ja]
+    if d["correct_answer"] is None:
+        sys.exit(f"No.{no}: PDF đáp án có nhiều/không có đáp án {d['answers']} — cần xử lý tay")
+    return {
+        "question_number": no,
+        "category": d["category"],
+        "question_ja": q_ja,
+        "question_vi": it["question_vi"],
+        "options": [{"ja": j, "vi": v} for j, v in zip(o_ja, it["options_vi"])],
+        "correct_answer": d["correct_answer"],
+        "explanation_vi": it["explanation_vi"],
+    }
+
+
+def build_rows(items: list[dict], draft: dict) -> list[dict]:
+    """Dựng + kiểm tra toàn bộ lô; có lỗi thì dừng (không ghi gì)."""
+    rows, bad = [], False
+    for it in items:
+        row = build_row(it, draft[str(it["no"])])
+        errs = check(it["no"], row)
+        if errs:
+            bad = True
+            print(f"  ✗ No.{it['no']}: {'; '.join(errs)}")
+        rows.append(row)
+    if bad:
+        sys.exit("Dừng: sửa lỗi trước khi ghi.")
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--exam", default="R8-1")
@@ -73,40 +115,9 @@ def main():
         sys.exit(f"Không tìm thấy đề {args.exam}: {exams}")
     exam_id = exams[0]["id"]
 
-    rows, bad = [], False
-    for it in items:
-        no = it["no"]
-        d = draft[str(no)]
-        q_ja = it.get("question_ja", d["question_ja"])
-        o_ja = it.get("options_ja", d["options_ja"])
-        for old, new in it.get("replace", []):
-            if "question_ja" not in it:
-                q_ja = q_ja.replace(old, new)
-            if "options_ja" not in it:
-                o_ja = [o.replace(old, new) for o in o_ja]
-        if it.get("cols") and "options_ja" not in it:
-            # "A　…　B" → "イ：A　ロ：B" cho đáp án tổ hợp 2 cột không có tiêu đề (イ)(ロ)
-            labs = it["cols"]
-            o_ja = ["　".join(f"{labs[i]}：{part}" for i, part in enumerate(o.split("　…　"))) for o in o_ja]
-        if d["correct_answer"] is None:
-            sys.exit(f"No.{no}: PDF đáp án có nhiều đáp án {d['answers']} — cần xử lý tay")
-        row = {
-            "exam_id": exam_id,
-            "question_number": no,
-            "category": d["category"],
-            "question_ja": q_ja,
-            "question_vi": it["question_vi"],
-            "options": [{"ja": j, "vi": v} for j, v in zip(o_ja, it["options_vi"])],
-            "correct_answer": d["correct_answer"],
-            "explanation_vi": it["explanation_vi"],
-        }
-        errs = check(no, row)
-        if errs:
-            bad = True
-            print(f"  ✗ No.{no}: {'; '.join(errs)}")
-        rows.append(row)
-    if bad:
-        sys.exit("Dừng: sửa lỗi trước khi đẩy lên.")
+    rows = build_rows(items, draft)
+    for row in rows:
+        row["exam_id"] = exam_id
     if args.dry:
         print(f"OK (dry run): {len(rows)} câu hợp lệ")
         return

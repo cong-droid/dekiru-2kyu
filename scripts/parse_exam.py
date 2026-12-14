@@ -238,14 +238,36 @@ def plain(s: str) -> str:
     return re.sub(r"<rt>.*?</rt>|<[^>]+>", "", s)
 
 
-def parse_answers(pdf: Path) -> dict[int, list[int]]:
-    """PDF 正答肢: các cột '問題番号' rồi '解答' xen kẽ nhau."""
+SECTION_RE = re.compile(r"種別[：:]\s*([^）)\s「」]+)")
+
+
+def parse_answers(pdf: Path, kind: str = "土木") -> dict[int, list[int]]:
+    """PDF 正答肢: các cột '問題番号' rồi '解答' xen kẽ nhau.
+
+    Đề 後期 có nhiều bảng (種別：土木 / 鋼構造物塗装 / 薬液注入) trải trên nhiều trang → chỉ lấy chữ
+    thuộc bảng `kind`: mỗi chữ thuộc tiêu đề 種別 gần nhất phía trên nó (theo thứ tự trang rồi toạ độ y).
+    """
     doc = pymupdf.open(pdf)
     words = []
+    section = None
     for p in doc:
-        for w in p.get_text("words"):
-            words.append((round(w[1]), w[0], w[4]))
-    text = " ".join(w[2] for w in sorted(words))
+        heads = []
+        for b in p.get_text("blocks"):
+            t = b[4].strip()
+            m = SECTION_RE.search(t)
+            if m and (t.startswith("●") or t.startswith("種別")):  # bỏ các ghi chú kiểu 「種別：土木」…
+                heads.append((b[1], m.group(1)))
+        heads.sort()
+        for w in sorted(p.get_text("words"), key=lambda w: (round(w[1]), w[0])):
+            cur = section
+            for y, name in heads:
+                if y <= w[1] + 1:
+                    cur = name
+            if cur is None or cur == kind:
+                words.append((p.number, round(w[1]), w[0], w[4]))
+        if heads:
+            section = heads[-1][1]
+    text = " ".join(w[3] for w in sorted(words))
     nums = [int(x) for x in re.findall(r"\d+", text)]
     answers: dict[int, list[int]] = {}
     # tìm các block: dãy số câu liên tiếp n..n+k rồi k+1 đáp án 1–4
