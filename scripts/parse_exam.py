@@ -42,12 +42,14 @@ RUBY_MAX_SIZE = 7.5
 FONT_FIXES: dict[str, dict[str, dict[str, str]]] = {
     "R7-1": {
         "RyuminPr6N-Reg.": {"8": "1", "`": "2", "h": "3", "a": "4", ">": "5", "k": "7", "_": "8"},
+        "ZZ-PIStd-819": {"愛": "+"},
     },
     "R7-2": {
-        # "T" (x5, trang 7) có vẻ là số mũ ² trong mm² — chưa chắc nên không giải mã, sửa tay bằng KaTeX.
-        "RyuminPr6N-Reg.": {"8": "1", "j": "3", "S": "4", "_": "5", "^": "6", "`": "7", "]": "8",
+        # "T" = 2 (cỡ chữ nhỏ → parser ghi _{2}, vd mm² → sửa tay bằng KaTeX).
+        "RyuminPr6N-Reg.": {"8": "1", "T": "2", "j": "3", "S": "4", "_": "5", "^": "6", "`": "7", "]": "8",
                             "+": "イ", ",": "ロ", "-": "ハ", "h": "ニ"},
         "GothicMB101Pr6N-Medium.": {"\x04": "9", "\x05": "6", "\x06": "7"},
+        "ZZ-PIStd-819": {"挨": "−"},
     },
 }
 # Ký tự đặc biệt dùng chung: dấu dẫn (……) trong font riêng; ngoặc 「」 mất mã — CHỈ ở font KozMin

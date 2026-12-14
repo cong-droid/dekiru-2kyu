@@ -4,7 +4,8 @@ Tìm ký tự có thể bị lỗi mã hoá font trong PDF đề (ToUnicode sai)
     scripts/.venv/Scripts/python scripts/font_glyphs.py --exam R7-2
     → scripts/output/<đề>/glyphs.png  (nhãn = ký tự PDF đang báo, ảnh = chữ in thật)
 
-Bỏ qua ký tự đã có trong FONT_FIXES của đề (chỉ hiện phần chưa giải mã). Chỉ xét font subset trùng tên (PyMuPDF thêm dấu "." cuối tên) và ký tự ASCII / điều khiển / vùng riêng (PUA).
+Bỏ qua ký tự đã có trong FONT_FIXES của đề (chỉ hiện phần chưa giải mã). Xét: font subset trùng tên (PyMuPDF thêm dấu "." cuối tên) với ký tự ASCII; ký tự điều khiển / vùng riêng (PUA);
+mọi ký tự của font ký hiệu (tên chứa "PI", vd dấu trừ hiện thành 挨).
 Đọc ảnh rồi ghi bảng giải mã vào FONT_FIXES trong parse_exam.py (chỉ các ký tự chắc chắn là chữ số/nhãn,
 bỏ qua chữ cái là tên biến in nghiêng như e, V, w…), rồi chạy lại parse_exam.py.
 """
@@ -25,6 +26,8 @@ def suspicious(font: str, c: str, known: dict) -> bool:
     if c in known.get(font, {}) or c in CHAR_FIXES or (font.startswith("KozMin") and c in KOZMIN_FIXES):
         return False
     if o < 32 or 0xE000 <= o <= 0xF8FF:
+        return True
+    if "PI" in font and c.strip():  # font ký hiệu (Pi font, vd ZZ-PIStd-819): dấu −, ± … hay ra chữ Hán bất kỳ
         return True
     return font.endswith(".") and 33 <= o < 127
 
