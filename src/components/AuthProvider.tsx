@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Session, User } from "@supabase/supabase-js";
-import { getSupabase } from "@/lib/supabase";
+import { getSupabase, isSupabaseConfigured } from "@/lib/supabase";
 
 interface AuthState {
   user: User | null;
@@ -31,33 +31,52 @@ async function upsertProfile(user: User) {
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
-  const [ready, setReady] = useState(false);
+  // Không có Supabase thì coi như đã sẵn sàng (khách) ngay từ đầu
+  const [ready, setReady] = useState(!isSupabaseConfigured);
 
   useEffect(() => {
-    const sb = getSupabase();
-    sb.auth.getSession().then(({ data }) => {
-      setSession(data.session);
-      setReady(true);
-    });
-    const { data: sub } = sb.auth.onAuthStateChange((event, s) => {
-      setSession(s);
-      if (event === "SIGNED_IN" && s?.user) void upsertProfile(s.user);
-    });
-    return () => sub.subscription.unsubscribe();
+    // Thiếu cấu hình Supabase (vd. chưa khai báo biến trên Vercel) → vẫn cho làm bài bằng dữ liệu mẫu, không sập trang
+    if (!isSupabaseConfigured) return;
+    let unsubscribe = () => {};
+    try {
+      const sb = getSupabase();
+      sb.auth
+        .getSession()
+        .then(({ data }) => setSession(data.session))
+        .catch((e) => console.warn("Không lấy được phiên đăng nhập:", e))
+        .finally(() => setReady(true));
+      const { data: sub } = sb.auth.onAuthStateChange((event, s) => {
+        setSession(s);
+        if (event === "SIGNED_IN" && s?.user) void upsertProfile(s.user);
+      });
+      unsubscribe = () => sub.subscription.unsubscribe();
+    } catch (e) {
+      console.error("Không khởi tạo được Supabase Auth:", e);
+      void Promise.resolve().then(() => setReady(true)); // vẫn cho dùng như khách
+    }
+    return () => unsubscribe();
   }, []);
 
   const value: AuthState = {
     user: session?.user ?? null,
     ready,
     signInWithGoogle: async () => {
-      const { error } = await getSupabase().auth.signInWithOAuth({
-        provider: "google",
-        options: { redirectTo: window.location.href },
-      });
-      if (error) alert("Không đăng nhập được: " + error.message);
+      try {
+        const { error } = await getSupabase().auth.signInWithOAuth({
+          provider: "google",
+          options: { redirectTo: window.location.href },
+        });
+        if (error) throw error;
+      } catch (e) {
+        alert("Không đăng nhập được: " + (e instanceof Error ? e.message : String(e)));
+      }
     },
     signOut: async () => {
-      await getSupabase().auth.signOut();
+      try {
+        await getSupabase().auth.signOut();
+      } catch (e) {
+        console.warn("Đăng xuất lỗi:", e);
+      }
     },
   };
 

@@ -5,6 +5,7 @@ import { useSyncExternalStore, type ReactNode } from "react";
 import { CalendarDays, ChevronRight, Layers, RotateCcw, Zap } from "lucide-react";
 import { progressSnapshot, statsFromSnapshot, subscribeProgress } from "@/lib/progress";
 import { useAuth } from "@/components/AuthProvider";
+import { supabaseConfigError } from "@/lib/supabase";
 
 export default function Home() {
   const snap = useSyncExternalStore(subscribeProgress, progressSnapshot, () => null);
@@ -31,6 +32,12 @@ export default function Home() {
           <p className="mt-3 text-xs text-white/60">Tiến độ đang lưu trên máy này. Đăng nhập Google để lưu vào tài khoản.</p>
         )}
       </section>
+
+      {supabaseConfigError && (
+        <p role="status" className="rounded-2xl border border-warning/40 bg-warning/10 px-4 py-3 text-sm text-warning">
+          ⚠️ Chưa kết nối được máy chủ dữ liệu — đang dùng câu hỏi mẫu. ({supabaseConfigError})
+        </p>
+      )}
 
       <section className="grid grid-cols-1 gap-3">
         <h2 className="text-sm font-bold tracking-wider text-muted uppercase">Chế độ luyện tập</h2>

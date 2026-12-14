@@ -1,5 +1,5 @@
 /* Dekiru 2kyu service worker — cache tĩnh + mạng trước cho trang, offline cơ bản. */
-const VERSION = "dekiru-v1";
+const VERSION = "dekiru-v2";
 const PRECACHE = ["/", "/exams", "/topics", "/wrong", "/manifest.json", "/icons/icon-192.png", "/icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {

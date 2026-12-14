@@ -1,4 +1,4 @@
-import { getSupabase } from "./supabase";
+import { getSupabase, isSupabaseConfigured } from "./supabase";
 import type { Id, ProgressEntry, QuizStyle } from "./types";
 
 const KEY = "dekiru.progress.v1";
@@ -46,7 +46,7 @@ export async function recordAnswers(records: AnswerRecord[], mode: QuizStyle, us
   }
   writeLocal(store);
 
-  if (!userId || records.every((r) => String(r.questionId).startsWith("s"))) return;
+  if (!userId || !isSupabaseConfigured || records.every((r) => String(r.questionId).startsWith("s"))) return;
   const sb = getSupabase();
   await Promise.all(
     records

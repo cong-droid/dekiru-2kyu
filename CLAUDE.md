@@ -12,6 +12,9 @@ bản dịch + giải thích tiếng Việt.
 - Tailwind CSS v4 (cấu hình trong `src/app/globals.css`, không có tailwind.config).
 - `@supabase/supabase-js` (gọi thẳng từ client bằng anon/publishable key), `lucide-react` cho icon.
 - Biến môi trường trong `.env.local`: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+  `.env.local` KHÔNG lên GitHub → trên Vercel phải khai báo 2 biến này (Production + Preview) rồi **Redeploy**
+  (biến `NEXT_PUBLIC_*` được nhúng lúc build). Thiếu/sai biến: `src/lib/supabase.ts` báo `supabaseConfigError`,
+  app chạy bằng dữ liệu mẫu + banner, không được để lỗi Supabase làm sập layout (đã có `error.tsx` / `global-error.tsx`).
 
 ## Kiến trúc
 - Toàn bộ dữ liệu lấy phía client (`"use client"`), không có API route riêng.
