@@ -1,0 +1,196 @@
+[
+  {
+    "no": 51,
+    "question_vi": "Trong các mô tả về đặc điểm của máy xây dựng dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Cần trục nổi (floating crane) là loại lắp thiết bị cần trục trên sà lan, dùng để lắp dựng cầu… trên biển.",
+      "Máy rải bê tông nhựa (asphalt finisher) được dùng trong công trình mặt đường để lu lèn hỗn hợp bê tông nhựa.",
+      "Drill jumbo là xe lắp nhiều máy khoan đá trên khung xe di động, dùng để đào hầm tiết diện lớn.",
+      "Rơ-moóc (trailer) là máy vận chuyển trên đường dùng để chở hàng nặng như thép, cọc, máy xây dựng…; gồm loại sơ-mi rơ-moóc (semi trailer) và rơ-moóc toàn phần (full trailer)."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: máy rải bê tông nhựa dùng để rải và san phẳng (敷均し) hỗn hợp bê tông nhựa, tấm là (screed) chỉ đầm sơ bộ. Việc lu lèn (転圧) do xe lu bánh thép (ロードローラ) và xe lu bánh lốp (タイヤローラ) đảm nhận.\n(1) Đúng: cần trục nổi gồm thiết bị cần trục đặt trên sà lan, dùng lắp dựng dầm cầu, công trình trên biển.\n(3) Đúng: drill jumbo gắn nhiều cần khoan đá trên xe di động, dùng khoan lỗ nổ mìn khi đào hầm tiết diện lớn.\n(4) Đúng: rơ-moóc chở vật nặng như thép, cọc, máy xây dựng; có sơ-mi rơ-moóc và rơ-moóc toàn phần.\nTừ vựng:\n• 台船 (だいせん): Sà lan\n• 敷均し (しきならし): Rải san phẳng\n• 転圧 (てんあつ): Lu lèn\n• さく岩機 (さくがんき): Máy khoan đá\n• 路上運搬機械 (ろじょううんぱんきかい): Máy vận chuyển trên đường"
+  },
+  {
+    "no": 52,
+    "question_vi": "Trong các mô tả về việc lập kế hoạch thi công cho công trình xây dựng dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Kế hoạch công trình tạm có nội dung chính là tính toán kết cấu theo mục đích và thời gian sử dụng, lập kế hoạch bao gồm lắp đặt, bảo trì và tháo dỡ công trình tạm.",
+      "Kế hoạch bảo vệ môi trường có nội dung chính là đề ra biện pháp đối với vấn đề ô nhiễm, ảnh hưởng đến giao thông…",
+      "Kế hoạch điều phối (調達計画) có nội dung chính là lập kế hoạch nhân công, kế hoạch an toàn vệ sinh, kế hoạch máy móc.",
+      "Kế hoạch quản lý chất lượng có nội dung chính là lập kế hoạch sao cho chất lượng nằm trong trị số quy chuẩn dựa trên hồ sơ thiết kế, để thỏa mãn chất lượng yêu cầu."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\n(3) Sai: kế hoạch điều phối gồm kế hoạch nhân công (労務計画), kế hoạch máy móc (機械計画) và kế hoạch vật tư (資材計画). Kế hoạch an toàn vệ sinh (安全衛生計画) thuộc kế hoạch quản lý (管理計画).\n(1) Đúng: kế hoạch công trình tạm cần tính toán kết cấu theo mục đích, thời gian sử dụng và bao quát cả lắp đặt, bảo trì, tháo dỡ.\n(2) Đúng: kế hoạch bảo vệ môi trường đề ra biện pháp về ô nhiễm (tiếng ồn, rung, nước thải…) và ảnh hưởng giao thông.\n(4) Đúng: kế hoạch quản lý chất lượng nhằm giữ chất lượng trong trị số quy chuẩn của hồ sơ thiết kế.\nTừ vựng:\n• 仮設備計画 (かせつびけいかく): Kế hoạch công trình tạm\n• 調達計画 (ちょうたつけいかく): Kế hoạch điều phối (nhân công, máy, vật tư)\n• 労務計画 (ろうむけいかく): Kế hoạch nhân công\n• 安全衛生計画 (あんぜんえいせいけいかく): Kế hoạch an toàn vệ sinh\n• 規格値 (きかくち): Trị số quy chuẩn"
+  },
+  {
+    "no": 53,
+    "question_vi": "Trong các mô tả về việc sử dụng mũ bảo hộ dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Sử dụng mũ bảo hộ có ghi tên nhà sản xuất, năm tháng sản xuất… ở vị trí dễ nhìn.",
+      "Không được tự ý cải tạo, gia công mũ bảo hộ hoặc tháo bỏ linh kiện.",
+      "Khi sử dụng mũ bảo hộ phải điều chỉnh đúng băng đầu (headband) và cài chặt quai mũ.",
+      "Mũ bảo hộ dù đã chịu va đập lớn, nếu bề ngoài không có gì bất thường thì vẫn sử dụng được."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: mũ bảo hộ đã chịu va đập lớn có thể bị hư hỏng bên trong (vỏ, lớp hấp thụ xung kích) dù bề ngoài không thấy bất thường, nên phải thay mới, không được tiếp tục sử dụng.\n(1) Đúng: dùng mũ có ghi tên nhà sản xuất, năm tháng sản xuất… (mũ đạt chuẩn kiểm định).\n(2) Đúng: tự ý cải tạo, gia công, tháo linh kiện làm giảm tính năng bảo vệ nên bị cấm.\n(3) Đúng: phải chỉnh băng đầu vừa đầu và cài chặt quai để mũ không rơi khi bị va đập.\nTừ vựng:\n• 保護帽 (ほごぼう): Mũ bảo hộ\n• 製造年月 (せいぞうねんげつ): Năm tháng sản xuất\n• 改造 (かいぞう): Cải tạo\n• あごひも: Quai mũ (dây cằm)\n• 衝撃 (しょうげき): Va đập"
+  },
+  {
+    "no": 54,
+    "replace": [
+      [
+        "さ5m ",
+        "さ5 m "
+      ]
+    ],
+    "question_vi": "Trong các mô tả về những việc người sử dụng lao động phải thực hiện để phòng ngừa nguy hiểm khi phá dỡ công trình bê tông cao từ 5 m trở lên dưới đây, mô tả nào SAI theo Luật An toàn vệ sinh lao động?",
+    "options_vi": [
+      "Kế hoạch tác nghiệp phải ghi phương pháp và trình tự tác nghiệp, loại và năng lực của máy móc… sử dụng.",
+      "Khi dự báo có nguy hiểm cho việc thực hiện tác nghiệp do thời tiết xấu như gió mạnh, mưa lớn…, phải dừng tác nghiệp đó.",
+      "Khi tác nghiệp bằng máy phá dỡ, không được cho người khác ngoài người phụ trách tác nghiệp (作業主任者) vào nơi có nguy cơ nguy hiểm do vật bay tới…",
+      "Khi làm công việc kéo đổ… tường ngoài, cột…, phải định ra tín hiệu thống nhất cho việc kéo đổ và thông báo cho người lao động liên quan."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: theo Quy tắc An toàn vệ sinh lao động (第171条の6), khi tác nghiệp bằng máy phá dỡ, không được cho người lao động nào khác ngoài NGƯỜI VẬN HÀNH (運転者) vào nơi có nguy cơ nguy hiểm do vật bay tới… Ngay cả người phụ trách tác nghiệp cũng không được vào.\n(1) Đúng: kế hoạch tác nghiệp phải ghi phương pháp, trình tự tác nghiệp, loại và năng lực máy móc sử dụng, biện pháp phòng ngừa nguy hiểm (第517条の14).\n(2) Đúng: khi thời tiết xấu (gió mạnh, mưa lớn, tuyết lớn…) dự báo có nguy hiểm phải dừng tác nghiệp (第517条の15).\n(4) Đúng: khi kéo đổ tường ngoài, cột… phải định tín hiệu thống nhất và thông báo cho người lao động liên quan (第517条の16).\nTừ vựng:\n• 解体 (かいたい): Phá dỡ\n• 作業計画 (さぎょうけいかく): Kế hoạch tác nghiệp\n• 悪天候 (あくてんこう): Thời tiết xấu\n• 作業主任者 (さぎょうしゅにんしゃ): Người phụ trách tác nghiệp\n• 引倒し (ひきたおし): Kéo đổ"
+  },
+  {
+    "no": 55,
+    "replace": [
+      [
+        "］［",
+        "］　…　［"
+      ],
+      [
+        "…………………………………………………………………………………………………………………………………………………",
+        "　…　"
+      ],
+      [
+        "…………………………………………………………………………………………………",
+        "　…　"
+      ],
+      [
+        "…………………………………………………………………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………",
+        "　…　"
+      ]
+    ],
+    "question_vi": "Trong các tổ hợp \"Hạng mục công việc・Đặc tính chất lượng\" và \"Phương pháp kiểm tra\" trong quản lý chất lượng công trình xây dựng dân dụng dưới đây, tổ hợp nào KHÔNG phù hợp?\n[Hạng mục・Đặc tính chất lượng]　…　[Phương pháp kiểm tra]",
+    "options_vi": [
+      "Lớp móng đường・Độ ẩm tối ưu của vật liệu móng　…　Thí nghiệm đầm chặt đất bằng chày đầm (Proctor)",
+      "Mặt đường bê tông nhựa・Độ ổn định của hỗn hợp bê tông nhựa　…　Thí nghiệm độ ổn định Marshall",
+      "Công tác đất・Trị số sức chịu tải　…　Thí nghiệm khối lượng riêng của đất bằng thiết bị RI",
+      "Công tác bê tông・Thành phần hạt của cốt liệu　…　Thí nghiệm phân tích sàng"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp KHÔNG phù hợp.\n(3) Sai: thiết bị RI (đồng vị phóng xạ) đo khối lượng riêng và độ ẩm của đất tại hiện trường để quản lý độ chặt (締固め度), không đo sức chịu tải. Sức chịu tải của đất được kiểm tra bằng thí nghiệm bàn nén (平板載荷試験) hoặc thí nghiệm CBR.\n(1) Đúng: độ ẩm tối ưu xác định bằng thí nghiệm đầm chặt đất bằng chày đầm.\n(2) Đúng: độ ổn định của hỗn hợp bê tông nhựa xác định bằng thí nghiệm độ ổn định Marshall.\n(4) Đúng: thành phần hạt của cốt liệu xác định bằng thí nghiệm phân tích sàng.\nTừ vựng:\n• 品質特性 (ひんしつとくせい): Đặc tính chất lượng\n• 最適含水比 (さいてきがんすいひ): Độ ẩm tối ưu\n• 支持力 (しじりょく): Sức chịu tải\n• 平板載荷試験 (へいばんさいかしけん): Thí nghiệm bàn nén\n• ふるい分け試験 (ふるいわけしけん): Thí nghiệm phân tích sàng"
+  },
+  {
+    "no": 56,
+    "replace": [
+      [
+        "JISA5308",
+        "JIS A 5308"
+      ]
+    ],
+    "question_vi": "Trong các mô tả về thí nghiệm cường độ chịu nén của bê tông trộn sẵn (JIS A 5308) dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Thí nghiệm cường độ chịu nén thông thường tiến hành ở tuổi 28 ngày.",
+      "Kết quả của 1 lần thí nghiệm cường độ chịu nén phải từ 85% trở lên so với trị số cường độ danh định (呼び強度).",
+      "Giá trị trung bình kết quả của 5 lần thí nghiệm cường độ chịu nén phải từ trị số cường độ danh định trở lên.",
+      "Dù độ sụt và hàm lượng khí nằm trong trị số cho phép vẫn phải tiến hành thí nghiệm cường độ chịu nén."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\n(3) Sai: theo JIS A 5308, giá trị trung bình kết quả của 3 lần thí nghiệm (không phải 5 lần) phải từ trị số cường độ danh định trở lên.\n(1) Đúng: thí nghiệm cường độ chịu nén thông thường làm ở tuổi 28 ngày (nếu không có chỉ định khác).\n(2) Đúng: kết quả 1 lần thí nghiệm phải ≥ 85% trị số cường độ danh định.\n(4) Đúng: độ sụt, hàm lượng khí và cường độ là các hạng mục kiểm tra độc lập; đạt độ sụt, khí vẫn phải thí nghiệm cường độ.\nTừ vựng:\n• 圧縮強度 (あっしゅくきょうど): Cường độ chịu nén\n• 材齢 (ざいれい): Tuổi (bê tông)\n• 呼び強度 (よびきょうど): Cường độ danh định\n• 平均値 (へいきんち): Giá trị trung bình\n• 空気量 (くうきりょう): Hàm lượng khí"
+  },
+  {
+    "no": 57,
+    "question_vi": "Trong các mô tả về tiếng ồn và rung động trong công trình xây dựng dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Với lưỡi ủi, gầu… của máy xây dựng, cố gắng tránh thao tác rũ đất.",
+      "Máy xây dựng kiểu bánh lốp (wheel) nhìn chung có mức ồn và rung nhỏ hơn máy kiểu bánh xích (crawler).",
+      "Khi chọn máy làm đất, vì lượng rung phát sinh khác nhau tùy cấu tạo phần di chuyển, nên chọn cấu tạo có lượng rung phát sinh do tương tác giữa máy và nền đất thấp.",
+      "Khi xúc đất đào bằng máy đào gầu nghịch (backhoe)… chất lên xe tải…, nâng cao độ cao thả đất để làm việc trơn tru."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: khi chất đất lên xe tải phải hạ thấp độ cao thả đất (落下高を低く) và thao tác nhẹ nhàng, để giảm tiếng ồn và rung khi đất rơi vào thùng xe.\n(1) Đúng: thao tác rũ đất bám ở lưỡi ủi, gầu gây ồn và rung lớn nên cần tránh.\n(2) Đúng: máy bánh lốp nhìn chung ít ồn và rung hơn máy bánh xích.\n(3) Đúng: chọn cấu tạo phần di chuyển có lượng rung phát sinh thấp.\nTừ vựng:\n• 騒音 (そうおん): Tiếng ồn\n• 振動 (しんどう): Rung động\n• 履帯式 (りたいしき): Kiểu bánh xích\n• 車輪式 (しゃりんしき): Kiểu bánh lốp\n• 落下高 (らっかだか): Độ cao rơi (thả)"
+  },
+  {
+    "no": 58,
+    "question_vi": "Vật liệu nào dưới đây KHÔNG THUỘC \"vật liệu xây dựng đặc định\" được quy định trong \"Luật về tái chế tài nguyên… đối với vật liệu dùng trong công trình xây dựng\" (Luật Tái chế xây dựng)?",
+    "options_vi": [
+      "Kim loại phế liệu",
+      "Gỗ",
+      "Bê tông",
+      "Bê tông nhựa (asphalt concrete)"
+    ],
+    "explanation_vi": "Đáp án (1) là vật liệu KHÔNG thuộc vật liệu xây dựng đặc định.\n(1) Không thuộc: kim loại phế liệu không phải vật liệu xây dựng đặc định. Vật liệu xây dựng đặc định theo Luật Tái chế xây dựng (Lệnh thi hành Điều 1) gồm 4 loại: bê tông; vật liệu gồm bê tông và sắt; gỗ; bê tông nhựa.\n(2) Thuộc: gỗ là vật liệu xây dựng đặc định.\n(3) Thuộc: bê tông là vật liệu xây dựng đặc định.\n(4) Thuộc: bê tông nhựa là vật liệu xây dựng đặc định.\nTừ vựng:\n• 特定建設資材 (とくていけんせつしざい): Vật liệu xây dựng đặc định\n• 再資源化 (さいしげんか): Tái chế thành tài nguyên\n• 金属くず (きんぞくくず): Kim loại phế liệu\n• 木材 (もくざい): Gỗ\n• 建設リサイクル法 (けんせつリサイクルほう): Luật Tái chế xây dựng"
+  },
+  {
+    "no": 59,
+    "replace": [
+      [
+        "ある。イロハニ",
+        "ある。"
+      ],
+      [
+        "・ニでは",
+        "・［ニ］では"
+      ],
+      [
+        "……………………………",
+        "　…　"
+      ]
+    ],
+    "cols": "イロハニ",
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn về sự di chuyển của máy xây dựng dưới đây, tổ hợp nào phù hợp?\n・Chỉ số cone (コーン指数) cần thiết để máy xây dựng di chuyển: [ロ] nhỏ hơn [イ], và [ハ] lớn hơn [イ].\n・Ở [ニ], do đất bị nhào trộn (こね返し) khi máy di chuyển, cường độ của đất giảm mạnh, có khi máy không thể di chuyển được.",
+    "options_vi": [
+      "(イ) Máy ủi đầm lầy　(ロ) Máy ủi thường　(ハ) Xe ben　(ニ) Đất dính",
+      "(イ) Xe ben　(ロ) Máy ủi đầm lầy　(ハ) Máy ủi thường　(ニ) Đất cát",
+      "(イ) Máy ủi thường　(ロ) Xe ben　(ハ) Máy ủi đầm lầy　(ニ) Đất cát",
+      "(イ) Máy ủi thường　(ロ) Máy ủi đầm lầy　(ハ) Xe ben　(ニ) Đất dính"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp phù hợp.\n・Chỉ số cone cần thiết để di chuyển (trafficability) tăng dần theo thứ tự: máy ủi đầm lầy (khoảng 200 kN/m² trở lên) < máy ủi thường (khoảng 500) < xe ben (khoảng 1.200). Lấy (イ) = máy ủi thường thì (ロ) nhỏ hơn = máy ủi đầm lầy, (ハ) lớn hơn = xe ben.\n・Ở đất dính (粘性土), máy chạy qua lại làm đất bị nhào trộn, cường độ giảm mạnh, có khi máy không đi được → (ニ) = đất dính.\n(1) Sai: (イ) máy ủi đầm lầy có chỉ số cone nhỏ nhất, không thể có (ロ) nhỏ hơn nó.\n(2) Sai: (イ) xe ben có chỉ số cone lớn nhất, không thể có (ハ) lớn hơn; đất cát không bị giảm cường độ mạnh do nhào trộn.\n(3) Sai: xe ben lớn hơn (không nhỏ hơn) máy ủi thường; (ニ) là đất dính.\nTừ vựng:\n• コーン指数 (コーンしすう): Chỉ số cone (đánh giá khả năng di chuyển)\n• 湿地ブルドーザ (しっちブルドーザ): Máy ủi đầm lầy\n• こね返し (こねかえし): Nhào trộn (đất)\n• 粘性土 (ねんせいど): Đất dính\n• 砂質土 (さしつど): Đất cát"
+  },
+  {
+    "no": 60,
+    "replace": [
+      [
+        "である。イロハニ",
+        "である。"
+      ],
+      [
+        "・イは",
+        "・［イ］は"
+      ],
+      [
+        "・ロは",
+        "・［ロ］は"
+      ],
+      [
+        "・ハは",
+        "・［ハ］は"
+      ],
+      [
+        "・ニは",
+        "・［ニ］は"
+      ],
+      [
+        "…………………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………………",
+        "　…　"
+      ],
+      [
+        "…………………………",
+        "　…　"
+      ]
+    ],
+    "cols": "イロハニ",
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn về việc lập kế hoạch thi công dưới đây, tổ hợp nào phù hợp?\n・[イ] có nội dung chính là xem xét điều kiện hợp đồng, hồ sơ thiết kế và khảo sát hiện trường.\n・[ロ] có nội dung chính là kế hoạch tác nghiệp, kế hoạch tiến độ.\n・[ハ] có nội dung chính là kế hoạch công trình tạm trực tiếp, công trình tạm gián tiếp.\n・[ニ] có nội dung chính là kế hoạch an toàn vệ sinh, dự toán thực hiện.",
+    "options_vi": [
+      "(イ) Kế hoạch kỹ thuật thi công　(ロ) Kế hoạch điều phối　(ハ) Kế hoạch bảo vệ môi trường　(ニ) Kế hoạch tiến độ",
+      "(イ) Khảo sát trước　(ロ) Kế hoạch kỹ thuật thi công　(ハ) Kế hoạch bảo vệ môi trường　(ニ) Kế hoạch quản lý",
+      "(イ) Kế hoạch kỹ thuật thi công　(ロ) Kế hoạch điều phối　(ハ) Kế hoạch công trình tạm　(ニ) Kế hoạch tiến độ",
+      "(イ) Khảo sát trước　(ロ) Kế hoạch kỹ thuật thi công　(ハ) Kế hoạch công trình tạm　(ニ) Kế hoạch quản lý"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp phù hợp.\n・(イ) Khảo sát trước (事前調査): xem xét điều kiện hợp đồng, hồ sơ thiết kế, khảo sát hiện trường.\n・(ロ) Kế hoạch kỹ thuật thi công (施工技術計画): kế hoạch tác nghiệp, kế hoạch tiến độ.\n・(ハ) Kế hoạch công trình tạm (仮設備計画): công trình tạm trực tiếp (đường công vụ, giàn giáo…) và gián tiếp (văn phòng, nhà kho…).\n・(ニ) Kế hoạch quản lý (管理計画): kế hoạch an toàn vệ sinh, chất lượng, môi trường, dự toán thực hiện…\n(1) Sai: (イ) không phải kế hoạch kỹ thuật thi công; kế hoạch điều phối là nhân công, máy, vật tư; công trình tạm không thuộc bảo vệ môi trường; kế hoạch tiến độ không gồm an toàn vệ sinh, dự toán.\n(2) Sai: (ハ) công trình tạm trực tiếp/gián tiếp thuộc kế hoạch công trình tạm, không phải bảo vệ môi trường.\n(3) Sai: (イ), (ロ), (ニ) đều không đúng.\nTừ vựng:\n• 事前調査 (じぜんちょうさ): Khảo sát trước\n• 施工技術計画 (せこうぎじゅつけいかく): Kế hoạch kỹ thuật thi công\n• 直接仮設工事 (ちょくせつかせつこうじ): Công trình tạm trực tiếp\n• 間接仮設工事 (かんせつかせつこうじ): Công trình tạm gián tiếp\n• 実行予算 (じっこうよさん): Dự toán thực hiện"
+  }
+]

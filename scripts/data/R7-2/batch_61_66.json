@@ -1,0 +1,116 @@
+[
+  {
+    "no": 61,
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về quản lý tiến độ, tổ hợp nào liệt kê ĐẦY ĐỦ và CHỈ GỒM các mô tả phù hợp?\n① Trong quản lý tiến độ, nên quản lý sao cho tiến độ thực tế hơi vượt (nhanh hơn) tiến độ kế hoạch một chút.\n② Luôn thông báo triệt để tình hình tiến triển của tiến độ cho toàn bộ công nhân, cố gắng nâng cao năng suất làm việc.\n③ Bảng tiến độ là biểu đồ thể hiện dễ hiểu trình tự thi công và dự toán thực hiện (実行予算) của công trình.\n④ Khi phát sinh chênh lệch giữa tiến độ kế hoạch và tiến độ thực tế, phải truy tìm nguyên nhân và khắc phục.",
+    "options_vi": [
+      "①②",
+      "②③",
+      "①②④",
+      "①③④"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp ①②④.\n① Đúng: tiến độ thực tế nên nhỉnh hơn kế hoạch một chút để có dư địa ứng phó với thời tiết xấu, sự cố…; vượt quá nhiều lại gây lãng phí, ảnh hưởng chất lượng và an toàn.\n② Đúng: cho toàn bộ công nhân nắm rõ tình hình tiến độ giúp mọi người có ý thức về mục tiêu, nâng cao năng suất.\n③ Sai: bảng tiến độ thể hiện trình tự thi công và THỜI GIAN (số ngày cần thiết) của từng hạng mục; dự toán thực hiện (実行予算) thuộc quản lý chi phí, không phải nội dung của bảng tiến độ.\n④ Đúng: khi tiến độ thực tế lệch so với kế hoạch phải tìm nguyên nhân và có biện pháp khắc phục (tăng nhân lực, máy móc, điều chỉnh trình tự…).\n→ Các mô tả phù hợp: ①②④ → đáp án (3).\nTừ vựng:\n• 工程管理 (こうていかんり): Quản lý tiến độ\n• 実施工程 (じっしこうてい) / 計画工程 (けいかくこうてい): Tiến độ thực tế / tiến độ kế hoạch\n• 進捗状況 (しんちょくじょうきょう): Tình hình tiến triển\n• 実行予算 (じっこうよさん): Dự toán thực hiện (ngân sách thi công nội bộ)\n• 追及 (ついきゅう): Truy tìm, truy cứu"
+  },
+  {
+    "no": 62,
+    "replace": [
+      [
+        "である。イロハニ",
+        "である。"
+      ]
+    ],
+    "options_ja": [
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>C　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>F　ハ：10 <ruby>日<rt>にち</rt></ruby>　ニ：22 <ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>C　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>F　ハ：11 <ruby>日<rt>にち</rt></ruby>　ニ：22 <ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>B　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>E　ハ：11 <ruby>日<rt>にち</rt></ruby>　ニ：21 <ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>B　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>E　ハ：10 <ruby>日<rt>にち</rt></ruby>　ニ：21 <ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>"
+    ],
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn về bảng tiến độ dạng mạng (network) ở hình dưới, tổ hợp nào ĐÚNG? Biết rằng A～H giữa các sự kiện (event) là các công việc, con số là số ngày thực hiện công việc.\n・[イ] và [ロ] là các công việc nằm trên đường găng (critical path).\n・Thời điểm bắt đầu sớm nhất của công việc F là [ハ].\n・Thời gian thi công của toàn bộ tiến độ này là [ニ].",
+    "options_vi": [
+      "(イ) Công việc C　(ロ) Công việc F　(ハ) Ngày 10　(ニ) 22 ngày",
+      "(イ) Công việc C　(ロ) Công việc F　(ハ) Ngày 11　(ニ) 22 ngày",
+      "(イ) Công việc B　(ロ) Công việc E　(ハ) Ngày 11　(ニ) 21 ngày",
+      "(イ) Công việc B　(ロ) Công việc E　(ハ) Ngày 10　(ニ) 21 ngày"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp đúng.\nTính thời điểm sớm nhất của các sự kiện (A=5, B=5, C=6, D=7, E=7, F=7, G=8, H=4; ③→④ là công việc giả, 0 ngày): ①=5 (A); ③=5+5=10 (B); ②=5+7=12 (D); ④=max(①+C=5+6=11, ③+0=10)=11; ⑤=max(③+E=10+7=17, ④+F=11+7=18)=18; ⑥=max(⑤+H=18+4=22, ②+G=12+8=20)=22.\n→ Đường găng: A→C→F→H (5+6+7+4=22 ngày).\n(1) Sai: (ハ) không phải ngày 10 — F phải chờ C xong ở ngày 11 (ngày 10 chỉ là thời điểm xong B).\n(2) Đúng: C và F nằm trên đường găng; F bắt đầu sớm nhất ở ngày 11; tổng tiến độ 22 ngày.\n(3) Sai: B, E không thuộc đường găng (A→B→E→H chỉ 5+5+7+4=21 ngày); tổng tiến độ là 22 ngày.\n(4) Sai: sai cả đường găng (B, E), thời điểm bắt đầu của F (ngày 10) và tổng tiến độ (21 ngày).\nTừ vựng:\n• ネットワーク式工程表 (ネットワークしきこうていひょう): Bảng tiến độ dạng mạng\n• クリティカルパス: Đường găng (critical path)\n• 最早開始時刻 (さいそうかいしじこく): Thời điểm bắt đầu sớm nhất\n• 工期 (こうき): Thời gian thi công\n• ダミー (点線の矢印): Công việc giả, 0 ngày"
+  },
+  {
+    "no": 63,
+    "replace": [
+      [
+        "さがTm ",
+        "さが2 m "
+      ],
+      [
+        "ける。イロハニ",
+        "ける。"
+      ]
+    ],
+    "options_ja": [
+      "イ：<ruby>足<rt>あし</rt></ruby><ruby>場<rt>ば</rt></ruby>　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby><ruby>床<rt>ゆか</rt></ruby>　ハ：<ruby>手<rt>て</rt></ruby>すり　ニ：<ruby>中<rt>なか</rt></ruby>さん",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby><ruby>床<rt>ゆか</rt></ruby>　ロ：<ruby>足<rt>あし</rt></ruby><ruby>場<rt>ば</rt></ruby>　ハ：<ruby>囲<rt>かこ</rt></ruby>い　ニ：<ruby>中<rt>なか</rt></ruby>さん",
+      "イ：<ruby>足<rt>あし</rt></ruby><ruby>場<rt>ば</rt></ruby>　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby><ruby>床<rt>ゆか</rt></ruby>　ハ：<ruby>手<rt>て</rt></ruby>すり　ニ：あて<ruby>板<rt>いた</rt></ruby>",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby><ruby>床<rt>ゆか</rt></ruby>　ロ：<ruby>足<rt>あし</rt></ruby><ruby>場<rt>ば</rt></ruby>　ハ：<ruby>囲<rt>かこ</rt></ruby>い　ニ：あて<ruby>板<rt>いた</rt></ruby>"
+    ],
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn dưới đây về biện pháp phòng chống ngã cao và vật rơi tại công trường, tổ hợp nào ĐÚNG theo Luật An toàn và Vệ sinh lao động?\n・Khi làm việc ở nơi có độ cao từ 2 m trở lên mà có nguy cơ người lao động bị ngã, phải lắp đặt [ロ] an toàn bằng các biện pháp như dựng [イ].\n・Tuỳ theo loại [イ], phải lắp [ハ], [ニ] và ván chắn chân (幅木).",
+    "options_vi": [
+      "(イ) Giàn giáo　(ロ) Sàn thao tác　(ハ) Lan can tay vịn　(ニ) Thanh giằng giữa",
+      "(イ) Sàn thao tác　(ロ) Giàn giáo　(ハ) Rào chắn　(ニ) Thanh giằng giữa",
+      "(イ) Giàn giáo　(ロ) Sàn thao tác　(ハ) Lan can tay vịn　(ニ) Tấm ốp (あて板)",
+      "(イ) Sàn thao tác　(ロ) Giàn giáo　(ハ) Rào chắn　(ニ) Tấm ốp (あて板)"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\nTheo Quy tắc An toàn và Vệ sinh lao động (労働安全衛生規則) Điều 518: khi làm việc ở nơi cao từ 2 m trở lên có nguy cơ ngã, phải dựng GIÀN GIÁO (足場) v.v. để lắp đặt SÀN THAO TÁC (作業床). Theo Điều 563, tuỳ loại giàn giáo, sàn thao tác của giàn giáo phải có các thiết bị chống ngã/chống rơi như LAN CAN (手すり), THANH GIẰNG GIỮA (中さん), ván chắn chân (幅木).\n(1) Đúng: (イ) giàn giáo, (ロ) sàn thao tác, (ハ) tay vịn, (ニ) thanh giằng giữa.\n(2) Sai: đảo ngược (イ)(ロ) — dựng giàn giáo để tạo sàn thao tác, không phải ngược lại; \"rào chắn\" (囲い) là biện pháp cho lỗ mở/mép sàn (Điều 519), không phải bộ phận của giàn giáo.\n(3) Sai: (ニ) \"あて板\" (tấm ốp/tấm đệm) không phải thiết bị chống ngã gắn trên giàn giáo; đúng là thanh giằng giữa.\n(4) Sai: sai cả (イ)(ロ)(ハ)(ニ).\nTừ vựng:\n• 墜落 (ついらく): Ngã từ trên cao\n• 足場 (あしば): Giàn giáo\n• 作業床 (さぎょうゆか): Sàn thao tác\n• 手すり (てすり) / 中さん (なかさん): Lan can tay vịn / thanh giằng giữa\n• 幅木 (はばき): Ván chắn chân"
+  },
+  {
+    "no": 64,
+    "replace": [
+      [
+        "Tつ",
+        "2つ"
+      ]
+    ],
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về những việc người sử dụng lao động phải thực hiện khi làm việc bằng máy xây dựng loại xe (車両系建設機械), theo Luật An toàn và Vệ sinh lao động, SỐ mô tả ĐÚNG là bao nhiêu?\n① Ở nơi dự đoán có nguy cơ máy bị lật hoặc rơi, phải cố gắng cho người lái sử dụng dụng cụ chống rơi đạt tính năng yêu cầu (dây đai an toàn toàn thân).\n② Khi người lái rời ghế lái, phải cho người lái thực hiện các biện pháp như dừng động cơ, hoặc kéo phanh hành trình.\n③ Khi làm việc ở nơi có nguy cơ gây nguy hiểm cho người lao động do đá rơi v.v., phải trang bị mái che bảo vệ đầu (ヘッドガード) chắc chắn.\n④ Khi sửa chữa máy, lắp hoặc tháo thiết bị công tác (attachment), phải chỉ định người chỉ huy công việc, cho người đó quyết định trình tự thao tác và chỉ huy công việc.",
+    "options_vi": [
+      "1 mô tả",
+      "2 mô tả",
+      "3 mô tả",
+      "4 mô tả"
+    ],
+    "explanation_vi": "Đáp án (2) là 2 mô tả đúng (③④).\n① Sai: theo Quy tắc An toàn và Vệ sinh lao động Điều 157-2, ở nơi có nguy cơ máy bị lật/rơi phải dùng máy có kết cấu bảo vệ khi lật (転倒時保護構造) và cố gắng cho người lái thắt DÂY AN TOÀN GHẾ NGỒI (シートベルト). \"要求性能墜落制止用器具\" là dụng cụ chống ngã khi làm việc trên cao, không phải biện pháp cho người lái máy.\n② Sai: theo Điều 160, khi rời ghế lái phải hạ gầu, lưỡi ủi… xuống mặt đất, dừng động cơ VÀ kéo phanh hành trình (phải làm cả hai), không phải \"hoặc\".\n③ Đúng: Điều 153 — nơi có nguy cơ đá rơi v.v. phải trang bị ヘッドガード chắc chắn cho máy.\n④ Đúng: Điều 165 — khi sửa chữa hoặc lắp/tháo attachment phải chỉ định người chỉ huy công việc, quyết định trình tự và chỉ huy công việc.\n→ Số mô tả đúng: 2 → đáp án (2).\nTừ vựng:\n• 車両系建設機械 (しゃりょうけいけんせつきかい): Máy xây dựng loại xe\n• 転倒 (てんとう) / 転落 (てんらく): Lật / rơi xuống\n• 原動機 (げんどうき): Động cơ\n• 作業指揮者 (さぎょうしきしゃ): Người chỉ huy công việc\n• 装着 (そうちゃく) / 取り外し (とりはずし): Lắp vào / tháo ra"
+  },
+  {
+    "no": 65,
+    "replace": [
+      [
+        "いられるx-R ",
+        "いられる$\\bar{x}$-R "
+      ],
+      [
+        "</ruby>xを",
+        "</ruby> $\\bar{x}$ を"
+      ],
+      [
+        "にxとRを",
+        "に $\\bar{x}$ とRを"
+      ]
+    ],
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về cách lập biểu đồ kiểm soát x̄-R dùng trong quản lý chất lượng, tổ hợp nào liệt kê ĐẦY ĐỦ và CHỈ GỒM các mô tả phù hợp?\n① Tính giá trị trung bình x̄ của dữ liệu trong từng nhóm.\n② Với từng nhóm, tính hiệu R giữa giá trị lớn nhất và giá trị trung bình của dữ liệu.\n③ Trên giấy kẻ ô hoặc giấy thích hợp, chia vạch x̄ và R theo trục đứng ở mép trái, chia vạch số thứ tự nhóm theo trục ngang.\n④ Tính toán các đường kiểm soát gồm đường trung tâm, giới hạn kiểm soát trên (UCL) và giới hạn kiểm soát dưới (LCL).",
+    "options_vi": [
+      "①②",
+      "③④",
+      "①③④",
+      "②③④"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp ①③④.\n① Đúng: bước đầu tiên là tính giá trị trung bình x̄ của mỗi nhóm (mỗi nhóm thường gồm n = 4～5 số liệu).\n② Sai: R (範囲, khoảng biến thiên) là hiệu giữa giá trị LỚN NHẤT và giá trị NHỎ NHẤT trong nhóm, không phải hiệu giữa giá trị lớn nhất và giá trị trung bình.\n③ Đúng: trục tung ở mép trái ghi thang x̄ và R, trục hoành ghi số thứ tự nhóm.\n④ Đúng: tính các đường kiểm soát — đường trung tâm (CL), giới hạn kiểm soát trên UCL và dưới LCL — rồi vẽ lên biểu đồ.\n→ Các mô tả phù hợp: ①③④ → đáp án (3).\nTừ vựng:\n• 管理図 (かんりず): Biểu đồ kiểm soát\n• 平均値 (へいきんち): Giá trị trung bình\n• 範囲 (はんい) R: Khoảng biến thiên (max − min)\n• 上方管理限界 (じょうほうかんりげんかい): Giới hạn kiểm soát trên (UCL)\n• 中心線 (ちゅうしんせん): Đường trung tâm"
+  },
+  {
+    "no": 66,
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về quản lý chất lượng trong công tác đầm nén đất đắp, tổ hợp nào liệt kê ĐẦY ĐỦ và CHỈ GỒM các mô tả phù hợp?\n① Trong thi công đất đắp, điều quan trọng là rải vật liệu đắp nằm ngang và đầm nén đồng đều.\n② Độ ẩm mà tại đó đất đắp được đầm chặt nhất gọi là độ ẩm tối ưu, và khối lượng thể tích khô đạt được lúc đó gọi là khối lượng thể tích khô lớn nhất.\n③ Phương thức quy định phương pháp thi công là phương pháp quy định trong chỉ dẫn kỹ thuật về trọng lượng máy đầm, thời gian đầm nén, loại vật liệu đắp v.v.\n④ Thi công bằng máy xây dựng ICT được kỳ vọng nâng cao năng suất, nâng cao an toàn, đáp ứng cải cách cách làm việc và nâng cao chất lượng.",
+    "options_vi": [
+      "①②",
+      "③④",
+      "①②④",
+      "①③④"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp ①②④.\n① Đúng: đất đắp phải được rải thành từng lớp nằm ngang với chiều dày đều và đầm nén đồng đều thì mới đạt chất lượng ổn định.\n② Đúng: đúng định nghĩa độ ẩm tối ưu (最適含水比) và khối lượng thể tích khô lớn nhất (最大乾燥密度) trên đường cong đầm nén.\n③ Sai: phương thức quy định phương pháp thi công (工法規定方式) quy định trong chỉ dẫn kỹ thuật LOẠI MÁY ĐẦM, SỐ LƯỢT ĐẦM, CHIỀU DÀY RẢI MỖI LỚP…; không quy định trọng lượng máy, thời gian đầm hay loại vật liệu như đề nêu.\n④ Đúng: ICT施工 (máy điều khiển bằng GNSS, khảo sát 3D…) được kỳ vọng nâng cao năng suất, an toàn, chất lượng và đáp ứng cải cách cách làm việc.\n→ Các mô tả phù hợp: ①②④ → đáp án (3).\nTừ vựng:\n• 締固め (しめかため): Đầm nén\n• 最適含水比 (さいてきがんすいひ): Độ ẩm tối ưu\n• 最大乾燥密度 (さいだいかんそうみつど): Khối lượng thể tích khô lớn nhất\n• 工法規定方式 (こうほうきていほうしき): Phương thức quy định phương pháp thi công\n• 仕様書 (しようしょ): Chỉ dẫn kỹ thuật"
+  }
+]

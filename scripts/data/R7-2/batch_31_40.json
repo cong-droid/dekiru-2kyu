@@ -1,0 +1,177 @@
+[
+  {
+    "no": 31,
+    "question_vi": "Trong các mô tả về thi công đê chắn sóng hỗn hợp kiểu thùng chìm (caisson), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Thùng chìm sau khi đặt xong phải được lấp vật liệu chèn bên trong ngay để tăng khối lượng của thùng chìm, nâng cao tính ổn định.",
+      "Việc đổ vật liệu chèn vào thùng chìm thông thường dùng tàu cần cẩu nổi (起重機船).",
+      "Trên mỗi vách ngăn của thùng chìm phải bố trí lỗ thông nước để dễ điều chỉnh mực nước khi lai dắt, làm nổi và đánh chìm.",
+      "Sau khi lấp chèn, đổ bê tông làm nắp đậy thùng chìm để vật liệu chèn không bị sóng cuốn trôi ra ngoài."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: vật liệu chèn (cát, đá) thường được đổ bằng tàu chở cát/đá có gàu ngoạm (ガット船) hoặc máy đào đặt trên sà lan… Tàu cần cẩu nổi (起重機船) là thiết bị dùng để cẩu lắp, đặt thùng chìm chứ không phải phương tiện thông thường để đổ vật liệu chèn.\n(1) Đúng: thùng chìm vừa đặt xong rất dễ bị sóng làm xê dịch, nên phải lấp chèn ngay để tăng trọng lượng và ổn định.\n(3) Đúng: vách ngăn có lỗ thông nước (通水孔) để nước trong các ngăn cân bằng, dễ điều chỉnh mực nước khi lai dắt (えい航), làm nổi và đánh chìm (沈設).\n(4) Đúng: sau khi lấp chèn, đổ bê tông nắp (蓋コンクリート) để vật liệu chèn không bị sóng hút ra.\nTừ vựng:\n• 混成堤 (こんせいてい): Đê chắn sóng hỗn hợp\n• 中詰材 (なかづめざい): Vật liệu chèn (lấp lòng)\n• 起重機船 (きじゅうきせん): Tàu cần cẩu nổi\n• 隔壁 (かくへき): Vách ngăn\n• 沈設 (ちんせつ): Đánh chìm, đặt chìm"
+  },
+  {
+    "no": 32,
+    "replace": [
+      [
+        "</ruby>］［<ruby>",
+        "</ruby>］　［<ruby>"
+      ],
+      [
+        "……………………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………",
+        "　…　"
+      ]
+    ],
+    "question_vi": "Trong các tổ hợp \"Thuật ngữ đường ray\" và \"Giải thích\" của đường sắt dưới đây, tổ hợp nào KHÔNG phù hợp?\n[Thuật ngữ đường ray] [Giải thích]",
+    "options_vi": [
+      "Ba-lát (バラスト) … Vật liệu dạng hạt như sỏi, đá dăm… dùng giữa tà vẹt và nền đường",
+      "Siêu cao (カント) … Nâng cao ray phía trong đường cong để chống lật tàu ở đoạn đường cong",
+      "Ghi (bộ chuyển hướng, 分岐器) … Thiết bị đường ray để tàu chuyển sang tuyến khác",
+      "Khổ đường (軌間) … Khoảng cách tại vị trí hẹp nhất giữa phần đầu của hai ray"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp KHÔNG phù hợp.\n(2) Sai: siêu cao (カント) là nâng ray phía NGOÀI đường cong cao hơn ray phía trong, để cân bằng lực ly tâm, chống lật tàu và giảm lực ngang lên ray ngoài. Nâng ray phía trong là ngược lại.\n(1) Đúng: ba-lát là lớp sỏi, đá dăm… rải giữa tà vẹt và nền đường, phân bố tải trọng và thoát nước.\n(3) Đúng: ghi (分岐器) là thiết bị đường ray giúp tàu chuyển từ tuyến này sang tuyến khác.\n(4) Đúng: khổ đường (軌間) là khoảng cách ngắn nhất giữa mép trong đầu hai ray (khổ tiêu chuẩn 1.435 mm, khổ hẹp 1.067 mm).\nTừ vựng:\n• 軌道 (きどう): Đường ray (kết cấu tầng trên đường sắt)\n• 路盤 (ろばん): Nền đường\n• 曲線外側 (きょくせんそとがわ): Phía ngoài đường cong\n• 分岐器 (ぶんきき): Ghi, bộ chuyển hướng\n• 軌間 (きかん): Khổ đường ray"
+  },
+  {
+    "no": 33,
+    "replace": [
+      [
+        "<ruby>呼<rt>よび</rt></ruby><ruby>笛<rt>こ</rt></ruby>",
+        "<ruby>呼笛<rt>よびこ</rt></ruby>"
+      ]
+    ],
+    "question_vi": "Trong các mô tả về thi công trên tuyến đường sắt (tuyến thường) đang khai thác và công trình lân cận, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Khi tổ chức hệ thống phòng ngừa tai nạn, trước tiên phải xác định người chịu trách nhiệm của từng bộ phận như thi công, bảo an…",
+      "Để đảm bảo an toàn trên tuyến đang khai thác, phải lắp hàng rào bảo vệ cần thiết và kiểm tra định kỳ.",
+      "Người canh tàu mang theo pháo hiệu (信号炎管), đèn tín hiệu, còi, đồng hồ, bảng giờ tàu, bảng liên lạc khẩn cấp.",
+      "Khi bốc dỡ vật liệu trên tuyến từ đường đôi trở lên, bố trí người canh tàu và không để lấn vào khổ giới hạn phương tiện (車両限界)."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: khi bốc dỡ vật liệu trên tuyến đường đôi trở lên, phải bố trí người canh tàu và để vật liệu không lấn vào khổ giới hạn KIẾN TRÚC (建築限界) — là không gian tối thiểu xung quanh đường ray mà công trình, vật liệu không được xâm phạm. 車両限界 là kích thước giới hạn của bản thân toa xe, không phải giới hạn dùng cho vật liệu đặt bên đường.\n(1) Đúng: tổ chức phòng ngừa tai nạn bắt đầu bằng việc phân định người chịu trách nhiệm từng bộ phận (thi công, bảo an…).\n(2) Đúng: lắp hàng rào bảo vệ cần thiết giữa khu thi công và tuyến đang chạy tàu, kiểm tra định kỳ.\n(3) Đúng: người canh tàu (列車見張員) phải mang pháo hiệu, đèn tín hiệu, còi, đồng hồ, bảng giờ tàu, bảng liên lạc khẩn cấp.\nTừ vựng:\n• 営業線 (えいぎょうせん): Tuyến đang khai thác\n• 列車見張員 (れっしゃみはりいん): Người canh tàu\n• 建築限界 (けんちくげんかい): Khổ giới hạn kiến trúc\n• 車両限界 (しゃりょうげんかい): Khổ giới hạn phương tiện (toa xe)\n• 積卸し (つみおろし): Bốc dỡ"
+  },
+  {
+    "no": 34,
+    "question_vi": "Trong các mô tả về phương pháp khiên đào (shield), mô tả nào PHÙ HỢP?",
+    "options_vi": [
+      "Phương pháp khiên đào cân bằng áp lực đất là phương pháp lấp đầy đất đào vào buồng cắt (cutter chamber) để giữ cân bằng với áp lực đất của gương đào.",
+      "Sự khác nhau giữa khiên đào cân bằng áp lực đất và khiên đào áp lực bùn đất là có hay không có trạm xử lý bùn.",
+      "Phương pháp khiên đào dùng bùn là phương pháp tuần hoàn bùn ở vách ngăn để giữ ổn định gương đào, và vận chuyển đất đào ra ngoài hầm bằng băng tải.",
+      "Phương pháp khiên đào dùng bùn thích hợp cho việc vận chuyển sỏi cuội có đường kính hạt lớn."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả phù hợp.\n(1) Đúng: khiên đào cân bằng áp lực đất (土圧式) lấp đầy đất đào vào buồng cắt và vít tải, dùng áp lực của chính khối đất đó cân bằng với áp lực đất (và nước) ở gương đào.\n(2) Sai: điểm khác giữa 土圧式 và 泥土圧式 là có trộn thêm vật liệu phụ gia (bùn sét, chất tạo bọt…) vào đất đào để tạo tính dẻo, chống thấm hay không. Cả hai đều không cần trạm xử lý bùn; trạm xử lý bùn là đặc trưng của khiên đào dùng bùn (泥水式).\n(3) Sai: khiên đào dùng bùn vận chuyển đất đào ra ngoài hầm bằng đường ống dưới dạng bùn lỏng (流体輸送), không dùng băng tải.\n(4) Sai: vì vận chuyển bằng đường ống, sỏi cuội lớn dễ gây tắc ống nên phải nghiền nhỏ trước; khiên đào dùng bùn không thích hợp cho đá cuội có đường kính lớn.\nTừ vựng:\n• 切羽 (きりは): Gương đào\n• 土圧式 (どあつしき): Kiểu cân bằng áp lực đất\n• 泥水式 (でいすいしき): Kiểu dùng bùn (vữa sét)\n• 流体輸送 (りゅうたいゆそう): Vận chuyển bằng dòng chảy (đường ống)\n• 礫 (れき): Sỏi cuội"
+  },
+  {
+    "no": 35,
+    "question_vi": "Trong các mô tả về đặc điểm của ống phân phối nước và mối nối dùng cho cấp nước, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Ống polyethylene nhờ được liên kết liền khối bằng mối nối hàn nhiệt và tính mềm dẻo của thân ống nên có thể chịu được biến dạng của nền đất.",
+      "Ống gang dẻo, tuỳ theo loại mối nối, cần có biện pháp bảo vệ (neo giữ) ống đặc biệt (異形管防護).",
+      "Ống thép tuy hàn mối nối mất thời gian nhưng có thể hàn mà không cần chú ý đến thời tiết.",
+      "Ống PVC cứng cần chú ý đến cường độ và độ kín nước của mối nối dán keo."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\n(3) Sai: mối nối hàn của ống thép mất thời gian thi công VÀ chịu ảnh hưởng của thời tiết (mưa, gió, nhiệt độ thấp, độ ẩm cao làm giảm chất lượng mối hàn), nên phải che chắn, quản lý thời tiết khi hàn.\n(1) Đúng: ống polyethylene nối bằng hàn nhiệt (融着継手) thành một khối liền, thân ống mềm → theo được chuyển vị của nền khi động đất.\n(2) Đúng: ống gang dẻo với mối nối không chống tuột cần bê tông neo (異形管防護) tại các ống đặc biệt (cút, tê, côn) để chống lực đẩy của áp lực nước; mối nối chống tuột thì có thể không cần.\n(4) Đúng: ống PVC cứng nối bằng keo (TS継手) cần chú ý cường độ, độ kín nước của mối nối (bôi keo đúng, chờ đủ thời gian).\nTừ vựng:\n• 配水管 (はいすいかん): Ống phân phối nước\n• 融着継手 (ゆうちゃくつぎて): Mối nối hàn nhiệt (nóng chảy)\n• ダクタイル鋳鉄管 (ダクタイルちゅうてつかん): Ống gang dẻo\n• 異形管防護 (いけいかんぼうご): Bảo vệ (neo giữ) ống đặc biệt\n• 水密性 (すいみつせい): Độ kín nước"
+  },
+  {
+    "no": 36,
+    "replace": [
+      [
+        "</ruby>］イ<ruby>",
+        "</ruby>］\nイ　<ruby>"
+      ],
+      [
+        "）ロ<ruby>",
+        "）\nロ　<ruby>"
+      ],
+      [
+        "）［<ruby>",
+        "）\n［<ruby>"
+      ],
+      [
+        "<rt>るい</rt></ruby>］イロ",
+        "<rt>るい</rt></ruby>］"
+      ],
+      [
+        "……………………………………………………………………………………………………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………………………………………………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………………………………………………",
+        "　…　"
+      ]
+    ],
+    "cols": "イロ",
+    "question_vi": "Khi thi công cống cứng (剛性管渠) của hệ thống thoát nước thải, tổ hợp \"phân loại đất nền móng\" và \"loại móng\" trong hình dưới, tổ hợp nào PHÙ HỢP?\n[Phân loại đất nền móng]\n(イ) Đất cứng (sét cứng, đất lẫn sỏi và cát lẫn sỏi)\n(ロ) Đất cực yếu (bùn bụi rất rời và đất hữu cơ)\n[Loại móng] (hình dưới: móng cát, móng gỗ kiểu thang, móng bê tông cốt thép)",
+    "options_vi": [
+      "(イ) Móng bê tông cốt thép　(ロ) Móng cát",
+      "(イ) Móng gỗ kiểu thang (はしご胴木基礎)　(ロ) Móng bê tông cốt thép",
+      "(イ) Móng gỗ kiểu thang (はしご胴木基礎)　(ロ) Móng cát",
+      "(イ) Móng cát　(ロ) Móng bê tông cốt thép"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp phù hợp.\n(イ) Đất cứng (硬質土): nền đủ khả năng chịu lực nên chỉ cần móng cát (砂基礎) hoặc đá dăm để ống tựa đều.\n(ロ) Đất cực yếu (極軟弱土: bùn bụi rất rời, đất hữu cơ): nền rất kém, cần móng chắc chắn như móng bê tông cốt thép (鉄筋コンクリート基礎), hoặc móng cọc.\nMóng gỗ kiểu thang (はしご胴木基礎) dùng cho nền yếu (軟弱土) hoặc nơi dễ lún lệch, không phải cho đất cứng.\n→ (1), (2), (3) có ít nhất một vế sai.\nTừ vựng:\n• 剛性管渠 (ごうせいかんきょ): Cống cứng (ống BTCT, ống sành…)\n• 硬質土 (こうしつど): Đất cứng\n• 極軟弱土 (ごくなんじゃくど): Đất cực yếu\n• 砂基礎 (すなきそ): Móng cát\n• はしご胴木基礎 (はしごどうぎきそ): Móng gỗ kiểu thang"
+  },
+  {
+    "no": 37,
+    "question_vi": "Trong các mô tả về tiền lương, mô tả nào SAI theo Luật Tiêu chuẩn Lao động?",
+    "options_vi": [
+      "Tiền lương là khoản mà người sử dụng lao động trả cho người lao động như tiền công, lương… để đền bù cho lao động; tiền thưởng không nằm trong đó.",
+      "Đối với người lao động làm theo chế độ trả lương theo sản phẩm hoặc chế độ khoán khác, người sử dụng lao động phải bảo đảm một mức lương nhất định tương ứng với thời gian lao động.",
+      "Người sử dụng lao động không được đối xử phân biệt về tiền lương với nam giới vì lý do người lao động là nữ.",
+      "Về nguyên tắc, tiền lương phải được trả mỗi tháng ít nhất một lần vào ngày cố định, bằng tiền tệ, trực tiếp cho người lao động và trả đủ toàn bộ."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: Điều 11 Luật Tiêu chuẩn Lao động định nghĩa tiền lương là 「賃金、給料、手当、賞与その他名称の如何を問わず」 — bất kể tên gọi là tiền công, lương, phụ cấp, TIỀN THƯỞNG… miễn là khoản người sử dụng lao động trả cho người lao động để đền bù cho lao động. Vậy tiền thưởng (賞与) có nằm trong tiền lương.\n(2) Đúng: Điều 27 — với lao động trả theo sản phẩm, khoán, người sử dụng lao động phải bảo đảm một mức lương nhất định tương ứng thời gian làm việc.\n(3) Đúng: Điều 4 — nguyên tắc trả lương bình đẳng nam nữ, cấm phân biệt về tiền lương vì lý do là nữ.\n(4) Đúng: Điều 24 — 5 nguyên tắc trả lương: bằng tiền tệ, trực tiếp, trả đủ, mỗi tháng ít nhất 1 lần, vào ngày cố định.\nTừ vựng:\n• 賃金 (ちんぎん): Tiền lương\n• 賞与 (しょうよ): Tiền thưởng\n• 対償 (たいしょう): Khoản đền bù (đối giá)\n• 出来高払制 (できだかばらいせい): Chế độ trả lương theo sản phẩm\n• 差別的取扱い (さべつてきとりあつかい): Đối xử phân biệt"
+  },
+  {
+    "no": 38,
+    "question_vi": "Trong các mô tả về bồi thường tai nạn lao động, mô tả nào ĐÚNG theo Luật Tiêu chuẩn Lao động?",
+    "options_vi": [
+      "Khi người lao động không thể làm việc do phải điều trị bệnh nghề nghiệp và vì thế không nhận được lương, người sử dụng lao động phải bồi thường toàn bộ tiền lương của người lao động.",
+      "Khi người lao động bị thương do công việc, người sử dụng lao động phải hỗ trợ một phần chi phí điều trị cần thiết.",
+      "Khi người lao động bị thương do công việc, sau khi lành nhưng cơ thể còn để lại thương tật, người sử dụng lao động chỉ phải bồi thường thương tật trong trường hợp thương tật nặng.",
+      "Khi người lao động tử vong do công việc, người sử dụng lao động phải bồi thường cho thân nhân (遺族補償)."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả ĐÚNG.\n(4) Đúng: Điều 79 Luật Tiêu chuẩn Lao động — khi người lao động chết do công việc, người sử dụng lao động phải bồi thường cho thân nhân (遺族補償) bằng 1.000 ngày lương bình quân.\n(1) Sai: Điều 76 — bồi thường nghỉ việc (休業補償) bằng 60/100 (60%) lương bình quân, không phải toàn bộ tiền lương.\n(2) Sai: Điều 75 — người sử dụng lao động phải tự thực hiện việc điều trị cần thiết hoặc chịu TOÀN BỘ chi phí điều trị cần thiết (療養補償), không phải chỉ hỗ trợ một phần.\n(3) Sai: Điều 77 — khi còn thương tật sau khi lành, phải bồi thường thương tật (障害補償) theo mức độ thương tật (theo bảng cấp độ), không chỉ giới hạn ở thương tật nặng.\nTừ vựng:\n• 災害補償 (さいがいほしょう): Bồi thường tai nạn lao động\n• 療養補償 (りょうようほしょう): Bồi thường điều trị\n• 休業補償 (きゅうぎょうほしょう): Bồi thường nghỉ việc\n• 障害補償 (しょうがいほしょう): Bồi thường thương tật\n• 遺族補償 (いぞくほしょう): Bồi thường cho thân nhân"
+  },
+  {
+    "no": 39,
+    "replace": [
+      [
+        "さがTm <ruby>",
+        "さが 2 m <ruby>"
+      ],
+      [
+        "さが5m <ruby>",
+        "さが 5 m <ruby>"
+      ]
+    ],
+    "question_vi": "Theo Luật An toàn Vệ sinh Lao động, công việc nào dưới đây KHÔNG cần tuyển chọn người chỉ huy tác nghiệp (作業主任者)?",
+    "options_vi": [
+      "Công việc lắp dựng hoặc tháo dỡ hệ đà giáo chống cốp pha",
+      "Công việc bảo dưỡng mặt đường bê tông",
+      "Công việc đào đất tự nhiên có chiều cao mặt đào từ 2 m trở lên",
+      "Công việc phá dỡ hoặc phá huỷ công trình bê tông có chiều cao từ 5 m trở lên"
+    ],
+    "explanation_vi": "Đáp án (2) là công việc KHÔNG cần người chỉ huy tác nghiệp.\n(2) Không cần: bảo dưỡng mặt đường bê tông không nằm trong danh mục công việc phải bố trí 作業主任者 (Điều 14 Luật ATVSLĐ, Điều 6 Lệnh thi hành).\n(1) Cần: lắp dựng・tháo dỡ đà giáo chống cốp pha (Điều 6 khoản 14 Lệnh thi hành) → 型枠支保工の組立て等作業主任者.\n(3) Cần: đào đất tự nhiên có chiều cao mặt đào từ 2 m trở lên (Điều 6 khoản 9) → 地山の掘削作業主任者.\n(4) Cần: phá dỡ công trình bê tông cao từ 5 m trở lên (Điều 6 khoản 15-5) → コンクリート造の工作物の解体等作業主任者.\nNgười chỉ huy tác nghiệp được tuyển chọn từ người có chứng chỉ hoặc đã hoàn thành khoá đào tạo kỹ năng (技能講習).\nTừ vựng:\n• 作業主任者 (さぎょうしゅにんしゃ): Người chỉ huy tác nghiệp\n• 選任 (せんにん): Tuyển chọn, bổ nhiệm\n• 型枠支保工 (かたわくしほこう): Hệ đà giáo chống cốp pha\n• 地山 (じやま): Đất tự nhiên (nguyên thổ)\n• 養生 (ようじょう): Bảo dưỡng"
+  },
+  {
+    "no": 40,
+    "question_vi": "Trong các mô tả về Luật Ngành Xây dựng, mô tả nào SAI?",
+    "options_vi": [
+      "Nhà thầu xây dựng đặc định nhận thầu trực tiếp công trình xây dựng từ chủ đầu tư, bất kể giá trị hợp đồng thầu phụ, đều phải bố trí kỹ sư giám sát (監理技術者) phụ trách quản lý kỹ thuật thi công công trình.",
+      "Đối với công trình xây dựng quan trọng liên quan đến công trình có tính công cộng… do Lệnh thi hành quy định, phải bố trí kỹ sư chủ nhiệm hoặc kỹ sư giám sát chuyên trách tại từng công trường.",
+      "Về nguyên tắc, nhà thầu xây dựng không được giao khoán lại toàn bộ (một lần) công trình mình đã nhận thầu cho người khác, bất kể bằng phương thức nào.",
+      "Nhà thầu xây dựng phải nỗ lực đào tạo, bảo đảm lực lượng kế cận của ngành xây dựng và bảo đảm kỹ thuật thi công khác."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: theo Điều 26 khoản 2 Luật Ngành Xây dựng, nhà thầu đặc định nhận thầu trực tiếp từ chủ đầu tư chỉ phải bố trí kỹ sư giám sát (監理技術者) khi tổng giá trị hợp đồng thầu phụ từ mức do Lệnh thi hành quy định trở lên (hiện nay 5.000 万円, công trình xây dựng nhà tổng hợp 8.000 万円 — từ 2/2025). Dưới mức đó chỉ cần kỹ sư chủ nhiệm (主任技術者). \"Bất kể giá trị hợp đồng thầu phụ\" là sai.\n(2) Đúng: Điều 26 khoản 3 — công trình quan trọng có tính công cộng với giá trị hợp đồng từ mức quy định trở lên (4.500 万円, xây dựng nhà tổng hợp 9.000 万円) phải bố trí kỹ sư chủ nhiệm/giám sát chuyên trách (専任) tại từng công trường.\n(3) Đúng: Điều 22 — cấm giao khoán lại toàn bộ (一括下請負) bằng bất kỳ phương thức nào (ngoại lệ: có văn bản đồng ý trước của chủ đầu tư, trừ công trình nhà ở chung cư và công trình công cộng).\n(4) Đúng: Điều 25-27 khoản 1 — nhà thầu phải nỗ lực đào tạo, bảo đảm lực lượng kế cận (担い手) và bảo đảm kỹ thuật thi công.\nTừ vựng:\n• 特定建設業者 (とくていけんせつぎょうしゃ): Nhà thầu xây dựng đặc định\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ sư giám sát (quản lý kỹ thuật)\n• 下請代金 (したうけだいきん): Giá trị hợp đồng thầu phụ\n• 一括下請負 (いっかつしたうけおい): Giao khoán lại toàn bộ\n• 担い手 (にないて): Lực lượng kế cận, người gánh vác"
+  }
+]

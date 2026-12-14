@@ -1,0 +1,137 @@
+[
+  {
+    "no": 41,
+    "question_vi": "Trong các mô tả về nhiệm vụ của kỹ sư chủ nhiệm (主任技術者) và kỹ sư giám sát (監理技術者), theo Luật Ngành Xây dựng, mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Thu mua vật tư, thiết bị của công trình xây dựng đó",
+      "Ký kết hợp đồng thầu phụ của công trình xây dựng đó",
+      "Quản lý kỹ thuật thi công của công trình xây dựng đó",
+      "Thanh toán tiền thầu phụ của công trình xây dựng đó"
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả đúng.\n(3) Đúng: theo Điều 26-4 khoản 1 Luật Ngành Xây dựng (建設業法第26条の4), kỹ sư chủ nhiệm・kỹ sư giám sát phải thực hiện trung thực việc quản lý kỹ thuật thi công (施工の技術上の管理) — gồm lập kế hoạch thi công, quản lý tiến độ, quản lý chất lượng… — và chỉ đạo giám sát kỹ thuật những người làm việc tại công trường.\n(1) Sai: thu mua vật tư, thiết bị là việc kinh doanh・mua bán của doanh nghiệp, không phải nhiệm vụ quản lý kỹ thuật.\n(2) Sai: ký kết hợp đồng thầu phụ là hành vi hợp đồng của doanh nghiệp (Điều 19), không thuộc nhiệm vụ quy định ở Điều 26-4.\n(4) Sai: thanh toán tiền thầu phụ là nghĩa vụ của nhà thầu chính với tư cách doanh nghiệp (Điều 24-3, 24-6), không phải nhiệm vụ của kỹ sư.\nTừ vựng:\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ sư chủ nhiệm\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ sư giám sát (quản lý kỹ thuật)\n• 職務 (しょくむ): Nhiệm vụ, chức trách\n• 資機材の調達 (しきざいのちょうたつ): Thu mua vật tư, thiết bị\n• 下請契約の締結 (したうけけいやくのていけつ): Ký kết hợp đồng thầu phụ"
+  },
+  {
+    "no": 42,
+    "question_vi": "Trong các mô tả liên quan đến Luật Sông ngòi (河川法), mô tả nào SAI?",
+    "options_vi": [
+      "Mục đích của Luật Sông ngòi, ngoài phòng chống lũ và sử dụng nước hợp lý, còn bao gồm việc cải thiện và bảo tồn môi trường sông.",
+      "Sông theo Luật Sông ngòi bao gồm cả các công trình quản lý sông như đập, đập dâng (堰), cửa cống, ngưỡng đáy (床止め), đê, kè bờ…",
+      "Khu vực bảo toàn sông (河川保全区域) là khu vực nhất định do cơ quan quản lý sông chỉ định để bảo vệ các công trình quản lý sông.",
+      "Việc quản lý sông cấp 2 (二級河川), về nguyên tắc, do thị trưởng / trưởng làng nơi có con sông đó thực hiện."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: theo Điều 10 Luật Sông ngòi, sông cấp 2 do Thống đốc tỉnh (都道府県知事) quản lý. Sông cấp 1 (一級河川) do Bộ trưởng Bộ Đất đai, Hạ tầng, Giao thông và Du lịch (国土交通大臣) quản lý (Điều 9). Thị trưởng / trưởng làng quản lý sông áp dụng chuẩn (準用河川).\n(1) Đúng: Điều 1 nêu mục đích là phòng chống thiên tai do lũ, cao triều…, sử dụng sông hợp lý, duy trì chức năng dòng chảy bình thường và cải thiện・bảo tồn môi trường sông (bổ sung từ sửa đổi năm 1997).\n(2) Đúng: Điều 3 quy định \"sông\" bao gồm cả công trình quản lý sông (河川管理施設) như đập, đập dâng, cửa cống, đê, kè bờ, ngưỡng đáy…\n(3) Đúng: Điều 54 — cơ quan quản lý sông chỉ định khu vực bảo toàn sông trong phạm vi nhất định (về nguyên tắc ≤ 50 m) tiếp giáp khu vực sông, để bảo vệ bờ sông hoặc công trình quản lý sông.\nTừ vựng:\n• 河川管理者 (かせんかんりしゃ): Cơ quan quản lý sông\n• 二級河川 (にきゅうかせん): Sông cấp 2\n• 河川保全区域 (かせんほぜんくいき): Khu vực bảo toàn sông\n• 堤防 (ていぼう): Đê\n• 護岸 (ごがん): Kè bờ"
+  },
+  {
+    "no": 43,
+    "question_vi": "Trong các mô tả liên quan đến Luật Tiêu chuẩn Xây dựng (建築基準法), mô tả nào SAI?",
+    "options_vi": [
+      "Hệ số sử dụng đất (容積率) là tỉ lệ giữa tổng diện tích sàn của công trình kiến trúc so với diện tích khu đất.",
+      "Trường học là công trình kiến trúc đặc thù (特殊建築物).",
+      "Tường ngăn không quan trọng về mặt kết cấu của công trình không phải là bộ phận kết cấu chủ yếu (主要構造部).",
+      "Thang máy (昇降機) lắp đặt trong công trình kiến trúc không phải là thiết bị kiến trúc (建築設備)."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: theo Điều 2 khoản 3 Luật Tiêu chuẩn Xây dựng, thiết bị kiến trúc (建築設備) gồm các thiết bị điện, gas, cấp nước, thoát nước, thông gió, sưởi ấm, làm mát, chữa cháy, thoát khói, xử lý chất thải, thang máy (昇降機), cột thu lôi… lắp đặt trong công trình. Vậy thang máy LÀ thiết bị kiến trúc.\n(1) Đúng: Điều 52 — 容積率 = tổng diện tích sàn (延べ面積) / diện tích khu đất.\n(2) Đúng: Điều 2 khoản 2 — trường học, bệnh viện, nhà hát, khách sạn, nhà kho… là công trình kiến trúc đặc thù.\n(3) Đúng: Điều 2 khoản 5 — bộ phận kết cấu chủ yếu là tường, cột, sàn, dầm, mái, cầu thang, nhưng loại trừ tường ngăn không quan trọng về kết cấu (構造上重要でない間仕切壁), cột phụ, cầu thang ngoài trời…\nTừ vựng:\n• 容積率 (ようせきりつ): Hệ số sử dụng đất\n• 特殊建築物 (とくしゅけんちくぶつ): Công trình kiến trúc đặc thù\n• 主要構造部 (しゅようこうぞうぶ): Bộ phận kết cấu chủ yếu\n• 間仕切壁 (まじきりかべ): Tường ngăn\n• 昇降機 (しょうこうき): Thang máy"
+  },
+  {
+    "no": 44,
+    "question_vi": "Trong các mô tả về giá trị giới hạn tối đa của phương tiện (xe), theo Lệnh Giới hạn Phương tiện (車両制限令), mô tả nào SAI? Trừ các xe lưu thông trên tuyến đường mà cơ quan quản lý đường đã chỉ định vì thấy không gây trở ngại cho việc bảo toàn kết cấu đường và phòng ngừa nguy hiểm giao thông.",
+    "options_vi": [
+      "Chiều rộng của xe là 2,5 m.",
+      "Chiều cao của xe là 3,8 m.",
+      "Chiều dài của xe là 15 m.",
+      "Tải trọng trục của xe là 10 t."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: theo Điều 3 Lệnh Giới hạn Phương tiện, chiều dài tối đa của xe là 12 m (không phải 15 m).\n(1) Đúng: chiều rộng tối đa 2,5 m.\n(2) Đúng: chiều cao tối đa 3,8 m (trên đường được chỉ định là 4,1 m).\n(4) Đúng: tải trọng trục tối đa 10 t; ngoài ra tải trọng bánh xe 5 t, tổng trọng lượng 20 t (đường chỉ định tối đa 25 t), bán kính quay vòng nhỏ nhất 12 m.\nTừ vựng:\n• 車両制限令 (しゃりょうせいげんれい): Lệnh Giới hạn Phương tiện\n• 最高限度 (さいこうげんど): Giới hạn tối đa\n• 幅 (はば): Chiều rộng\n• 軸重 (じくじゅう): Tải trọng trục\n• 道路管理者 (どうろかんりしゃ): Cơ quan quản lý đường"
+  },
+  {
+    "no": 45,
+    "question_vi": "Theo Luật Kiểm soát Tiếng ồn (騒音規制法), tác nghiệp nào sau đây KHÔNG thuộc đối tượng tác nghiệp xây dựng đặc định (特定建設作業) bất kể quy cách… của máy xây dựng? Trừ các tác nghiệp kết thúc ngay trong ngày bắt đầu.",
+    "options_vi": [
+      "Tác nghiệp sử dụng máy ủi (ブルドーザ)",
+      "Tác nghiệp sử dụng máy nén khí",
+      "Tác nghiệp sử dụng búa diesel (ディーゼルハンマ)",
+      "Tác nghiệp sử dụng xe lu (ロードローラ)"
+    ],
+    "explanation_vi": "Đáp án (4) là tác nghiệp KHÔNG thuộc đối tượng.\n(4) Đúng (không thuộc đối tượng): Lệnh thi hành Luật Kiểm soát Tiếng ồn (騒音規制法施行令 別表第2) liệt kê 8 loại tác nghiệp xây dựng đặc định; xe lu (ロードローラ) không có trong danh sách này, dù quy cách thế nào.\n(1) Sai (thuộc đối tượng): tác nghiệp dùng máy ủi (công suất định mức ≥ 40 kW, trừ loại được chỉ định là ít ồn).\n(2) Sai (thuộc đối tượng): tác nghiệp dùng máy nén khí (công suất động cơ ≥ 15 kW, trừ máy dùng cho máy khoan đá).\n(3) Sai (thuộc đối tượng): tác nghiệp dùng máy đóng cọc・nhổ cọc như búa diesel (trừ máy đóng cọc ép tĩnh, loại dùng kèm máy khoan đất).\nTừ vựng:\n• 騒音規制法 (そうおんきせいほう): Luật Kiểm soát Tiếng ồn\n• 特定建設作業 (とくていけんせつさぎょう): Tác nghiệp xây dựng đặc định\n• 規格 (きかく): Quy cách\n• 空気圧縮機 (くうきあっしゅくき): Máy nén khí\n• 使用 (しよう): Sử dụng"
+  },
+  {
+    "no": 46,
+    "question_vi": "Trong các mô tả về tiêu chuẩn kiểm soát đối với tác nghiệp xây dựng đặc định (特定建設作業) trong khu vực chỉ định, theo Luật Kiểm soát Rung động (振動規制法), mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Độ lớn rung động tại đường ranh giới khu đất của tác nghiệp xây dựng đặc định không được vượt quá 75 dB.",
+      "Khung giờ cấm làm việc ban đêm・đêm khuya là từ 7 giờ tối đến 8 giờ sáng hôm sau.",
+      "Thời gian tác nghiệp trong 1 ngày không được vượt quá 8 giờ.",
+      "Giới hạn tác nghiệp liên tục tại cùng một địa điểm là 7 ngày liên tục."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả đúng.\n(1) Đúng: theo Quy tắc thi hành Luật Kiểm soát Rung động (振動規制法施行規則 別表第1), độ lớn rung động tại ranh giới khu đất không được vượt quá 75 dB.\n(2) Sai: khung giờ cấm là từ 7 giờ tối đến 7 giờ sáng hôm sau (khu vực số 1); khu vực số 2 là từ 10 giờ tối đến 6 giờ sáng.\n(3) Sai: thời gian tác nghiệp 1 ngày không được vượt quá 10 giờ (khu vực số 1) / 14 giờ (khu vực số 2).\n(4) Sai: tại cùng một địa điểm không được làm liên tục quá 6 ngày.\nTừ vựng:\n• 振動規制法 (しんどうきせいほう): Luật Kiểm soát Rung động\n• 指定地域 (していちいき): Khu vực chỉ định\n• 敷地の境界線 (しきちのきょうかいせん): Đường ranh giới khu đất\n• 深夜作業 (しんやさぎょう): Làm việc đêm khuya\n• 連続作業 (れんぞくさぎょう): Làm việc liên tục"
+  },
+  {
+    "no": 47,
+    "question_vi": "Trong các mô tả về luồng tàu (航路) và phương pháp hành hải của tàu thuyền, theo Luật Quy tắc Cảng (港則法), mô tả nào SAI?",
+    "options_vi": [
+      "Khi gặp tàu khác đi ngược chiều trong luồng tàu, tàu thuyền phải đi về phía bên phải.",
+      "Tàu thuyền không phải là thuyền máy nhỏ… (汽艇等以外の船舶) khi đi qua cảng đặc định phải đi theo luồng tàu do Giám đốc cảng (港長) quy định.",
+      "Tàu thuyền không được vượt tàu khác trong luồng tàu.",
+      "Tàu thuyền định đi từ luồng tàu ra ngoài luồng phải tránh đường đi của tàu khác đang chạy trong luồng."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: theo Điều 11 Luật Quy tắc Cảng, tàu không phải thuyền máy nhỏ… khi ra vào hoặc đi qua cảng đặc định phải đi theo luồng tàu do Pháp lệnh của Bộ Đất đai, Hạ tầng, Giao thông và Du lịch (国土交通省令) quy định — không phải do Giám đốc cảng quy định.\n(1) Đúng: Điều 13 khoản 3 — khi gặp tàu khác ngược chiều trong luồng, tàu phải đi về bên phải.\n(3) Đúng: Điều 13 khoản 4 — trong luồng tàu không được vượt tàu khác.\n(4) Đúng: Điều 13 khoản 1 — tàu định đi vào luồng từ ngoài luồng hoặc đi từ luồng ra ngoài phải tránh đường đi của tàu đang chạy trong luồng.\nTừ vựng:\n• 港則法 (こうそくほう): Luật Quy tắc Cảng\n• 航路 (こうろ): Luồng tàu\n• 特定港 (とくていこう): Cảng đặc định\n• 港長 (こうちょう): Giám đốc cảng\n• 追い越す (おいこす): Vượt qua"
+  },
+  {
+    "no": 48,
+    "replace": [
+      [
+        "sin(挨30°)＝挨0.5",
+        "$\\sin(-30^\\circ) = -0.5$"
+      ]
+    ],
+    "question_vi": "Để tìm cao độ của điểm mới B, từ điểm mới B dùng máy toàn đạc điện tử (トータルステーション) đo góc đứng và khoảng cách tới tâm gương phản xạ đặt tại điểm đã biết A, thu được kết quả đo như bảng dưới (cao độ góc $\\alpha_B = -30^\\circ 00' 00''$, khoảng cách nghiêng $L_B = 300{,}00$ m, chiều cao gương tại A $f_A = 1{,}40$ m, chiều cao máy tại B $i_B = 1{,}20$ m; xem hình dưới). Cao độ của điểm mới B là giá trị nào PHÙ HỢP? Biết cao độ điểm A là 20,00 m, cả hai điểm A, B không có độ lệch tâm, bỏ qua sai số độ cong trái đất và khúc xạ. Cho $\\sin(-30^\\circ) = -0.5$.",
+    "options_vi": [
+      "170,20 m",
+      "175,20 m",
+      "180,20 m",
+      "185,20 m"
+    ],
+    "explanation_vi": "Đáp án (1) là 170,20 m.\nCân bằng cao độ theo hình: $H_B + i_B + L_B \\sin\\alpha_B = H_A + f_A$\n→ $H_B = H_A + f_A - i_B - L_B \\sin\\alpha_B = 20.00 + 1.40 - 1.20 - 300.00 \\times (-0.5)$\n→ $H_B = 20.20 + 150.00 = 170.20$ m.\n(1) Đúng: 170,20 m (B cao hơn A khoảng 150 m vì máy tại B nhìn xuống A với góc −30°).\n(2) Sai: 175,20 m — không khớp kết quả tính.\n(3) Sai: 180,20 m — không khớp kết quả tính.\n(4) Sai: 185,20 m — không khớp kết quả tính.\nTừ vựng:\n• 標高 (ひょうこう): Cao độ\n• 既知点 (きちてん): Điểm đã biết\n• 高低角 (こうていかく): Góc đứng (góc cao thấp)\n• 斜距離 (しゃきょり): Khoảng cách nghiêng\n• 器械高 (きかいだか): Chiều cao máy"
+  },
+  {
+    "no": 49,
+    "question_vi": "Trong công trình công cộng, tài liệu nào sau đây KHÔNG thuộc hồ sơ thiết kế (設計図書) do chủ đầu tư đưa ra?",
+    "options_vi": [
+      "Bản thuyết minh hiện trường",
+      "Văn bản trả lời câu hỏi đối với buổi thuyết minh hiện trường",
+      "Chỉ dẫn kỹ thuật riêng (特記仕様書)",
+      "Bảng tiến độ thi công thực tế (実施工程表)"
+    ],
+    "explanation_vi": "Đáp án (4) là tài liệu KHÔNG thuộc hồ sơ thiết kế.\n(4) Đúng (không thuộc): theo Điều 1 Mẫu hợp đồng thầu công trình công cộng (公共工事標準請負契約約款), hồ sơ thiết kế gồm bản vẽ, chỉ dẫn kỹ thuật (仕様書), bản thuyết minh hiện trường và văn bản trả lời câu hỏi. Bảng tiến độ thi công thực tế là tài liệu do nhà thầu lập, không phải do chủ đầu tư đưa ra.\n(1) Sai (thuộc): bản thuyết minh hiện trường là hồ sơ thiết kế.\n(2) Sai (thuộc): văn bản trả lời câu hỏi đối với thuyết minh hiện trường là hồ sơ thiết kế.\n(3) Sai (thuộc): chỉ dẫn kỹ thuật riêng (cùng chỉ dẫn kỹ thuật chung 共通仕様書) là hồ sơ thiết kế.\nTừ vựng:\n• 設計図書 (せっけいとしょ): Hồ sơ thiết kế\n• 発注者 (はっちゅうしゃ): Chủ đầu tư\n• 現場説明書 (げんばせつめいしょ): Bản thuyết minh hiện trường\n• 質問回答書 (しつもんかいとうしょ): Văn bản trả lời câu hỏi\n• 特記仕様書 (とっきしようしょ): Chỉ dẫn kỹ thuật riêng"
+  },
+  {
+    "no": 50,
+    "replace": [
+      [
+        "。イロハニ",
+        "。"
+      ],
+      [
+        "……………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………",
+        "　…　"
+      ],
+      [
+        "…………………………",
+        "　…　"
+      ]
+    ],
+    "cols": "イロハニ",
+    "question_vi": "Hình dưới thể hiện cấu tạo thông thường của cầu đường bộ bằng thép. Tổ hợp tên gọi các cấu kiện cầu (イ)～(ニ), tổ hợp nào PHÙ HỢP?",
+    "options_vi": [
+      "(イ) Hệ giằng ngang (対傾構)　(ロ) Gối cầu (支承)　(ハ) Dầm chủ (主桁)　(ニ) Dầm ngang (横桁)",
+      "(イ) Sườn tăng cứng (補剛材)　(ロ) Gối cầu (支承)　(ハ) Dầm chủ (主桁)　(ニ) Dầm ngang (横桁)",
+      "(イ) Dầm ngang (横桁)　(ロ) Khe co giãn (伸縮装置)　(ハ) Hệ giằng ngang (対傾構)　(ニ) Dầm chủ (主桁)",
+      "(イ) Hệ giằng ngang (対傾構)　(ロ) Khe co giãn (伸縮装置)　(ハ) Sườn tăng cứng (補剛材)　(ニ) Dầm ngang (横桁)"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp phù hợp.\n(イ) Hệ giằng ngang (対傾構): các thanh chéo bố trí trong mặt cắt ngang giữa các dầm chủ, liên kết bằng bản nút (ガセット), giữ hình dạng mặt cắt và truyền tải trọng ngang.\n(ロ) Gối cầu (支承): đặt trên đỉnh trụ / mố, truyền tải trọng từ kết cấu nhịp xuống trụ và cho phép xoay・dịch chuyển.\n(ハ) Dầm chủ (主桁): dầm thép lớn chạy dọc theo chiều dài cầu, đỡ bản mặt cầu, nằm phía ngoài dưới lan can tường.\n(ニ) Dầm ngang (横桁): dầm chạy theo phương ngang cầu, nối các dầm chủ với nhau, ngay dưới bản mặt cầu.\n(1) Đúng: đúng cả 4 tên gọi.\n(2) Sai: (イ) không phải sườn tăng cứng — sườn tăng cứng là bản thép hàn đứng trên bụng dầm, không phải hệ thanh chéo.\n(3) Sai: (イ) không phải dầm ngang, (ロ) không phải khe co giãn (khe co giãn nằm ở đầu nhịp trên mặt cầu), (ハ)(ニ) đảo ngược.\n(4) Sai: (ロ) là gối cầu, (ハ) là dầm chủ.\nTừ vựng:\n• 対傾構 (たいけいこう): Hệ giằng ngang\n• 支承 (ししょう): Gối cầu\n• 主桁 (しゅげた): Dầm chủ\n• 横桁 (よこげた): Dầm ngang\n• 補剛材 (ほごうざい): Sườn tăng cứng"
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "no": 11,
+    "question_vi": "Trong các mô tả về cấp phối (thiết kế thành phần) bê tông dưới đây, mô tả nào phù hợp?",
+    "options_vi": [
+      "Độ sụt được lấy càng lớn càng tốt trong phạm vi có thể thi công theo yêu cầu.",
+      "Lượng nước đơn vị được lấy càng lớn càng tốt trong phạm vi đạt được tính dễ thi công (workability) yêu cầu.",
+      "Tỷ lệ cốt liệu nhỏ là giá trị biểu thị bằng phần trăm tỷ số thể tích tuyệt đối của lượng cốt liệu nhỏ so với tổng lượng cốt liệu.",
+      "Tỷ lệ nước/xi măng là giá trị biểu thị bằng phần trăm tỷ số thể tích tuyệt đối giữa nước và xi măng trong bê tông."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả phù hợp.\n(3) Đúng: tỷ lệ cốt liệu nhỏ s/a = thể tích tuyệt đối cốt liệu nhỏ ÷ thể tích tuyệt đối toàn bộ cốt liệu × 100 (%).\n(1) Sai: độ sụt phải lấy càng NHỎ càng tốt trong phạm vi vẫn thi công được (độ sụt lớn dễ phân tầng, tốn nước).\n(2) Sai: lượng nước đơn vị phải lấy càng NHỎ càng tốt trong phạm vi đạt workability yêu cầu (nhiều nước → co ngót, nứt, giảm độ bền).\n(4) Sai: tỷ lệ nước/xi măng W/C là tỷ số KHỐI LƯỢNG (質量比) của nước và xi măng, không phải tỷ số thể tích tuyệt đối.\nTừ vựng:\n• 配合 (はいごう): Cấp phối, thành phần hỗn hợp\n• 単位水量 (たんいすいりょう): Lượng nước đơn vị (kg/m³)\n• 細骨材率 (さいこつざいりつ): Tỷ lệ cốt liệu nhỏ (s/a)\n• 絶対容積 (ぜったいようせき): Thể tích tuyệt đối\n• 水セメント比 (みずセメントひ): Tỷ lệ nước/xi măng (W/C)"
+  },
+  {
+    "no": 12,
+    "replace": [
+      [
+        "50〜100 N/mm_{T}",
+        "50〜100 $\\mathrm{N/mm^2}$"
+      ]
+    ],
+    "question_vi": "Trong các mô tả về các loại bê tông dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Cần thi công theo bê tông mùa lạnh khi dự kiến nhiệt độ trung bình ngày xuống 4℃ trở xuống.",
+      "Với bê tông khối lớn, cần chú ý đến vết nứt do ứng suất nhiệt của kết cấu gây ra bởi phản ứng kiềm–silic của xi măng.",
+      "Theo Tiêu chuẩn kỹ thuật bê tông (コンクリート標準示方書), bê tông cường độ cao là bê tông có cường độ thiết kế tiêu chuẩn 50～100 N/mm².",
+      "Khi đổ bê tông dưới nước, để vật liệu không bị phân tách trong nước tĩnh, về nguyên tắc dùng ống tremie hoặc bơm bê tông."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: ở bê tông khối lớn, nguyên nhân của ứng suất nhiệt (温度応力) là NHIỆT THỦY HÓA (水和熱) của xi măng, không phải phản ứng kiềm–silic. Phản ứng kiềm–silic (ASR) là hiện tượng xuống cấp do cốt liệu phản ứng, gây trương nở.\n(1) Đúng: thi công theo bê tông mùa lạnh khi dự kiến nhiệt độ trung bình ngày ≤ 4℃.\n(3) Đúng: Tiêu chuẩn kỹ thuật bê tông coi bê tông có cường độ thiết kế 50～100 N/mm² là bê tông cường độ cao.\n(4) Đúng: bê tông dưới nước về nguyên tắc đổ bằng ống tremie hoặc bơm bê tông, đổ trong nước tĩnh để tránh phân tách vật liệu.\nTừ vựng:\n• 寒中コンクリート (かんちゅうコンクリート): Bê tông mùa lạnh\n• マスコンクリート: Bê tông khối lớn\n• 温度応力 (おんどおうりょく): Ứng suất nhiệt\n• アルカリシリカ反応 (アルカリシリカはんのう): Phản ứng kiềm–silic (ASR)\n• トレミー管 (トレミーかん): Ống tremie"
+  },
+  {
+    "no": 13,
+    "question_vi": "Trong các mô tả về bảo dưỡng bê tông dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Bất kể loại xi măng, thời kỳ nhiệt độ trung bình ngày thấp thì rút ngắn thời gian bảo dưỡng so với thời kỳ nhiệt độ trung bình ngày cao.",
+      "Khi bảo dưỡng, giữ bê tông ở trạng thái ẩm bằng cách tưới nước, ngâm nước (giữ nước trên mặt) v.v.",
+      "Khi có nguy cơ bị đóng băng sớm, cấp nhiệt bằng máy sưởi thổi (jet heater) v.v. để bảo dưỡng.",
+      "Khi dùng xi măng hỗn hợp loại B, kéo dài thời gian bảo dưỡng hơn so với khi dùng xi măng poóc lăng thông thường."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: nhiệt độ thấp thì phản ứng thủy hóa chậm, cường độ phát triển chậm → phải KÉO DÀI thời gian bảo dưỡng ẩm (vd xi măng thường: ≥15℃ khoảng 5 ngày, ≥10℃ khoảng 7 ngày, ≥5℃ khoảng 9 ngày).\n(2) Đúng: giữ ẩm bằng tưới nước, ngâm nước, phủ thảm ướt… là nguyên tắc cơ bản của bảo dưỡng.\n(3) Đúng: khi có nguy cơ đóng băng sớm thì che chắn và cấp nhiệt (jet heater…) để giữ nhiệt độ.\n(4) Đúng: xi măng hỗn hợp loại B (xỉ lò cao, tro bay) phát triển cường độ ban đầu chậm → thời gian bảo dưỡng dài hơn xi măng thường.\nTừ vựng:\n• 養生 (ようじょう): Bảo dưỡng bê tông\n• 日平均気温 (にちへいきんきおん): Nhiệt độ trung bình ngày\n• 湛水 (たんすい): Ngâm nước, giữ nước trên mặt\n• 初期凍害 (しょきとうがい): Đóng băng sớm (hư hại do đóng băng ở tuổi sớm)\n• 混合セメント (こんごうセメント): Xi măng hỗn hợp"
+  },
+  {
+    "no": 14,
+    "question_vi": "Trong các mô tả về đặc điểm của các loại búa đóng cọc chế tạo sẵn dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Búa rung (vibro hammer) ấn cọc vào đất nhờ rung động cùng trọng lượng của máy rung và cọc.",
+      "Búa diesel có lực đóng vào cọc lớn, kèm theo tiếng ồn, rung động và văng dầu.",
+      "Búa thủy lực có thể điều chỉnh lực đóng vào cọc bằng cách điều chỉnh chiều cao rơi của quả búa (ram).",
+      "Búa rơi (drop hammer) đóng cọc bằng cách thả rơi quả búa có trọng lượng nhỏ hơn hoặc bằng trọng lượng cọc."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: với búa rơi, trọng lượng quả búa phải BẰNG HOẶC LỚN HƠN trọng lượng cọc (thường khoảng 1～3 lần), nếu búa nhẹ hơn cọc thì hiệu quả đóng kém và dễ làm hỏng đầu cọc.\n(1) Đúng: búa rung truyền rung động làm giảm ma sát, cọc lún vào nhờ trọng lượng máy rung + cọc.\n(2) Đúng: búa diesel lực đóng lớn nhưng ồn, rung và văng dầu, khói.\n(3) Đúng: búa thủy lực điều chỉnh được chiều cao rơi của ram → điều chỉnh lực đóng, ít ồn, không văng dầu.\nTừ vựng:\n• 既製杭 (きせいぐい): Cọc chế tạo sẵn\n• 杭打ち機 (くいうちき): Máy đóng cọc\n• 打撃力 (だげきりょく): Lực đóng (lực va đập)\n• 落下高さ (らっかたかさ): Chiều cao rơi\n• ドロップハンマ: Búa rơi"
+  },
+  {
+    "no": 15,
+    "question_vi": "Trong các mô tả về các phương pháp thi công cọc khoan nhồi dưới đây, mô tả nào phù hợp?",
+    "options_vi": [
+      "Phương pháp khoan gầu (earth drill) dựng ống vách (casing) ở phần trên, phần sâu hơn thì ổn định thành lỗ bằng dung dịch bentonite.",
+      "Phương pháp tuần hoàn ngược (reverse circulation) khó làm việc ở nơi có nhiều nước ngầm phun lên, phải hết sức chú ý thiếu ôxy v.v.",
+      "Phương pháp giếng móng (深礎) đưa ống vách (casing tube) vào trong đất rồi đào đất bên trong ống vách.",
+      "Phương pháp ống vách toàn bộ (all casing) đổ đầy nước vào lỗ khoan rồi hút đất đào cùng với nước lên mặt đất."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả phù hợp.\n(1) Đúng: phương pháp khoan gầu dựng ống vách ngắn ở lớp đất mặt (表層ケーシング), phần sâu hơn ổn định thành lỗ bằng dung dịch bentonite.\n(2) Sai: mô tả này là của phương pháp GIẾNG MÓNG (深礎工法) – người xuống đào thủ công nên khó làm nơi nhiều nước ngầm, phải chú ý thiếu ôxy, khí độc. Phương pháp tuần hoàn ngược dùng áp lực nước tĩnh nên làm được cả nơi nhiều nước.\n(3) Sai: đưa ống vách vào đất rồi đào đất bên trong là phương pháp ỐNG VÁCH TOÀN BỘ (オールケーシング工法). Giếng móng đào bằng thủ công/máy nhỏ, giữ thành bằng tấm thép lượn sóng và vòng chống.\n(4) Sai: đổ đầy nước vào lỗ khoan, hút đất đào cùng nước lên mặt đất là phương pháp TUẦN HOÀN NGƯỢC (リバースサーキュレーション工法).\nTừ vựng:\n• 場所打ち杭 (ばしょうちぐい): Cọc khoan nhồi (cọc đổ tại chỗ)\n• 孔壁 (こうへき): Thành lỗ khoan\n• ベントナイト泥水 (ベントナイトでいすい): Dung dịch bentonite\n• 深礎工法 (しんそこうほう): Phương pháp giếng móng (đào tay)\n• 酸欠 (さんけつ): Thiếu ôxy"
+  },
+  {
+    "no": 16,
+    "replace": [
+      [
+        "］［",
+        "］　…　［"
+      ],
+      [
+        "……………………………………………………",
+        "　…　"
+      ],
+      [
+        "…………………………………………………",
+        "　…　"
+      ],
+      [
+        "…………………………………",
+        "　…　"
+      ],
+      [
+        "……………………………",
+        "　…　"
+      ]
+    ],
+    "question_vi": "Trong các tổ hợp \"Loại\" và \"Đặc điểm\" của tường chắn đất dưới đây, tổ hợp nào phù hợp?\n[Loại] [Đặc điểm]",
+    "options_vi": [
+      "Cọc chính・ván ngang (H-pile & lagging) … Tính chống thấm cao, thích hợp cho nền có mực nước ngầm cao",
+      "Cừ thép (steel sheet pile) … Độ võng khi đào nhỏ, thi công dễ dàng",
+      "Tường liên tục trong đất (diaphragm wall) … Độ cứng rất lớn, thích hợp cho đào sâu lớn",
+      "Tường cọc hàng (soil cement column wall) … Độ cứng nhỏ, thích hợp cho đào nông"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp phù hợp.\n(3) Đúng: tường liên tục trong đất (bê tông cốt thép đổ tại chỗ) có độ cứng và tính chống thấm rất cao, dùng cho hố đào sâu, quy mô lớn.\n(1) Sai: cọc chính・ván ngang có khe hở giữa các tấm ván nên tính chống thấm THẤP, thích hợp cho nền có mực nước ngầm thấp (hoặc đã hạ mực nước).\n(2) Sai: cừ thép có tính chống thấm cao nhưng độ cứng nhỏ nên độ võng khi đào LỚN.\n(4) Sai: tường cọc hàng (cột xi măng-đất có lõi thép H) có độ cứng LỚN, chống thấm tốt, thích hợp cho đào sâu.\nTừ vựng:\n• 土留め壁 (どどめへき): Tường chắn đất (hố đào)\n• 親杭・横矢板 (おやぐい・よこやいた): Cọc chính và ván ngang\n• 遮水性 (しゃすいせい): Tính chống thấm (ngăn nước)\n• 連続地中壁 (れんぞくちちゅうへき): Tường liên tục trong đất\n• 剛性 (ごうせい): Độ cứng"
+  },
+  {
+    "no": 17,
+    "replace": [
+      [
+        "］［",
+        "］　…　［"
+      ],
+      [
+        "…………………………",
+        "　…　"
+      ]
+    ],
+    "question_vi": "Trong các tổ hợp \"Loại thép\" và \"Công dụng chính\" dưới đây, tổ hợp nào phù hợp?\n[Loại thép] [Công dụng chính]",
+    "options_vi": [
+      "Gang (鋳鉄) … Gối cầu, khe co giãn",
+      "Thép ống … Cọc móng, cột chống",
+      "Thép thanh … Cáp của cầu treo và cầu dây văng",
+      "Thép sợi (dây thép) … Cốt thép, thanh thép dự ứng lực (PC鋼棒)"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp phù hợp.\n(2) Đúng: thép ống (鋼管) dùng làm cọc móng (cọc ống thép), cột chống, trụ.\n(1) Sai: gang giòn, chịu kéo và va đập kém; gối cầu, khe co giãn thường dùng THÉP ĐÚC (鋳鋼). Gang dùng cho ống dẫn nước, nắp cống v.v.\n(3) Sai: cáp của cầu treo, cầu dây văng làm từ THÉP SỢI (線材 – dây thép cường độ cao).\n(4) Sai: cốt thép và thanh PC là THÉP THANH (棒鋼).\n→ (3) và (4) bị đảo công dụng cho nhau.\nTừ vựng:\n• 鋳鉄 (ちゅうてつ): Gang\n• 支承 (ししょう): Gối cầu\n• 伸縮継手 (しんしゅくつぎて): Khe co giãn\n• 棒鋼 (ぼうこう): Thép thanh\n• 線材 (せんざい): Thép sợi, dây thép"
+  },
+  {
+    "no": 18,
+    "question_vi": "Trong các phương pháp lắp dựng cầu thép đường bộ, phương pháp nào thường được dùng ở công trường mà vị trí lắp dựng cắt ngang đường bộ, đường sắt v.v., không thể sử dụng không gian dưới dầm cũng như thiết bị neo?",
+    "options_vi": [
+      "Phương pháp trụ tạm (bent) dùng cần trục tự hành",
+      "Phương pháp lắp dựng trên hệ đà giáo chống toàn bộ",
+      "Phương pháp đẩy (lao kéo) dùng mũi dẫn (手延機)",
+      "Phương pháp treo trực tiếp dùng cần trục cáp (cable crane)"
+    ],
+    "explanation_vi": "Đáp án (3) là phương pháp phù hợp.\n(3) Đúng: phương pháp đẩy dùng mũi dẫn lắp dầm ở phía sau mố rồi đẩy dần ra nhịp, không cần trụ tạm dưới dầm hay neo → dùng khi vượt đường bộ, đường sắt.\n(1) Sai: phương pháp trụ tạm (ベント工法) phải dựng trụ tạm dưới dầm và cho cần trục vào → cần không gian dưới dầm.\n(2) Sai: đà giáo chống toàn bộ cũng chiếm toàn bộ không gian dưới dầm.\n(4) Sai: cần trục cáp treo trực tiếp dùng ở thung lũng, sông sâu, cần có thiết bị neo (アンカー) cho cáp.\nTừ vựng:\n• 架設工法 (かせつこうほう): Phương pháp lắp dựng\n• 桁下空間 (けたしたくうかん): Không gian dưới dầm\n• ベント: Trụ tạm\n• 送出し工法 (おくりだしこうほう): Phương pháp đẩy (lao dầm)\n• 手延機 (てのべき): Mũi dẫn (launching nose)"
+  },
+  {
+    "no": 19,
+    "replace": [
+      [
+        "］［",
+        "］　…　［"
+      ],
+      [
+        "……………………………………………………",
+        "　…　"
+      ],
+      [
+        "…………………………",
+        "　…　"
+      ]
+    ],
+    "question_vi": "Trong các tổ hợp \"Cơ chế xuống cấp\" và \"Nguyên nhân xuống cấp\" của bê tông dưới đây, tổ hợp nào KHÔNG phù hợp?\n[Cơ chế xuống cấp] [Nguyên nhân xuống cấp]",
+    "options_vi": [
+      "Mỏi … Tải trọng lặp",
+      "Hư hại do muối … Ion clorua",
+      "Ăn mòn hóa học … Khí CO₂ (cacbon điôxít)",
+      "Hư hại do đóng băng … Tác động đóng băng – tan băng"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp KHÔNG phù hợp.\n(3) Sai: khí CO₂ là nguyên nhân của CACBONAT HÓA (中性化). Ăn mòn hóa học (化学的侵食) do axit, muối sunfat, nước thải… làm hòa tan, phá hủy bê tông.\n(1) Đúng: mỏi do tải trọng lặp (vd bản mặt cầu chịu xe chạy).\n(2) Đúng: hư hại do muối – ion clorua xâm nhập làm gỉ cốt thép.\n(4) Đúng: hư hại do đóng băng – nước trong bê tông đóng băng/tan băng lặp lại gây bong tróc, nứt.\nTừ vựng:\n• 劣化機構 (れっかきこう): Cơ chế xuống cấp\n• 塩害 (えんがい): Hư hại do muối\n• 化学的侵食 (かがくてきしんしょく): Ăn mòn hóa học\n• 中性化 (ちゅうせいか): Cacbonat hóa (trung tính hóa)\n• 凍結融解作用 (とうけつゆうかいさよう): Tác động đóng băng – tan băng"
+  },
+  {
+    "no": 20,
+    "question_vi": "Trong các mô tả về sông dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Trong sông, phần nông và nước chảy nhanh gọi là 淵 (vực), phần sâu và nước chảy chậm gọi là 瀬 (ghềnh).",
+      "Đê kasumi (霞堤) có đầu phía hạ lưu để hở nên khi lũ nước chảy ngược vào, là loại đê được bố trí chồng lên nhau theo địa hình.",
+      "Phía có dòng nước sông chảy gọi là đất ngoài đê, phía được đê bảo vệ gọi là đất trong đê.",
+      "Mái đê phía có dòng nước sông gọi là mái trước (mái sông), phía được đê bảo vệ gọi là mái sau."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: bị đảo ngược. Phần nông, nước chảy nhanh là 瀬 (せ – ghềnh), phần sâu, nước chảy chậm là 淵 (ふち – vực).\n(2) Đúng: đê kasumi là đê không liên tục, các đoạn chồng lên nhau; đầu hạ lưu để hở nên khi lũ nước tràn ngược vào giữa hai đoạn đê để trữ tạm, khi rút thì nước thoát ra sông.\n(3) Đúng: phía có nước sông là 堤外地 (đất ngoài đê), phía được bảo vệ (khu dân cư) là 堤内地 (đất trong đê).\n(4) Đúng: mái phía sông là 表法面 (mái trước), mái phía đất trong đê là 裏法面 (mái sau).\nTừ vựng:\n• 瀬 (せ): Ghềnh (chỗ nông, nước chảy xiết)\n• 淵 (ふち): Vực (chỗ sâu, nước chảy chậm)\n• 霞堤 (かすみてい): Đê kasumi (đê không liên tục, chồng so le)\n• 堤外地 / 堤内地 (ていがいち / ていないち): Đất ngoài đê / đất trong đê\n• 表法面 / 裏法面 (おもてのりめん / うらのりめん): Mái trước / mái sau của đê"
+  }
+]
