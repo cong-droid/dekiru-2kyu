@@ -1,0 +1,116 @@
+[
+  {
+    "no": 41,
+    "question_vi": "Theo Luật Ngành Xây dựng, trong các mô tả về nhiệm vụ của kỹ sư chủ nhiệm (主任技術者) và kỹ sư giám sát (監理技術者), mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Lập bảng dự toán giá thầu phụ của công trình xây dựng đó",
+      "Lập kế hoạch thi công của công trình xây dựng đó",
+      "Lập hợp đồng thầu phụ của công trình xây dựng đó",
+      "Lập kế hoạch tài chính (vốn) của công trình xây dựng đó"
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả đúng.\n(2) Đúng: theo Điều 26-4 khoản 1 Luật Ngành Xây dựng (建設業法第26条の4), kỹ sư chủ nhiệm・kỹ sư giám sát phải thực hiện trung thực các việc: lập kế hoạch thi công (施工計画の作成), quản lý tiến độ (工程管理), quản lý chất lượng (品質管理), các quản lý kỹ thuật khác và chỉ đạo giám sát kỹ thuật người làm việc tại công trường.\n(1) Sai: lập bảng dự toán giá thầu phụ là công việc kinh doanh・hợp đồng của doanh nghiệp, không phải nhiệm vụ kỹ thuật của 主任技術者・監理技術者.\n(3) Sai: soạn hợp đồng thầu phụ cũng là việc ký kết hợp đồng của doanh nghiệp (Điều 19), không thuộc nhiệm vụ quy định ở Điều 26-4.\n(4) Sai: lập kế hoạch tài chính (vốn) là việc quản lý kinh doanh, không phải quản lý kỹ thuật thi công.\nTừ vựng:\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ sư chủ nhiệm\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ sư giám sát (quản lý kỹ thuật)\n• 職務 (しょくむ): Nhiệm vụ, chức trách\n• 施工計画 (せこうけいかく): Kế hoạch thi công\n• 下請契約書 (したうけけいやくしょ): Hợp đồng thầu phụ"
+  },
+  {
+    "no": 42,
+    "question_vi": "Trong các mô tả liên quan đến Luật Sông ngòi, việc nào KHÔNG cần giấy phép của cơ quan quản lý sông?",
+    "options_vi": [
+      "Đặt bãi tập kết vật tư cho công trình cầu đường sắt, sử dụng đất trong khu vực sông",
+      "Khai thác đất đá bồi tụ trên đất tư nhân trong khu vực sông",
+      "Dọn bỏ đất cát tích tụ gần cửa lấy nước cấp (nước máy) đặt trong khu vực sông",
+      "Lắp đặt đường dây tải điện vắt ngang không trung phía trên khu vực sông"
+    ],
+    "explanation_vi": "Đáp án (3) là việc KHÔNG cần giấy phép.\n(3) Đúng (không cần phép): dọn bỏ đất cát bồi lấp gần cửa lấy nước để duy trì chức năng của công trình lấy nước đã được cấp phép là việc bảo trì thông thường; Lệnh thi hành Luật Sông ngòi (河川法施行令) loại trừ việc này khỏi phạm vi phải xin phép khai thác đất đá theo Điều 25.\n(1) Sai (cần phép): chiếm dụng đất trong khu vực sông (kể cả để làm bãi vật tư tạm) phải xin phép chiếm dụng đất (土地の占用の許可, Điều 24).\n(2) Sai (cần phép): khai thác đất đá trong khu vực sông phải xin phép theo Điều 25 (土石等の採取の許可), kể cả trên đất tư nhân.\n(4) Sai (cần phép): khoảng không phía trên khu vực sông cũng thuộc khu vực sông; đường dây điện vắt qua phải xin phép chiếm dụng (Điều 24) và phép xây dựng công trình (工作物の新築等の許可, Điều 26).\nTừ vựng:\n• 河川管理者 (かせんかんりしゃ): Cơ quan quản lý sông\n• 河川区域 (かせんくいき): Khu vực sông\n• 占用 (せんよう): Chiếm dụng\n• 土石の採取 (どせきのさいしゅ): Khai thác đất đá\n• 取水口 (しゅすいこう): Cửa lấy nước"
+  },
+  {
+    "no": 43,
+    "replace": [["に`m <ruby>以", "に 2 m <ruby>以"], ["<ruby>員<rt>いん</rt></ruby>am <ruby>以", "<ruby>員<rt>いん</rt></ruby> 4 m <ruby>以"]],
+    "question_vi": "Trong các mô tả liên quan đến Luật Tiêu chuẩn Xây dựng (建築基準法), mô tả nào SAI?",
+    "options_vi": [
+      "Tỉ lệ giữa tổng diện tích sàn của công trình kiến trúc so với diện tích khu đất được gọi là mật độ xây dựng (建ぺい率).",
+      "Công trình kiến trúc là công trình gắn cố định với đất, có mái và cột hoặc tường, kể cả cổng hoặc tường rào… gắn kèm với nó.",
+      "Về nguyên tắc, khu đất xây dựng công trình phải tiếp giáp với đường từ 2 m trở lên.",
+      "Đường là đường theo Luật Đường bộ, Luật Quy hoạch Đô thị, Luật Điều chỉnh Phân lô Đất đai…, về nguyên tắc phải có bề rộng từ 4 m trở lên."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: tỉ lệ tổng diện tích sàn (延べ面積) / diện tích khu đất là hệ số sử dụng đất (容積率, Điều 52). Mật độ xây dựng (建ぺい率, Điều 53) là tỉ lệ diện tích xây dựng (建築面積 – diện tích hình chiếu bằng) / diện tích khu đất.\n(2) Đúng: đúng định nghĩa 建築物 tại Điều 2 khoản 1.\n(3) Đúng: nghĩa vụ tiếp giáp đường (接道義務) — khu đất phải tiếp giáp đường từ 2 m trở lên (Điều 43).\n(4) Đúng: \"đường\" theo Điều 42 về nguyên tắc có bề rộng từ 4 m trở lên.\nTừ vựng:\n• 建ぺい率 (けんぺいりつ): Mật độ xây dựng\n• 容積率 (ようせきりつ): Hệ số sử dụng đất\n• 延べ面積 (のべめんせき): Tổng diện tích sàn\n• 敷地 (しきち): Khu đất xây dựng\n• 幅員 (ふくいん): Bề rộng (đường)"
+  },
+  {
+    "no": 44,
+    "question_vi": "Về giấy phép chiếm dụng đường, theo Luật Đường bộ, nội dung nào KHÔNG thuộc các mục phải ghi trong đơn xin phép nộp cho cơ quan quản lý đường?",
+    "options_vi": [
+      "Mục đích chiếm dụng đường",
+      "Thời hạn chiếm dụng đường",
+      "Chi phí thực hiện công trình",
+      "Phương pháp thực hiện công trình"
+    ],
+    "explanation_vi": "Đáp án (3) là nội dung KHÔNG phải ghi.\n(3) Đúng (không phải ghi): chi phí thi công không thuộc nội dung đơn xin phép chiếm dụng đường.\n(1)(2)(4) Sai (phải ghi): theo Điều 32 khoản 2 Luật Đường bộ (道路法第32条), đơn xin phép phải ghi: mục đích chiếm dụng, thời hạn chiếm dụng, địa điểm chiếm dụng, cấu tạo của công trình・vật thể, phương pháp thực hiện công trình, thời gian thi công, phương pháp khôi phục mặt đường.\nTừ vựng:\n• 占用許可 (せんようきょか): Giấy phép chiếm dụng\n• 道路管理者 (どうろかんりしゃ): Cơ quan quản lý đường\n• 申請書 (しんせいしょ): Đơn xin phép\n• 記載事項 (きさいじこう): Nội dung phải ghi\n• 工事実施の方法 (こうじじっしのほうほう): Phương pháp thực hiện công trình"
+  },
+  {
+    "no": 45,
+    "question_vi": "Theo Luật Kiểm soát Tiếng ồn, người có thẩm quyền chỉ định khu vực cần bảo vệ môi trường sống của cư dân là ai? Chọn mô tả ĐÚNG.",
+    "options_vi": [
+      "Thống đốc tỉnh (都道府県知事) hoặc thị trưởng thành phố (市長)",
+      "Trưởng thị trấn・làng (町村長)",
+      "Bộ trưởng Bộ Y tế, Lao động và Phúc lợi",
+      "Bộ trưởng Bộ Môi trường"
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả đúng.\n(1) Đúng: theo Điều 3 Luật Kiểm soát Tiếng ồn (騒音規制法第3条), Thống đốc tỉnh (trong khu vực thành phố thì là Thị trưởng 市長) chỉ định \"khu vực chỉ định\" (指定地域) cần bảo vệ môi trường sống của cư dân.\n(2) Sai: trưởng thị trấn・làng là nơi nhận thông báo hoạt động xây dựng đặc định (Điều 14), không có quyền chỉ định khu vực.\n(3) Sai: Bộ trưởng Bộ Y tế, Lao động và Phúc lợi phụ trách an toàn vệ sinh lao động, không liên quan đến chỉ định khu vực theo Luật Kiểm soát Tiếng ồn.\n(4) Sai: Bộ trưởng Bộ Môi trường quy định tiêu chuẩn (基準) về tiếng ồn, nhưng không trực tiếp chỉ định khu vực.\nTừ vựng:\n• 騒音規制法 (そうおんきせいほう): Luật Kiểm soát Tiếng ồn\n• 生活環境 (せいかつかんきょう): Môi trường sống\n• 保全 (ほぜん): Bảo vệ, bảo toàn\n• 指定地域 (していちいき): Khu vực chỉ định\n• 都道府県知事 (とどうふけんちじ): Thống đốc tỉnh"
+  },
+  {
+    "no": 46,
+    "question_vi": "Theo Luật Kiểm soát Rung động, nội dung nào KHÔNG thuộc các mục mà người định thi công hoạt động xây dựng đặc định trong khu vực chỉ định phải thông báo cho trưởng thành phố/thị trấn/làng?",
+    "options_vi": [
+      "Bảng tổ chức thi công của hoạt động xây dựng đặc định",
+      "Phương pháp phòng chống rung động của hoạt động xây dựng đặc định",
+      "Loại, địa điểm, thời gian thực hiện và giờ làm việc của hoạt động xây dựng đặc định",
+      "Sơ đồ khu vực lân cận địa điểm hoạt động xây dựng đặc định"
+    ],
+    "explanation_vi": "Đáp án (1) là nội dung KHÔNG phải thông báo.\n(1) Đúng (không phải thông báo): bảng tổ chức thi công (施工体制台帳・施工体系図) là hồ sơ theo Luật Ngành Xây dựng, không thuộc nội dung thông báo theo Luật Kiểm soát Rung động.\n(2)(3) Sai (phải thông báo): theo Điều 14 Luật Kiểm soát Rung động (振動規制法第14条), phải thông báo trước 7 ngày: họ tên・địa chỉ, loại công trình・vật thể, loại・địa điểm・thời gian thực hiện・giờ làm việc của hoạt động xây dựng đặc định, phương pháp phòng chống rung động…\n(4) Sai (phải nộp): theo Quy tắc thi hành, đơn thông báo phải kèm sơ đồ khu vực lân cận địa điểm làm việc (付近の見取図) và bảng tiến độ thi công.\nTừ vựng:\n• 振動規制法 (しんどうきせいほう): Luật Kiểm soát Rung động\n• 特定建設作業 (とくていけんせつさぎょう): Hoạt động xây dựng đặc định\n• 届出 (とどけで): Thông báo, khai báo\n• 防止の方法 (ぼうしのほうほう): Phương pháp phòng chống\n• 見取図 (みとりず): Sơ đồ phác thảo vị trí"
+  },
+  {
+    "no": 47,
+    "question_vi": "Theo Luật Quy tắc Cảng (港則法), trong các mô tả liên quan đến xin phép, mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Tàu thuyền khi đã vào cảng đặc định hoặc khi định rời cảng phải được sự cho phép của trưởng cảng (港長).",
+      "Người định dỡ tre, gỗ từ tàu thuyền xuống mặt nước trong cảng đặc định phải thông báo cho trưởng cảng.",
+      "Người định thi công công trình hoặc làm việc trong cảng đặc định hoặc gần ranh giới cảng đặc định phải được sự cho phép của trưởng cảng.",
+      "Tàu thuyền muốn xếp, chuyển tải hoặc dỡ hàng nguy hiểm trong cảng đặc định phải thông báo cho trưởng cảng."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả đúng.\n(3) Đúng: thi công công trình hoặc làm việc trong cảng đặc định hoặc gần ranh giới cảng phải có giấy phép (許可) của trưởng cảng (Điều 31 Luật Quy tắc Cảng).\n(1) Sai: khi vào cảng hoặc rời cảng đặc định, tàu thuyền chỉ phải thông báo (届出) cho trưởng cảng (Điều 4), không phải xin phép.\n(2) Sai: dỡ tre, gỗ từ tàu xuống mặt nước trong cảng đặc định phải xin phép (許可) trưởng cảng (Điều 34), không chỉ thông báo.\n(4) Sai: xếp, chuyển tải, dỡ hàng nguy hiểm trong cảng đặc định phải xin phép (許可) trưởng cảng (Điều 23), không chỉ thông báo.\nGhi nhớ: trong 港則法 chỉ có vào・rời cảng là \"thông báo\", còn lại đa số là \"xin phép\".\nTừ vựng:\n• 港則法 (こうそくほう): Luật Quy tắc Cảng\n• 港長 (こうちょう): Trưởng cảng\n• 特定港 (とくていこう): Cảng đặc định\n• 船舶 (せんぱく): Tàu thuyền\n• 危険物 (きけんぶつ): Hàng nguy hiểm"
+  },
+  {
+    "no": 48,
+    "replace": [["なお，sin 30°＝0.5。", "なお，$\\sin 30^\\circ = 0.5$。"]],
+    "question_vi": "Để xác định cao độ của điểm mới B, từ điểm đã biết A dùng máy toàn đạc điện tử (トータルステーション) đo góc đứng và khoảng cách tới tâm gương phản xạ đặt tại điểm mới B, thu được kết quả như bảng trong hình dưới. Cao độ của điểm mới B là bao nhiêu (THÍCH HỢP)?\nBiết cao độ điểm A là 30.00 m, cả hai điểm A, B không có độ lệch tâm, và không xét sai số tổng hợp (両差) do độ cong Trái Đất và khúc xạ khí quyển. $\\sin 30^\\circ = 0.5$.",
+    "options_vi": [
+      "119.70 m",
+      "124.70 m",
+      "129.70 m",
+      "134.70 m"
+    ],
+    "explanation_vi": "Đáp án (3) là 129.70 m.\nCông thức: $H_B = H_A + i_A + L_A \\sin \\alpha_A - f_B$.\nThay số: $H_B = 30.00 + 1.20 + 200.00 \\times 0.5 - 1.50 = 30.00 + 1.20 + 100.00 - 1.50 = 129.70$ m.\n(3) Đúng: 129.70 m.\n(1) Sai: 119.70 m — thiếu 10 m so với kết quả đúng (tính sai chênh cao).\n(2) Sai: 124.70 m — không đúng với công thức trên.\n(4) Sai: 134.70 m — không đúng; lưu ý phải TRỪ chiều cao gương $f_B$ và CỘNG chiều cao máy $i_A$.\nTừ vựng:\n• 標高 (ひょうこう): Cao độ\n• 高低角 (こうていかく): Góc đứng (góc cao)\n• 斜距離 (しゃきょり): Khoảng cách nghiêng\n• 器械高 (きかいだか): Chiều cao máy\n• 測標高 (そくひょうだか): Chiều cao gương (tiêu đo)"
+  },
+  {
+    "no": 49,
+    "replace": [["<ruby>公共工事標準請負<rt>こうきょうこうじひょうじゅんうけおいけいやくやっかん</rt></ruby>契約約款", "<ruby>公<rt>こう</rt></ruby><ruby>共<rt>きょう</rt></ruby><ruby>工<rt>こう</rt></ruby><ruby>事<rt>じ</rt></ruby><ruby>標<rt>ひょう</rt></ruby><ruby>準<rt>じゅん</rt></ruby><ruby>請<rt>うけ</rt></ruby><ruby>負<rt>おい</rt></ruby><ruby>契<rt>けい</rt></ruby><ruby>約<rt>やく</rt></ruby><ruby>約<rt>やっ</rt></ruby><ruby>款<rt>かん</rt></ruby>"]],
+    "question_vi": "Trong các mô tả liên quan đến Điều khoản hợp đồng thầu tiêu chuẩn cho công trình công cộng (公共工事標準請負契約約款), mô tả nào SAI?",
+    "options_vi": [
+      "Hồ sơ thiết kế (設計図書) là bản vẽ, chỉ dẫn kỹ thuật (仕様書), bản thuyết minh hiện trường và bản trả lời câu hỏi về thuyết minh hiện trường.",
+      "Về chất lượng vật liệu thi công, nếu hồ sơ thiết kế không ghi rõ chất lượng thì phải là vật liệu có chất lượng loại tốt nhất (上等).",
+      "Bên đặt hàng phải đảm bảo đất dùng cho công trình và các khu đất cần thiết cho thi công đã quy định trong hồ sơ thiết kế trước ngày cần dùng cho thi công.",
+      "Khi kiểm tra hoàn thành công trình, bên đặt hàng có thể phá huỷ ở mức tối thiểu đối tượng công trình để kiểm tra."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: theo Điều 13 khoản 1 của Điều khoản hợp đồng (約款第13条), nếu hồ sơ thiết kế không ghi rõ chất lượng thì vật liệu phải có chất lượng trung bình (中等の品質), không phải chất lượng loại tốt nhất (上等).\n(1) Đúng: định nghĩa 設計図書 tại Điều 1 gồm bản vẽ, chỉ dẫn kỹ thuật, bản thuyết minh hiện trường và bản trả lời câu hỏi.\n(3) Đúng: nghĩa vụ đảm bảo đất thi công của bên đặt hàng (工事用地の確保, Điều 16).\n(4) Đúng: khi kiểm tra hoàn thành, nếu cần thiết bên đặt hàng có thể phá huỷ ở mức tối thiểu để kiểm tra (Điều 32 khoản 2); chi phí kiểm tra・khôi phục do bên nhận thầu chịu.\nTừ vựng:\n• 請負契約約款 (うけおいけいやくやっかん): Điều khoản hợp đồng thầu\n• 設計図書 (せっけいとしょ): Hồ sơ thiết kế\n• 発注者 (はっちゅうしゃ): Bên đặt hàng (chủ đầu tư)\n• 工事用地 (こうじようち): Đất dùng cho thi công\n• 完成検査 (かんせいけんさ): Kiểm tra hoàn thành"
+  },
+  {
+    "no": 50,
+    "replace": [["`つとも", "2つとも"], ["</ruby>H1，", "</ruby>　H1，"], ["</ruby>H2，", "</ruby>　H2，"], ["　…　B", "　B"], ["かかとB", "かかと　B"]],
+    "question_vi": "Hình dưới là mặt cắt tiêu chuẩn của tường chắn kiểu tựa (もたれ式擁壁) đặt tại mái taluy đào. Trong các cách ghi tên và ký hiệu các bộ phận của tường chắn kiểu tựa, phương án nào THÍCH HỢP cả 2?",
+    "options_vi": [
+      "Chiều cao tường chắn H1, bản mũi (つま先版) B2",
+      "Chiều cao tường chắn H2, gót bản đáy (底版かかと) B1",
+      "Chiều cao tường chắn H1, gót bản đáy (底版かかと) B2",
+      "Chiều cao tường chắn H2, bản mũi (つま先版) B1"
+    ],
+    "explanation_vi": "Đáp án (3) là phương án đúng cả 2.\n(3) Đúng: chiều cao tường chắn (擁壁高) là H1 — đo từ đáy móng (bản đáy) đến đỉnh tường, không phải từ mặt đất phía trước. Phần B2 (vòng tròn ở phía sau, phía đất đắp/地山) là gót bản đáy (底版かかと).\n(1) Sai: H1 đúng, nhưng B2 là gót bản đáy (phía sau), không phải bản mũi.\n(2) Sai: H2 chỉ là chiều cao lộ ra từ mặt đất phía trước đến đỉnh, không phải chiều cao tường chắn; B1 ở phía trước là bản mũi, không phải gót.\n(4) Sai: B1 là bản mũi (đúng), nhưng H2 không phải chiều cao tường chắn.\nTừ vựng:\n• もたれ式擁壁 (もたれしきようへき): Tường chắn kiểu tựa\n• 擁壁高 (ようへきだか): Chiều cao tường chắn\n• つま先版 (つまさきばん): Bản mũi (phần nhô ra phía trước)\n• 底版かかと (ていばんかかと): Gót bản đáy (phần nhô ra phía sau)\n• 裏込め材 (うらごめざい): Vật liệu đắp sau lưng tường"
+  }
+]

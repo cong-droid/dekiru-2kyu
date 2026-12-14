@@ -1,0 +1,231 @@
+[
+  {
+    "no": 1,
+    "replace": [
+      [
+        "\u0002",
+        "「"
+      ],
+      [
+        "e\u0003",
+        " $e$」"
+      ],
+      [
+        "。Vw",
+        "。"
+      ]
+    ],
+    "options_ja": [
+      "$e = \\frac{V_w}{V_s}$",
+      "$e = \\frac{V_v}{V_s}$",
+      "$e = \\frac{V_w}{V_v}$",
+      "$e = \\frac{m_s}{V_s}$"
+    ],
+    "question_vi": "Dùng các ký hiệu trong sơ đồ mô hình cấu tạo của đất ở hình dưới, công thức nào sau đây ĐÚNG để tính \"hệ số rỗng $e$\" (間隙比)?",
+    "options_vi": [
+      "$e = \\frac{V_w}{V_s}$ (thể tích nước / thể tích hạt đất)",
+      "$e = \\frac{V_v}{V_s}$ (thể tích lỗ rỗng / thể tích hạt đất)",
+      "$e = \\frac{V_w}{V_v}$ (thể tích nước / thể tích lỗ rỗng)",
+      "$e = \\frac{m_s}{V_s}$ (khối lượng hạt đất / thể tích hạt đất)"
+    ],
+    "explanation_vi": "Đáp án (2) là công thức đúng.\n(2) Đúng: hệ số rỗng (間隙比) là tỉ số giữa thể tích lỗ rỗng $V_v$ (= không khí $V_a$ + nước $V_w$) và thể tích hạt đất $V_s$: $e = \\frac{V_v}{V_s}$ (không có đơn vị, không nhân 100).\n(1) Sai: $\\frac{V_w}{V_s}$ chỉ lấy phần thể tích nước, bỏ qua phần không khí trong lỗ rỗng.\n(3) Sai: $\\frac{V_w}{V_v} \\times 100$ là độ bão hoà $S_r$ (飽和度), không phải hệ số rỗng.\n(4) Sai: $\\frac{m_s}{V_s}$ là khối lượng riêng của hạt đất $\\rho_s$ (土粒子の密度), đơn vị g/cm³.\nGhi nhớ thêm: độ rỗng $n = \\frac{V_v}{V} \\times 100$ (%), độ ẩm $w = \\frac{m_w}{m_s} \\times 100$ (%).\nTừ vựng:\n• 間隙比 (かんげきひ): Hệ số rỗng\n• 間隙 (かんげき): Lỗ rỗng\n• 土粒子 (どりゅうし): Hạt đất\n• 飽和度 (ほうわど): Độ bão hoà\n• 体積 (たいせき): Thể tích"
+  },
+  {
+    "no": 2,
+    "replace": [
+      [
+        "の［　］の.〜/の",
+        "の［　］のイ～ハの"
+      ],
+      [
+        "する。.;/",
+        "する。"
+      ],
+      [
+        "［.］",
+        "［イ］"
+      ],
+      [
+        "［;］",
+        "［ロ］"
+      ],
+      [
+        "［/］",
+        "［ハ］"
+      ],
+      [
+        "8cm/s",
+        "1 cm/s"
+      ],
+      [
+        "が>，15",
+        "が 5，15"
+      ]
+    ],
+    "options_ja": [
+      "イ：<ruby>貫<rt>かん</rt></ruby><ruby>入<rt>にゅう</rt></ruby><ruby>抵<rt>てい</rt></ruby><ruby>抗<rt>こう</rt></ruby>　ロ：<ruby>打<rt>だ</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>回<rt>かい</rt></ruby><ruby>数<rt>すう</rt></ruby>　ハ：<ruby>沈<rt>ちん</rt></ruby><ruby>下<rt>か</rt></ruby><ruby>量<rt>りょう</rt></ruby>",
+      "イ：<ruby>打<rt>だ</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>回<rt>かい</rt></ruby><ruby>数<rt>すう</rt></ruby>　ロ：<ruby>沈<rt>ちん</rt></ruby><ruby>下<rt>か</rt></ruby><ruby>量<rt>りょう</rt></ruby>　ハ：<ruby>貫<rt>かん</rt></ruby><ruby>入<rt>にゅう</rt></ruby><ruby>抵<rt>てい</rt></ruby><ruby>抗<rt>こう</rt></ruby>",
+      "イ：<ruby>沈<rt>ちん</rt></ruby><ruby>下<rt>か</rt></ruby><ruby>量<rt>りょう</rt></ruby>　ロ：<ruby>貫<rt>かん</rt></ruby><ruby>入<rt>にゅう</rt></ruby><ruby>抵<rt>てい</rt></ruby><ruby>抗<rt>こう</rt></ruby>　ハ：<ruby>打<rt>だ</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>回<rt>かい</rt></ruby><ruby>数<rt>すう</rt></ruby>",
+      "イ：<ruby>打<rt>だ</rt></ruby><ruby>撃<rt>げき</rt></ruby><ruby>回<rt>かい</rt></ruby><ruby>数<rt>すう</rt></ruby>　ロ：<ruby>貫<rt>かん</rt></ruby><ruby>入<rt>にゅう</rt></ruby><ruby>抵<rt>てい</rt></ruby><ruby>抗<rt>こう</rt></ruby>　ハ：<ruby>沈<rt>ちん</rt></ruby><ruby>下<rt>か</rt></ruby><ruby>量<rt>りょう</rt></ruby>"
+    ],
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ハ) trong đoạn văn dưới đây về cách đo của các thí nghiệm xuyên (サウンディング) trong hình dưới, tổ hợp nào THÍCH HỢP?\n① Thí nghiệm xuyên tiêu chuẩn (SPT): thả rơi búa và đo ［イ］ cần thiết để ống lấy mẫu xuyên vào đất 30 cm.\n② Thí nghiệm xuyên côn ống đôi kiểu Hà Lan: ấn mũi côn xuyên vào với tốc độ khoảng 1 cm/s và đo ［ロ］ cứ mỗi 25 cm độ sâu.\n③ Thí nghiệm xuyên trọng lượng xoắn (tên cũ: thí nghiệm xuyên kiểu Thụy Điển): chất quả nặng theo từng cấp để khối lượng là 5, 15, 25, 50, 75, 100 kg và ghi lại ［ハ］ ứng với từng cấp tải.",
+    "options_vi": [
+      "(イ) Sức kháng xuyên　(ロ) Số nhát búa　(ハ) Độ lún",
+      "(イ) Số nhát búa　(ロ) Độ lún　(ハ) Sức kháng xuyên",
+      "(イ) Độ lún　(ロ) Sức kháng xuyên　(ハ) Số nhát búa",
+      "(イ) Số nhát búa　(ロ) Sức kháng xuyên　(ハ) Độ lún"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp đúng.\n(イ) 打撃回数: SPT thả búa 63.5 kg rơi tự do từ độ cao 76 cm, đếm số nhát búa để ống lấy mẫu xuyên 30 cm → đó là trị số N (N値).\n(ロ) 貫入抵抗: thí nghiệm côn kiểu Hà Lan ấn côn bằng lực tĩnh (không đóng búa), đọc đồng hồ áp lực để có sức kháng xuyên mũi côn $q_c$ mỗi 25 cm.\n(ハ) 沈下量: thí nghiệm xuyên trọng lượng xoắn (SWS) chất tải tăng dần 5→100 kg, ghi độ lún (lượng xuyên) của cần ở mỗi cấp tải; nếu 100 kg mà không lún thì quay tay cầm và đếm số vòng quay.\n(1), (2), (3) Sai: đảo vị trí các đại lượng đo.\nTừ vựng:\n• 標準貫入試験 (ひょうじゅんかんにゅうしけん): Thí nghiệm xuyên tiêu chuẩn (SPT)\n• 打撃回数 (だげきかいすう): Số nhát búa\n• 貫入抵抗 (かんにゅうていこう): Sức kháng xuyên\n• 沈下量 (ちんかりょう): Độ lún\n• 載荷 (さいか): Chất tải"
+  },
+  {
+    "no": 3,
+    "replace": [
+      [
+        "<ruby>集<rt>しゅう</rt></ruby><ruby>中<rt>ちゅう</rt></ruby><ruby>荷<rt>か</rt></ruby><ruby>重<rt>じゅう</rt></ruby>P",
+        "<ruby>集<rt>しゅう</rt></ruby><ruby>中<rt>ちゅう</rt></ruby><ruby>荷<rt>か</rt></ruby><ruby>重<rt>じゅう</rt></ruby> $P$ "
+      ],
+      [
+        "。ただし，",
+        "。\nただし，"
+      ]
+    ],
+    "options_ja": [
+      "<ruby>図<rt>ず</rt></ruby>⑴",
+      "<ruby>図<rt>ず</rt></ruby>⑵",
+      "<ruby>図<rt>ず</rt></ruby>⑶",
+      "<ruby>図<rt>ず</rt></ruby>⑷"
+    ],
+    "question_vi": "Biểu đồ mô men uốn khi tải trọng tập trung $P$ tác dụng lên dầm đơn giản trong hình dưới (cách gối trái $\\frac{L}{3}$), biểu đồ nào sau đây THÍCH HỢP?\nBiết rằng không xét trọng lượng bản thân của dầm.",
+    "options_vi": [
+      "Hình (1): tam giác dương, đỉnh lớn nhất tại vị trí đặt tải (cách gối trái L/3)",
+      "Hình (2): dạng bậc thang hai hình chữ nhật, âm ở đoạn trái và dương ở đoạn phải",
+      "Hình (3): đường thẳng chéo từ dương ở gối trái sang âm ở gối phải",
+      "Hình (4): đường cong parabol dương"
+    ],
+    "explanation_vi": "Đáp án (1) là biểu đồ đúng.\n(1) Đúng: phản lực $R_A = \\frac{2P}{3}$ (gối trái, gần tải hơn), $R_B = \\frac{P}{3}$. Mô men tăng bậc nhất từ 0 tại A đến lớn nhất tại điểm đặt tải: $M_{max} = R_A \\times \\frac{L}{3} = \\frac{2PL}{9}$, rồi giảm bậc nhất về 0 tại B → biểu đồ tam giác dương có đỉnh tại vị trí $\\frac{L}{3}$.\n(2) Sai: dạng bậc thang hình chữ nhật là dạng biểu đồ lực cắt khi chịu tải tập trung (ở bài này lực cắt là $+\\frac{2P}{3}$ bên trái, $-\\frac{P}{3}$ bên phải), không phải mô men.\n(3) Sai: đường thẳng chéo đổi dấu là dạng biểu đồ lực cắt của dầm chịu tải phân bố đều.\n(4) Sai: parabol là biểu đồ mô men của dầm chịu tải phân bố đều.\nTừ vựng:\n• 単純梁 (たんじゅんばり): Dầm đơn giản\n• 集中荷重 (しゅうちゅうかじゅう): Tải trọng tập trung\n• 曲げモーメント図 (まげモーメントず): Biểu đồ mô men uốn\n• 反力 (はんりょく): Phản lực\n• 自重 (じじゅう): Trọng lượng bản thân"
+  },
+  {
+    "no": 4,
+    "replace": [
+      [
+        "<ruby>力<rt>ちから</rt></ruby>P1，P2が",
+        "<ruby>力<rt>ちから</rt></ruby> $P_1$，$P_2$ が"
+      ],
+      [
+        "（Mｏ）",
+        "（$M_o$）"
+      ],
+      [
+        "。ただし，",
+        "。\nただし，"
+      ]
+    ],
+    "options_ja": [
+      "$M_o = 62$［kN・m］",
+      "$M_o = 44$［kN・m］",
+      "$M_o = 38$［kN・m］",
+      "$M_o = 22$［kN・m］"
+    ],
+    "question_vi": "Trong hình dưới, khi các lực $P_1$, $P_2$ tác dụng theo chiều mũi tên quanh điểm O, mô men của lực đối với điểm O ($M_o$) bằng giá trị nào sau đây?\nBiết rằng dấu mô men của mỗi lực lấy chiều kim đồng hồ quanh điểm O là dương, ngược chiều kim đồng hồ là âm.",
+    "options_vi": [
+      "$M_o = 62$ [kN・m]",
+      "$M_o = 44$ [kN・m]",
+      "$M_o = 38$ [kN・m]",
+      "$M_o = 22$ [kN・m]"
+    ],
+    "explanation_vi": "Đáp án (1) $M_o = 62$ kN・m là đúng.\nMô men = lực × khoảng cách vuông góc từ điểm O đến đường tác dụng của lực.\n• $P_1 = 10$ kN hướng lên, nằm bên trái O cách 7 m → làm quay theo chiều kim đồng hồ (+): $+10 \\times 7 = +70$ kN・m\n• $P_2 = 4$ kN hướng lên, nằm bên phải O cách 2 m → làm quay ngược chiều kim đồng hồ (−): $-4 \\times 2 = -8$ kN・m\n$M_o = 70 - 8 = 62$ kN・m.\n(2) 44, (3) 38, (4) 22 Sai: lấy sai dấu hoặc sai cánh tay đòn (vd. $10 \\times 2 + 4 \\times 7 = 48$, $70 - 4 \\times 7 = 42$… đều không đúng).\nTừ vựng:\n• 力のモーメント (ちからのモーメント): Mô men của lực\n• 時計まわり (とけいまわり): Chiều kim đồng hồ\n• 反時計まわり (はんとけいまわり): Ngược chiều kim đồng hồ\n• 符号 (ふごう): Dấu (+/−)\n• 矢印 (やじるし): Mũi tên"
+  },
+  {
+    "no": 5,
+    "question_ja": "<ruby>下<rt>か</rt></ruby><ruby>図<rt>ず</rt></ruby>の<ruby>完<rt>かん</rt></ruby><ruby>全<rt>ぜん</rt></ruby><ruby>流<rt>りゅう</rt></ruby><ruby>体<rt>たい</rt></ruby>におけるベルヌーイの<ruby>定<rt>てい</rt></ruby><ruby>理<rt>り</rt></ruby>において，<ruby>図<rt>ず</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>の［　］のイ～ハの<ruby>次<rt>つぎ</rt></ruby>の<ruby>組<rt>くみ</rt></ruby><ruby>合<rt>あわ</rt></ruby>せのうち，<strong><ruby>適<rt>てき</rt></ruby><ruby>当<rt>とう</rt></ruby>なもの</strong>はどれか。\nただし，<ruby>水<rt>みず</rt></ruby>の<ruby>密<rt>みつ</rt></ruby><ruby>度<rt>ど</rt></ruby>は $\\rho$，<ruby>重<rt>じゅう</rt></ruby><ruby>力<rt>りょく</rt></ruby>の<ruby>加<rt>か</rt></ruby><ruby>速<rt>そく</rt></ruby><ruby>度<rt>ど</rt></ruby>は $g$，<ruby>断<rt>だん</rt></ruby><ruby>面<rt>めん</rt></ruby>①，②における<ruby>平<rt>へい</rt></ruby><ruby>均<rt>きん</rt></ruby><ruby>流<rt>りゅう</rt></ruby><ruby>速<rt>そく</rt></ruby>は $v_1$，$v_2$，<ruby>圧<rt>あつ</rt></ruby><ruby>力<rt>りょく</rt></ruby>の<ruby>強<rt>つよ</rt></ruby>さは $p_1$，$p_2$ とし，1つの<ruby>水<rt>すい</rt></ruby><ruby>平<rt>へい</rt></ruby><ruby>面<rt>めん</rt></ruby>を<ruby>基<rt>き</rt></ruby><ruby>準<rt>じゅん</rt></ruby>にとって<ruby>断<rt>だん</rt></ruby><ruby>面<rt>めん</rt></ruby>①，②の<ruby>基<rt>き</rt></ruby><ruby>準<rt>じゅん</rt></ruby><ruby>面<rt>めん</rt></ruby>から<ruby>流<rt>なが</rt></ruby>れの<ruby>中<rt>ちゅう</rt></ruby><ruby>心<rt>しん</rt></ruby>までの<ruby>高<rt>たか</rt></ruby>さを $z_1$，$z_2$ とする。",
+    "options_ja": [
+      "イ：$\\frac{v_1^2}{g}$　ロ：エネルギー　ハ：$\\frac{p_2}{2g}$",
+      "イ：$\\frac{v_1^2}{2g}$　ロ：<ruby>動<rt>どう</rt></ruby><ruby>水<rt>すい</rt></ruby>　ハ：$\\frac{p_2}{\\rho g}$",
+      "イ：$\\frac{v_1^2}{g}$　ロ：<ruby>動<rt>どう</rt></ruby><ruby>水<rt>すい</rt></ruby>　ハ：$\\frac{p_2}{\\rho g}$",
+      "イ：$\\frac{v_1^2}{2g}$　ロ：エネルギー　ハ：$\\frac{p_2}{2g}$"
+    ],
+    "question_vi": "Trong định lý Bernoulli cho chất lỏng lý tưởng ở hình dưới, tổ hợp điền vào các ô trống (イ)～(ハ) trong hình, tổ hợp nào THÍCH HỢP?\nBiết rằng khối lượng riêng của nước là $\\rho$, gia tốc trọng trường là $g$, vận tốc trung bình tại mặt cắt ①, ② là $v_1$, $v_2$, áp suất là $p_1$, $p_2$; lấy một mặt phẳng nằm ngang làm mặt chuẩn, độ cao từ mặt chuẩn đến tâm dòng chảy tại mặt cắt ①, ② là $z_1$, $z_2$.",
+    "options_vi": [
+      "(イ) $\\frac{v_1^2}{g}$　(ロ) Năng lượng　(ハ) $\\frac{p_2}{2g}$",
+      "(イ) $\\frac{v_1^2}{2g}$　(ロ) Thủy lực (動水)　(ハ) $\\frac{p_2}{\\rho g}$",
+      "(イ) $\\frac{v_1^2}{g}$　(ロ) Thủy lực (動水)　(ハ) $\\frac{p_2}{\\rho g}$",
+      "(イ) $\\frac{v_1^2}{2g}$　(ロ) Năng lượng　(ハ) $\\frac{p_2}{2g}$"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp đúng.\nĐịnh lý Bernoulli cho chất lỏng lý tưởng: $\\frac{v^2}{2g} + \\frac{p}{\\rho g} + z = H_e$ (hằng số) — cột nước vận tốc + cột nước áp lực + cột nước vị trí = tổng cột nước.\n(イ) Cột nước vận tốc tại mặt cắt ① = $\\frac{v_1^2}{2g}$ (không phải $\\frac{v_1^2}{g}$).\n(ロ) Đường nối mực nước trong các ống đo áp (piezometer) là đường đo áp / đường độ dốc thủy lực → 動水勾配 (độ dốc thủy lực). Đường nằm trên nó một đoạn bằng cột nước vận tốc mới là đường năng lượng (エネルギー線).\n(ハ) Cột nước áp lực tại mặt cắt ② = $\\frac{p_2}{\\rho g}$ (áp suất chia trọng lượng riêng của nước).\n(1), (3), (4) Sai: dùng sai $\\frac{v_1^2}{g}$, $\\frac{p_2}{2g}$ hoặc gọi nhầm đường đo áp là đường năng lượng.\nTừ vựng:\n• 速度水頭 (そくどすいとう): Cột nước vận tốc\n• 圧力水頭 (あつりょくすいとう): Cột nước áp lực\n• 位置水頭 (いちすいとう): Cột nước vị trí\n• 動水勾配 (どうすいこうばい): Độ dốc thủy lực\n• 全水頭 (ぜんすいとう): Tổng cột nước"
+  },
+  {
+    "no": 6,
+    "question_vi": "Về các máy xây dựng dùng trong công tác đất, mô tả nào sau đây là THÍCH HỢP?",
+    "options_vi": [
+      "Máy đào gầu nghịch (backhoe) chủ yếu dùng để đào ở chỗ cao hơn vị trí đặt máy.",
+      "Máy ủi (bulldozer) chủ yếu dùng cho công việc đào, ủi đất và đào rãnh.",
+      "Máy đào gầu ngoạm (clamshell) dùng để đào sâu ở nơi chật hẹp.",
+      "Máy xúc lật (tractor shovel) dùng cho công việc xúc chất tải, vận chuyển và hoàn thiện mái dốc."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả thích hợp.\n(3) Đúng: clamshell thả gầu ngoạm treo bằng cáp theo phương thẳng đứng nên đào được hố sâu ở chỗ hẹp (hố móng, giếng chìm, đào trong tường chắn).\n(1) Sai: backhoe chủ yếu đào ở chỗ THẤP hơn vị trí đặt máy (đào rãnh, hố móng). Đào chỗ cao hơn vị trí máy là máy xúc gầu thuận (ローディングショベル).\n(2) Sai: bulldozer dùng để đào, ủi đất, san rải; đào rãnh (溝掘り) là việc của backhoe / trencher.\n(4) Sai: tractor shovel dùng để xúc chất lên xe và vận chuyển cự ly ngắn; không dùng để hoàn thiện mái dốc (việc này dùng backhoe…).\nTừ vựng:\n• バックホウ: Máy đào gầu nghịch (backhoe)\n• クラムシェル: Máy đào gầu ngoạm\n• 押土 (おしど): Ủi đất\n• 溝掘り (みぞぼり): Đào rãnh\n• 法面仕上げ (のりめんしあげ): Hoàn thiện mái dốc"
+  },
+  {
+    "no": 7,
+    "replace": [
+      [
+        "\u0002",
+        "「"
+      ],
+      [
+        "\u0003",
+        "」"
+      ],
+      [
+        "\n［<ruby>工<rt>こう</rt></ruby><ruby>種<rt>しゅ</rt></ruby>］［<ruby>主<rt>おも</rt></ruby>な<ruby>目<rt>もく</rt></ruby><ruby>的<rt>てき</rt></ruby>］",
+        ""
+      ]
+    ],
+    "options_ja": [
+      "コンクリート<ruby>張<rt>ばり</rt></ruby><ruby>工<rt>こう</rt></ruby>：<ruby>法<rt>のり</rt></ruby><ruby>面<rt>めん</rt></ruby><ruby>表<rt>ひょう</rt></ruby><ruby>層<rt>そう</rt></ruby><ruby>部<rt>ぶ</rt></ruby>の<ruby>崩<rt>ほう</rt></ruby><ruby>落<rt>らく</rt></ruby><ruby>防<rt>ぼう</rt></ruby><ruby>止<rt>し</rt></ruby>",
+      "<ruby>種<rt>しゅ</rt></ruby><ruby>子<rt>し</rt></ruby><ruby>吹<rt>ふき</rt></ruby><ruby>付<rt>つけ</rt></ruby><ruby>工<rt>こう</rt></ruby>：<ruby>雨<rt>う</rt></ruby><ruby>水<rt>すい</rt></ruby>による<ruby>浸<rt>しん</rt></ruby><ruby>食<rt>しょく</rt></ruby><ruby>防<rt>ぼう</rt></ruby><ruby>止<rt>し</rt></ruby>",
+      "ブロック<ruby>積<rt>づみ</rt></ruby><ruby>擁<rt>よう</rt></ruby><ruby>壁<rt>へき</rt></ruby><ruby>工<rt>こう</rt></ruby>：<ruby>土<rt>ど</rt></ruby><ruby>圧<rt>あつ</rt></ruby>に<ruby>対<rt>たい</rt></ruby><ruby>抗<rt>こう</rt></ruby>して<ruby>崩<rt>ほう</rt></ruby><ruby>壊<rt>かい</rt></ruby><ruby>防<rt>ぼう</rt></ruby><ruby>止<rt>し</rt></ruby>",
+      "<ruby>張<rt>はり</rt></ruby><ruby>芝<rt>しば</rt></ruby><ruby>工<rt>こう</rt></ruby>：すべり<ruby>土<rt>ど</rt></ruby><ruby>塊<rt>かい</rt></ruby>の<ruby>崩<rt>ほう</rt></ruby><ruby>落<rt>らく</rt></ruby><ruby>防<rt>ぼう</rt></ruby><ruby>止<rt>し</rt></ruby>"
+    ],
+    "question_vi": "Tổ hợp giữa \"loại công trình\" bảo vệ mái dốc và \"mục đích chính\" của nó, tổ hợp nào sau đây KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Ốp bê tông mái dốc：chống sụt lở lớp bề mặt mái dốc",
+      "Phun hạt giống：chống xói mòn do nước mưa",
+      "Tường chắn xếp khối (block)：chống lại áp lực đất để ngăn sụt đổ",
+      "Trồng cỏ tấm (lát vầng cỏ)：ngăn sụt trượt khối đất trượt"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp không thích hợp.\n(4) Sai: 張芝工 (lát vầng cỏ) là công trình bảo vệ bằng thực vật, mục đích chống xói mòn bề mặt do mưa, chống phong hoá, tạo cảnh quan; nó không có khả năng chống trượt khối đất. Ngăn khối đất trượt phải dùng công trình kết cấu như tường chắn, neo đất (アンカー工), cọc (杭工)…\n(1) Đúng: ốp bê tông dùng cho mái đá nứt nẻ, dễ sụt, nhằm chống sụt lở lớp bề mặt.\n(2) Đúng: phun hạt giống (trồng cỏ) để chống xói mòn do nước mưa.\n(3) Đúng: tường chắn xếp khối chịu áp lực đất để ngăn mái dốc sụt đổ.\nTừ vựng:\n• 法面保護工 (のりめんほごこう): Công trình bảo vệ mái dốc\n• 種子吹付工 (しゅしふきつけこう): Phun hạt giống\n• 張芝工 (はりしばこう): Lát vầng cỏ\n• 浸食 (しんしょく): Xói mòn\n• すべり土塊 (すべりどかい): Khối đất trượt"
+  },
+  {
+    "no": 8,
+    "question_vi": "Về thi công nền đắp của đường bộ, mô tả nào sau đây là THÍCH HỢP?",
+    "options_vi": [
+      "Mục đích đầm nén nền đắp là giảm lượng nước chứa trong lỗ rỗng của đất, qua đó làm giảm tính thấm nước và đưa đất về trạng thái ổn định.",
+      "Đầm nén phần đất sát mép công trình trong nền đắp phải dùng máy đầm càng lớn càng tốt như bulldozer… để đầm kỹ.",
+      "Do cường độ có thể giảm khi ngập nước nên Chỉ dẫn công tác đất đường bộ – nền đắp quy định đầm nén với độ ẩm thi công trong phạm vi độ ẩm tối ưu và phía khô.",
+      "Khi thi công phần đắp sau lưng công trình, nên hạn chế tối đa nước mưa chảy vào, đồng thời bố trí rãnh thoát nước ngầm để xử lý nước thấm."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả thích hợp.\n(4) Đúng: phần đắp sau lưng công trình (mố cầu, cống hộp…) dễ lún lệch do nước; cần ngăn nước mưa chảy vào và làm rãnh thoát nước ngầm cho nước thấm.\n(1) Sai: mục đích đầm nén là giảm lỗ rỗng KHÍ (空気間隙) trong đất để giảm tính thấm, tăng cường độ và ổn định; không phải giảm lượng nước.\n(2) Sai: chỗ sát công trình máy lớn không vào được và dễ làm hỏng công trình, nên dùng máy đầm nhỏ (đầm cóc, đầm bàn, lu rung loại nhỏ…) để đầm kỹ.\n(3) Sai: đất đầm ở phía khô dễ lún sụp và giảm cường độ mạnh khi ngập nước, nên chỉ dẫn quy định đầm trong phạm vi độ ẩm tối ưu và phía ƯỚT (湿潤側), không phải phía khô.\nTừ vựng:\n• 盛土 (もりど): Nền đắp\n• 締固め (しめかため): Đầm nén\n• 最適含水比 (さいてきがんすいひ): Độ ẩm tối ưu\n• 裏込め (うらごめ): Phần đắp sau lưng công trình\n• 地下排水溝 (ちかはいすいこう): Rãnh thoát nước ngầm"
+  },
+  {
+    "no": 9,
+    "question_vi": "Về các phương pháp cải tạo nền đất yếu, mô tả nào sau đây KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Phương pháp phụt hoá chất là phương pháp bơm dung dịch hoá chất vào nền đất để tăng cường độ của nền.",
+      "Phương pháp giếng kim (wellpoint) là phương pháp hạ mực nước ngầm để tăng cường độ của nền đất.",
+      "Phương pháp trộn sâu là phương pháp đào toàn bộ hoặc một phần nền đất yếu rồi thay bằng đất tốt.",
+      "Phương pháp đệm cát là phương pháp rải cát trên bề mặt để thúc đẩy thoát nước phía trên cho quá trình cố kết lớp đất yếu."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả không thích hợp.\n(3) Sai: đào bỏ đất yếu rồi thay bằng đất tốt là phương pháp thay đất (置換工法). Phương pháp trộn sâu (深層混合処理工法) là trộn chất gia cố như xi măng, vôi với đất yếu ngay tại chỗ đến độ sâu lớn, tạo thành các cột/khối đất gia cố để tăng cường độ, giảm lún.\n(1) Đúng: phụt hoá chất làm đông cứng đất, tăng cường độ và giảm tính thấm.\n(2) Đúng: wellpoint hút nước làm hạ mực nước ngầm, tăng ứng suất hữu hiệu nên tăng cường độ nền.\n(4) Đúng: lớp đệm cát làm lớp thoát nước phía trên cho quá trình cố kết, đồng thời giúp xe máy thi công đi lại được.\nTừ vựng:\n• 軟弱地盤 (なんじゃくじばん): Nền đất yếu\n• 深層混合処理工法 (しんそうこんごうしょりこうほう): Phương pháp trộn sâu\n• 置換工法 (ちかんこうほう): Phương pháp thay đất\n• 薬液注入工法 (やくえきちゅうにゅうこうほう): Phương pháp phụt hoá chất\n• 圧密 (あつみつ): Cố kết"
+  },
+  {
+    "no": 10,
+    "question_vi": "Về xi măng dùng cho bê tông, mô tả nào sau đây KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Xi măng khi bị phong hoá thì khối lượng riêng (mật độ) giảm đi.",
+      "Xi măng khi tiếp xúc với nước sẽ toả ra nhiệt bay hơi và đông cứng dần.",
+      "Độ mịn của hạt xi măng gọi là độ nghiền mịn (粉末度), thường được biểu thị bằng diện tích bề mặt riêng.",
+      "Cường độ ở tuổi sớm của xi măng Portland thường lớn hơn xi măng lò cao loại B."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không thích hợp.\n(2) Sai: xi măng khi tiếp xúc với nước xảy ra phản ứng thủy hoá, toả ra NHIỆT THỦY HOÁ (水和熱) và đông cứng dần; \"nhiệt bay hơi\" (気化熱) là nhiệt bị hấp thụ khi chất lỏng bay hơi, không liên quan.\n(1) Đúng: xi măng hút hơi ẩm và CO₂ trong không khí (phong hoá) sẽ giảm khối lượng riêng, tăng lượng mất khi nung và giảm cường độ.\n(3) Đúng: độ mịn biểu thị bằng diện tích bề mặt riêng (cm²/g, phương pháp Blaine); càng mịn thì phát triển cường độ sớm càng nhanh.\n(4) Đúng: xi măng lò cao loại B có cường độ tuổi sớm nhỏ hơn nhưng cường độ dài hạn tốt; xi măng Portland thường phát triển cường độ sớm nhanh hơn.\nTừ vựng:\n• 水和熱 (すいわねつ): Nhiệt thủy hoá\n• 風化 (ふうか): Phong hoá\n• 粉末度 (ふんまつど): Độ mịn\n• 比表面積 (ひひょうめんせき): Diện tích bề mặt riêng\n• 高炉セメント (こうろセメント): Xi măng lò cao"
+  }
+]

@@ -1,0 +1,249 @@
+[
+  {
+    "no": 51,
+    "replace": [
+      [
+        "\u0002",
+        "「"
+      ],
+      [
+        "\u0003",
+        "」"
+      ],
+      [
+        "］［<ruby>性",
+        "］　…　［<ruby>性"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "［m_{3}/h］",
+        "［$\\mathrm{m^3/h}$］"
+      ]
+    ],
+    "question_vi": "Trong các tổ hợp \"Tên máy\" và \"Chỉ tiêu biểu thị tính năng\" của máy xây dựng dùng trong công trình xây dựng dưới đây, tổ hợp nào PHÙ HỢP?\n[Tên máy]　…　[Chỉ tiêu tính năng]",
+    "options_vi": [
+      "Máy phá bê tông (concrete breaker)　…　Công suất động cơ [kW]",
+      "Xe bơm bê tông　…　Năng lực bơm đổ [m³/h]",
+      "Cần trục (cẩu)　…　Chiều dài cần [m]",
+      "Máy rải bê tông nhựa (asphalt finisher)　…　Khối lượng [t]"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp phù hợp.\n(2) Đúng: tính năng của xe bơm bê tông được biểu thị bằng năng lực bơm đổ (lượng bê tông bơm được mỗi giờ, m³/h).\n(1) Sai: máy phá bê tông (dạng gắn trên máy xúc hoặc cầm tay) được biểu thị bằng khối lượng [kg], không phải công suất [kW].\n(3) Sai: cần trục được biểu thị bằng tải trọng nâng lớn nhất [t] (つり上げ荷重), không phải chiều dài cần.\n(4) Sai: máy rải bê tông nhựa được biểu thị bằng bề rộng rải [m] (舗装幅), không phải khối lượng.\nTừ vựng:\n• 性能表示 (せいのうひょうじ): Chỉ tiêu biểu thị tính năng\n• 打込み能力 (うちこみのうりょく): Năng lực bơm đổ (bê tông)\n• つり上げ荷重 (つりあげかじゅう): Tải trọng nâng\n• 舗装幅 (ほそうはば): Bề rộng rải mặt đường\n• 質量 (しつりょう): Khối lượng"
+  },
+  {
+    "no": 52,
+    "replace": [
+      [
+        "<ruby>接<rt>りん</rt></ruby>",
+        "<ruby>接<rt>せつ</rt></ruby>"
+      ]
+    ],
+    "question_vi": "Trong các mô tả về khảo sát trước (事前調査) để lập kế hoạch thi công dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Để vận chuyển vật tư thiết bị và xác nhận mặt bằng, tiến hành khảo sát tình trạng đường sá, đất dùng cho công trình, đất làm văn phòng công trường…",
+      "Để nắm điều kiện tự nhiên của công trường, tiến hành khảo sát địa chất, nước ngầm, nước rỉ (nước phun ra)…",
+      "Để xác nhận khối lượng công việc, tiến hành khảo sát sự phù hợp giữa nội dung bản vẽ thiết kế, bản chỉ dẫn kỹ thuật với hiện trường.",
+      "Để nắm môi trường lân cận, tiến hành khảo sát tình hình xung quanh công trường, các công trình lân cận, nguồn cung cấp nhân công…"
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: \"nguồn cung cấp nhân công\" (労務の供給元) là hạng mục khảo sát phục vụ kế hoạch điều phối (調達計画: nhân công, vật tư, máy móc), không phải để nắm môi trường lân cận. Khảo sát môi trường lân cận gồm: tình hình xung quanh, công trình lân cận, giao thông, nhà dân, nguồn gây ồn/rung…\n(1) Đúng: đường vận chuyển, đất công trình, đất văn phòng là khảo sát để vận chuyển vật tư và xác nhận mặt bằng.\n(2) Đúng: địa chất, nước ngầm, nước rỉ là điều kiện tự nhiên của công trường.\n(3) Đúng: đối chiếu bản vẽ thiết kế, bản chỉ dẫn với hiện trường để xác nhận khối lượng công việc.\n(Ghi chú: trong đề in Furigana của 近接 là \"きんりん\", app sửa thành cách đọc đúng \"きんせつ\".)\nTừ vựng:\n• 事前調査 (じぜんちょうさ): Khảo sát trước\n• 自然条件 (しぜんじょうけん): Điều kiện tự nhiên\n• 湧水 (ゆうすい): Nước rỉ, nước phun ra\n• 仕様書 (しようしょ): Bản chỉ dẫn kỹ thuật\n• 労務の供給元 (ろうむのきょうきゅうもと): Nguồn cung cấp nhân công"
+  },
+  {
+    "no": 53,
+    "replace": [
+      [
+        "さ`m",
+        "さ2 m"
+      ]
+    ],
+    "question_vi": "Trong các mô tả về biện pháp phòng ngừa nguy hiểm cho người lao động dưới đây, mô tả nào SAI theo Luật An toàn vệ sinh lao động?",
+    "options_vi": [
+      "Khi làm các công việc nâng, hạ hàng… bằng máy nâng kiểu kích (jack), phải đội mũ bảo hộ.",
+      "Khi làm việc ở nơi cao 2 m có nguy cơ rơi ngã mà khó bố trí sàn thao tác, phải căng lưới chống rơi và sử dụng dụng cụ chống rơi đạt tính năng yêu cầu.",
+      "Khi đào hở (đào lộ thiên), để phòng nguy hiểm do vật bay tới hoặc rơi xuống, phải đội mũ bảo hộ.",
+      "Khi lắp dựng, tháo dỡ… giàn giáo có kết cấu cao 1,5 m, về nguyên tắc phải bố trí thiết bị để móc an toàn dụng cụ chống rơi và phải sử dụng dụng cụ chống rơi đạt tính năng yêu cầu."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: nghĩa vụ bố trí thiết bị móc và sử dụng dụng cụ chống rơi khi lắp dựng/tháo dỡ giàn giáo theo Quy tắc ATVSLĐ áp dụng cho giàn giáo có kết cấu cao từ 2 m trở lên, không phải 1,5 m.\n(1) Đúng: công việc nâng/hạ hàng bằng máy nâng kiểu kích phải đội mũ bảo hộ.\n(2) Đúng: nơi cao từ 2 m trở lên có nguy cơ rơi ngã, nếu khó bố trí sàn thao tác thì phải căng lưới chống rơi, cho dùng dụng cụ chống rơi (Điều 518).\n(3) Đúng: công việc đào hở phải đội mũ bảo hộ để phòng vật bay/rơi (Điều 366).\nTừ vựng:\n• 墜落 (ついらく): Rơi ngã (từ trên cao)\n• 作業床 (さぎょうゆか): Sàn thao tác\n• 防網 (ぼうもう): Lưới chống rơi\n• 要求性能墜落制止用器具 (ようきゅうせいのうついらくせいしようきぐ): Dụng cụ chống rơi đạt tính năng yêu cầu (dây an toàn)\n• 保護帽 (ほごぼう): Mũ bảo hộ"
+  },
+  {
+    "no": 54,
+    "replace": [
+      [
+        "さ>m ",
+        "さ5 m "
+      ]
+    ],
+    "question_vi": "Trong các mô tả về những việc người sử dụng lao động (事業者) phải thực hiện để phòng ngừa nguy hiểm khi phá dỡ công trình bằng bê tông cao từ 5 m trở lên, mô tả nào SAI theo Luật An toàn vệ sinh lao động?",
+    "options_vi": [
+      "Cấm người không liên quan đến công việc đó vào khu vực đang phá dỡ.",
+      "Khi kéo lên hoặc hạ xuống dụng cụ, đồ nghề…, cho người lao động sử dụng dây treo, túi treo…",
+      "Quyết định phương pháp làm việc và bố trí người lao động, trực tiếp chỉ huy công việc.",
+      "Khi dự báo có nguy hiểm trong việc thực hiện công việc do thời tiết xấu như gió mạnh, mưa to…, dừng công việc đó."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: \"quyết định phương pháp làm việc, bố trí người lao động và trực tiếp chỉ huy công việc\" là nhiệm vụ của trưởng nhóm tác nghiệp (コンクリート造の工作物の解体等作業主任者, Quy tắc ATVSLĐ Điều 517-18), không phải việc người sử dụng lao động phải làm theo Điều 517-15.\n(1) Đúng: cấm người không liên quan vào khu vực phá dỡ (Điều 517-15).\n(2) Đúng: khi nâng/hạ dụng cụ phải cho dùng dây treo, túi treo (Điều 517-15).\n(4) Đúng: gió mạnh, mưa to… dự báo nguy hiểm thì phải dừng công việc (Điều 517-15).\nTừ vựng:\n• 解体作業 (かいたいさぎょう): Công việc phá dỡ\n• 立入禁止 (たちいりきんし): Cấm vào\n• つり袋 (つりぶくろ): Túi treo\n• 作業主任者 (さぎょうしゅにんしゃ): Trưởng nhóm tác nghiệp (người chủ nhiệm công việc)\n• 悪天候 (あくてんこう): Thời tiết xấu"
+  },
+  {
+    "no": 55,
+    "question_vi": "Trong các mô tả về đặc tính chất lượng và phương pháp thí nghiệm của mặt đường bê tông nhựa dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Để xác nhận thành phần hạt của vật liệu mặt đường bê tông nhựa, tiến hành thí nghiệm phân tích sàng.",
+      "Để xác nhận cường độ của nền đường (路床) làm mặt đường bê tông nhựa, tiến hành thí nghiệm đầm nén.",
+      "Để xác nhận hàm lượng nhựa và thành phần hạt tổng hợp, tiến hành thí nghiệm chiết nhựa (asphalt extraction).",
+      "Để xác nhận độ ổn định của hỗn hợp bê tông nhựa nóng, tiến hành thí nghiệm độ ổn định Marshall."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: cường độ (sức chịu tải) của nền đường được xác nhận bằng thí nghiệm CBR (hoặc thí nghiệm bàn nén – 平板載荷試験). Thí nghiệm đầm nén dùng để tìm độ ẩm tối ưu và khối lượng thể tích khô lớn nhất.\n(1) Đúng: thành phần hạt (粒度) của vật liệu xác nhận bằng thí nghiệm phân tích sàng.\n(3) Đúng: thí nghiệm chiết nhựa tách nhựa ra để xác định hàm lượng nhựa và thành phần hạt tổng hợp của cốt liệu.\n(4) Đúng: độ ổn định của hỗn hợp bê tông nhựa nóng xác nhận bằng thí nghiệm độ ổn định Marshall.\nTừ vựng:\n• 粒度 (りゅうど): Thành phần hạt\n• ふるい分け試験 (ふるいわけしけん): Thí nghiệm phân tích sàng\n• 路床 (ろしょう): Nền đường (lớp đất dưới móng)\n• 締固め試験 (しめかためしけん): Thí nghiệm đầm nén\n• 抽出試験 (ちゅうしゅつしけん): Thí nghiệm chiết (tách nhựa)"
+  },
+  {
+    "no": 56,
+    "replace": [
+      [
+        "JISA5308",
+        "JIS A 5308"
+      ],
+      [
+        "h<ruby>回",
+        "3 <ruby>回"
+      ],
+      [
+        "8<ruby>回",
+        "1 <ruby>回"
+      ],
+      [
+        "kg/m_{3}",
+        "$\\mathrm{kg/m^3}$ "
+      ],
+      [
+        "N/mm_{2}",
+        "$\\mathrm{N/mm^2}$ "
+      ]
+    ],
+    "question_vi": "Đối với kết quả thí nghiệm bê tông trộn sẵn (JIS A 5308) chỉ định cường độ danh định 21, độ sụt 12 cm, kết quả nào dưới đây KHÔNG thỏa mãn tiêu chuẩn đánh giá của từng hạng mục?",
+    "options_vi": [
+      "Kết quả thí nghiệm hàm lượng ion clorua là 0,1 kg/m³.",
+      "Kết quả thí nghiệm độ sụt là 15,0 cm.",
+      "Giá trị trung bình của kết quả thí nghiệm cường độ nén 3 lần là 21,5 N/mm².",
+      "Kết quả thí nghiệm cường độ nén 1 lần là 20,5 N/mm²."
+    ],
+    "explanation_vi": "Đáp án (2) là kết quả KHÔNG thỏa mãn.\n(2) Sai (không đạt): độ sụt chỉ định 12 cm (thuộc khoảng 8–18 cm) có sai số cho phép ±2,5 cm → phải nằm trong 9,5–14,5 cm; 15,0 cm vượt giới hạn.\n(1) Đúng (đạt): hàm lượng ion clorua phải ≤ 0,30 kg/m³; 0,1 kg/m³ đạt.\n(3) Đúng (đạt): trung bình 3 lần thử phải ≥ cường độ danh định 21 N/mm²; 21,5 đạt.\n(4) Đúng (đạt): kết quả 1 lần thử phải ≥ 85% cường độ danh định = 0,85 × 21 = 17,85 N/mm²; 20,5 đạt.\nTừ vựng:\n• 呼び強度 (よびきょうど): Cường độ danh định\n• レディーミクストコンクリート: Bê tông trộn sẵn (bê tông thương phẩm)\n• 塩化物イオン量 (えんかぶつイオンりょう): Hàm lượng ion clorua\n• 圧縮強度 (あっしゅくきょうど): Cường độ nén\n• 判定基準 (はんていきじゅん): Tiêu chuẩn đánh giá"
+  },
+  {
+    "no": 57,
+    "question_vi": "Trong các mô tả về biện pháp bảo vệ môi trường xung quanh công trường xây dựng dưới đây, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Tốc độ chạy của xe vận chuyển được lập kế hoạch hạn chế khi cần tùy theo tình trạng đường sá và khu vực lân cận, để phòng ngừa tiếng ồn và rung động.",
+      "Biện pháp chống ồn và rung khi dùng máy ủi đào, đẩy đất: không cho máy chịu tải quá sức, tránh chạy lùi tốc độ cao, phải vận hành cẩn thận.",
+      "Phương pháp chống ồn gồm biện pháp tại nguồn phát sinh, trên đường truyền và tại điểm tiếp nhận âm; trong công trình xây dựng, biện pháp tại điểm tiếp nhận âm được áp dụng rộng rãi.",
+      "Trong biện pháp chống ồn và rung, xem xét giảm giá trị tuyệt đối của tiếng ồn, rung động và rút ngắn thời gian phát sinh."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\n(3) Sai: trong công trình xây dựng, biện pháp tại điểm tiếp nhận âm (nhà dân xung quanh: cách âm cửa sổ…) thường không khả thi; cơ bản là biện pháp tại nguồn phát sinh (dùng máy ít ồn, ít rung, chọn phương pháp thi công) và trên đường truyền (tường chắn âm…).\n(1) Đúng: hạn chế tốc độ xe vận chuyển tùy tình trạng đường, khu vực để giảm ồn/rung.\n(2) Đúng: máy ủi không chịu tải quá sức, tránh lùi tốc độ cao, vận hành cẩn thận để giảm ồn/rung.\n(4) Đúng: giảm giá trị tuyệt đối của ồn/rung và rút ngắn thời gian phát sinh là hai hướng cơ bản.\nTừ vựng:\n• 環境保全対策 (かんきょうほぜんたいさく): Biện pháp bảo vệ môi trường\n• 押土 (おしど): Đẩy đất (bằng máy ủi)\n• 発生源 (はっせいげん): Nguồn phát sinh\n• 伝搬経路 (でんぱんけいろ): Đường truyền (âm, rung)\n• 受音点 (じゅおんてん): Điểm tiếp nhận âm"
+  },
+  {
+    "no": 58,
+    "replace": [
+      [
+        "\u0002",
+        "「"
+      ],
+      [
+        "\u0003",
+        "」"
+      ]
+    ],
+    "question_vi": "Vật liệu nào dưới đây THUỘC \"vật liệu xây dựng đặc định\" được quy định trong \"Luật về tái chế tài nguyên… đối với vật liệu dùng trong công trình xây dựng\" (Luật Tái chế xây dựng)?",
+    "options_vi": [
+      "Nhựa (plastic) thải",
+      "Bê tông nhựa (asphalt concrete)",
+      "Cao su phế liệu",
+      "Dầu thải"
+    ],
+    "explanation_vi": "Đáp án (2) là vật liệu thuộc vật liệu xây dựng đặc định.\n(2) Đúng (thuộc): bê tông nhựa (アスファルト・コンクリート) là một trong 4 loại vật liệu xây dựng đặc định.\n(1) Sai (không thuộc): nhựa thải là chất thải công nghiệp nhưng không phải vật liệu xây dựng đặc định.\n(3) Sai (không thuộc): cao su phế liệu không phải vật liệu xây dựng đặc định.\n(4) Sai (không thuộc): dầu thải không phải vật liệu xây dựng đặc định.\n→ 4 loại vật liệu xây dựng đặc định (Lệnh thi hành Luật Tái chế xây dựng Điều 1): bê tông, bê tông + sắt, gỗ, bê tông nhựa.\nTừ vựng:\n• 建設リサイクル法 (けんせつリサイクルほう): Luật Tái chế xây dựng\n• 特定建設資材 (とくていけんせつしざい): Vật liệu xây dựng đặc định\n• 再資源化 (さいしげんか): Tái chế thành tài nguyên\n• 廃プラスチック (はいプラスチック): Nhựa thải\n• 廃油 (はいゆ): Dầu thải"
+  },
+  {
+    "no": 59,
+    "replace": [
+      [
+        "aつ",
+        "4つ"
+      ],
+      [
+        "8つ",
+        "1つ"
+      ],
+      [
+        "`つ",
+        "2つ"
+      ],
+      [
+        "hつ",
+        "3つ"
+      ]
+    ],
+    "question_vi": "Trong 4 mô tả ①～④ về công việc của máy xây dựng dưới đây, SỐ mô tả phù hợp là bao nhiêu?\n① Workability là khả năng di chuyển của máy xây dựng, thường được đánh giá bằng chỉ số cone.\n② Rippability là mức độ có thể làm việc bằng răng xới (ripper) lắp trên máy ủi cỡ lớn.\n③ Năng lực làm việc của máy làm đất được biểu thị bằng khối lượng công việc trung bình mỗi giờ của máy đơn lẻ hoặc tổ hợp máy.\n④ Hiệu suất làm việc của xe ben thay đổi theo điều kiện dọc tuyến đường vận chuyển, tình trạng mặt đường, ban ngày hay ban đêm…",
+    "options_vi": [
+      "1 mô tả",
+      "2 mô tả",
+      "3 mô tả",
+      "4 mô tả"
+    ],
+    "explanation_vi": "Đáp án (3): có 3 mô tả phù hợp (②, ③, ④).\n① Sai: khả năng di chuyển của máy xây dựng trên nền đất là \"trafficability\" (トラフィカビリティー), đánh giá bằng chỉ số cone. \"Workability\" (ワーカビリティー) là tính dễ thi công của bê tông tươi.\n② Đúng: rippability là mức độ đất đá có thể xới được bằng ripper lắp sau máy ủi cỡ lớn (đánh giá qua tốc độ sóng đàn hồi).\n③ Đúng: năng lực làm việc của máy làm đất biểu thị bằng khối lượng công việc trung bình mỗi giờ (m³/h) của máy đơn lẻ hoặc tổ hợp.\n④ Đúng: hiệu suất xe ben phụ thuộc điều kiện dọc tuyến, mặt đường, ngày/đêm…\n→ Số mô tả phù hợp = 3 → (3).\nTừ vựng:\n• トラフィカビリティー: Khả năng di chuyển của máy trên nền đất\n• コーン指数 (コーンしすう): Chỉ số cone\n• リッパ: Răng xới (ripper)\n• 作業能力 (さぎょうのうりょく): Năng lực làm việc\n• 作業効率 (さぎょうこうりつ): Hiệu suất làm việc"
+  },
+  {
+    "no": 60,
+    "replace": [
+      [
+        "。.;/i",
+        "。"
+      ],
+      [
+        ".〜iに",
+        "イ～ニに"
+      ],
+      [
+        "［.］",
+        "［イ］"
+      ],
+      [
+        "［;］",
+        "［ロ］"
+      ],
+      [
+        "［/］",
+        "［ハ］"
+      ],
+      [
+        "［i］",
+        "［ニ］"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ]
+    ],
+    "cols": "イロハニ",
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn về việc lập kế hoạch thi công dưới đây, tổ hợp nào phù hợp?\n・Kế hoạch kỹ thuật thi công có nội dung chính là kế hoạch tác nghiệp và [イ].\n・Kế hoạch công trình tạm có nội dung chính là [ロ] và văn phòng công trường.\n・Kế hoạch điều phối (調達計画) có nội dung chính là [ハ] và kế hoạch vật tư.\n・Kế hoạch quản lý có nội dung chính là kế hoạch quản lý chất lượng và [ニ].",
+    "options_vi": [
+      "(イ) Kế hoạch nhân công　(ロ) Đường công vụ　(ハ) Kế hoạch an toàn vệ sinh　(ニ) Kế hoạch công trình tạm trực tiếp",
+      "(イ) Kế hoạch tiến độ　(ロ) Kế hoạch vốn　(ハ) Kế hoạch máy móc　(ニ) Kế hoạch công trình tạm trực tiếp",
+      "(イ) Kế hoạch nhân công　(ロ) Kế hoạch vốn　(ハ) Kế hoạch an toàn vệ sinh　(ニ) Kế hoạch bảo vệ môi trường",
+      "(イ) Kế hoạch tiến độ　(ロ) Đường công vụ　(ハ) Kế hoạch máy móc　(ニ) Kế hoạch bảo vệ môi trường"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp phù hợp.\nPhân loại kế hoạch thi công:\n・Kế hoạch kỹ thuật thi công (施工技術計画): kế hoạch tác nghiệp, (イ) kế hoạch tiến độ (工程計画).\n・Kế hoạch công trình tạm (仮設備計画): (ロ) đường công vụ (工事用道路), văn phòng công trường, bãi vật liệu… (công trình tạm trực tiếp/gián tiếp).\n・Kế hoạch điều phối (調達計画): kế hoạch nhân công, (ハ) kế hoạch máy móc (機械計画), kế hoạch vật tư.\n・Kế hoạch quản lý (管理計画): kế hoạch quản lý chất lượng, (ニ) kế hoạch bảo vệ môi trường (環境保全計画), kế hoạch an toàn vệ sinh…\n(4) Đúng: (イ) tiến độ, (ロ) đường công vụ, (ハ) máy móc, (ニ) bảo vệ môi trường – khớp phân loại trên.\n(1) Sai: kế hoạch nhân công thuộc kế hoạch điều phối, không thuộc kế hoạch kỹ thuật; an toàn vệ sinh thuộc kế hoạch quản lý; công trình tạm trực tiếp thuộc kế hoạch công trình tạm.\n(2) Sai: kế hoạch vốn (資金計画) không thuộc kế hoạch công trình tạm; (ニ) công trình tạm trực tiếp không thuộc kế hoạch quản lý.\n(3) Sai: (イ) nhân công, (ロ) vốn, (ハ) an toàn vệ sinh đều đặt sai nhóm.\nTừ vựng:\n• 施工技術計画 (せこうぎじゅつけいかく): Kế hoạch kỹ thuật thi công\n• 仮設備計画 (かりせつびけいかく): Kế hoạch công trình tạm\n• 調達計画 (ちょうたつけいかく): Kế hoạch điều phối (nhân công, máy, vật tư)\n• 工程計画 (こうていけいかく): Kế hoạch tiến độ\n• 環境保全計画 (かんきょうほぜんけいかく): Kế hoạch bảo vệ môi trường"
+  }
+]

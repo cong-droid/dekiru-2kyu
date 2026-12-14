@@ -1,0 +1,132 @@
+[
+  {
+    "no": 31,
+    "question_vi": "Trong các mô tả về thi công nạo vét bằng gầu ngoạm (グラブ浚渫), mô tả nào PHÙ HỢP?",
+    "options_vi": [
+      "Tàu nạo vét gầu ngoạm không thể dùng để nạo vét phía trước các công trình như tường bến cảng hoặc ở những nơi chật hẹp.",
+      "So với tàu nạo vét hút bùn (ポンプ浚渫船), tàu nạo vét gầu ngoạm khó hoàn thiện mặt đáy cho bằng phẳng.",
+      "Khảo sát nghiệm thu kích thước hoàn thành dùng máy đo sâu hồi âm, nhưng không được tiến hành trong lúc tàu nạo vét gầu ngoạm còn ở hiện trường.",
+      "Khi nạo vét gầu ngoạm, để hoàn thiện diện tích theo kế hoạch đến một độ sâu nhất định thì không được đào dư (余掘)."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả phù hợp.\n(2) Đúng: gầu ngoạm đào từng gầu một nên đáy sau nạo vét lồi lõm, khó hoàn thiện phẳng hơn so với tàu hút bùn (hút liên tục bằng đầu cắt xoay).\n(1) Sai: tàu gầu ngoạm thích hợp nạo vét trước tường bến (岸壁) và nơi chật hẹp, vì gầu được thả thẳng đứng, thao tác chính xác ở sát công trình.\n(3) Sai: khảo sát nghiệm thu (出来形確認測量) bằng máy đo sâu hồi âm nên làm trong khi tàu nạo vét còn ở hiện trường, để nếu chỗ nào chưa đủ độ sâu thì nạo vét bổ sung ngay.\n(4) Sai: vì mặt đáy lồi lõm, phải đào dư (余掘) một lượng nhất định để toàn bộ diện tích đạt độ sâu thiết kế.\nTừ vựng:\n• 浚渫 (しゅんせつ): Nạo vét\n• 岸壁 (がんぺき): Tường bến cảng\n• 出来形 (できがた): Kích thước/hình dạng hoàn thành\n• 音響測深機 (おんきょうそくしんき): Máy đo sâu hồi âm\n• 余掘 (よぼり): Đào dư"
+  },
+  {
+    "no": 32,
+    "question_vi": "Trong các mô tả về thi công kết cấu tầng trên đường ray (軌道) trong công trình đường sắt, mô tả nào KHÔNG PHÙ HỢP?",
+    "options_vi": [
+      "Lớp đá ba-lát (バラスト道床) chọn đá dăm cứng chắc, chịu mài mòn tốt và có khối lượng đơn vị thể tích lớn.",
+      "Lớp đá ba-lát rẻ, dễ thi công và bảo dưỡng, không cần sửa chữa・khôi phục đường ray định kỳ.",
+      "Mặt nền đường (路床) phải tạo dốc thoát nước ngang, loại bỏ đá cuội・rễ cây… gần bề mặt và hoàn thiện phẳng.",
+      "Tà vẹt (マクラギ) chọn loại có cường độ đủ để chịu tải trọng đoàn tàu và có tuổi thọ dài."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: lớp đá ba-lát tuy rẻ, dễ thi công・bảo dưỡng nhưng đá bị lún, xô lệch, vỡ vụn dưới tải trọng tàu lặp lại, làm hình học đường ray biến dạng → BẮT BUỘC phải sửa chữa・chỉnh đường ray định kỳ (chèn đá, nâng chỉnh…).\n(1) Đúng: đá ba-lát phải cứng, bền mài mòn, nặng (khối lượng đơn vị thể tích lớn) để giữ ổn định tà vẹt và phân bố tải.\n(3) Đúng: mặt nền đường tạo dốc ngang để thoát nước, dọn sạch đá cuội・rễ cây rồi hoàn thiện phẳng.\n(4) Đúng: tà vẹt phải đủ cường độ đỡ tải trọng tàu và bền lâu.\nTừ vựng:\n• 軌道 (きどう): Đường ray (kết cấu tầng trên)\n• 道床 (どうしょう): Lớp đệm đường ray (ba-lát)\n• 路床 (ろしょう): Nền đường\n• 排水勾配 (はいすいこうばい): Độ dốc thoát nước\n• 耐用年数 (たいようねんすう): Tuổi thọ sử dụng"
+  },
+  {
+    "no": 33,
+    "question_vi": "Trong các mô tả về tổ chức đảm bảo an toàn khi thi công trong phạm vi tuyến đường sắt đang khai thác (tuyến thông thường 在来線), mô tả nào KHÔNG PHÙ HỢP?",
+    "options_vi": [
+      "Người phụ trách tác nghiệp đường ray (軌道作業責任者) phải bố trí thường trực một người chuyên trách cho mỗi nhóm tác nghiệp.",
+      "Khi người canh tàu (列車見張員) không đảm bảo được cự ly quan sát, phải bố trí người canh tàu trung gian (中継見張員).",
+      "Người quản lý công trình (工事管理者) phải bố trí thường trực một người chuyên trách cho mỗi công trường.",
+      "Ngay cả khi không thi công cắt điện đường dây tiếp xúc (き電停止), cũng phải bố trí người phụ trách cắt điện (停電責任者)."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: người phụ trách cắt điện (停電責任者) chỉ cần bố trí khi tiến hành công việc có cắt điện đường dây tiếp xúc (き電停止工事), để làm thủ tục xin cắt điện, xác nhận đã cắt, nối đất… Không cắt điện thì không cần bố trí.\n(1) Đúng: theo quy định an toàn thi công trên tuyến đang khai thác, 軌道作業責任者 được bố trí chuyên trách, thường trực cho từng nhóm tác nghiệp.\n(2) Đúng: khi tầm nhìn không đủ (đường cong, hầm…), phải bố trí thêm 中継見張員 để truyền tín hiệu tàu đến kịp thời.\n(3) Đúng: 工事管理者 được bố trí chuyên trách, thường trực cho từng công trường.\nTừ vựng:\n• 営業線 (えいぎょうせん): Tuyến đường sắt đang khai thác\n• 保安体制 (ほあんたいせい): Tổ chức đảm bảo an toàn\n• 列車見張員 (れっしゃみはりいん): Người canh tàu\n• き電停止 (きでんていし): Cắt điện đường dây cấp điện (tiếp xúc)\n• 停電責任者 (ていでんせきにんしゃ): Người phụ trách cắt điện"
+  },
+  {
+    "no": 34,
+    "question_vi": "Trong các mô tả về thi công phương pháp khiên đào (シールド工法), mô tả nào KHÔNG PHÙ HỢP?",
+    "options_vi": [
+      "Máy khiên gồm phần mũi (フード部), phần dầm (ガーダー部) và phần đuôi (テール部), mỗi phần có vai trò riêng.",
+      "Máy khiên được đẩy tiến bằng kích đặt ở phần mũi (フード部), và công tác vỏ hầm bằng các đốt vỏ (セグメント) được thực hiện ở phần đuôi.",
+      "Để ngăn đất đá xung quanh bị nới lỏng và lún sau khi khiên đào qua, bơm vữa… vào phía ngoài chu vi các đốt vỏ.",
+      "Khi đào khiên phải chú ý sự thay đổi của loại đất, chiều dày lớp phủ…, không để lấy đất đào vào quá nhiều."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG phù hợp.\n(2) Sai: kích đẩy (シールドジャッキ) được bố trí ở phần dầm (ガーダー部), tì vào các đốt vỏ đã lắp để đẩy máy tiến. Phần mũi (フード部) là nơi lắp đầu cắt để đào đất, giữ ổn định gương đào. Lắp đốt vỏ (覆工) làm ở phần đuôi (テール部) là đúng.\n(1) Đúng: khiên gồm 3 phần フード部 (đào), ガーダー部 (đặt kích, thiết bị, chịu lực), テール部 (lắp đốt vỏ).\n(3) Đúng: bơm vữa lấp khe sau đốt vỏ (裏込め注入) để lấp khoảng hở đuôi, chống nới lỏng và lún mặt đất.\n(4) Đúng: lấy đất quá nhiều làm sụt gương đào, lún mặt đất → quản lý lượng đất đào theo điều kiện địa chất, chiều dày lớp phủ.\nTừ vựng:\n• シールド工法 (シールドこうほう): Phương pháp khiên đào\n• セグメント: Đốt vỏ hầm (tấm lắp ghép)\n• 覆工 (ふっこう): Vỏ hầm (công tác lót vỏ)\n• 地山 (じやま): Đất đá tự nhiên xung quanh\n• 土被り (どかぶり): Chiều dày lớp đất phủ"
+  },
+  {
+    "no": 35,
+    "question_vi": "Trong các mô tả về thi công lắp đặt ống cấp nước (上水道), mô tả nào PHÙ HỢP?",
+    "options_vi": [
+      "Khi lắp đặt ống, ống có đầu loe (受口) thì quay đầu loe về phía thấp.",
+      "Ống gang dẻo (ダクタイル鋳鉄管) được đặt sao cho ký hiệu đường kính ống, ký hiệu năm sản xuất quay xuống dưới.",
+      "Nơi bảo quản ống PVC (塩化ビニル管) nên chọn chỗ thông gió tốt, không bị ánh nắng trực tiếp chiếu vào.",
+      "Việc cắt ống gang, tiêu chuẩn là cắt bằng máy cắt đối với cả ống thẳng và ống phụ kiện (ống định hình)."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả phù hợp.\n(3) Đúng: ống PVC bị lão hoá, biến dạng do tia tử ngoại và nhiệt → bảo quản nơi thoáng gió, tránh nắng trực tiếp (che phủ), xa nguồn nhiệt.\n(1) Sai: ống có đầu loe phải quay đầu loe về phía CAO (thường lắp từ thấp lên cao), giúp đặt ống và nối dễ, ổn định.\n(2) Sai: ống gang dẻo đặt sao cho ký hiệu (đường kính, năm sản xuất…) quay LÊN trên để dễ kiểm tra.\n(4) Sai: chỉ cắt ống thẳng bằng máy cắt; ống định hình (異形管) về nguyên tắc KHÔNG được cắt.\nTừ vựng:\n• 布設 (ふせつ): Lắp đặt (đường ống)\n• 受口 (うけぐち): Đầu loe (đầu nối ống)\n• ダクタイル鋳鉄管 (ダクタイルちゅうてつかん): Ống gang dẻo\n• 塩化ビニル管 (えんかビニルかん): Ống nhựa PVC\n• 異形管 (いけいかん): Ống phụ kiện (cút, tê…)"
+  },
+  {
+    "no": 36,
+    "replace": [
+      ["下<rt>か</rt></ruby><ruby>記<rt>き</rt></ruby>の.，;の", "下<rt>か</rt></ruby><ruby>記<rt>き</rt></ruby>のイ，ロの"],
+      ["どれか。.", "どれか。\nイ　"],
+      ["する。.;", "する。"],
+      ["する。;", "する。\nロ　"],
+      ["", "　…　"],
+      ["", "　…　"]
+    ],
+    "cols": "イロ",
+    "question_vi": "Về phương pháp cải tạo (phục hồi) cống thoát nước thải (下水道管渠), tổ hợp giữa mô tả (イ), (ロ) dưới đây và tên phương pháp, tổ hợp nào PHÙ HỢP?\n(イ) Kéo luồn vào trong cống cũ các ống đúc sẵn tại nhà máy có đường kính nhỏ hơn cống cũ, rồi bơm vật liệu lấp đầy như vữa… vào khe hở để tạo thành cống mới.\n(ロ) Ghép khớp các tấm vật liệu nhựa PVC cứng… làm lớp bề mặt bên trong cống cũ, rồi bơm vật liệu lấp đầy như vữa… vào khe hở giữa ống nhựa đó và cống cũ để tạo thành cống mới.",
+    "options_vi": [
+      "(イ) Phương pháp ống lồng (さや管工法)　(ロ) Phương pháp tạo ống tại chỗ (製管工法)",
+      "(イ) Phương pháp định hình (形成工法)　(ロ) Phương pháp tạo ống tại chỗ (製管工法)",
+      "(イ) Phương pháp tạo ống tại chỗ (製管工法)　(ロ) Phương pháp định hình (形成工法)",
+      "(イ) Phương pháp ống lồng (さや管工法)　(ロ) Phương pháp định hình (形成工法)"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp phù hợp.\n(イ) = さや管工法 (phương pháp ống lồng): kéo/đẩy ống chế tạo sẵn (đường kính nhỏ hơn) vào trong cống cũ rồi bơm vữa lấp khe hở.\n(ロ) = 製管工法 (phương pháp tạo ống tại chỗ): ghép các dải/tấm PVC cứng thành ống ngay trong cống cũ (かん合 = ghép khớp), rồi bơm vữa vào khe giữa ống nhựa và cống cũ.\n形成工法 (phương pháp định hình) là đưa vật liệu ống mềm (nhựa nhiệt dẻo, ống tẩm nhựa nhiệt rắn…) vào cống cũ, dùng áp lực hơi・nước làm nở áp sát thành cống rồi cho cứng lại bằng nhiệt hoặc ánh sáng — không bơm vữa vào khe hở.\n→ (2), (3), (4) có ít nhất một vế sai.\nTừ vựng:\n• 管渠 (かんきょ): Cống, đường ống thoát nước\n• 更生工法 (こうせいこうほう): Phương pháp cải tạo (phục hồi) ống\n• さや管工法 (さやかんこうほう): Phương pháp ống lồng\n• 製管工法 (せいかんこうほう): Phương pháp tạo ống tại chỗ\n• 充塡材 (じゅうてんざい): Vật liệu lấp đầy"
+  },
+  {
+    "no": 37,
+    "replace": [
+      ["が_<ruby>時", "が 8 <ruby>時"],
+      ["とも8<ruby>時", "とも 1 <ruby>時"],
+      ["として8<ruby>年", "として 1 <ruby>年"],
+      ["については360 ", "については 360 "]
+    ],
+    "question_vi": "Trong các mô tả về thời giờ làm việc, nghỉ giải lao, mô tả nào SAI theo Luật Tiêu chuẩn Lao động?",
+    "options_vi": [
+      "Khi thời giờ làm việc vượt quá 8 giờ, người sử dụng lao động phải cho nghỉ giải lao ít nhất 1 giờ vào giữa thời giờ làm việc.",
+      "Khi người sử dụng lao động kéo dài thời giờ làm việc, phải trả lương làm thêm (割増賃金) cho phần thời gian lao động đó.",
+      "Thời gian người sử dụng lao động được cho làm thêm trong phạm vi làm thêm giờ có thể dự kiến thông thường, về nguyên tắc giới hạn 360 giờ đối với 1 năm.",
+      "Khi có nhu cầu tạm thời do thiên tai hoặc lý do bất khả kháng khác, người sử dụng lao động được kéo dài thời giờ làm việc không giới hạn."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: theo Điều 33 khoản 1 Luật Tiêu chuẩn Lao động, khi có nhu cầu tạm thời do thiên tai… người sử dụng lao động phải được cơ quan hành chính (労働基準監督署長) cho phép (gấp thì báo cáo sau), và chỉ được kéo dài 「その必要の限度において」 (trong giới hạn cần thiết), không phải không giới hạn.\n(1) Đúng: Điều 34 — làm quá 6 giờ thì nghỉ ít nhất 45 phút, quá 8 giờ thì nghỉ ít nhất 1 giờ, cho nghỉ giữa giờ làm.\n(2) Đúng: Điều 37 — làm thêm giờ, ngày nghỉ, ban đêm phải trả lương tăng thêm (割増賃金).\n(3) Đúng: Điều 36 khoản 4 — giới hạn làm thêm theo thoả thuận 36 (36協定) về nguyên tắc là 45 giờ/tháng, 360 giờ/năm.\nTừ vựng:\n• 休憩時間 (きゅうけいじかん): Thời gian nghỉ giải lao\n• 割増賃金 (わりましちんぎん): Lương làm thêm (có phụ trội)\n• 時間外労働 (じかんがいろうどう): Làm thêm giờ\n• 限度 (げんど): Giới hạn\n• 延長 (えんちょう): Kéo dài"
+  },
+  {
+    "no": 38,
+    "replace": [["</ruby>18 ", "</ruby> 18 "]],
+    "question_vi": "Trong các mô tả về việc sử dụng lao động vị thành niên và lao động nữ, mô tả nào SAI theo Luật Tiêu chuẩn Lao động?",
+    "options_vi": [
+      "Cha mẹ (người có quyền nuôi dưỡng) hoặc người giám hộ phải ký kết hợp đồng lao động thay cho người chưa thành niên.",
+      "Cha mẹ (người có quyền nuôi dưỡng) hoặc người giám hộ không được nhận tiền lương thay cho người chưa thành niên.",
+      "Người sử dụng lao động không được giao cho người chưa đủ 18 tuổi công việc vệ sinh, tra dầu, kiểm tra hoặc sửa chữa phần nguy hiểm của máy đang vận hành.",
+      "Người sử dụng lao động không được giao cho lao động nữ, kể cả từ đủ 18 tuổi trở lên, công việc đào bằng sức người trong số các công việc làm trong hầm lò."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: Điều 58 khoản 1 Luật Tiêu chuẩn Lao động quy định cha mẹ hoặc người giám hộ KHÔNG ĐƯỢC ký kết hợp đồng lao động thay cho người chưa thành niên (người chưa thành niên tự ký, có sự đồng ý của người đại diện).\n(2) Đúng: Điều 59 — người chưa thành niên tự nhận lương; cha mẹ・người giám hộ không được nhận thay.\n(3) Đúng: Điều 62 và Quy tắc tiêu chuẩn lao động người vị thành niên (年少者労働基準規則 Điều 8) cấm người dưới 18 tuổi làm vệ sinh, tra dầu, kiểm tra, sửa chữa phần nguy hiểm của máy đang chạy.\n(4) Đúng: Điều 64-2 và Quy tắc tiêu chuẩn lao động nữ (女性労働基準規則 Điều 1) cấm mọi lao động nữ từ 18 tuổi trở lên làm công việc đào bằng sức người, nổ mìn… trong hầm lò.\nTừ vựng:\n• 親権者 (しんけんしゃ): Người có quyền nuôi dưỡng (cha mẹ)\n• 後見人 (こうけんにん): Người giám hộ\n• 未成年者 (みせいねんしゃ): Người chưa thành niên\n• 労働契約 (ろうどうけいやく): Hợp đồng lao động\n• 坑内 (こうない): Trong hầm lò"
+  },
+  {
+    "no": 39,
+    "replace": [
+      ["が8t ", "が 1 t "],
+      ["が>t ", "が 5 t "]
+    ],
+    "question_vi": "Trong các công việc mà người sử dụng lao động phải tổ chức đào tạo đặc biệt (特別の教育) cho người lao động, công việc nào KHÔNG thuộc diện này theo Luật An toàn Vệ sinh Lao động?",
+    "options_vi": [
+      "Công việc vận hành cần trục di động có tải trọng nâng dưới 1 t",
+      "Công việc lắp dựng, tháo dỡ hệ đà giáo chống cốp pha",
+      "Công việc hàn hồ quang",
+      "Công việc vận hành cần trục có tải trọng nâng dưới 5 t"
+    ],
+    "explanation_vi": "Đáp án (2) là công việc KHÔNG thuộc diện đào tạo đặc biệt.\n(2) Không thuộc: lắp dựng・tháo dỡ đà giáo chống cốp pha (型枠支保工) là công việc phải bố trí người chỉ huy tác nghiệp (作業主任者) được tuyển chọn từ người đã hoàn thành khoá đào tạo kỹ năng (技能講習) (Điều 14 Luật ATVSLĐ, Điều 6 khoản 14 Lệnh thi hành), không phải đối tượng 特別教育.\n(1) Thuộc: vận hành cần trục di động tải trọng nâng dưới 1 t (Quy tắc ATVSLĐ 安衛則 Điều 36 khoản 16).\n(3) Thuộc: hàn hồ quang (安衛則 Điều 36 khoản 3).\n(4) Thuộc: vận hành cần trục (クレーン) tải trọng nâng dưới 5 t (安衛則 Điều 36 khoản 15).\nCơ sở: Điều 59 khoản 3 Luật ATVSLĐ — khi giao công việc nguy hiểm・có hại theo quy định, phải đào tạo đặc biệt.\nTừ vựng:\n• 特別の教育 (とくべつのきょういく): Đào tạo đặc biệt (an toàn)\n• つり上げ荷重 (つりあげかじゅう): Tải trọng nâng\n• 移動式クレーン (いどうしきクレーン): Cần trục di động\n• 型枠支保工 (かたわくしほこう): Hệ đà giáo chống cốp pha\n• アーク溶接 (アークようせつ): Hàn hồ quang"
+  },
+  {
+    "no": 40,
+    "question_vi": "Trong các mô tả về Luật Ngành Xây dựng (建設業法), mô tả nào SAI?",
+    "options_vi": [
+      "Người tham gia thi công công trình xây dựng tại công trường phải tuân theo chỉ đạo mà kỹ sư phụ trách chính (主任技術者) hoặc kỹ sư giám sát (監理技術者) đưa ra trong phạm vi nhiệm vụ.",
+      "Khi nhà thầu chính định ra các hạng mục mà mình phải quyết định, như chi tiết tiến độ cần thiết để thi công công trình đã nhận thầu, phải hỏi ý kiến nhà thầu phụ trước.",
+      "Nhà thầu xây dựng đặc định nhận thầu trực tiếp từ chủ đầu tư, khi giá trị hợp đồng thầu phụ từ mức do Lệnh chính phủ quy định trở lên, phải bố trí kỹ sư giám sát (監理技術者).",
+      "Khi ký kết hợp đồng nhận thầu, nhà thầu xây dựng có thể lập dự toán chỉ với bảng chi tiết chi phí vật liệu, nhân công… của các hạng mục công việc chính."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: Điều 20 khoản 1 Luật Ngành Xây dựng yêu cầu nhà thầu cố gắng lập dự toán ghi rõ chi tiết chi phí vật liệu, nhân công và chi phí khác cho TỪNG LOẠI công việc (工事の種別ごと), cùng số ngày cần cho từng công đoạn — không phải chỉ các hạng mục chính.\n(1) Đúng: Điều 26-4 khoản 2 — người làm việc tại công trường phải tuân theo chỉ đạo của 主任技術者・監理技術者.\n(2) Đúng: Điều 24-2 — nhà thầu chính phải nghe ý kiến nhà thầu phụ trước khi định chi tiết tiến độ, phương pháp thi công…\n(3) Đúng: Điều 26 khoản 2 — nhà thầu đặc định nhận thầu trực tiếp, tổng giá trị thầu phụ từ mức theo Lệnh chính phủ trở lên (hiện là 5.000 vạn yên; công trình kiến trúc tổng hợp 8.000 vạn yên) phải bố trí 監理技術者.\nTừ vựng:\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ sư phụ trách chính\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ sư giám sát\n• 元請負人 (もとうけおいにん): Nhà thầu chính\n• 下請負人 (したうけおいにん): Nhà thầu phụ\n• 見積り (みつもり): Dự toán, báo giá"
+  }
+]

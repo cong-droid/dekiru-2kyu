@@ -1,0 +1,169 @@
+[
+  {
+    "no": 11,
+    "replace": [
+      [
+        "は，> <ruby>秒",
+        "は，5 <ruby>秒"
+      ]
+    ],
+    "question_vi": "Trong các mô tả về những điểm cần lưu ý khi đầm chặt bê tông bằng đầm dùi (vibrator dạng que), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Để không sinh ra phần bê tông chưa lấp đầy trong ván khuôn, di chuyển đầm dùi theo phương ngang bên trong bê tông.",
+      "Để lớp trên và lớp dưới liên kết thành một khối, cắm đầm dùi xuống lớp bê tông bên dưới khoảng 10 cm.",
+      "Thời gian rung tại mỗi vị trí cắm đầm khoảng từ 5 giây đến 15 giây.",
+      "Rút đầm dùi lên từ từ để không để lại lỗ trong bê tông."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: không được dùng đầm dùi để kéo/di chuyển bê tông theo phương ngang vì sẽ gây phân tầng (材料分離). Đầm dùi phải cắm thẳng đứng, cách đều nhau (khoảng ≤ 50 cm), còn việc đổ bê tông phải đổ gần vị trí cuối cùng.\n(2) Đúng: cắm sâu vào lớp dưới khoảng 10 cm để hai lớp liền khối, tránh mạch ngừng lạnh.\n(3) Đúng: thời gian rung mỗi vị trí khoảng 5～15 giây, đến khi mặt bê tông có lớp vữa nổi lên và bóng.\n(4) Đúng: rút đầm từ từ để bê tông kịp lấp lại, không để lại lỗ rỗng.\nTừ vựng:\n• 棒状バイブレータ (ぼうじょうバイブレータ): Đầm dùi (vibrator dạng que)\n• 締固め (しめかため): Đầm chặt\n• 未充塡 (みじゅうてん): Chưa lấp đầy\n• 横移動 (よこいどう): Di chuyển ngang\n• 材料分離 (ざいりょうぶんり): Phân tầng vật liệu"
+  },
+  {
+    "no": 12,
+    "replace": [
+      [
+        "が>℃",
+        "が5 ℃"
+      ]
+    ],
+    "question_vi": "Trong các mô tả về các loại bê tông dưới đây, mô tả nào phù hợp?",
+    "options_vi": [
+      "Thi công theo bê tông mùa lạnh được thực hiện khi dự kiến nhiệt độ trung bình ngày xuống 5℃ trở xuống.",
+      "Với bê tông khối lớn, cần chú ý đến nứt do ứng suất nén sinh ra bởi nhiệt thủy hóa của xi măng.",
+      "Bê tông siêu dẻo hóa (流動化コンクリート) là bê tông tươi đã trộn sẵn được thêm phụ gia chậm đông kết để tăng độ chảy, độ sụt về nguyên tắc ≤ 18 cm.",
+      "Bê tông nở là bê tông nhờ hiệu ứng nở mà ngăn chặn sự phát sinh và mở rộng vết nứt do thay đổi thể tích."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả phù hợp.\n(4) Đúng: bê tông nở (dùng phụ gia nở 膨張材) bù lại co ngót khô/co ngót nhiệt → hạn chế phát sinh và mở rộng vết nứt.\n(1) Sai: theo Tiêu chuẩn thi công bê tông, thi công theo bê tông mùa lạnh khi dự kiến nhiệt độ trung bình ngày ≤ 4℃ (không phải 5℃).\n(2) Sai: ở bê tông khối lớn, nhiệt thủy hóa làm chênh lệch nhiệt độ trong–ngoài và bị kiềm chế → sinh ỨNG SUẤT KÉO (引張応力) gây nứt nhiệt, không phải ứng suất nén.\n(3) Sai: bê tông siêu dẻo hóa được thêm PHỤ GIA SIÊU DẺO (流動化剤), không phải phụ gia chậm đông kết (遅延剤). Độ sụt sau khi siêu dẻo hóa về nguyên tắc ≤ 18 cm là đúng.\nTừ vựng:\n• 寒中コンクリート (かんちゅうコンクリート): Bê tông mùa lạnh\n• マスコンクリート: Bê tông khối lớn\n• 水和熱 (すいわねつ): Nhiệt thủy hóa\n• 流動化剤 (りゅうどうかざい): Phụ gia siêu dẻo (làm chảy)\n• 膨張コンクリート (ぼうちょうコンクリート): Bê tông nở"
+  },
+  {
+    "no": 13,
+    "question_vi": "Trong các mô tả về gia công và lắp dựng cốt thép, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Gia công cốt thép được thực hiện bằng cách nung nóng.",
+      "Tại các điểm giao nhau quan trọng giữa các thanh thép, buộc chặt bằng dây thép mềm (dây kẽm ủ).",
+      "Không được uốn thẳng lại (uốn ngược) cốt thép đã gia công uốn.",
+      "Con kê tiếp xúc với ván khuôn dùng loại bằng vữa hoặc bằng bê tông."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG phù hợp.\n(1) Sai: về nguyên tắc cốt thép phải gia công ở NHIỆT ĐỘ THƯỜNG (常温加工). Nung nóng làm thay đổi tính chất cơ học của thép.\n(2) Đúng: các điểm giao nhau quan trọng buộc bằng dây thép mềm đường kính ≥ 0,8 mm để cốt thép không xê dịch khi đổ bê tông.\n(3) Đúng: uốn ngược lại cốt thép đã uốn sẽ làm thép giòn, giảm cường độ → không được làm.\n(4) Đúng: con kê tiếp xúc ván khuôn phải dùng loại bằng vữa hoặc bê tông (không dùng con kê thép dễ gỉ) để bảo đảm lớp bê tông bảo vệ và độ bền.\nTừ vựng:\n• 鉄筋 (てっきん): Cốt thép\n• 加工 (かこう): Gia công\n• 焼なまし鉄線 (やきなましてっせん): Dây thép mềm (dây kẽm ủ)\n• 曲げ戻し (まげもどし): Uốn ngược lại\n• スペーサ: Con kê"
+  },
+  {
+    "no": 14,
+    "question_vi": "Trong các mô tả về thi công cọc chế tạo sẵn, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Việc đào trong phương pháp khoan lòng cọc (中掘り) được thực hiện sao cho độ tơi xốp của nền đất ở mũi cọc là nhỏ nhất.",
+      "Phương pháp khoan lòng cọc có sức chịu tải thấp hơn so với phương pháp đóng cọc.",
+      "Thi công nhóm cọc bằng phương pháp đóng cọc được tiến hành từ giữa nhóm cọc ra phía ngoài.",
+      "Thi công bằng búa thủy lực trong phương pháp đóng cọc gây tiếng ồn lớn và kèm theo dầu bắn tung tóe."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: búa thủy lực (油圧ハンマ) có vỏ bọc, ít tiếng ồn và KHÔNG bắn dầu ra ngoài (khác với búa diesel), nên thường được dùng ở khu dân cư.\n(1) Đúng: khi khoan lòng cọc phải hạn chế tối đa làm tơi nền đất ở mũi cọc, tránh khoan sâu quá mũi cọc.\n(2) Đúng: phương pháp khoan lòng cọc làm tơi đất xung quanh nên sức chịu tải thường thấp hơn phương pháp đóng cọc (cần xử lý mũi cọc như phun vữa xi măng).\n(3) Đúng: đóng nhóm cọc từ giữa ra ngoài để đất được đẩy ra phía ngoài; đóng từ ngoài vào sẽ làm đất giữa bị nén chặt, cọc sau khó đóng.\nTừ vựng:\n• 既製杭 (きせいぐい): Cọc chế tạo sẵn\n• 中掘り杭工法 (なかぼりぐいこうほう): Phương pháp khoan lòng cọc\n• 打撃工法 (だげきこうほう): Phương pháp đóng cọc\n• 群杭 (ぐんぐい): Nhóm cọc\n• 油圧ハンマ (ゆあつハンマ): Búa thủy lực"
+  },
+  {
+    "no": 15,
+    "replace": [
+      [
+        "\u0002",
+        "「"
+      ],
+      [
+        "\u0003",
+        "」"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ]
+    ],
+    "question_vi": "Trong các tổ hợp \"Tên phương pháp\" và \"Vật tư・thiết bị chính\" của cọc khoan nhồi dưới đây, tổ hợp nào phù hợp?\n[Tên phương pháp] [Vật tư・thiết bị chính]",
+    "options_vi": [
+      "Phương pháp tuần hoàn ngược (Reverse circulation) … Ống vách đầu cọc (standpipe)",
+      "Phương pháp ống vách toàn bộ (All casing) … Dung dịch ổn định (bùn bentonite)",
+      "Phương pháp giếng móng (深礎) … Ống vách (casing tube)",
+      "Phương pháp khoan gầu (Earth drill) … Vật liệu chắn đất (liner plate)"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp phù hợp.\n(1) Đúng: phương pháp tuần hoàn ngược đặt ống vách ngắn (スタンドパイプ) ở miệng lỗ, giữ thành lỗ bằng áp lực nước tĩnh (mực nước trong lỗ cao hơn mực nước ngầm ≥ 2 m).\n(2) Sai: phương pháp ống vách toàn bộ giữ thành lỗ bằng ỐNG VÁCH (ケーシングチューブ) suốt chiều sâu, không dùng dung dịch ổn định.\n(3) Sai: phương pháp giếng móng (đào thủ công) giữ thành bằng TẤM LINER (ライナープレート) hoặc vòng thép, không dùng ống vách.\n(4) Sai: phương pháp khoan gầu giữ thành lỗ bằng DUNG DỊCH ỔN ĐỊNH (bùn bentonite) kèm ống vách ngắn phần miệng, không dùng liner plate.\nTừ vựng:\n• 場所打ち杭 (ばしょうちぐい): Cọc khoan nhồi\n• リバースサーキュレーション工法 (こうほう): Phương pháp tuần hoàn ngược\n• オールケーシング工法: Phương pháp ống vách toàn bộ\n• 深礎工法 (しんそこうほう): Phương pháp giếng móng (đào tay)\n• 安定液 (あんていえき): Dung dịch ổn định (giữ thành)"
+  },
+  {
+    "no": 16,
+    "replace": [
+      [
+        ".，;",
+        "イ，ロ"
+      ],
+      [
+        "。.;",
+        "。"
+      ],
+      [
+        "",
+        "　…　"
+      ],
+      [
+        "",
+        "　…　"
+      ]
+    ],
+    "cols": "イロ",
+    "question_vi": "Tổ hợp tên gọi các cấu kiện (イ), (ロ) của hệ chắn đất trong hình dưới, tổ hợp nào phù hợp?",
+    "options_vi": [
+      "(イ) Thanh chống ngang (切りばり)　(ロ) Thanh chống góc (火打ち)",
+      "(イ) Thanh dầm biên (腹おこし)　(ロ) Thanh chống ngang (切りばり)",
+      "(イ) Thanh chống góc (火打ち)　(ロ) Thanh dầm biên (腹おこし)",
+      "(イ) Thanh dầm biên (腹おこし)　(ロ) Thanh chống góc (火打ち)"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp phù hợp.\n(イ) = 腹おこし (thanh dầm biên / waler): thanh nằm ngang chạy dọc sát mặt trong tường cừ, nhận áp lực đất từ cừ rồi truyền sang thanh chống.\n(ロ) = 火打ち (thanh chống góc): thanh xiên đặt ở góc hố đào, nối hai dầm biên vuông góc với nhau (hoặc dầm biên với thanh chống ngang) để giữ góc.\n切りばり (thanh chống ngang) là thanh băng ngang qua hố đào, chống hai bên tường lại với nhau, không phải (イ) hay (ロ).\n→ (1), (2), (3) có ít nhất một vế sai.\nTừ vựng:\n• 土留め工 (どどめこう): Hệ chắn đất (tường chống hố đào)\n• 腹おこし (はらおこし): Thanh dầm biên (waler)\n• 火打ち (ひうち): Thanh chống góc\n• 切りばり (きりばり): Thanh chống ngang\n• 部材 (ぶざい): Cấu kiện"
+  },
+  {
+    "no": 17,
+    "question_vi": "Trong các mô tả về tính chất cơ học của vật liệu thép dùng làm vật liệu xây dựng công trình, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Thép thể hiện tính đàn hồi cho đến khi ứng suất đạt giới hạn đàn hồi.",
+      "Khi ứng suất vượt quá giới hạn đàn hồi, thép thể hiện tính dẻo.",
+      "Trong vùng dẻo, dù đưa ứng suất về 0 thì biến dạng vẫn còn lại.",
+      "Thép được sử dụng trong vùng dẻo, nơi không phát sinh biến dạng dư."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: thép kết cấu được sử dụng trong VÙNG ĐÀN HỒI (弾性領域), nơi không phát sinh biến dạng dư (vĩnh cửu). Vùng dẻo chính là vùng có biến dạng dư nên câu tự mâu thuẫn.\n(1) Đúng: dưới giới hạn đàn hồi, bỏ tải thì thép trở về hình dạng ban đầu (đàn hồi).\n(2) Đúng: vượt giới hạn đàn hồi (qua điểm chảy) thép chuyển sang trạng thái dẻo.\n(3) Đúng: trong vùng dẻo, dỡ tải về 0 vẫn còn biến dạng dư (永久ひずみ).\nTừ vựng:\n• 鋼材 (こうざい): Vật liệu thép\n• 弾性限度 (だんせいげんど): Giới hạn đàn hồi\n• 塑性 (そせい): Tính dẻo\n• ひずみ: Biến dạng\n• 永久ひずみ (えいきゅうひずみ): Biến dạng dư (vĩnh cửu)"
+  },
+  {
+    "no": 18,
+    "question_vi": "Trong các mô tả về bu lông cường độ cao ở cầu thép đường bộ, mô tả nào phù hợp?",
+    "options_vi": [
+      "Việc siết bu lông cường độ cao về nguyên tắc được thực hiện bằng cách xoay đầu bu lông.",
+      "Việc siết bu lông cường độ cao được thực hiện tuần tự từ các bu lông ở đầu mép bản nối hướng vào các bu lông ở giữa.",
+      "Việc siết bu lông cường độ cao kiểu tự cắt (torshear) được thực hiện bằng máy siết chuyên dụng ở lần siết chính.",
+      "Kiểm tra sau khi siết xong bu lông kiểu tự cắt được thực hiện bằng cách xác nhận đuôi chốt (pintail) đã đứt ở một nửa số bu lông."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả phù hợp.\n(3) Đúng: bu lông tự cắt (トルシア形) được siết chính bằng máy siết chuyên dụng; khi đạt lực siết quy định thì đuôi chốt (pintail) bị xoắn đứt.\n(1) Sai: về nguyên tắc phải xoay ĐAI ỐC (ナット) để siết, không xoay đầu bu lông (xoay đầu bu lông làm lệch hệ số mômen xoắn).\n(2) Sai: phải siết từ GIỮA bản nối ra hai đầu mép, để bản nối áp sát, không bị cong vênh.\n(4) Sai: phải kiểm tra việc đứt đuôi chốt bằng mắt cho TOÀN BỘ bu lông, không phải một nửa.\nTừ vựng:\n• 高力ボルト (こうりょくボルト): Bu lông cường độ cao\n• 締付け (しめつけ): Siết\n• 連結板 (れんけつばん): Bản nối\n• トルシア形 (がた): Kiểu tự cắt (torshear)\n• 本締め (ほんじめ): Siết chính (lần siết cuối)"
+  },
+  {
+    "no": 19,
+    "question_vi": "Trong các mô tả về biện pháp nâng cao độ bền lâu của kết cấu bê tông, mô tả nào phù hợp?",
+    "options_vi": [
+      "Làm biện pháp chống hư hại do đóng băng, sử dụng phụ gia nở.",
+      "Làm biện pháp chống cacbonat hóa, tăng chiều dày lớp bê tông bảo vệ cốt thép càng lớn càng tốt.",
+      "Làm biện pháp chống hư hại do muối, tăng tỷ lệ nước/xi măng càng lớn càng tốt.",
+      "Làm biện pháp chống phản ứng kiềm-silic, sử dụng phụ gia siêu dẻo."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả phù hợp.\n(2) Đúng: cacbonat hóa tiến dần từ bề mặt vào trong; lớp bảo vệ dày giúp kéo dài thời gian đến khi cacbonat hóa tới cốt thép → chống gỉ cốt thép.\n(1) Sai: chống hư hại do đóng băng phải dùng PHỤ GIA TẠO BỌT KHÍ (AE剤) để có bọt khí nhỏ hấp thụ áp lực đóng băng, không phải phụ gia nở.\n(3) Sai: chống hư hại do muối phải giảm tỷ lệ nước/xi măng (bê tông đặc chắc), tăng lớp bảo vệ; W/C lớn làm ion clorua dễ thấm vào.\n(4) Sai: chống phản ứng kiềm-silic phải dùng cốt liệu vô hại, xi măng hỗn hợp (xi măng xỉ lò cao, tro bay), hoặc khống chế tổng lượng kiềm ≤ 3,0 kg/m³; phụ gia siêu dẻo không có tác dụng này.\nTừ vựng:\n• 耐久性 (たいきゅうせい): Độ bền lâu\n• 凍害 (とうがい): Hư hại do đóng băng\n• 中性化 (ちゅうせいか): Cacbonat hóa (trung tính hóa)\n• 塩害 (えんがい): Hư hại do muối\n• かぶり: Lớp bê tông bảo vệ"
+  },
+  {
+    "no": 20,
+    "question_vi": "Trong các mô tả về thi công đê sông, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Khi dỡ bỏ đê cũ, thực hiện sau khi nền của đê mới đã ổn định đầy đủ.",
+      "Khi thi công mở rộng đê, việc đắp áp (腹付け) nên thực hiện vào mái phía trong (mái phía đất liền) của đê cũ càng nhiều càng tốt.",
+      "Trong thi công đê, khi nền móng là nền đất yếu thì áp dụng phương pháp gia tải chậm hoặc phương pháp cải tạo nền…",
+      "Trong quá trình thi công đê, tạo độ dốc theo phương dọc thân đê để nước mưa không đọng lại hay thấm vào thân đê."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG phù hợp.\n(4) Sai: để thoát nước mưa, không cho đọng và thấm vào thân đê, phải tạo độ dốc theo PHƯƠNG NGANG (堤体横断方向), khoảng 4～5%, để nước chảy ra mái đê; dốc theo phương dọc không thoát nước nhanh được.\n(1) Đúng: đê cũ chỉ được dỡ bỏ khi đê mới và nền của nó đã ổn định, bảo đảm chức năng chống lũ liên tục.\n(2) Đúng: mở rộng đê thường đắp áp vào mái phía đất liền (裏法面) của đê cũ, vì mái phía sông là mặt chịu nước, đắp vào đó dễ tạo mặt yếu.\n(3) Đúng: nền yếu thì đắp từng lớp chậm (緩速載荷工法) hoặc cải tạo nền để tránh trượt, lún lớn.\nTừ vựng:\n• 河川堤防 (かせんていぼう): Đê sông\n• 腹付け (はらづけ): Đắp áp (mở rộng đê bằng cách đắp thêm vào mái)\n• 裏法面 (うらのりめん): Mái phía đất liền\n• 緩速載荷工法 (かんそくさいかこうほう): Phương pháp gia tải chậm\n• 横断方向 (おうだんほうこう): Phương ngang (mặt cắt ngang)"
+  }
+]

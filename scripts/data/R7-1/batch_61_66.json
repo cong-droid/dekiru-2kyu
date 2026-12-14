@@ -1,0 +1,202 @@
+[
+  {
+    "no": 61,
+    "replace": [
+      [
+        "aつ",
+        "4つ"
+      ]
+    ],
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về tên gọi và đặc điểm của các loại bảng tiến độ, tổ hợp nào liệt kê ĐẦY ĐỦ và CHỈ GỒM các mô tả phù hợp?\n① Bảng tiến độ dạng mạng (network) là biểu đồ sắp xếp nội dung công trình một cách có hệ thống, thể hiện mối liên hệ giữa các công việc, trình tự, số ngày….\n② Đường cong luỹ kế khối lượng hoàn thành là biểu đồ thể hiện bằng đường cong giá trị luỹ kế của tỉ lệ khối lượng hoàn thành của toàn bộ công trình.\n③ Biểu đồ thanh ngang (bar chart) là biểu đồ lấy khối lượng hoàn thành làm trục tung và thể hiện tiến độ của từng hạng mục bằng đường xiên.\n④ Bảng tiến độ dạng đồ thị là biểu đồ lấy các hạng mục công việc làm trục tung, trục hoành là số ngày cần thiết và thể hiện bằng các thanh ngang.",
+    "options_vi": [
+      "①②",
+      "①④",
+      "①②③",
+      "②③④"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp ①②.\n① Đúng: bảng tiến độ dạng mạng thể hiện rõ quan hệ trước–sau giữa các công việc, trình tự và số ngày, từ đó tìm được đường găng (critical path).\n② Đúng: đường cong luỹ kế khối lượng hoàn thành biểu diễn giá trị luỹ kế của tỉ lệ hoàn thành toàn công trình theo thời gian, thường có dạng chữ S.\n③ Sai: \"lấy khối lượng hoàn thành làm trục tung, mỗi hạng mục là một đường xiên\" là đặc điểm của bảng tiến độ dạng ĐỒ THỊ (グラフ式工程表). Bar chart lấy hạng mục làm trục tung, ngày làm trục hoành, thể hiện bằng thanh ngang.\n④ Sai: \"trục tung là hạng mục, trục hoành là số ngày, thể hiện bằng thanh ngang\" là đặc điểm của BAR CHART (バーチャート), không phải bảng tiến độ dạng đồ thị.\n→ Các mô tả phù hợp: ①② → đáp án (1).\nTừ vựng:\n• 工程表 (こうていひょう): Bảng tiến độ\n• ネットワーク式工程表 (ネットワークしきこうていひょう): Bảng tiến độ dạng mạng\n• 出来高累計曲線 (できだかるいけいきょくせん): Đường cong luỹ kế khối lượng hoàn thành\n• 縦軸 (たてじく) / 横軸 (よこじく): Trục tung / trục hoành\n• 斜線 (しゃせん): Đường xiên"
+  },
+  {
+    "no": 62,
+    "replace": [
+      [
+        "の.〜iに",
+        "のイ～ニに"
+      ],
+      [
+        "。.;/i",
+        "。"
+      ],
+      [
+        "［.］",
+        "［イ］"
+      ],
+      [
+        "［;］",
+        "［ロ］"
+      ],
+      [
+        "［/］",
+        "［ハ］"
+      ],
+      [
+        "［i］",
+        "［ニ］"
+      ]
+    ],
+    "options_ja": [
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｂ　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｅ　ハ：8<ruby>日<rt>にち</rt></ruby>　ニ：16<ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｃ　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｆ　ハ：7<ruby>日<rt>にち</rt></ruby>　ニ：15<ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｂ　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｅ　ハ：7<ruby>日<rt>にち</rt></ruby>　ニ：16<ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>",
+      "イ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｃ　ロ：<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>Ｆ　ハ：8<ruby>日<rt>にち</rt></ruby>　ニ：15<ruby>日<rt>にち</rt></ruby><ruby>間<rt>かん</rt></ruby>"
+    ],
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn về bảng tiến độ dạng mạng (network) ở hình dưới, tổ hợp nào ĐÚNG? Biết rằng A～H giữa các sự kiện (event) là các công việc, con số là số ngày thực hiện công việc.\n・[イ] và [ロ] là các công việc nằm trên đường găng (critical path).\n・Thời điểm bắt đầu sớm nhất của công việc F là [ハ].\n・Thời gian thi công của toàn bộ tiến độ này là [ニ].",
+    "options_vi": [
+      "(イ) Công việc B　(ロ) Công việc E　(ハ) Ngày 8　(ニ) 16 ngày",
+      "(イ) Công việc C　(ロ) Công việc F　(ハ) Ngày 7　(ニ) 15 ngày",
+      "(イ) Công việc B　(ロ) Công việc E　(ハ) Ngày 7　(ニ) 16 ngày",
+      "(イ) Công việc C　(ロ) Công việc F　(ハ) Ngày 8　(ニ) 15 ngày"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\nTính thời điểm sớm nhất của các sự kiện: ①=3 (A); ③=3+5=8 (B); ④=max(①+C=3+4=7, ③+công việc giả 0=8)=8; ②=3+5=8 (D); ⑤=max(③+E=8+5=13, ④+F=8+4=12)=13; ⑥=max(⑤+H=13+3=16, ②+G=8+6=14)=16.\n→ Đường găng: A→B→E→H (3+5+5+3=16 ngày).\n(1) Đúng: B và E nằm trên đường găng; F phải chờ cả C (ngày 7) và B qua công việc giả (ngày 8) nên bắt đầu sớm nhất ngày 8; tổng tiến độ 16 ngày.\n(2) Sai: C, F không thuộc đường găng (A→C→F→H chỉ 14 ngày); F không thể bắt đầu ngày 7 vì công việc giả ③→④ bắt F chờ B xong (ngày 8); tổng tiến độ là 16 ngày.\n(3) Sai: (ハ) phải là ngày 8 (quên công việc giả ③→④ sẽ ra ngày 7).\n(4) Sai: (イ)(ロ) phải là B và E; (ニ) phải là 16 ngày.\nTừ vựng:\n• ネットワーク式工程表 (ネットワークしきこうていひょう): Bảng tiến độ dạng mạng\n• クリティカルパス: Đường găng (critical path)\n• 最早開始時刻 (さいそうかいしじこく): Thời điểm bắt đầu sớm nhất\n• 作業日数 (さぎょうにっすう): Số ngày thực hiện công việc\n• 工期 (こうき): Thời gian thi công"
+  },
+  {
+    "no": 63,
+    "replace": [
+      [
+        "さ`m ",
+        "さ2m "
+      ],
+      [
+        "の.〜iに",
+        "のイ～ニに"
+      ],
+      [
+        "。.;/i",
+        "。"
+      ],
+      [
+        "［.］",
+        "［イ］"
+      ],
+      [
+        "［;］",
+        "［ロ］"
+      ],
+      [
+        "［/］",
+        "［ハ］"
+      ],
+      [
+        "［i］",
+        "［ニ］"
+      ]
+    ],
+    "options_ja": [
+      "イ：2　ロ：40　ハ：3　ニ：10",
+      "イ：3　ロ：30　ハ：5　ニ：10",
+      "イ：3　ロ：40　ハ：3　ニ：5",
+      "イ：2　ロ：30　ハ：5　ニ：5"
+    ],
+    "question_vi": "Theo Luật An toàn và Vệ sinh lao động, tổ hợp con số điền vào các ô trống (イ)～(ニ) trong đoạn văn về an toàn của giàn giáo cao từ 2 m trở lên (trừ giàn giáo một hàng cột và giàn giáo treo) dưới đây, tổ hợp nào ĐÚNG?\n・Số vật đỡ để gắn tấm sàn giàn giáo sao cho tấm sàn không bị xê dịch, rơi tuột là từ [イ] trở lên.\n・Chiều rộng sàn thao tác của giàn giáo là từ [ロ] cm trở lên.\n・Khe hở giữa các tấm sàn giàn giáo là [ハ] cm trở xuống.\n・Khi có nguy cơ vật rơi từ sàn thao tác, chiều cao tấm chắn chân (幅木) phải lắp là từ [ニ] cm trở lên.",
+    "options_vi": [
+      "(イ) 2　(ロ) 40　(ハ) 3　(ニ) 10",
+      "(イ) 3　(ロ) 30　(ハ) 5　(ニ) 10",
+      "(イ) 3　(ロ) 40　(ハ) 3　(ニ) 5",
+      "(イ) 2　(ロ) 30　(ハ) 5　(ニ) 5"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\nTheo Quy tắc An toàn Vệ sinh lao động (労働安全衛生規則) Điều 563, sàn thao tác của giàn giáo cao từ 2 m trở lên phải:\n• rộng từ 40 cm trở lên, khe hở giữa các tấm sàn từ 3 cm trở xuống;\n• tấm sàn được gắn vào từ 2 vật đỡ trở lên để không xê dịch, rơi tuột;\n• khi có nguy cơ vật rơi: lắp tấm chắn chân (幅木) cao từ 10 cm trở lên, lưới chắn hoặc tấm lưới (メッシュシート)….\n(1) Đúng: 2 – 40 – 3 – 10.\n(2) Sai: vật đỡ từ 2 trở lên (không phải 3); chiều rộng 40 cm (không phải 30); khe hở 3 cm (không phải 5).\n(3) Sai: (イ) là 2; tấm chắn chân cao từ 10 cm (không phải 5).\n(4) Sai: chiều rộng 40 cm, khe hở 3 cm, tấm chắn chân 10 cm.\nTừ vựng:\n• 足場 (あしば): Giàn giáo\n• 作業床 (さぎょうゆか): Sàn thao tác\n• 床材 (ゆかざい): Tấm sàn\n• 隙間 (すきま): Khe hở\n• 幅木 (はばき): Tấm chắn chân (chống vật rơi)"
+  },
+  {
+    "no": 64,
+    "replace": [
+      [
+        "の.〜iに",
+        "のイ～ニに"
+      ],
+      [
+        "。.;/i",
+        "。"
+      ],
+      [
+        "［.］",
+        "［イ］"
+      ],
+      [
+        "［;］",
+        "［ロ］"
+      ],
+      [
+        "［/］",
+        "［ハ］"
+      ],
+      [
+        "［i］",
+        "［ニ］"
+      ],
+      [
+        "でiから",
+        "で［ニ］から"
+      ]
+    ],
+    "options_ja": [
+      "イ：<ruby>中<rt>ちゅう</rt></ruby><ruby>止<rt>し</rt></ruby>　ロ：<ruby>合<rt>あい</rt></ruby><ruby>図<rt>ず</rt></ruby>　ハ：<ruby>監<rt>かん</rt></ruby><ruby>視<rt>し</rt></ruby>　ニ：<ruby>運<rt>うん</rt></ruby><ruby>転<rt>てん</rt></ruby><ruby>位<rt>い</rt></ruby><ruby>置<rt>ち</rt></ruby>",
+      "イ：<ruby>注<rt>ちゅう</rt></ruby><ruby>意<rt>い</rt></ruby>して<ruby>実<rt>じっ</rt></ruby><ruby>施<rt>し</rt></ruby>　ロ：<ruby>合<rt>あい</rt></ruby><ruby>図<rt>ず</rt></ruby>　ハ：<ruby>監<rt>かん</rt></ruby><ruby>視<rt>し</rt></ruby>　ニ：<ruby>旋<rt>せん</rt></ruby><ruby>回<rt>かい</rt></ruby><ruby>範<rt>はん</rt></ruby><ruby>囲<rt>い</rt></ruby>",
+      "イ：<ruby>中<rt>ちゅう</rt></ruby><ruby>止<rt>し</rt></ruby>　ロ：<ruby>玉<rt>たま</rt></ruby><ruby>掛<rt>が</rt></ruby>け　ハ：<ruby>合<rt>あい</rt></ruby><ruby>図<rt>ず</rt></ruby>　ニ：<ruby>運<rt>うん</rt></ruby><ruby>転<rt>てん</rt></ruby><ruby>位<rt>い</rt></ruby><ruby>置<rt>ち</rt></ruby>",
+      "イ：<ruby>注<rt>ちゅう</rt></ruby><ruby>意<rt>い</rt></ruby>して<ruby>実<rt>じっ</rt></ruby><ruby>施<rt>し</rt></ruby>　ロ：<ruby>玉<rt>たま</rt></ruby><ruby>掛<rt>が</rt></ruby>け　ハ：<ruby>合<rt>あい</rt></ruby><ruby>図<rt>ず</rt></ruby>　ニ：<ruby>旋<rt>せん</rt></ruby><ruby>回<rt>かい</rt></ruby><ruby>範<rt>はん</rt></ruby><ruby>囲<rt>い</rt></ruby>"
+    ],
+    "question_vi": "Theo Quy tắc an toàn cần trục…, tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn về những việc người sử dụng lao động phải làm khi thi công bằng cần trục di động dưới đây, tổ hợp nào ĐÚNG?\n・Khi dự báo có nguy hiểm trong việc thực hiện công việc bằng cần trục di động do gió mạnh, phải [イ] công việc đó.\n・Phải có biện pháp như hiển thị… để người vận hành cần trục di động và người [ロ] luôn biết được tải trọng định mức của cần trục đó.\n・Khi làm việc bằng cần trục di động, về nguyên tắc phải chỉ định người thực hiện [ハ].\n・Không được để người vận hành cần trục di động rời khỏi [ニ] khi vẫn đang treo tải.",
+    "options_vi": [
+      "(イ) Dừng　(ロ) Ra tín hiệu　(ハ) Giám sát　(ニ) Vị trí vận hành",
+      "(イ) Thực hiện một cách thận trọng　(ロ) Ra tín hiệu　(ハ) Giám sát　(ニ) Phạm vi quay",
+      "(イ) Dừng　(ロ) Móc cáp　(ハ) Ra tín hiệu　(ニ) Vị trí vận hành",
+      "(イ) Thực hiện một cách thận trọng　(ロ) Móc cáp　(ハ) Ra tín hiệu　(ニ) Phạm vi quay"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp đúng.\n(3) Đúng: (イ) gió mạnh gây nguy hiểm → phải DỪNG (中止) công việc (Quy tắc an toàn cần trục Điều 74-3); (ロ) phải hiển thị… để người vận hành và người MÓC CÁP (玉掛け) luôn biết tải trọng định mức (Điều 70-2); (ハ) phải định ra tín hiệu thống nhất và chỉ định người RA TÍN HIỆU (合図), trừ khi người vận hành làm việc một mình (Điều 71); (ニ) không được để người vận hành rời VỊ TRÍ VẬN HÀNH (運転位置) khi đang treo tải (Điều 75).\n(1) Sai: (ロ) là người móc cáp; (ハ) là người ra tín hiệu, không phải \"giám sát\".\n(2) Sai: gió mạnh nguy hiểm thì phải dừng, không phải \"làm cẩn thận\"; (ニ) là vị trí vận hành, không phải phạm vi quay.\n(4) Sai: (イ) phải là dừng; (ニ) phải là vị trí vận hành.\nTừ vựng:\n• 移動式クレーン (いどうしきクレーン): Cần trục di động\n• 強風 (きょうふう): Gió mạnh\n• 定格荷重 (ていかくかじゅう): Tải trọng định mức\n• 玉掛け (たまがけ): Móc cáp (buộc móc tải)\n• 合図 (あいず): Tín hiệu (ra hiệu)"
+  },
+  {
+    "no": 65,
+    "replace": [
+      [
+        "aつ",
+        "4つ"
+      ],
+      [
+        "x-R",
+        "$\\bar{x}$-R"
+      ],
+      [
+        "①x ",
+        "①$\\bar{x}$ "
+      ],
+      [
+        "，x ",
+        "，$\\bar{x}$ "
+      ]
+    ],
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về biểu đồ kiểm soát $\\bar{x}$-R dùng trong quản lý chất lượng, tổ hợp nào liệt kê ĐẦY ĐỦ và CHỈ GỒM các mô tả phù hợp?\n① Biểu đồ $\\bar{x}$ là biểu đồ kiểm soát sự thay đổi độ phân tán của quá trình bằng độ rộng phân bố của từng nhóm.\n② Biểu đồ R là biểu đồ kiểm soát sự biến động của giá trị trung bình bằng giá trị trung bình của từng nhóm.\n③ Biểu đồ $\\bar{x}$-R là biểu đồ kiểm soát dạng đường gấp khúc dùng kết hợp biểu đồ $\\bar{x}$ và biểu đồ R.\n④ Biểu đồ $\\bar{x}$-R là biểu đồ kiểm soát đồng thời sự biến động giá trị trung bình và sự thay đổi độ phân tán của từng nhóm.",
+    "options_vi": [
+      "①②",
+      "③④",
+      "①②③",
+      "②③④"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp ③④.\n① Sai: biểu đồ $\\bar{x}$ kiểm soát sự biến động của GIÁ TRỊ TRUNG BÌNH qua trung bình của từng nhóm; mô tả \"độ rộng phân bố → độ phân tán\" là của biểu đồ R (bị đảo).\n② Sai: biểu đồ R kiểm soát ĐỘ PHÂN TÁN qua khoảng biến thiên $R = x_{max} - x_{min}$ của từng nhóm; mô tả \"giá trị trung bình\" là của biểu đồ $\\bar{x}$.\n③ Đúng: biểu đồ $\\bar{x}$-R là biểu đồ đường gấp khúc dùng kết hợp biểu đồ $\\bar{x}$ (trên) và biểu đồ R (dưới).\n④ Đúng: nhờ kết hợp, biểu đồ $\\bar{x}$-R theo dõi cùng lúc sự biến động trung bình và sự thay đổi độ phân tán của quá trình.\n→ Các mô tả phù hợp: ③④ → đáp án (2).\nTừ vựng:\n• 管理図 (かんりず): Biểu đồ kiểm soát\n• 平均値 (へいきんち): Giá trị trung bình\n• ばらつき: Độ phân tán\n• 併用 (へいよう): Dùng kết hợp\n• 折れ線グラフ (おれせんグラフ): Biểu đồ đường gấp khúc"
+  },
+  {
+    "no": 66,
+    "replace": [
+      [
+        "aつ",
+        "4つ"
+      ]
+    ],
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về quản lý chất lượng đầm nén nền đắp, tổ hợp nào liệt kê ĐẦY ĐỦ và CHỈ GỒM các mô tả phù hợp?\n① Phương thức quy định phương pháp thi công là phương pháp quy định loại máy đầm, số lượt đầm, chiều dày rải san vật liệu đắp….\n② Phương thức quy định chất lượng là phương pháp ghi rõ chất lượng nền đắp trong bản chỉ dẫn kỹ thuật (仕様書) và giao phương pháp đầm nén cho nhà thầu thi công.\n③ Thi công bằng máy xây dựng ICT được kỳ vọng nâng cao năng suất, đáp ứng cải cách cách thức làm việc và nâng cao chất lượng….\n④ Đầm nén nền đắp được thực hiện với mục đích ổn định mái dốc, làm tăng độ ẩm của đất… sao cho đạt được đặc tính cường độ cần thiết.",
+    "options_vi": [
+      "①②",
+      "③④",
+      "①②③",
+      "②③④"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp ①②③.\n① Đúng: phương thức quy định phương pháp (工法規定方式) quy định loại máy đầm, số lượt đầm, chiều dày lớp rải…; được dùng khi khó kiểm tra chất lượng trực tiếp.\n② Đúng: phương thức quy định chất lượng (品質規定方式) ghi rõ yêu cầu chất lượng (độ chặt, độ bão hoà…) trong 仕様書, còn cách đầm do nhà thầu tự chọn.\n③ Đúng: máy xây dựng ICT (điều khiển bằng GNSS, quản lý số lượt lu…) được kỳ vọng tăng năng suất, hỗ trợ cải cách cách làm việc và nâng cao chất lượng.\n④ Sai: đầm nén nhằm ổn định mái dốc, tăng sức chịu tải, giảm độ rỗng và tính thấm, hạn chế lún và sự thay đổi độ ẩm do thấm nước — KHÔNG phải để \"tăng độ ẩm của đất\".\n→ Các mô tả phù hợp: ①②③ → đáp án (3).\nTừ vựng:\n• 締固め (しめかため): Đầm nén\n• 工法規定方式 (こうほうきていほうしき): Phương thức quy định phương pháp thi công\n• 品質規定方式 (ひんしつきていほうしき): Phương thức quy định chất lượng\n• 敷均し (しきならし): Rải san\n• 含水比 (がんすいひ): Độ ẩm"
+  }
+]
