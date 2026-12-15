@@ -1,0 +1,123 @@
+[
+  {
+    "no": 32,
+    "question_vi": "Trong các mô tả dưới đây về thời giờ làm việc và thời gian nghỉ giải lao, mô tả nào SAI theo Luật Tiêu chuẩn Lao động (労働基準法)?",
+    "options_vi": [
+      "Về nguyên tắc, người sử dụng lao động không được cho người lao động làm việc quá 40 giờ trong 1 tuần, không tính thời gian nghỉ giải lao.",
+      "Khi có nhu cầu tạm thời do thiên tai hoặc lý do bất khả kháng khác, người sử dụng lao động có thể kéo dài thời giờ làm việc sau khi được cơ quan hành chính cho phép.",
+      "Khi thời giờ làm việc vượt quá 8 giờ, người sử dụng lao động phải cho người lao động nghỉ giải lao ít nhất 45 phút giữa giờ làm việc, về nguyên tắc là cho nghỉ đồng loạt.",
+      "Thời giờ làm việc, kể cả khi làm ở các nơi làm việc khác nhau, vẫn được cộng dồn khi áp dụng các quy định về thời giờ làm việc."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: theo Điều 34 Luật Tiêu chuẩn Lao động, làm việc quá 6 giờ thì nghỉ ít nhất 45 phút, còn quá 8 giờ thì phải nghỉ ít nhất 1 giờ (60 phút) giữa giờ làm việc; thời gian nghỉ về nguyên tắc cho nghỉ đồng loạt. Đề ghi \"quá 8 giờ → 45 phút\" là sai.\n(1) Đúng: Điều 32 — không quá 40 giờ/tuần và 8 giờ/ngày, không tính thời gian nghỉ.\n(2) Đúng: Điều 33 — khi có thiên tai hoặc lý do bất khả kháng, được kéo dài thời giờ làm việc với sự cho phép của cơ quan hành chính (gấp quá thì báo cáo sau).\n(4) Đúng: Điều 38 — làm ở nhiều nơi làm việc khác nhau thì thời giờ làm việc vẫn cộng dồn.\nTừ vựng:\n• 休憩時間 (きゅうけいじかん): Thời gian nghỉ giải lao\n• 使用者 (しようしゃ): Người sử dụng lao động\n• 行政官庁 (ぎょうせいかんちょう): Cơ quan hành chính\n• 一斉 (いっせい): Đồng loạt, cùng lúc\n• 通算 (つうさん): Cộng dồn, tính gộp"
+  },
+  {
+    "no": 33,
+    "question_vi": "Trong các mô tả dưới đây về việc sử dụng lao động chưa đủ 18 tuổi, mô tả nào SAI theo Luật Tiêu chuẩn Lao động (労働基準法)?",
+    "options_vi": [
+      "Người sử dụng lao động không được giao cho họ công việc xử lý chất độc, chất kịch độc hoặc nguyên liệu dễ nổ.",
+      "Người sử dụng lao động phải lưu giữ tại nơi làm việc giấy chứng nhận của người giám hộ để chứng minh tuổi của họ.",
+      "Người sử dụng lao động không được cho họ vận hành cần trục chạy bằng động cơ.",
+      "Người sử dụng lao động không được cho họ làm việc trong hầm lò (坑内)."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: theo Điều 57, với người chưa đủ 18 tuổi, người sử dụng lao động phải lưu giữ tại nơi làm việc giấy chứng nhận hộ tịch (戸籍証明書) chứng minh tuổi, không phải giấy chứng nhận của người giám hộ (後見人).\n(1) Đúng: Điều 62 và Quy tắc Tiêu chuẩn Lao động Người chưa thành niên (年少者労働基準規則) Điều 8 cấm giao công việc xử lý chất độc, kịch độc, chất dễ nổ.\n(3) Đúng: vận hành cần trục chạy bằng động cơ là công việc nguy hiểm bị cấm (cùng quy tắc trên, Điều 8).\n(4) Đúng: Điều 63 — cấm cho người chưa đủ 18 tuổi làm việc trong hầm lò.\nTừ vựng:\n• 満18才 (まんじゅうはっさい): Đủ 18 tuổi\n• 就労 (しゅうろう): Làm việc, đi làm\n• 後見人 (こうけんにん): Người giám hộ\n• 毒劇薬 (どくげきやく): Chất độc và chất kịch độc\n• 坑内 (こうない): Trong hầm lò, trong hầm"
+  },
+  {
+    "no": 34,
+    "question_vi": "Theo Luật An toàn Vệ sinh Lao động (労働安全衛生法), công việc nào sau đây KHÔNG cần chọn cử người chỉ huy công việc (作業主任者)?",
+    "options_vi": [
+      "Công việc lắp đặt hoặc tháo dỡ thanh chống ngang (切りばり) hoặc dầm ốp (腹起こし) của hệ chống đỡ vách đất",
+      "Công việc tháo dỡ hoặc phá huỷ công trình bê tông cao từ 5 m trở lên",
+      "Công việc đóng cọc bê tông đúc sẵn",
+      "Công việc đào nền đất tự nhiên có chiều cao mặt đào từ 2 m trở lên"
+    ],
+    "explanation_vi": "Đáp án (3) là công việc không cần 作業主任者.\n(3) Đúng (không cần): đóng cọc bê tông đúc sẵn không nằm trong danh sách công việc phải chọn cử 作業主任者 (Điều 14 luật, Điều 6 Lệnh thi hành). Người vận hành máy đóng cọc chỉ cần có chứng chỉ/khoá đào tạo vận hành máy xây dựng.\n(1) Cần: phải chọn cử \"người chỉ huy công việc hệ chống đỡ vách đất\" (土止め支保工作業主任者).\n(2) Cần: tháo dỡ, phá huỷ công trình bê tông cao từ 5 m trở lên phải có \"người chỉ huy công việc tháo dỡ công trình bê tông\" (コンクリート造の工作物の解体等作業主任者).\n(4) Cần: đào nền đất tự nhiên cao mặt đào từ 2 m trở lên phải có \"người chỉ huy công việc đào đất\" (地山の掘削作業主任者).\nTừ vựng:\n• 作業主任者 (さぎょうしゅにんしゃ): Người chỉ huy công việc\n• 選任 (せんにん): Chọn cử, bổ nhiệm\n• 土止め支保工 (どどめしほこう): Hệ chống đỡ vách đất\n• 既製コンクリート杭 (きせいコンクリートぐい): Cọc bê tông đúc sẵn\n• 地山 (じやま): Nền đất tự nhiên"
+  },
+  {
+    "no": 35,
+    "question_vi": "Trong các mô tả dưới đây về nhiệm vụ của kỹ sư phụ trách (主任技術者) và kỹ sư giám sát (監理技術者), mô tả nào ĐÚNG theo Luật Xây dựng (建設業法)?",
+    "options_vi": [
+      "Phải lập hợp đồng thầu phụ của công trình xây dựng đó.",
+      "Phải thanh toán tiền thầu phụ của công trình xây dựng đó.",
+      "Phải mua sắm vật tư, thiết bị cho công trình xây dựng đó.",
+      "Phải quản lý chất lượng của công trình xây dựng đó."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả đúng.\n(4) Đúng: theo Điều 26-4 Luật Xây dựng, 主任技術者 và 監理技術者 phải thực hiện trung thực việc lập kế hoạch thi công, quản lý tiến độ, quản lý chất lượng và các công tác quản lý kỹ thuật khác, cùng với việc chỉ đạo, giám sát kỹ thuật người lao động thi công.\n(1) Sai: lập hợp đồng thầu phụ là việc ký kết hợp đồng của doanh nghiệp xây dựng, không phải nhiệm vụ kỹ thuật của 主任技術者・監理技術者.\n(2) Sai: thanh toán tiền thầu phụ là nghĩa vụ của doanh nghiệp (nhà thầu chính), không thuộc nhiệm vụ của họ.\n(3) Sai: mua sắm vật tư, thiết bị là việc kinh doanh/mua bán, không thuộc nhiệm vụ quản lý kỹ thuật.\nTừ vựng:\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ sư phụ trách\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ sư giám sát\n• 下請契約書 (したうけけいやくしょ): Hợp đồng thầu phụ\n• 資機材 (しきざい): Vật tư và thiết bị\n• 品質管理 (ひんしつかんり): Quản lý chất lượng"
+  },
+  {
+    "no": 36,
+    "question_vi": "Trong các mô tả dưới đây về giới hạn tối đa của xe, mô tả nào ĐÚNG theo Lệnh Hạn chế Xe (車両制限令)? Không xét các xe đi trên tuyến đường mà cơ quan quản lý đường bộ đã chỉ định vì thấy không gây trở ngại cho việc bảo vệ kết cấu đường và phòng ngừa nguy hiểm giao thông.",
+    "options_vi": [
+      "Chiều rộng xe là 2.5 m.",
+      "Tải trọng bánh xe là 10 t.",
+      "Chiều cao xe là 4.5 m.",
+      "Chiều dài xe là 14 m."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả đúng.\n(1) Đúng: theo Điều 3 Lệnh Hạn chế Xe, chiều rộng tối đa là 2.5 m.\n(2) Sai: tải trọng bánh xe (輪荷重) tối đa là 5 t; 10 t là tải trọng trục (軸重).\n(3) Sai: chiều cao tối đa là 3.8 m (đường được chỉ định là 4.1 m), không phải 4.5 m.\n(4) Sai: chiều dài tối đa là 12 m, không phải 14 m.\nGhi nhớ thêm: tổng trọng lượng 20 t (đường chỉ định tối đa 25 t), bán kính quay vòng tối thiểu 12 m.\nTừ vựng:\n• 車両制限令 (しゃりょうせいげんれい): Lệnh Hạn chế Xe\n• 最高限度 (さいこうげんど): Giới hạn tối đa\n• 輪荷重 (りんかじゅう): Tải trọng bánh xe\n• 道路管理者 (どうろかんりしゃ): Cơ quan quản lý đường bộ\n• 通行 (つうこう): Lưu thông, đi qua"
+  },
+  {
+    "no": 37,
+    "question_vi": "Theo Luật Sông ngòi (河川法), trong phạm vi khu vực sông, việc nào sau đây KHÔNG cần giấy phép của cơ quan quản lý sông?",
+    "options_vi": [
+      "Tháo dỡ nhà vệ sinh đang đặt trong khu vực sông",
+      "Cải tạo đường dây tải điện vượt ngang trên không phía trên khu vực sông",
+      "Đặt bãi tập kết vật tư cho công trình cầu đường sắt bằng cách sử dụng đất trong khu vực sông",
+      "Dọn bỏ đất cát bồi lắng gần cửa lấy nước để duy trì chức năng của công trình lấy nước"
+    ],
+    "explanation_vi": "Đáp án (4) là việc không cần giấy phép.\n(4) Đúng (không cần phép): đào đất, thay đổi địa hình trong khu vực sông về nguyên tắc cần phép theo Điều 27, nhưng Lệnh thi hành Luật Sông ngòi miễn phép cho việc dọn bỏ đất cát bồi lắng gần cửa lấy nước/cửa xả nước nhằm duy trì chức năng của công trình quản lý sông hoặc công trình đã được cấp phép.\n(1) Cần phép: theo Điều 26, xây mới, cải tạo hoặc tháo dỡ (除却) công trình trong khu vực sông đều cần phép — kể cả việc tháo dỡ.\n(2) Cần phép: Điều 26 cũng áp dụng cho công trình trên không và dưới lòng đất của khu vực sông, như đường dây điện vượt ngang.\n(3) Cần phép: dùng đất trong khu vực sông làm bãi vật tư là chiếm dụng đất, cần phép theo Điều 24.\nTừ vựng:\n• 河川区域 (かせんくいき): Khu vực sông\n• 河川管理者 (かせんかんりしゃ): Cơ quan quản lý sông\n• 送電線 (そうでんせん): Đường dây tải điện\n• 資材置場 (しざいおきば): Bãi tập kết vật tư\n• 堆積 (たいせき): Bồi lắng, tích tụ"
+  },
+  {
+    "no": 38,
+    "question_vi": "Khi xây dựng một nhà kho 2 tầng có diện tích xây dựng 500 m² trên khu đất có diện tích 1000 m², tỷ lệ xây dựng (建ぺい率, %) theo Luật Tiêu chuẩn Xây dựng (建築基準法) là bao nhiêu?",
+    "options_vi": [
+      "50",
+      "100",
+      "150",
+      "200"
+    ],
+    "explanation_vi": "Đáp án (1) là 50%.\n(1) Đúng: tỷ lệ xây dựng (建ぺい率) = diện tích xây dựng / diện tích khu đất × 100 = 500 / 1000 × 100 = 50 (%). Số tầng không ảnh hưởng đến 建ぺい率.\n(2) Sai: 100% là hệ số sử dụng đất (容積率) = tổng diện tích sàn / diện tích khu đất; nếu 2 tầng đều 500 m² thì 1000 / 1000 × 100 = 100%, nhưng đề hỏi 建ぺい率.\n(3) Sai: không có cách tính hợp lý nào cho ra 150%.\n(4) Sai: 200% là lấy diện tích khu đất chia diện tích xây dựng (tính ngược).\nTừ vựng:\n• 敷地面積 (しきちめんせき): Diện tích khu đất\n• 建築面積 (けんちくめんせき): Diện tích xây dựng\n• 建ぺい率 (けんぺいりつ): Tỷ lệ xây dựng (mật độ xây dựng)\n• 容積率 (ようせきりつ): Hệ số sử dụng đất\n• 倉庫 (そうこ): Nhà kho"
+  },
+  {
+    "no": 39,
+    "question_vi": "Trong các mô tả dưới đây về việc xử lý vật liệu nổ, mô tả nào SAI theo Luật Kiểm soát Vật liệu Nổ (火薬類取締法)?",
+    "options_vi": [
+      "Khi để vật liệu nổ tại nơi gia công thuốc nổ (火工所), về nguyên tắc phải bố trí người canh gác thường trực.",
+      "Khi dựng nhà làm nơi gia công thuốc nổ, phải có biện pháp thông gió thích hợp, phủ mặt sàn bằng vật liệu sắt thép và có biện pháp để làm việc an toàn.",
+      "Xung quanh nơi gia công thuốc nổ phải dựng hàng rào thích hợp và treo biển cảnh báo ghi \"Nghiêm cấm lửa\" v.v.",
+      "Nơi gia công thuốc nổ phải đặt ở vị trí an toàn đối với lối đi, đường hầm dùng làm lối đi, đường dây điện động lực, nơi xử lý vật liệu nổ, nơi gia công khác, kho thuốc nổ, nơi dùng lửa, nhà có người ra vào v.v., đồng thời ít ẩm ướt."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: theo Quy tắc thi hành Luật Kiểm soát Vật liệu Nổ (Điều 52-2), khi dựng nhà làm 火工所 phải thông gió thích hợp và mặt sàn KHÔNG được để lộ vật liệu sắt thép (鉄類を表さない), vì sắt thép va chạm có thể phát tia lửa gây nổ. \"Phủ sàn bằng sắt thép\" là ngược quy định.\n(1) Đúng: khi để vật liệu nổ tại 火工所, về nguyên tắc phải bố trí người canh gác thường trực.\n(3) Đúng: xung quanh 火工所 phải có hàng rào thích hợp và biển cảnh báo \"火気厳禁\" v.v.\n(4) Đúng: 火工所 phải đặt ở nơi an toàn đối với lối đi, đường dây điện, kho thuốc nổ, nơi dùng lửa, nhà có người… và ít ẩm ướt.\nTừ vựng:\n• 火薬類 (かやくるい): Vật liệu nổ\n• 火工所 (かこうじょ): Nơi gia công (lắp kíp) thuốc nổ\n• 見張人 (みはりにん): Người canh gác\n• 換気 (かんき): Thông gió\n• 警戒札 (けいかいふだ): Biển cảnh báo"
+  },
+  {
+    "no": 40,
+    "question_vi": "Theo Luật Kiểm soát Tiếng ồn (騒音規制法), công việc nào sau đây KHÔNG thuộc đối tượng \"công việc xây dựng đặc định\" (特定建設作業) bất kể quy cách của máy xây dựng? Không xét các công việc kết thúc ngay trong ngày bắt đầu.",
+    "options_vi": [
+      "Công việc sử dụng máy khoan đá",
+      "Công việc sử dụng máy đóng – nhổ cọc kiểu ép tĩnh",
+      "Công việc sử dụng máy đào gầu nghịch (backhoe)",
+      "Công việc sử dụng máy ủi (bulldozer)"
+    ],
+    "explanation_vi": "Đáp án (2) là công việc không thuộc đối tượng.\n(2) Đúng (không thuộc đối tượng): theo Lệnh thi hành Luật Kiểm soát Tiếng ồn (別表第2), công việc dùng máy đóng cọc, nhổ cọc, đóng–nhổ cọc là 特定建設作業, NGOẠI TRỪ loại ép tĩnh (圧入式) vì ít gây tiếng ồn.\n(1) Thuộc đối tượng: công việc dùng máy khoan đá (さく岩機).\n(3) Thuộc đối tượng: công việc dùng backhoe (công suất định mức từ 80 kW trở lên, trừ loại tiếng ồn thấp do Bộ trưởng Môi trường chỉ định).\n(4) Thuộc đối tượng: công việc dùng máy ủi (công suất định mức từ 40 kW trở lên, trừ loại tiếng ồn thấp được chỉ định).\nTừ vựng:\n• 騒音規制法 (そうおんきせいほう): Luật Kiểm soát Tiếng ồn\n• 特定建設作業 (とくていけんせつさぎょう): Công việc xây dựng đặc định\n• さく岩機 (さくがんき): Máy khoan đá\n• 圧入式 (あつにゅうしき): Kiểu ép tĩnh (ép vào)\n• 杭打杭抜機 (くいうちくいぬきき): Máy đóng – nhổ cọc"
+  },
+  {
+    "no": 41,
+    "question_vi": "Theo Luật Kiểm soát Rung động (振動規制法), về vị trí đo liên quan đến tiêu chuẩn kiểm soát của công việc xây dựng đặc định (特定建設作業), mô tả nào sau đây ĐÚNG?",
+    "options_vi": [
+      "Nguồn phát rung trong khu đất thi công của công việc xây dựng đặc định",
+      "Điểm trung tâm của khu đất thi công của công việc xây dựng đặc định",
+      "Đường ranh giới của khu đất thi công của công việc xây dựng đặc định",
+      "Bên trong ngôi nhà gần nhất với khu đất thi công của công việc xây dựng đặc định"
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả đúng.\n(3) Đúng: theo tiêu chuẩn kiểm soát rung động của công việc xây dựng đặc định (Quy tắc thi hành Luật Kiểm soát Rung động, 別表第1), mức rung được đo tại đường ranh giới khu đất nơi thi công và không được vượt quá 75 dB.\n(1) Sai: không đo tại nguồn phát rung.\n(2) Sai: không đo tại điểm trung tâm khu đất.\n(4) Sai: không đo bên trong nhà dân gần nhất; tiêu chuẩn áp dụng tại ranh giới khu đất.\nGhi nhớ: Luật Kiểm soát Tiếng ồn cũng đo tại ranh giới khu đất (85 dB).\nTừ vựng:\n• 振動規制法 (しんどうきせいほう): Luật Kiểm soát Rung động\n• 規制基準 (きせいきじゅん): Tiêu chuẩn kiểm soát\n• 測定位置 (そくていいち): Vị trí đo\n• 敷地 (しきち): Khu đất\n• 境界線 (きょうかいせん): Đường ranh giới"
+  },
+  {
+    "no": 42,
+    "question_vi": "Trong các mô tả dưới đây về luồng tàu và quy tắc hàng hải của tàu thuyền trong cảng đặc định, mô tả nào SAI theo Luật Quy tắc Cảng (港則法)?",
+    "options_vi": [
+      "Tàu thuyền không phải tàu nhỏ (汽艇等) khi ra vào hoặc đi qua cảng đặc định phải đi theo luồng do Pháp lệnh Bộ Đất đai, Hạ tầng và Giao thông quy định.",
+      "Trong luồng tàu, về nguyên tắc tàu thuyền không được thả neo hoặc thả rời tàu đang được lai dắt.",
+      "Trong luồng tàu, khi đi ngược chiều gặp tàu khác, tàu thuyền phải đi về phía bên trái.",
+      "Tàu thuyền đang từ trong luồng đi ra ngoài luồng phải tránh đường cho tàu khác đang chạy trong luồng."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: theo Điều 13 Luật Quy tắc Cảng, trong luồng tàu khi gặp tàu khác đi ngược chiều thì phải đi về phía bên PHẢI, không phải bên trái.\n(1) Đúng: Điều 11 — tàu không phải 汽艇等 khi ra vào/đi qua cảng đặc định phải đi theo luồng quy định.\n(2) Đúng: Điều 12 — trong luồng, về nguyên tắc không được thả neo hoặc thả rời tàu đang lai dắt (trừ trường hợp khẩn cấp như sự cố hàng hải).\n(4) Đúng: Điều 13 — tàu từ ngoài vào luồng hoặc từ trong luồng ra ngoài phải nhường đường cho tàu đang chạy trong luồng.\nTừ vựng:\n• 港則法 (こうそくほう): Luật Quy tắc Cảng\n• 特定港 (とくていこう): Cảng đặc định\n• 航路 (こうろ): Luồng tàu\n• 投びょう (とうびょう): Thả neo\n• えい航 (えいこう): Lai dắt (kéo tàu)"
+  }
+]

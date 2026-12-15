@@ -1,0 +1,123 @@
+[
+  {
+    "no": 1,
+    "question_vi": "Trong các tổ hợp \"loại công tác đất\" và \"máy sử dụng\" sau đây, tổ hợp nào KHÔNG phù hợp?\n[Loại công tác đất] [Máy sử dụng]",
+    "options_vi": [
+      "Đào, xúc lên xe … Máy đào gầu ngoạm (clamshell)",
+      "Khoan phá đá … Máy san tự hành (motor grader)",
+      "Hoàn thiện mái dốc … Máy đào gầu nghịch (backhoe)",
+      "Đầm nén … Lu bánh lốp (tire roller)"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp không phù hợp.\n(2) Sai: máy san tự hành (モータグレーダ) dùng để san phẳng, rải đất, hoàn thiện mặt đường, đào rãnh biên — không dùng để khoan phá đá. Khoan phá đá (さく岩) dùng máy khoan đá như ブレーカ, クローラドリル, ドリルジャンボ.\n(1) Đúng: gầu ngoạm (クラムシェル) đào thẳng đứng xuống sâu ở chỗ hẹp (hố móng, giếng) và xúc đất lên xe.\n(3) Đúng: máy đào gầu nghịch (バックホゥ) được dùng để gọt, hoàn thiện mái dốc (法面仕上げ) và đào ở vị trí thấp hơn chỗ máy đứng.\n(4) Đúng: lu bánh lốp (タイヤローラ) dùng để đầm nén đất đắp, lớp móng đường và hỗn hợp bê tông nhựa.\nTừ vựng:\n• 土工作業 (どこうさぎょう): Công tác đất\n• 掘削 (くっさく): Đào\n• 積込み (つみこみ): Xúc lên xe\n• 法面仕上げ (のりめんしあげ): Hoàn thiện mái dốc\n• 締固め (しめかため): Đầm nén"
+  },
+  {
+    "no": 2,
+    "question_vi": "Trong các tổ hợp \"loại công trình\" và \"mục đích\" của công tác bảo vệ mái dốc sau đây, tổ hợp nào KHÔNG phù hợp?\n[Loại công trình] [Mục đích]",
+    "options_vi": [
+      "Phun hạt giống … Hạn chế sạt lở do đóng băng (băng giá nâng đất)",
+      "Tường chắn xếp khối … Chống lại áp lực đất để ngăn sạt lở",
+      "Phun vữa … Ngăn nước chảy tràn bề mặt thấm vào",
+      "Trồng cỏ theo dải (筋芝工) … Chống xói mòn bề mặt mái đào"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp không phù hợp.\n(4) Sai: trồng cỏ theo dải (筋芝工) là cài các dải cỏ theo phương ngang vào từng lớp khi đắp đất, nên chỉ áp dụng cho mái đất ĐẮP (盛土面) để chống xói mòn; mái đào (切土面) không thể làm cách này — mái đào dùng trồng cỏ tấm phủ kín (張芝工) hoặc phun hạt giống.\n(1) Đúng: phun hạt giống (種子吹付け工) là công trình bảo vệ bằng thực vật, nhằm chống xói mòn bề mặt và hạn chế sạt lở bề mặt do băng giá nâng đất (凍上崩落).\n(2) Đúng: tường chắn xếp khối (ブロック積擁壁工) là công trình kết cấu, chống lại áp lực đất để ngăn mái dốc sụp đổ.\n(3) Đúng: phun vữa (モルタル吹付け工) phủ kín mặt mái dốc để ngăn nước mặt thấm vào và chống phong hoá.\nTừ vựng:\n• 法面保護工 (のりめんほごこう): Công tác bảo vệ mái dốc\n• 種子吹付け工 (しゅしふきつけこう): Phun hạt giống\n• 凍上 (とうじょう): Băng giá nâng đất\n• 筋芝工 (すじしばこう): Trồng cỏ theo dải\n• 切土 (きりど): Đất đào"
+  },
+  {
+    "no": 3,
+    "question_vi": "Trong các mô tả sau về điều kiện mong muốn của vật liệu đất đắp trong công tác đất làm đường, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Dễ đảm bảo khả năng di chuyển (trafficability) của máy xây dựng.",
+      "Tính nén lún sau khi đầm lớn, giữ được ổn định của nền đắp.",
+      "Dễ san rải và cường độ chống cắt sau khi đầm cao.",
+      "Chống xói mòn do nước mưa tốt, tính trương nở do hút nước thấp."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không phù hợp.\n(2) Sai: vật liệu đắp tốt phải có tính nén lún sau khi đầm NHỎ (圧縮性が小さい). Tính nén lún lớn làm nền đắp lún nhiều sau khi thi công, không giữ được ổn định.\n(1) Đúng: vật liệu đắp cần cho máy thi công đi lại được (トラフィカビリティー) trên mặt đắp.\n(3) Đúng: dễ san rải và sau khi đầm có cường độ chống cắt (せん断強度) cao là điều kiện mong muốn.\n(4) Đúng: vật liệu khó bị nước mưa xói mòn, ít trương nở khi hút nước là vật liệu tốt.\nTừ vựng:\n• 盛土材料 (もりどざいりょう): Vật liệu đất đắp\n• 圧縮性 (あっしゅくせい): Tính nén lún\n• せん断強度 (せんだんきょうど): Cường độ chống cắt\n• 敷均し (しきならし): San rải\n• 膨潤性 (ぼうじゅんせい): Tính trương nở"
+  },
+  {
+    "no": 4,
+    "question_vi": "Trong các phương pháp cải tạo nền đất yếu sau đây, phương pháp nào THUỘC nhóm phương pháp đầm chặt (締固め工法)?",
+    "options_vi": [
+      "Phương pháp giếng kim (well point)",
+      "Phương pháp cọc vôi",
+      "Phương pháp đầm rung (vibroflotation)",
+      "Phương pháp gia tải trước (preloading)"
+    ],
+    "explanation_vi": "Đáp án (3) là phương pháp đầm chặt.\n(3) Đúng: phương pháp vibroflotation (バイブロフローテーション工法) đưa thiết bị rung kèm tia nước vào nền cát rời, vừa rung vừa bổ sung vật liệu để làm chặt nền → thuộc nhóm đầm chặt (締固め工法).\n(1) Sai: giếng kim (ウェルポイント工法) là phương pháp hạ mực nước ngầm (地下水位低下工法).\n(2) Sai: cọc vôi (石灰パイル工法) là phương pháp gia cố/ổn định bằng vôi sống, hút nước và trương nở (固結工法).\n(4) Sai: gia tải trước (プレローディング工法) là phương pháp gia tải (載荷工法), cho nền lún và cố kết trước.\nTừ vựng:\n• 軟弱地盤 (なんじゃくじばん): Nền đất yếu\n• 改良工法 (かいりょうこうほう): Phương pháp cải tạo\n• 締固め工法 (しめかためこうほう): Phương pháp đầm chặt\n• 石灰 (せっかい): Vôi\n• 載荷工法 (さいかこうほう): Phương pháp gia tải"
+  },
+  {
+    "no": 5,
+    "question_vi": "Trong các mô tả sau về tính chất của cốt liệu dùng trong bê tông, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Dùng cốt liệu có độ hao mòn (mài mòn) lớn thì khả năng chống mài mòn của bê tông giảm.",
+      "Mô đun độ lớn (粗粒率) của cốt liệu càng lớn thì cấp phối hạt càng mịn.",
+      "Hình dạng hạt cốt liệu dạng tròn (cầu) tốt hơn dạng dẹt hay dài.",
+      "Cốt liệu lẫn nhiều tạp chất hữu cơ sẽ ảnh hưởng xấu đến sự đông kết, cường độ … của bê tông."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không phù hợp.\n(2) Sai: mô đun độ lớn (粗粒率, F.M.) càng LỚN thì cốt liệu càng THÔ (粒度が粗い); càng nhỏ thì càng mịn.\n(1) Đúng: cốt liệu có độ hao mòn (すりへり減量) lớn là cốt liệu yếu, làm bê tông kém chống mài mòn.\n(3) Đúng: hạt tròn, gần dạng cầu cho tính công tác tốt và ít lỗ rỗng hơn hạt dẹt, dài.\n(4) Đúng: tạp chất hữu cơ cản trở sự đông kết, phát triển cường độ của xi măng.\nTừ vựng:\n• 骨材 (こつざい): Cốt liệu\n• 粗粒率 (そりゅうりつ): Mô đun độ lớn\n• 粒度 (りゅうど): Cấp phối hạt\n• 粒形 (りゅうけい): Hình dạng hạt\n• 有機不純物 (ゆうきふじゅんぶつ): Tạp chất hữu cơ"
+  },
+  {
+    "no": 6,
+    "question_vi": "Trong các mô tả sau về thiết kế cấp phối bê tông, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Độ sụt tối thiểu khi đổ được xác định sao cho khoảng hở tối thiểu giữa các thanh thép càng nhỏ thì càng lớn.",
+      "Độ sụt tối thiểu khi đổ được xác định sao cho chiều cao thao tác đầm càng lớn thì càng nhỏ.",
+      "Lượng nước đơn vị được xác định càng ít càng tốt trong phạm vi có thể thi công.",
+      "Tỷ lệ cốt liệu mịn được xác định sao cho lượng nước đơn vị càng ít càng tốt trong phạm vi có thể thi công."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không phù hợp.\n(2) Sai: chiều cao thao tác đầm (締固め作業高さ) càng lớn thì việc đầm càng khó, nên độ sụt tối thiểu phải càng LỚN (không phải nhỏ).\n(1) Đúng: khoảng hở tối thiểu giữa cốt thép (鋼材の最小あき) càng nhỏ thì bê tông càng khó lọt qua, nên cần độ sụt lớn hơn.\n(3) Đúng: lượng nước đơn vị (単位水量) càng ít thì bê tông càng ít co ngót, bền hơn — nên lấy ít nhất trong phạm vi thi công được.\n(4) Đúng: tỷ lệ cốt liệu mịn (細骨材率) được chọn sao cho lượng nước đơn vị nhỏ nhất trong phạm vi thi công được.\nTừ vựng:\n• 配合設計 (はいごうせっけい): Thiết kế cấp phối\n• 最小スランプ (さいしょうスランプ): Độ sụt tối thiểu\n• 単位水量 (たんいすいりょう): Lượng nước đơn vị\n• 細骨材率 (さいこつざいりつ): Tỷ lệ cốt liệu mịn\n• 目安 (めやす): Mức tiêu chuẩn tham khảo"
+  },
+  {
+    "no": 7,
+    "question_vi": "Trong các mô tả sau về bê tông tươi, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Độ đặc (consistency) là khả năng chống lại biến dạng hoặc sự chảy.",
+      "Váng xi măng (laitance) là chất nổi lên bề mặt bê tông cùng với nước rồi lắng đọng lại.",
+      "Khả năng chống phân tầng là khả năng chống lại sự phân tách của các vật liệu trong bê tông.",
+      "Tách nước (bleeding) là mức độ dễ dàng của chuỗi công việc từ vận chuyển đến hoàn thiện."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả không phù hợp.\n(4) Sai: \"mức độ dễ dàng của chuỗi công việc từ vận chuyển đến hoàn thiện\" là định nghĩa tính công tác (ワーカビリティー). Tách nước (ブリーディング) là hiện tượng nước trộn tách ra và nổi lên bề mặt bê tông do vật liệu rắn lắng xuống.\n(1) Đúng: độ đặc (コンシステンシー) là khả năng chống biến dạng hoặc chảy, thường biểu thị bằng độ sụt.\n(2) Đúng: váng xi măng (レイタンス) là lớp chất mịn nổi lên cùng nước tách và lắng trên bề mặt; phải loại bỏ trước khi đổ lớp tiếp theo.\n(3) Đúng: khả năng chống phân tầng (材料分離抵抗性) đúng như mô tả.\nTừ vựng:\n• 流動 (りゅうどう): Sự chảy\n• 抵抗性 (ていこうせい): Khả năng chống lại\n• 沈殿 (ちんでん): Lắng đọng\n• 材料分離 (ざいりょうぶんり): Phân tầng vật liệu\n• 運搬 (うんぱん): Vận chuyển"
+  },
+  {
+    "no": 8,
+    "question_vi": "Trong các mô tả sau về ván khuôn, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Về nguyên tắc, mặt trong ván khuôn được bôi chất chống dính.",
+      "Áp lực ngang của bê tông thay đổi theo điều kiện bê tông và điều kiện thi công.",
+      "Về nguyên tắc, ván khuôn được tháo từ chỗ dễ tháo trước.",
+      "Ở các góc cạnh bê tông, dù không có chỉ định đặc biệt, vẫn làm kết cấu để có thể vát góc."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả không phù hợp.\n(3) Sai: thứ tự tháo ván khuôn về nguyên tắc là tháo trước các bộ phận chịu tải trọng ít (như ván khuôn đứng của tường, cột, mặt bên dầm), sau đó mới tháo các bộ phận chịu tải trọng lớn (đáy dầm, sàn) — không phải theo chỗ \"dễ tháo\".\n(1) Đúng: bôi chất chống dính (剥離剤) để dễ tháo và bảo vệ bề mặt bê tông.\n(2) Đúng: áp lực ngang (側圧) phụ thuộc tốc độ đổ, chiều cao đổ, nhiệt độ, độ sụt, cách đầm….\n(4) Đúng: góc bê tông dễ sứt mẻ nên dù không có chỉ định vẫn làm ván khuôn để vát góc (面取り).\nTừ vựng:\n• 型枠 (かたわく): Ván khuôn\n• 剥離剤 (はくりざい): Chất chống dính\n• 側圧 (そくあつ): Áp lực ngang\n• 取り外し (とりはずし): Tháo dỡ\n• 面取り (めんとり): Vát góc"
+  },
+  {
+    "no": 9,
+    "question_vi": "Trong các mô tả sau về thi công cọc chế tạo sẵn, mô tả nào PHÙ HỢP?",
+    "options_vi": [
+      "Phương pháp đóng dùng búa rung (vibro hammer) làm búa đóng cọc.",
+      "Phương pháp khoan trong lòng cọc là khoan lỗ trước vào nền rồi cắm cọc chế tạo sẵn vào.",
+      "Phương pháp khoan trước (pre-boring) là vừa khoan đất bên trong cọc bằng mũi khoan xoắn vừa hạ cọc.",
+      "Phương pháp ép dùng kích dầu … để ép cọc vào trong đất."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả phù hợp.\n(4) Đúng: phương pháp ép (圧入による方法) dùng kích dầu (オイルジャッキ) … tạo lực ép tĩnh đưa cọc vào đất, ít tiếng ồn, rung động.\n(1) Sai: phương pháp đóng (打撃) dùng búa diesel, búa thuỷ lực…; búa rung (バイブロハンマ) dùng cho phương pháp rung (振動による方法).\n(2) Sai: mô tả này là phương pháp khoan trước (プレボーリング工法).\n(3) Sai: mô tả này là phương pháp khoan trong lòng cọc (中掘り杭工法).\nTừ vựng:\n• 既製杭 (きせいぐい): Cọc chế tạo sẵn\n• 打撃 (だげき): Đóng (va đập)\n• 中掘り杭工法 (なかぼりぐいこうほう): Phương pháp khoan trong lòng cọc\n• 圧入 (あつにゅう): Ép\n• 貫入 (かんにゅう): Xuyên vào"
+  },
+  {
+    "no": 10,
+    "question_vi": "Trong các mô tả sau về thi công cọc khoan nhồi, mô tả nào PHÙ HỢP?",
+    "options_vi": [
+      "Phương pháp all-casing là cắm ống vách (casing tube) vào đất rồi đào đất bên trong ống vách.",
+      "Phương pháp khoan gầu (earth drill) là đổ đầy nước vào lỗ khoan rồi hút nước lên mặt đất cùng với đất đào.",
+      "Phương pháp tuần hoàn ngược (reverse circulation) có thể xác nhận trực tiếp nền chịu lực và dễ loại bỏ chướng ngại ở đáy lỗ.",
+      "Phương pháp giếng sâu (深礎) bơm nước bentonite để chống sụt thành lỗ phía dưới ống vách."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả phù hợp.\n(1) Đúng: phương pháp all-casing (オールケーシング工法) dùng máy lắc/xoay để ép ống vách suốt chiều dài lỗ, đào đất bên trong bằng gầu ngoạm (ハンマグラブ).\n(2) Sai: mô tả \"đổ đầy nước, hút đất đào lên cùng nước\" là phương pháp tuần hoàn ngược (リバースサーキュレーション工法). Khoan gầu (アースドリル工法) dùng dung dịch bentonite giữ thành và gầu xoay để đào.\n(3) Sai: \"xác nhận trực tiếp nền chịu lực, dễ loại bỏ chướng ngại\" là đặc điểm của giếng sâu (深礎工法) vì người xuống đào bằng tay.\n(4) Sai: \"bơm nước bentonite chống sụt thành phía dưới ống vách\" là phương pháp khoan gầu (アースドリル工法). Giếng sâu giữ thành bằng tấm thép lượn sóng và vòng thép (ライナープレート).\nTừ vựng:\n• 場所打ち杭 (ばしょうちぐい): Cọc khoan nhồi\n• 掘削孔 (くっさくこう): Lỗ khoan đào\n• 支持地盤 (しじじばん): Nền chịu lực\n• 孔壁 (こうへき): Thành lỗ khoan\n• 深礎工法 (しんそこうほう): Phương pháp giếng sâu (đào tay)"
+  },
+  {
+    "no": 11,
+    "question_vi": "Trong các mô tả sau về thi công tường chắn đất (hố đào), mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Phương pháp tường chắn tự đứng là phương pháp không cần hệ chống đỡ.",
+      "Phương pháp tường chắn neo là phương pháp dùng vật liệu chịu kéo.",
+      "Boiling là hiện tượng đáy hố đào bị trồi lên khi đào trong nền đất sét yếu.",
+      "Piping là hiện tượng boiling xảy ra dạng ống, đi qua chỗ yếu của đất cát."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả không phù hợp.\n(3) Sai: hiện tượng đáy hố đào trồi lên khi đào trong nền đất sét yếu là \"heaving\" (ヒービング). Boiling (ボイリング) xảy ra ở nền CÁT có mực nước ngầm cao: do chênh lệch cột nước, nước ngầm đẩy cát sôi trào lên ở đáy hố đào.\n(1) Đúng: tường chắn tự đứng (自立式) chỉ dựa vào sức kháng ngàm của phần cắm sâu vào đất, không cần thanh chống, dầm ngang.\n(2) Đúng: tường chắn neo (アンカー式) dùng neo đất (vật liệu chịu kéo) để giữ tường.\n(4) Đúng: piping (パイピング) là boiling phát triển dạng ống qua các chỗ yếu của đất cát.\nTừ vựng:\n• 土留め (どどめ): Tường chắn đất (hố đào)\n• 支保工 (しほこう): Hệ chống đỡ\n• 引張材 (ひっぱりざい): Vật liệu chịu kéo\n• 掘削底面 (くっさくていめん): Đáy hố đào\n• 砂質土 (さしつど): Đất cát"
+  }
+]
