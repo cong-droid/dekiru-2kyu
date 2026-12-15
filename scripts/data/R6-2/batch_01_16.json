@@ -1,0 +1,213 @@
+[
+  {
+    "no": 1,
+    "replace": [
+      ["<ruby>比<rt>ひ</rt></ruby>w」", "<ruby>比<rt>ひ</rt></ruby> $w$」"],
+      ["はどれか。mw", "はどれか。"]
+    ],
+    "options_ja": [
+      "$w = \\frac{m_w}{m_s} \\times 100$",
+      "$w = \\frac{m_w}{V_s} \\times 100$",
+      "$w = \\frac{V_w}{V} \\times 100$",
+      "$w = \\frac{V_w}{V_s} \\times 100$"
+    ],
+    "question_vi": "Dùng các ký hiệu trong sơ đồ mô hình cấu tạo của đất ở hình dưới, công thức nào sau đây ĐÚNG để tính \"độ ẩm $w$\" (含水比)?",
+    "options_vi": [
+      "$w = \\frac{m_w}{m_s} \\times 100$ (khối lượng nước / khối lượng hạt đất)",
+      "$w = \\frac{m_w}{V_s} \\times 100$ (khối lượng nước / thể tích hạt đất)",
+      "$w = \\frac{V_w}{V} \\times 100$ (thể tích nước / thể tích tổng)",
+      "$w = \\frac{V_w}{V_s} \\times 100$ (thể tích nước / thể tích hạt đất)"
+    ],
+    "explanation_vi": "Đáp án (1) là công thức đúng.\n(1) Đúng: độ ẩm (含水比) là tỉ số giữa khối lượng nước $m_w$ và khối lượng hạt đất khô $m_s$, tính theo %: $w = \\frac{m_w}{m_s} \\times 100$ (%). Mẫu số là khối lượng hạt đất chứ không phải khối lượng tổng $m$.\n(2) Sai: chia khối lượng cho thể tích ($m_w / V_s$) cho ra một đại lượng có đơn vị g/cm³, không phải độ ẩm.\n(3) Sai: $\\frac{V_w}{V} \\times 100$ là tỉ lệ thể tích nước so với tổng thể tích (体積含水率), không phải 含水比.\n(4) Sai: độ ẩm được định nghĩa theo khối lượng, không theo thể tích. (Lưu ý: $\\frac{V_v}{V_s}$ là hệ số rỗng $e$, $\\frac{V_w}{V_v} \\times 100$ là độ bão hoà $S_r$.)\nTừ vựng:\n• 含水比 (がんすいひ): Độ ẩm (tính theo khối lượng)\n• 土粒子 (どりゅうし): Hạt đất\n• 質量 (しつりょう): Khối lượng\n• 体積 (たいせき): Thể tích\n• 模式図 (もしきず): Sơ đồ mô hình"
+  },
+  {
+    "no": 2,
+    "question_vi": "Tổ hợp từ ngữ nào sau đây THÍCH HỢP để điền vào các ô (イ)～(ニ) trong bảng phân loại cỡ hạt đất ở hình dưới?",
+    "options_vi": [
+      "(イ) Sét　(ロ) Bụi (bột)　(ハ) Sỏi　(ニ) Cát",
+      "(イ) Bụi (bột)　(ロ) Sét　(ハ) Cát　(ニ) Sỏi",
+      "(イ) Sét　(ロ) Bụi (bột)　(ハ) Cát　(ニ) Sỏi",
+      "(イ) Bụi (bột)　(ロ) Sét　(ハ) Sỏi　(ニ) Cát"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp đúng.\nPhân loại cỡ hạt đất (土粒子の粒度区分) theo đường kính hạt, từ nhỏ đến lớn:\n• (イ) dưới 0.005 mm: 粘土 (sét)\n• (ロ) 0.005～0.075 mm: シルト (bụi)\n• (ハ) 0.075～2 mm: 砂 (cát)\n• (ニ) 2～75 mm: 礫 (sỏi)\n• trên 75 mm: 石 (đá)\n(1) Sai: đảo vị trí cát và sỏi — sỏi phải lớn hơn cát.\n(2), (4) Sai: sét nhỏ hơn bụi nên sét phải ở ô (イ), bụi ở ô (ロ). Ghi nhớ: 0.075 mm là ranh giới giữa hạt mịn (sét, bụi) và hạt thô (cát, sỏi).\nTừ vựng:\n• 粒度区分 (りゅうどくぶん): Phân loại cỡ hạt\n• 粒径 (りゅうけい): Đường kính hạt\n• 粘土 (ねんど): Đất sét\n• 礫 (れき): Sỏi\n• 砂 (すな): Cát"
+  },
+  {
+    "no": 3,
+    "replace": [
+      ["<ruby>重<rt>じゅう</rt></ruby>Pが", "<ruby>重<rt>じゅう</rt></ruby> $P$ が"],
+      ["<ruby>値<rt>ち</rt></ruby>Mを", "<ruby>値<rt>ち</rt></ruby> $M$ を"]
+    ],
+    "options_ja": [
+      "$M = PL$",
+      "$M = \\frac{PL}{2}$",
+      "$M = \\frac{PL}{4}$",
+      "$M = \\frac{PL}{8}$"
+    ],
+    "question_vi": "Khi tải trọng tập trung $P$ tác dụng lên dầm đơn giản như hình dưới, công thức nào sau đây ĐÚNG để tính mô men uốn lớn nhất $M$ phát sinh trong dầm? Biết rằng không xét trọng lượng bản thân của dầm.",
+    "options_vi": [
+      "$M = PL$",
+      "$M = \\frac{PL}{2}$",
+      "$M = \\frac{PL}{4}$",
+      "$M = \\frac{PL}{8}$"
+    ],
+    "explanation_vi": "Đáp án (3) là công thức đúng.\n(3) Đúng: tải $P$ đặt ở giữa nhịp nên hai phản lực gối bằng nhau: $R_A = R_B = \\frac{P}{2}$. Mô men uốn lớn nhất ở ngay điểm đặt tải (giữa nhịp): $M = R_A \\times \\frac{L}{2} = \\frac{P}{2} \\times \\frac{L}{2} = \\frac{PL}{4}$.\n(1) Sai: $PL$ là mô men ở ngàm của dầm công-xôn dài $L$ chịu tải $P$ ở đầu tự do.\n(2) Sai: $\\frac{PL}{2}$ gấp đôi giá trị đúng.\n(4) Sai: $\\frac{PL}{8}$ không phải kết quả của tải tập trung giữa nhịp (dầm đơn giản chịu tải phân bố đều $w$ có $M_{max} = \\frac{wL^2}{8}$).\nTừ vựng:\n• 単純梁 (たんじゅんばり): Dầm đơn giản\n• 集中荷重 (しゅうちゅうかじゅう): Tải trọng tập trung\n• 曲げモーメント (まげモーメント): Mô men uốn\n• 自重 (じじゅう): Trọng lượng bản thân\n• 反力 (はんりょく): Phản lực"
+  },
+  {
+    "no": 4,
+    "replace": [
+      ["<ruby>心<rt>しん</rt></ruby>Gについて", "<ruby>心<rt>しん</rt></ruby> $G$ について"],
+      ["さhを", "さ $h$ を"],
+      ["イメージである。3a", "イメージである。"]
+    ],
+    "options_ja": [
+      "$h = \\frac{3a}{2}$",
+      "$h = 2a$",
+      "$h = \\frac{5a}{2}$",
+      "$h = 3a$"
+    ],
+    "question_vi": "Đối với trọng tâm $G$ của hình tiết diện chữ T ngược ở hình dưới, công thức nào sau đây ĐÚNG để tính chiều cao $h$ tính từ trục X? Biết rằng khối lượng riêng và độ dày của hình là đồng đều; hình vẽ chỉ mang tính minh hoạ.",
+    "options_vi": [
+      "$h = \\frac{3a}{2}$",
+      "$h = 2a$",
+      "$h = \\frac{5a}{2}$",
+      "$h = 3a$"
+    ],
+    "explanation_vi": "Đáp án (4) là công thức đúng.\nChia hình thành 2 hình chữ nhật (đáy hình cách trục X một khoảng $a$):\n• Phần dưới: rộng $4a$, cao $2a$ → diện tích $A_1 = 8a^2$, trọng tâm cách trục X: $y_1 = a + a = 2a$.\n• Phần trên: rộng $a$, cao $4a$ → diện tích $A_2 = 4a^2$, trọng tâm cách trục X: $y_2 = a + 2a + 2a = 5a$.\n(4) Đúng: $h = \\frac{A_1 y_1 + A_2 y_2}{A_1 + A_2} = \\frac{8a^2 \\times 2a + 4a^2 \\times 5a}{12a^2} = \\frac{36a^3}{12a^2} = 3a$.\n(1), (2), (3) Sai: các giá trị này hoặc quên khoảng cách $a$ từ trục X tới đáy hình, hoặc không lấy trung bình có trọng số theo diện tích (ví dụ $2a$ chỉ là trọng tâm của riêng phần dưới).\nTừ vựng:\n• 図心 (ずしん): Trọng tâm hình phẳng\n• 断面 (だんめん): Tiết diện, mặt cắt\n• 逆T型 (ぎゃくティーがた): Hình chữ T ngược\n• 軸 (じく): Trục\n• 均一 (きんいつ): Đồng đều"
+  },
+  {
+    "no": 5,
+    "replace": [
+      ["はρ，", "は $\\rho$，"],
+      ["<ruby>度<rt>ど</rt></ruby>はg，", "<ruby>度<rt>ど</rt></ruby>は $g$，"]
+    ],
+    "question_vi": "Theo định lý Bernoulli cho chất lỏng lý tưởng ở hình dưới, tổ hợp tên cột nước nào sau đây THÍCH HỢP cho các ô (イ), (ロ), (ハ)? Cho khối lượng riêng của nước là $\\rho$, gia tốc trọng trường là $g$, vận tốc trung bình tại mặt cắt ①, ② là $v_{1}$, $v_{2}$, áp suất là $p_{1}$, $p_{2}$; lấy một mặt phẳng nằm ngang làm mặt chuẩn, chiều cao từ mặt chuẩn đến tâm dòng chảy tại mặt cắt ①, ② là $z_{1}$, $z_{2}$.",
+    "options_vi": [
+      "(イ) Vận tốc　(ロ) Áp lực　(ハ) Vị trí",
+      "(イ) Áp lực　(ロ) Vị trí　(ハ) Vận tốc",
+      "(イ) Vị trí　(ロ) Vận tốc　(ハ) Áp lực",
+      "(イ) Vận tốc　(ロ) Vị trí　(ハ) Áp lực"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\nĐịnh lý Bernoulli: $\\frac{v^2}{2g} + \\frac{p}{\\rho g} + z = H_e$ (cột nước toàn phần 全水頭, không đổi dọc dòng chảy của chất lỏng lý tưởng).\n• (イ) $\\frac{v_1^2}{2g}$: 速度水頭 — cột nước vận tốc (động năng).\n• (ロ) $\\frac{p_1}{\\rho g}$: 圧力水頭 — cột nước áp lực (mực nước dâng trong ống đo áp).\n• (ハ) $z_1$: 位置水頭 — cột nước vị trí (độ cao so với mặt chuẩn).\n(2), (3), (4) Sai: gán sai tên cho các số hạng. Mẹo nhớ: số hạng có $v$ là vận tốc, có $p$ là áp lực, $z$ là vị trí.\nTừ vựng:\n• 水頭 (すいとう): Cột nước\n• 完全流体 (かんぜんりゅうたい): Chất lỏng lý tưởng\n• 定理 (ていり): Định lý\n• 基準面 (きじゅんめん): Mặt chuẩn\n• 全水頭 (ぜんすいとう): Cột nước toàn phần"
+  },
+  {
+    "no": 6,
+    "question_vi": "Về tổ hợp giữa \"loại công việc\" và \"máy sử dụng\" trong công tác đất dưới đây, tổ hợp nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "San rải · san phẳng mặt bằng … Máy san tự hành (motor grader)",
+      "Đào · xúc lên xe … Gầu ngoạm (clamshell)",
+      "Đầm nén … Gầu dây (dragline)",
+      "Phát quang · nhổ gốc … Máy ủi răng cào (rake dozer)"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp không thích hợp.\n(3) Sai: ドラグライン (gầu dây) là máy đào, dùng để đào đất ở vị trí thấp hơn chỗ máy đứng, đào lòng sông, đất yếu, khai thác cát sỏi — không dùng để đầm nén. Đầm nén dùng các loại lu: lu bánh thép (ロードローラ), lu bánh lốp (タイヤローラ), lu rung (振動ローラ), lu chân cừu (タンピングローラ)…\n(1) Đúng: モーターグレーダ dùng san rải, san phẳng mặt bằng, sửa mái, bảo dưỡng đường.\n(2) Đúng: クラムシェル dùng đào hố sâu, đào móng giếng, xúc đất lên xe.\n(4) Đúng: レーキドーザ (máy ủi lắp lưỡi răng cào) dùng phát quang, nhổ gốc cây, dọn rễ.\nTừ vựng:\n• 敷均し (しきならし): San rải\n• 締固め (しめかため): Đầm nén\n• 伐開除根 (ばっかいじょこん): Phát quang, nhổ gốc\n• 掘削 (くっさく): Đào\n• 積込み (つみこみ): Xúc lên xe"
+  },
+  {
+    "no": 7,
+    "question_vi": "Về tổ hợp giữa \"loại công trình\" và \"mục đích\" của công tác bảo vệ mái dốc dưới đây, tổ hợp nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Phun hạt giống … Chống xói mòn do nước mưa",
+      "Trải thảm cỏ … Chống sụp đổ khối đất trượt",
+      "Phun vữa … Chống nước mặt thấm vào",
+      "Tường chắn xếp khối … Chống lại áp lực đất, chống sụp đổ"
+    ],
+    "explanation_vi": "Đáp án (2) là tổ hợp không thích hợp.\n(2) Sai: 張芝工 (trải thảm cỏ) là công trình bảo vệ bằng thực vật, mục đích chống xói mòn mặt mái dốc do mưa, chống phong hoá, giảm sạt lở do đóng băng; nó không có sức chống lại khối đất trượt. Chống sụp đổ khối đất trượt phải dùng công trình kết cấu như neo đất (グラウンドアンカー工), cọc chống trượt (杭工), khung bê tông có neo…\n(1) Đúng: 種子吹付工 phun hỗn hợp hạt giống, phân bón, chất giữ ẩm lên mái để phủ xanh, chống xói mòn do nước mưa.\n(3) Đúng: モルタル吹付工 phủ kín mặt mái bằng vữa, ngăn nước mặt thấm vào và chống phong hoá ở mái đá dễ phong hoá.\n(4) Đúng: ブロック積擁壁工 là tường chắn chịu áp lực đất, ngăn sụp đổ mái dốc.\nTừ vựng:\n• 法面保護工 (のりめんほごこう): Công trình bảo vệ mái dốc\n• 張芝工 (はりしばこう): Trải thảm cỏ\n• 浸食防止 (しんしょくぼうし): Chống xói mòn\n• 表流水 (ひょうりゅうすい): Nước chảy trên mặt\n• 土圧 (どあつ): Áp lực đất"
+  },
+  {
+    "no": 8,
+    "question_vi": "Về các điều kiện mong muốn của vật liệu đắp nền (đất đắp) dưới đây, mô tả nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Thành phần cấp phối hạt tốt, không gây ra biến dạng có hại.",
+      "Dễ san rải, cường độ chống cắt sau khi đầm nén cao.",
+      "Tính nén lún sau khi đầm nén lớn, giữ được ổn định của nền đắp.",
+      "Chịu được xói mòn do nước mưa…, tính trương nở do hút nước thấp."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả không thích hợp.\n(3) Sai: vật liệu đắp tốt phải có tính nén lún (圧縮性) sau khi đầm NHỎ. Nếu tính nén lún lớn, nền đắp sẽ lún nhiều sau khi thi công, gây biến dạng mặt đường và mất ổn định.\n(1) Đúng: đất có cấp phối tốt (hạt to nhỏ xen kẽ) dễ đầm chặt, ít biến dạng có hại.\n(2) Đúng: dễ thi công (dễ san rải, đầm) và có cường độ chống cắt cao sau khi đầm là điều kiện cơ bản.\n(4) Đúng: chống xói mòn tốt và ít trương nở khi hút nước giúp nền đắp bền và ổn định.\nTừ vựng:\n• 盛土材料 (もりどざいりょう): Vật liệu đắp nền\n• 粒度配合 (りゅうどはいごう): Cấp phối hạt\n• せん断強度 (せんだんきょうど): Cường độ chống cắt\n• 圧縮性 (あっしゅくせい): Tính nén lún\n• 膨潤性 (ぼうじゅんせい): Tính trương nở"
+  },
+  {
+    "no": 9,
+    "question_vi": "Trong các biện pháp xử lý nền đất yếu dưới đây, biện pháp nào THUỘC nhóm phương pháp đầm chặt (締固め工法)?",
+    "options_vi": [
+      "Phương pháp rung nước (vibroflotation)",
+      "Phương pháp cọc vôi",
+      "Phương pháp giếng cát (sand drain)",
+      "Phương pháp đắp phản áp"
+    ],
+    "explanation_vi": "Đáp án (1) là phương pháp đầm chặt.\n(1) Đúng: バイブロフローテーション工法 đưa thiết bị rung kèm phun nước vào nền cát rời, vừa rung vừa bổ sung cát/sỏi để làm chặt nền — thuộc nhóm 締固め工法 (cùng nhóm với cọc cát đầm chặt サンドコンパクションパイル).\n(2) Sai: 石灰パイル工法 dùng cọc vôi sống hút nước và phản ứng hoá học để gia cố đất — thuộc nhóm 固結工法 (gia cố/đông kết).\n(3) Sai: サンドドレーン工法 tạo đường thoát nước thẳng đứng bằng cát để đẩy nhanh cố kết — thuộc nhóm 圧密・排水工法 (バーチカルドレーン).\n(4) Sai: 押え盛土工法 đắp thêm khối đất ở chân nền đắp để tăng sức chống trượt — thuộc nhóm 押え盛土工法 (chống trượt), không phải đầm chặt.\nTừ vựng:\n• 軟弱地盤 (なんじゃくじばん): Nền đất yếu\n• 対策工法 (たいさくこうほう): Biện pháp xử lý\n• 締固め工法 (しめかためこうほう): Phương pháp đầm chặt\n• 石灰 (せっかい): Vôi\n• 押え盛土 (おさえもりど): Đắp phản áp"
+  },
+  {
+    "no": 10,
+    "question_vi": "Về các loại phụ gia dùng cho bê tông dưới đây, mô tả nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Phụ gia giảm nước làm tăng tính lưu động của bê tông mà không cần tăng lượng nước đơn vị.",
+      "Bột xỉ lò cao mịn có thể hạn chế phát sinh vết nứt do co ngót của bê tông.",
+      "Bê tông dùng tro bay có thể cải thiện sự toả nhiệt và độ bền lâu của bê tông.",
+      "Bê tông dùng phụ gia cuốn khí AE có khả năng chống phá hoại do đóng băng tốt hơn."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không thích hợp.\n(2) Sai: 高炉スラグ微粉末 (bột xỉ lò cao) giúp tăng cường độ dài hạn, tăng tính chống thấm, chống ăn mòn hoá học và hạn chế phản ứng kiềm–cốt liệu; nhưng nó không hạn chế được nứt do co ngót — ngược lại, dùng tỉ lệ thay thế lớn thì co ngót tự sinh có xu hướng tăng. Vật liệu dùng để hạn chế nứt co ngót là phụ gia nở (膨張材).\n(1) Đúng: 減水剤 phân tán hạt xi măng, nên cùng lượng nước đơn vị thì bê tông lưu động hơn (hoặc cùng độ sụt thì giảm được nước).\n(3) Đúng: フライアッシュ (tro bay) làm giảm nhiệt thuỷ hoá, cải thiện tính công tác, cường độ dài hạn, tính chống thấm và độ bền lâu.\n(4) Đúng: AE剤 tạo các bọt khí siêu nhỏ phân bố đều, làm giảm áp lực khi nước đóng băng nên tăng khả năng chống đóng băng – tan băng (耐凍害性).\nTừ vựng:\n• 混和材料 (こんわざいりょう): Phụ gia (vật liệu trộn thêm)\n• 減水剤 (げんすいざい): Phụ gia giảm nước\n• 高炉スラグ微粉末 (こうろスラグびふんまつ): Bột xỉ lò cao mịn\n• 単位水量 (たんいすいりょう): Lượng nước đơn vị\n• 耐凍害性 (たいとうがいせい): Khả năng chống phá hoại do đóng băng"
+  },
+  {
+    "no": 11,
+    "question_vi": "Về thí nghiệm độ sụt (slump) của bê tông dưới đây, mô tả nào THÍCH HỢP?",
+    "options_vi": [
+      "Thí nghiệm độ sụt được đo bằng côn sụt cao 50 cm.",
+      "Độ sụt được biểu thị theo đơn vị 0.5 cm.",
+      "Trong thí nghiệm độ sụt, đo chiều cao của phần giữa khối bê tông tính từ tấm đế.",
+      "Độ sụt là một trong những chỉ tiêu thể hiện lượng tách nước (bleeding) của bê tông."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả thích hợp.\n(2) Đúng: theo JIS A 1101, độ sụt được đo và ghi theo đơn vị 0.5 cm.\n(1) Sai: côn sụt (スランプコーン) cao 30 cm (đường kính đáy 20 cm, miệng 10 cm), không phải 50 cm.\n(3) Sai: độ sụt là lượng hạ xuống (下がり) của đỉnh bê tông ở phần giữa so với chiều cao ban đầu 30 cm của côn, không phải chiều cao tính từ tấm đế.\n(4) Sai: độ sụt là chỉ tiêu thể hiện độ sệt / tính công tác (コンシステンシー, ワーカビリティー) của bê tông tươi, không phải lượng tách nước. Lượng tách nước được đo bằng thí nghiệm bleeding riêng.\nTừ vựng:\n• スランプ試験 (スランプしけん): Thí nghiệm độ sụt\n• スランプコーン: Côn sụt\n• 平板 (へいばん): Tấm đế phẳng\n• 単位 (たんい): Đơn vị\n• 指標 (しひょう): Chỉ tiêu"
+  },
+  {
+    "no": 12,
+    "question_vi": "Về các loại bê tông dưới đây, mô tả nào THÍCH HỢP?",
+    "options_vi": [
+      "Bê tông nở ngăn chặn sự phát sinh và mở rộng vết nứt nhờ bê tông có trộn phụ gia giảm nước.",
+      "Thi công theo chế độ bê tông mùa lạnh được thực hiện khi dự kiến nhiệt độ thấp nhất trong ngày từ 4℃ trở xuống.",
+      "Với bê tông khối lớn, cần chú ý vết nứt do thay đổi nhiệt độ của kết cấu gây bởi phản ứng kiềm–cốt liệu của xi măng.",
+      "Khi đổ bê tông dưới nước, để vật liệu không bị phân tầng trong nước tĩnh, về nguyên tắc dùng ống tremie hoặc bơm bê tông."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả thích hợp.\n(4) Đúng: bê tông dưới nước phải đổ trong nước tĩnh, không cho bê tông rơi tự do qua nước; về nguyên tắc dùng ống tremie (トレミー管) hoặc bơm bê tông, giữ đầu ống luôn ngập trong bê tông đã đổ để tránh phân tầng.\n(1) Sai: bê tông nở dùng phụ gia nở (膨張材), không phải phụ gia giảm nước, để bù co ngót và hạn chế nứt.\n(2) Sai: bê tông mùa lạnh áp dụng khi nhiệt độ trung bình ngày (日平均気温) dự kiến từ 4℃ trở xuống, không phải nhiệt độ thấp nhất ngày.\n(3) Sai: với bê tông khối lớn, cần chú ý vết nứt do ứng suất nhiệt sinh ra bởi nhiệt thuỷ hoá của xi măng (セメントの水和熱), không phải do phản ứng kiềm–cốt liệu.\nTừ vựng:\n• 膨張コンクリート (ぼうちょうコンクリート): Bê tông nở\n• 寒中コンクリート (かんちゅうコンクリート): Bê tông mùa lạnh\n• マスコンクリート: Bê tông khối lớn\n• 水中コンクリート (すいちゅうコンクリート): Bê tông dưới nước\n• 材料分離 (ざいりょうぶんり): Phân tầng vật liệu"
+  },
+  {
+    "no": 13,
+    "question_vi": "Về công tác bảo dưỡng bê tông dưới đây, mô tả nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Trong thời gian bảo dưỡng, bảo vệ bê tông khỏi các tác động có hại như rung động… có thể xảy ra.",
+      "Thời gian bảo dưỡng ẩm của xi măng hỗn hợp được làm ngắn hơn so với xi măng poóc lăng thường.",
+      "Nhiệt độ không khí bên ngoài càng thấp thì thời gian bảo dưỡng ẩm càng dài.",
+      "Để giữ bê tông ở trạng thái ẩm, dùng biện pháp tưới nước, phủ thảm bảo dưỡng…"
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không thích hợp.\n(2) Sai: xi măng hỗn hợp (như xi măng xỉ lò cao loại B) phát triển cường độ ban đầu chậm hơn, nên thời gian bảo dưỡng ẩm phải DÀI hơn xi măng poóc lăng thường. Ví dụ khi nhiệt độ trung bình ngày từ 15℃ trở lên: xi măng thường 5 ngày, xi măng hỗn hợp loại B 7 ngày, xi măng đông kết nhanh 3 ngày.\n(1) Đúng: trong thời gian bảo dưỡng phải bảo vệ bê tông khỏi rung động, va đập, tải trọng quá mức.\n(3) Đúng: nhiệt độ càng thấp thì thuỷ hoá càng chậm, nên phải kéo dài thời gian bảo dưỡng ẩm.\n(4) Đúng: tưới nước, phủ thảm bảo dưỡng, bao tải ướt, màng bảo dưỡng… là các cách giữ ẩm thông dụng.\nTừ vựng:\n• 養生 (ようじょう): Bảo dưỡng\n• 湿潤養生 (しつじゅんようじょう): Bảo dưỡng ẩm\n• 混合セメント (こんごうセメント): Xi măng hỗn hợp\n• 普通ポルトランドセメント (ふつうポルトランドセメント): Xi măng poóc lăng thường\n• 散水 (さんすい): Tưới nước"
+  },
+  {
+    "no": 14,
+    "question_vi": "Về đặc điểm của các loại búa đóng cọc trong thi công cọc chế tạo sẵn dưới đây, mô tả nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Búa rung ép cọc vào đất nhờ rung động cùng trọng lượng của máy rung và cọc.",
+      "Búa rơi dùng quả búa có trọng lượng thích hợp, thả rơi quả búa để đóng cọc.",
+      "Búa thuỷ lực ít ồn, không văng dầu, có thể điều chỉnh lực đóng khi đóng cọc.",
+      "Búa diesel không gây tiếng ồn, rung động và không văng dầu, lực đóng lớn."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả không thích hợp.\n(4) Sai: ディーゼルハンマ (búa diesel) có lực đóng lớn, hiệu suất cao, nhưng gây tiếng ồn, rung động lớn và văng dầu, khói — nên hiện nay ít dùng ở khu đô thị.\n(1) Đúng: バイブロハンマ (búa rung) truyền rung động vào cọc làm giảm ma sát của đất, ép cọc xuống nhờ trọng lượng bản thân của máy rung và cọc.\n(2) Đúng: ドロップハンマ (búa rơi) kéo quả búa lên rồi thả rơi tự do để đóng; cần chọn trọng lượng búa phù hợp với cọc.\n(3) Đúng: 油圧ハンマ (búa thuỷ lực) ít ồn, không văng dầu, điều chỉnh được chiều cao rơi nên điều chỉnh được lực đóng.\nTừ vựng:\n• 既製杭 (きせいぐい): Cọc chế tạo sẵn\n• 杭打ち機 (くいうちき): Máy đóng cọc\n• 打撃力 (だげきりょく): Lực đóng\n• 騒音 (そうおん): Tiếng ồn\n• 飛散 (ひさん): Văng, bắn tung toé"
+  },
+  {
+    "no": 15,
+    "question_vi": "Về tổ hợp giữa \"tên phương pháp\" thi công cọc bê tông đổ tại chỗ và \"vật tư, thiết bị chính\" sử dụng dưới đây, tổ hợp nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Phương pháp tuần hoàn ngược … Ống vách đầu cọc (stand pipe)",
+      "Phương pháp khoan gầu (earth drill) … Ống vách",
+      "Phương pháp giếng móng sâu … Vật liệu chống vách (tấm liner plate)",
+      "Phương pháp ống vách toàn phần (all casing) … Dung dịch ổn định (vữa bentonite)"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp không thích hợp.\n(4) Sai: オールケーシング工法 ép ống vách (ケーシングチューブ) suốt chiều dài lỗ khoan để giữ thành, rồi đào đất bên trong bằng gầu ngoạm (ハンマーグラブ) — không dùng dung dịch bentonite. Dung dịch ổn định (安定液) là vật tư chính của phương pháp khoan gầu (アースドリル工法).\n(1) Đúng: リバースサーキュレーション工法 đặt ống vách ngắn ở đầu lỗ (スタンドパイプ), giữ mực nước trong lỗ cao hơn mực nước ngầm khoảng 2 m trở lên để giữ thành bằng áp lực nước tĩnh.\n(2) Đúng: アースドリル工法 dùng ống vách ngắn ở lớp đất mặt (表層ケーシング) kết hợp dung dịch ổn định.\n(3) Đúng: 深礎工法 đào bằng tay hoặc máy, chống vách bằng tấm thép lượn sóng (ライナープレート).\nTừ vựng:\n• 場所打ち杭 (ばしょうちぐい): Cọc đổ tại chỗ\n• 安定液 (あんていえき): Dung dịch ổn định (giữ thành)\n• 深礎工法 (しんそこうほう): Phương pháp giếng móng sâu\n• 土留め材 (どどめざい): Vật liệu chắn giữ đất\n• 泥水 (でいすい): Dung dịch bùn"
+  },
+  {
+    "no": 16,
+    "question_vi": "Về thi công tường chắn đất tạm (土留め) dưới đây, mô tả nào KHÔNG THÍCH HỢP?",
+    "options_vi": [
+      "Phương pháp tường chắn tự đứng là phương pháp có dùng hệ chống đỡ (shoring).",
+      "Phương pháp tường chắn kiểu neo là phương pháp dùng thanh chịu kéo.",
+      "Đẩy trồi đáy (heaving) là hiện tượng đáy hố đào bị trồi lên khi đào trong nền đất sét yếu.",
+      "Bùng nền cát (boiling) là hiện tượng cát bị phun lên khi đào dưới mực nước ngầm trong nền cát."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả không thích hợp.\n(1) Sai: 自立式土留め工法 (tường chắn tự đứng) KHÔNG dùng hệ chống đỡ (支保工 như thanh chống, dầm văng), mà chống lại áp lực đất nhờ sức kháng của phần tường cắm sâu dưới đáy hố đào (根入れ). Loại có dùng thanh chống là 切梁式土留め工法.\n(2) Đúng: アンカー式土留め工法 giữ tường bằng neo đất (thanh/cáp chịu kéo) neo vào lớp đất ổn định phía sau.\n(3) Đúng: ヒービング xảy ra ở nền sét yếu, khi trọng lượng đất phía sau tường lớn hơn sức chịu tải của đất dưới đáy hố, đáy hố bị trồi lên.\n(4) Đúng: ボイリング xảy ra ở nền cát dưới mực nước ngầm, do áp lực nước đẩy ngược lên làm cát sôi, phun lên cùng nước ở đáy hố đào.\nTừ vựng:\n• 土留め (どどめ): Tường chắn đất (tạm)\n• 支保工 (しほこう): Hệ chống đỡ\n• 引張材 (ひっぱりざい): Thanh chịu kéo\n• 掘削底面 (くっさくていめん): Đáy hố đào\n• 地下水位 (ちかすいい): Mực nước ngầm"
+  }
+]

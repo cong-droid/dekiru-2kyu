@@ -1,0 +1,123 @@
+[
+  {
+    "no": 37,
+    "question_vi": "Về thời giờ làm việc và ngày nghỉ, theo Luật Tiêu chuẩn Lao động (労働基準法), mô tả nào sau đây là SAI?",
+    "options_vi": [
+      "Về nguyên tắc, người sử dụng lao động không được cho người lao động làm việc quá 48 giờ mỗi tuần, không kể thời gian nghỉ giải lao.",
+      "Về nguyên tắc, người sử dụng lao động phải cho người lao động nghỉ ít nhất 1 ngày mỗi tuần.",
+      "Về nguyên tắc, với mỗi ngày trong tuần, người sử dụng lao động không được cho người lao động làm việc quá 8 giờ mỗi ngày, không kể thời gian nghỉ giải lao.",
+      "Kể cả khi đã ký thoả thuận với công đoàn, về nguyên tắc người sử dụng lao động không được kéo dài thời giờ làm việc quá 45 giờ mỗi tháng."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: theo Điều 32 Luật Tiêu chuẩn Lao động, giới hạn thời giờ làm việc theo luật định (法定労働時間) là 40 giờ/tuần (không kể giờ nghỉ), không phải 48 giờ.\n(2) Đúng: Điều 35 quy định phải cho nghỉ ít nhất 1 ngày mỗi tuần (hoặc 4 ngày trong 4 tuần).\n(3) Đúng: Điều 32 khoản 2 — mỗi ngày không quá 8 giờ, không kể giờ nghỉ.\n(4) Đúng: làm thêm giờ theo thoả thuận Điều 36 (36協定) về nguyên tắc có mức trần 45 giờ/tháng và 360 giờ/năm.\nTừ vựng:\n• 休憩時間 (きゅうけいじかん): Thời gian nghỉ giải lao\n• 休日 (きゅうじつ): Ngày nghỉ\n• 労働組合 (ろうどうくみあい): Công đoàn\n• 協定 (きょうてい): Thoả thuận\n• 延長 (えんちょう): Kéo dài"
+  },
+  {
+    "no": 38,
+    "question_vi": "Về việc sử dụng lao động là người chưa thành niên, theo Luật Tiêu chuẩn Lao động, mô tả nào sau đây là SAI?",
+    "options_vi": [
+      "Với người chưa đủ 18 tuổi, người sử dụng lao động phải lưu tại nơi làm việc giấy chứng nhận hộ tịch chứng minh tuổi của người đó.",
+      "Về nguyên tắc, người sử dụng lao động không được sử dụng trẻ em cho đến ngày trẻ đủ 15 tuổi.",
+      "Người sử dụng lao động không được giao cho người chưa đủ 18 tuổi các công việc mang vác vật nặng theo quy định.",
+      "Về nguyên tắc, người sử dụng lao động không được sử dụng người chưa đủ 18 tuổi trong khoảng từ 10 giờ tối đến 5 giờ sáng."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: theo Điều 56, không được sử dụng trẻ em cho đến ngày 31 tháng 3 đầu tiên sau ngày trẻ đủ 15 tuổi (tức là đến khi học xong trung học cơ sở), chứ không chỉ \"đến ngày đủ 15 tuổi\".\n(1) Đúng: Điều 57 — phải để sẵn giấy chứng nhận hộ tịch chứng minh tuổi của người dưới 18 tuổi tại nơi làm việc.\n(3) Đúng: Điều 62 — cấm giao cho người dưới 18 tuổi công việc nguy hiểm như mang vác vật nặng vượt mức quy định.\n(4) Đúng: Điều 61 — về nguyên tắc cấm làm đêm (22:00～5:00) với người dưới 18 tuổi.\nTừ vựng:\n• 年少者 (ねんしょうしゃ): Người chưa thành niên (dưới 18 tuổi)\n• 児童 (じどう): Trẻ em\n• 戸籍証明書 (こせきしょうめいしょ): Giấy chứng nhận hộ tịch\n• 重量物 (じゅうりょうぶつ): Vật nặng\n• 満〜歳 (まん〜さい): Đủ … tuổi"
+  },
+  {
+    "no": 39,
+    "question_vi": "Theo Luật An toàn và Vệ sinh Lao động (労働安全衛生法), công việc nào sau đây KHÔNG cần bổ nhiệm người phụ trách công việc (作業主任者)?",
+    "options_vi": [
+      "Công việc đào đất tự nhiên với chiều cao mặt đào từ 2 m trở lên",
+      "Công việc rải bê tông mặt đường",
+      "Công việc lắp đặt hoặc tháo dỡ thanh chống ngang (切梁) hoặc dầm biên (腹起し) của hệ chống đỡ vách đất",
+      "Công việc phá dỡ hoặc phá huỷ công trình bê tông cao từ 5 m trở lên"
+    ],
+    "explanation_vi": "Đáp án (2) là công việc không cần 作業主任者.\n(2) Đúng (không cần): rải bê tông mặt đường không thuộc danh sách công việc phải bổ nhiệm người phụ trách theo Điều 14 Luật và Điều 6 Lệnh thi hành.\n(1) Sai (cần): đào đất tự nhiên cao từ 2 m trở lên phải có 地山の掘削作業主任者.\n(3) Sai (cần): lắp/tháo 切梁・腹起し của hệ chống vách đất phải có 土止め支保工作業主任者.\n(4) Sai (cần): phá dỡ công trình bê tông cao từ 5 m trở lên phải có コンクリート造の工作物の解体等作業主任者.\nTừ vựng:\n• 作業主任者 (さぎょうしゅにんしゃ): Người phụ trách công việc\n• 選任 (せんにん): Bổ nhiệm\n• 地山 (じやま): Đất tự nhiên (chưa xáo trộn)\n• 土止め支保工 (どどめしほこう): Hệ chống đỡ vách đất\n• 解体 (かいたい): Phá dỡ"
+  },
+  {
+    "no": 40,
+    "question_vi": "Về Luật Kinh doanh Xây dựng (建設業法), mô tả nào sau đây là SAI?",
+    "options_vi": [
+      "Trừ người chỉ kinh doanh nhận thầu các công trình xây dựng nhỏ, mọi người muốn kinh doanh xây dựng đều phải được Bộ trưởng Bộ Đất đai, Hạ tầng và Giao thông cấp phép.",
+      "Kinh doanh xây dựng là việc kinh doanh nhận thầu hoàn thành công trình xây dựng, bất kể dưới danh nghĩa thầu chính, thầu phụ hay bất kỳ danh nghĩa nào khác.",
+      "Khi xác định phương pháp thi công cần thiết để thi công công trình đã nhận thầu, nhà thầu chính phải hỏi ý kiến nhà thầu phụ từ trước.",
+      "Sơ đồ hệ thống thi công thể hiện quan hệ phân công thi công giữa các nhà thầu phụ, sau khi lập phải được treo ở nơi dễ thấy tại công trường đó."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: theo Điều 3, nếu đặt văn phòng kinh doanh ở từ 2 tỉnh trở lên thì xin phép Bộ trưởng Bộ Đất đai, Hạ tầng và Giao thông; nếu chỉ ở 1 tỉnh thì xin phép Thống đốc tỉnh (都道府県知事). Không phải \"tất cả\" đều do Bộ trưởng cấp phép.\n(2) Đúng: định nghĩa kinh doanh xây dựng ở Điều 2.\n(3) Đúng: Điều 24-2 — nhà thầu chính phải hỏi ý kiến nhà thầu phụ trước khi định ra phương pháp thi công…\n(4) Đúng: Điều 24-8 — sơ đồ hệ thống thi công (施工体系図) phải treo ở nơi dễ thấy tại công trường.\nTừ vựng:\n• 許可 (きょか): Giấy phép\n• 国土交通大臣 (こくどこうつうだいじん): Bộ trưởng Bộ Đất đai, Hạ tầng và Giao thông\n• 元請負人 (もとうけおいにん): Nhà thầu chính\n• 下請負人 (したうけおいにん): Nhà thầu phụ\n• 施工体系図 (せこうたいけいず): Sơ đồ hệ thống thi công"
+  },
+  {
+    "no": 41,
+    "question_vi": "Về nhiệm vụ của kỹ thuật viên chủ nhiệm (主任技術者) và kỹ thuật viên giám sát (監理技術者) tại công trường được quy định trong Luật Kinh doanh Xây dựng, mô tả nào sau đây là SAI?",
+    "options_vi": [
+      "Phải lập kế hoạch thi công.",
+      "Phải quản lý tiến độ và quản lý chất lượng.",
+      "Phải soạn thảo hợp đồng thầu phụ.",
+      "Phải chỉ đạo, giám sát về mặt kỹ thuật đối với những người tham gia thi công."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: soạn thảo hợp đồng thầu phụ là việc ký kết hợp đồng của doanh nghiệp (người nhận thầu), không thuộc nhiệm vụ kỹ thuật của 主任技術者・監理技術者.\n(1)(2)(4) Đúng: theo Điều 26-4, 主任技術者 và 監理技術者 phải lập kế hoạch thi công, quản lý tiến độ, quản lý chất lượng và các công việc quản lý kỹ thuật khác, đồng thời chỉ đạo giám sát kỹ thuật đối với người tham gia thi công, nhằm bảo đảm thi công đúng.\nTừ vựng:\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ thuật viên chủ nhiệm\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ thuật viên giám sát\n• 職務 (しょくむ): Nhiệm vụ, chức trách\n• 下請契約書 (したうけけいやくしょ): Hợp đồng thầu phụ\n• 指導監督 (しどうかんとく): Chỉ đạo, giám sát"
+  },
+  {
+    "no": 42,
+    "question_vi": "Về Luật Sông ngòi (河川法), trường hợp nào sau đây KHÔNG cần giấy phép của cơ quan quản lý sông?",
+    "options_vi": [
+      "Xây dựng đường hầm cắt ngang dưới lòng đất trong khu vực sông",
+      "Chặt tre, cây trên đất tư nhân trong khu vực sông",
+      "Đặt bãi tập kết tạm đất đào phát sinh từ công trình xây mới cầu đường bộ trong khu vực sông",
+      "Dọn đất cát bồi lắng gần miệng xả của công trình xử lý nước thải đã được đặt trong khu vực sông"
+    ],
+    "explanation_vi": "Đáp án (4) là trường hợp không cần giấy phép.\n(4) Đúng (không cần): dọn đất cát bồi lắng gần miệng xả của công trình đã được cấp phép là việc bảo trì thông thường, không thuộc diện phải xin phép đào xới hay chiếm dụng.\n(1) Sai (cần): Điều 24 (chiếm dụng đất) và Điều 26 (xây dựng công trình) áp dụng cả trên không và dưới lòng đất của khu vực sông.\n(2) Sai (cần): Điều 27 — chặt tre, cây trong khu vực sông phải xin phép, kể cả trên đất tư nhân.\n(3) Sai (cần): bãi tập kết đất tạm là chiếm dụng đất / thay đổi hình dạng đất (Điều 24, 27), phải xin phép.\nTừ vựng:\n• 河川管理者 (かせんかんりしゃ): Cơ quan quản lý sông\n• 河川区域 (かせんくいき): Khu vực sông\n• 竹木 (ちくぼく): Tre và cây\n• 仮置場 (かりおきば): Bãi tập kết tạm\n• 堆積土砂 (たいせきどしゃ): Đất cát bồi lắng"
+  },
+  {
+    "no": 43,
+    "question_vi": "Về Luật Tiêu chuẩn Xây dựng (建築基準法), mô tả nào sau đây là SAI?",
+    "options_vi": [
+      "\"Xây dựng\" (建築) là việc xây mới, mở rộng, cải tạo hoặc di dời công trình kiến trúc.",
+      "\"Đường\" về nguyên tắc là đường có bề rộng từ 3 m trở lên.",
+      "Tỷ lệ xây dựng (建ぺい率) là tỷ lệ giữa diện tích xây dựng của công trình và diện tích khu đất.",
+      "Về nguyên tắc, khu đất xây dựng công trình phải tiếp giáp đường từ 2 m trở lên."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: theo Điều 42, \"đường\" về nguyên tắc là đường có bề rộng từ 4 m trở lên (một số khu vực được chỉ định là 6 m), không phải 3 m.\n(1) Đúng: định nghĩa \"建築\" ở Điều 2 khoản 13.\n(3) Đúng: Điều 53 — 建ぺい率 = diện tích xây dựng / diện tích khu đất.\n(4) Đúng: Điều 43 (nghĩa vụ tiếp giáp đường) — khu đất phải tiếp giáp đường từ 2 m trở lên.\nTừ vựng:\n• 建築物 (けんちくぶつ): Công trình kiến trúc\n• 幅員 (ふくいん): Bề rộng (đường)\n• 建ぺい率 (けんぺいりつ): Tỷ lệ xây dựng (mật độ xây dựng)\n• 敷地 (しきち): Khu đất\n• 移転 (いてん): Di dời"
+  },
+  {
+    "no": 44,
+    "question_vi": "Theo Luật Đường bộ (道路法), khi người chiếm dụng đường đào đường, phương pháp nào sau đây KHÔNG được sử dụng?",
+    "options_vi": [
+      "Đào hố (つぼ掘)",
+      "Đào rãnh (溝掘)",
+      "Đào khoét (えぐり掘)",
+      "Phương pháp kích đẩy ống (推進工法)"
+    ],
+    "explanation_vi": "Đáp án (3) là phương pháp không được dùng.\n(3) Đúng (cấm dùng): theo Điều 13 Lệnh thi hành Luật Đường bộ, khi đào đường phải đào hố, đào rãnh hoặc phương pháp tương tự; không được dùng \"đào khoét\" (えぐり掘) — đào khoét ngang vào phía dưới làm mặt đường phía trên dễ sụt lún.\n(1) Sai: つぼ掘 là phương pháp được cho phép.\n(2) Sai: 溝掘 là phương pháp được cho phép.\n(4) Sai: 推進工法 (kích đẩy ống, không đào hở) cũng được sử dụng.\nTừ vựng:\n• 道路占用者 (どうろせんようしゃ): Người chiếm dụng đường\n• 掘削 (くっさく): Đào\n• つぼ掘 (つぼほり): Đào hố\n• 溝掘 (みぞほり): Đào rãnh\n• 推進工法 (すいしんこうほう): Phương pháp kích đẩy ống"
+  },
+  {
+    "no": 45,
+    "question_vi": "Theo Luật Kiểm soát Tiếng ồn (騒音規制法), máy xây dựng nào sau đây KHÔNG thuộc đối tượng công việc xây dựng đặc định (特定建設作業)? Trừ các công việc kết thúc ngay trong ngày bắt đầu.",
+    "options_vi": [
+      "Máy phá tấm mặt đường (舗装版破砕機)",
+      "Búa đóng cọc diesel (ディーゼルハンマ)",
+      "Máy đào gầu nghịch (バックホゥ)",
+      "Máy khoan đá (さく岩機)"
+    ],
+    "explanation_vi": "Đáp án (1) là máy không thuộc đối tượng.\n(1) Đúng (không thuộc): 舗装版破砕機 là đối tượng của Luật Kiểm soát Rung (振動規制法), không có trong danh sách 特定建設作業 của Luật Kiểm soát Tiếng ồn.\n(2) Sai (thuộc): búa diesel là máy đóng cọc (くい打機) — đối tượng của Luật Tiếng ồn.\n(3) Sai (thuộc): バックホゥ (công suất từ 80 kW trở lên, trừ loại được chỉ định là ít ồn) là đối tượng.\n(4) Sai (thuộc): công việc dùng さく岩機 là đối tượng.\nTừ vựng:\n• 騒音規制法 (そうおんきせいほう): Luật Kiểm soát Tiếng ồn\n• 特定建設作業 (とくていけんせつさぎょう): Công việc xây dựng đặc định\n• 舗装版破砕機 (ほそうばんはさいき): Máy phá tấm mặt đường\n• さく岩機 (さくがんき): Máy khoan đá\n• 建設機械 (けんせつきかい): Máy xây dựng"
+  },
+  {
+    "no": 46,
+    "question_vi": "Theo Luật Kiểm soát Rung (振動規制法), công việc nào sau đây thuộc diện công việc xây dựng đặc định thực hiện trong khu vực được chỉ định? Trừ các công việc kết thúc ngay trong ngày bắt đầu, và là công việc có khoảng di chuyển tối đa giữa 2 điểm trong 1 ngày không vượt quá 50 m.",
+    "options_vi": [
+      "Công việc sử dụng máy nhổ cọc kiểu thuỷ lực",
+      "Công việc sử dụng búa phá lớn (giant breaker)",
+      "Công việc sử dụng máy ủi",
+      "Công việc sử dụng máy cào bóc mặt đường"
+    ],
+    "explanation_vi": "Đáp án (2) là công việc thuộc diện đặc định.\n(2) Đúng: công việc dùng máy phá (ブレーカー, trừ loại cầm tay) là 特定建設作業 theo Luật Kiểm soát Rung; ジャイアントブレーカ là búa phá lắp trên máy đào nên thuộc diện này.\n(1) Sai: máy nhổ cọc (くい抜機) là đối tượng nhưng loại thuỷ lực (油圧式) được loại trừ.\n(3) Sai: máy ủi không có trong danh sách của Luật Kiểm soát Rung (chỉ có trong Luật Tiếng ồn).\n(4) Sai: máy cào bóc mặt đường không thuộc danh sách.\nGhi nhớ: 4 nhóm của Luật Rung — máy đóng/nhổ cọc (trừ もんけん, kiểu ép, nhổ thuỷ lực), phá bằng quả cầu thép, máy phá tấm mặt đường, máy phá ブレーカー (trừ cầm tay).\nTừ vựng:\n• 振動規制法 (しんどうきせいほう): Luật Kiểm soát Rung\n• 指定地域 (していちいき): Khu vực được chỉ định\n• 油圧式杭抜機 (ゆあつしきくいぬきき): Máy nhổ cọc thuỷ lực\n• 路面切削機 (ろめんせっさくき): Máy cào bóc mặt đường\n• 最大移動距離 (さいだいいどうきょり): Khoảng di chuyển tối đa"
+  },
+  {
+    "no": 47,
+    "question_vi": "Về luồng tàu và quy tắc hành hải, theo Luật Quy tắc Cảng (港則法), mô tả nào sau đây là SAI?",
+    "options_vi": [
+      "Khi gặp tàu khác đi ngược chiều trong luồng, tàu phải đi về phía bên phải.",
+      "Khi từ ngoài luồng đi vào luồng, hoặc từ trong luồng đi ra ngoài, tàu phải tránh đường cho tàu khác đang chạy trong luồng.",
+      "Về nguyên tắc, tàu không được thả neo, hoặc thả tàu đang lai dắt trong luồng.",
+      "Trong cảng, khi đi mà thấy đầu đê chắn sóng, cầu tàu hay công trình khác hoặc tàu đang neo đậu ở mạn phải, tàu phải đi xa chúng nhất có thể."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: theo Điều 17, khi thấy đầu đê chắn sóng, cầu tàu… hoặc tàu neo đậu ở mạn phải thì phải đi SÁT vào (できるだけこれに近寄って航行); còn khi thấy ở mạn trái thì mới đi xa ra (遠ざかって).\n(1) Đúng: Điều 13 — gặp tàu ngược chiều trong luồng thì đi bên phải.\n(2) Đúng: Điều 13 — tàu vào/ra luồng phải tránh tàu đang chạy trong luồng.\n(3) Đúng: Điều 12 — về nguyên tắc cấm thả neo hoặc thả tàu lai dắt trong luồng.\nTừ vựng:\n• 航路 (こうろ): Luồng tàu\n• 船舶 (せんぱく): Tàu thuyền\n• 投びょう (とうびょう): Thả neo\n• えい航 (えいこう): Lai dắt\n• 右げん (うげん): Mạn phải"
+  }
+]

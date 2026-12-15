@@ -1,0 +1,235 @@
+[
+  {
+    "no": 48,
+    "question_vi": "Khi đo đường chuyền (トラバース測量), thu được kết quả quan trắc như hình dưới (bảng số liệu). Sai số khép (閉合誤差) là 0.008 m. TỶ SỐ KHÉP (閉合比) là giá trị nào sau đây? (Tỷ số khép được bỏ chữ số có nghĩa thứ 4 trở đi, làm còn 3 chữ số có nghĩa.)",
+    "options_vi": [
+      "1/28100",
+      "1/28300",
+      "1/29500",
+      "1/29700"
+    ],
+    "explanation_vi": "Đáp án (3) là 1/29500.\nCông thức: tỷ số khép = sai số khép / tổng chiều dài các cạnh $= \\frac{0.008}{236.770} = \\frac{1}{29596}$. Bỏ chữ số có nghĩa thứ 4 trở đi của 29596 ta được 29500, tức 1/29500.\n(1) Sai: 1/28100 không khớp với phép chia 236.770 / 0.008 = 29596.\n(2) Sai: 1/28300 không khớp; đề đã cho sẵn sai số khép 0.008 m nên chỉ cần lấy tổng chiều dài 236.770 m chia cho 0.008.\n(3) Đúng: 236.770 / 0.008 = 29596.25, bỏ chữ số thứ 4 trở đi còn 29500.\n(4) Sai: 1/29700 không phải kết quả cắt bỏ của 29596 (cắt bỏ thì không được tăng lên 29700).\nTừ vựng:\n• 閉合誤差 (へいごうごさ): Sai số khép\n• 閉合比 (へいごうひ): Tỷ số khép\n• 緯距 (いきょ): Số gia tung độ (vĩ cự)\n• 経距 (けいきょ): Số gia hoành độ (kinh cự)\n• 方位角 (ほういかく): Góc phương vị"
+  },
+  {
+    "no": 49,
+    "question_vi": "Trong công trình công cộng, tài liệu nào sau đây KHÔNG thuộc hồ sơ thiết kế (設計図書) do chủ đầu tư đưa ra?",
+    "options_vi": [
+      "Bản vẽ thiết kế",
+      "Bảng tính khối lượng",
+      "Bản ngân sách thi công (dự toán thực hiện)",
+      "Bản thuyết minh hiện trường"
+    ],
+    "explanation_vi": "Đáp án (3) là tài liệu không thuộc hồ sơ thiết kế.\n(1) Sai: bản vẽ thiết kế (設計図面) là thành phần cơ bản của 設計図書.\n(2) Sai: đề coi bảng tính khối lượng (数量計算書) là tài liệu do chủ đầu tư đưa ra cùng hồ sơ thiết kế.\n(3) Đúng: ngân sách thi công (実行予算書) là tài liệu nội bộ do NHÀ THẦU tự lập để quản lý chi phí, không phải tài liệu chủ đầu tư đưa ra.\n(4) Sai: bản thuyết minh hiện trường (現場説明書) do chủ đầu tư phát hành là một phần của 設計図書.\nTừ vựng:\n• 設計図書 (せっけいとしょ): Hồ sơ thiết kế\n• 発注者 (はっちゅうしゃ): Chủ đầu tư, bên đặt hàng\n• 実行予算 (じっこうよさん): Ngân sách thi công\n• 現場説明書 (げんばせつめいしょ): Bản thuyết minh hiện trường"
+  },
+  {
+    "no": 50,
+    "question_vi": "Hình dưới thể hiện cấu tạo thông thường của một cây cầu. Tổ hợp tên gọi các chiều dài (イ)～(ニ) nào sau đây THÍCH HỢP?",
+    "options_vi": [
+      "(イ) Chiều dài cầu　(ロ) Chiều dài dầm　(ハ) Chiều dài nhịp tính toán　(ニ) Chiều dài nhịp thông thuỷ",
+      "(イ) Chiều dài dầm　(ロ) Chiều dài cầu　(ハ) Chiều dài nhịp tính toán　(ニ) Chiều dài nhịp thông thuỷ",
+      "(イ) Chiều dài dầm　(ロ) Chiều dài cầu　(ハ) Chiều dài nhịp thông thuỷ　(ニ) Chiều dài nhịp tính toán",
+      "(イ) Chiều dài cầu　(ロ) Chiều dài dầm　(ハ) Chiều dài nhịp thông thuỷ　(ニ) Chiều dài nhịp tính toán"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\n(1) Đúng: (イ) 橋長 là chiều dài toàn cầu, đo giữa mặt trước tường đỉnh (パラペット) của hai mố; (ロ) 桁長 là chiều dài một đoạn dầm; (ハ) 支間長 là khoảng cách giữa hai tâm gối; (ニ) 径間長 là khoảng cách thông thuỷ giữa hai mặt trước của mố/trụ.\n(2) Sai: đảo ngược 橋長 và 桁長 ((イ) phải là 橋長).\n(3) Sai: đảo ngược cả (イ)–(ロ) lẫn (ハ)–(ニ).\n(4) Sai: (ハ) đo từ tâm gối đến tâm gối nên là 支間長, còn (ニ) là 径間長.\nTừ vựng:\n• 橋長 (きょうちょう): Chiều dài cầu\n• 桁長 (けたちょう): Chiều dài dầm\n• 支間長 (しかんちょう): Chiều dài nhịp tính toán (tâm gối - tâm gối)\n• 径間長 (けいかんちょう): Chiều dài nhịp thông thuỷ\n• 支承 (ししょう): Gối cầu"
+  },
+  {
+    "no": 51,
+    "question_vi": "Trong các mô tả sau về máy xây dựng, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Lu bánh lốp có thể điều chỉnh áp suất hơi trong lốp để thay đổi áp lực tiếp đất; khi đầm đá dăm thì GIẢM áp suất hơi để đầm.",
+      "Máy cạp (scraper) làm được một chuỗi công việc: đào, xúc đất cát, vận chuyển cự ly trung bình và san rải.",
+      "Xe khoan jumbo là máy khoan đá gắn trên xe di chuyển, dùng cho công việc khoan lỗ.",
+      "Máy ủi cạp (scrape dozer) có chức năng của cả máy ủi và máy cạp, dùng thi công ở chỗ hẹp hoặc nền đất yếu."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả không thích hợp.\n(1) Sai: với vật liệu như đá dăm cần áp lực tiếp đất lớn nên phải TĂNG áp suất hơi; giảm áp suất (áp lực tiếp đất nhỏ) dùng cho đất dính, đất mềm.\n(2) Đúng: máy cạp thực hiện được đào – xúc – vận chuyển trung bình – rải đất trong một chu trình.\n(3) Đúng: drill jumbo dùng khoan lỗ mìn, khoan neo, chủ yếu trong thi công hầm.\n(4) Đúng: scrape dozer làm được ở công trường hẹp, đất yếu, nơi máy cạp thông thường khó vào.\nTừ vựng:\n• 締固め (しめかため): Đầm chặt\n• 接地圧 (せっちあつ): Áp lực tiếp đất\n• 砕石 (さいせき): Đá dăm\n• 削岩機 (さくがんき): Máy khoan đá\n• 軟弱地盤 (なんじゃくじばん): Nền đất yếu"
+  },
+  {
+    "no": 52,
+    "question_vi": "Trong các mô tả sau về việc lập kế hoạch thi công, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Kế hoạch bảo vệ môi trường có nội dung chính là đề ra đầy đủ đối sách với vấn đề ô nhiễm, ảnh hưởng đến giao thông v.v.",
+      "Kế hoạch cung ứng có nội dung chính là lập kế hoạch nhân lực, vật tư, máy móc rồi dựa vào đó lập ngân sách thi công.",
+      "Kế hoạch quản lý chất lượng có nội dung chính là lập kế hoạch dựa trên hồ sơ thiết kế sao cho nằm trong giá trị tiêu chuẩn cho phép, nhằm đáp ứng chất lượng yêu cầu.",
+      "Kế hoạch công trình tạm có nội dung chính là tính toán kết cấu theo mục đích và thời gian sử dụng, lập kế hoạch đến cả lắp đặt, duy tu, tháo dỡ và dọn dẹp."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không thích hợp.\n(1) Đúng: kế hoạch bảo vệ môi trường đề ra biện pháp chống ô nhiễm, tiếng ồn, ảnh hưởng giao thông.\n(2) Sai: kế hoạch cung ứng (調達計画) gồm kế hoạch nhân lực, vật tư, máy móc (và thầu phụ, vận chuyển); việc lập ngân sách thi công (実行予算) thuộc kế hoạch quản lý, không phải kế hoạch cung ứng.\n(3) Đúng: kế hoạch quản lý chất lượng nhằm giữ kết quả trong giá trị quy cách theo 設計図書.\n(4) Đúng: kế hoạch công trình tạm phải tính kết cấu và bao gồm cả tháo dỡ, hoàn trả mặt bằng.\nTừ vựng:\n• 施工計画 (せこうけいかく): Kế hoạch thi công\n• 調達計画 (ちょうたつけいかく): Kế hoạch cung ứng\n• 労務計画 (ろうむけいかく): Kế hoạch nhân lực\n• 規格値 (きかくち): Giá trị tiêu chuẩn cho phép\n• 仮設備 (かりせつび): Công trình tạm, thiết bị tạm"
+  },
+  {
+    "no": 53,
+    "question_vi": "Trong các mô tả sau về việc sử dụng mũ bảo hộ, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Khi dùng mũ bảo hộ phải điều chỉnh đúng đai đầu và cài chặt quai cằm.",
+      "Dùng mũ bảo hộ có ghi tên nhà sản xuất, năm tháng sản xuất v.v. ở chỗ dễ thấy.",
+      "Không được tự ý cải tạo, gia công mũ bảo hộ hay tháo bỏ bộ phận.",
+      "Mũ bảo hộ dù đã chịu va đập mạnh, nếu bên ngoài không có bất thường thì vẫn dùng được."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả không thích hợp.\n(1) Đúng: đai đầu phải vừa cỡ, quai cằm cài chặt để mũ không tuột khi ngã hoặc va đập.\n(2) Đúng: mũ phải đạt quy cách và có ghi nhà sản xuất, năm tháng sản xuất, loại mũ.\n(3) Đúng: khoét lỗ, sơn, thay đổi bộ phận làm giảm tính năng bảo vệ.\n(4) Sai: mũ đã chịu va đập mạnh thì KHÔNG được dùng tiếp dù nhìn bên ngoài không hỏng, vì tính năng hấp thụ xung kích đã giảm.\nTừ vựng:\n• 保護帽 (ほごぼう): Mũ bảo hộ\n• 衝撃 (しょうげき): Va đập\n• 改造 (かいぞう): Cải tạo, sửa đổi\n• 外観 (がいかん): Bề ngoài"
+  },
+  {
+    "no": 54,
+    "question_vi": "Trong các mô tả sau về những việc người sử dụng lao động phải làm để phòng ngừa nguy hiểm khi phá dỡ công trình bằng bê tông cao từ 5 m trở lên, theo Luật An toàn vệ sinh lao động, mô tả nào SAI?",
+    "options_vi": [
+      "Khi thực hiện công việc kéo đổ tường ngoài, cột v.v., phải quy định tín hiệu thống nhất cho việc kéo đổ và phổ biến cho người lao động liên quan.",
+      "Khi làm việc bằng máy phá dỡ, không được cho người lao động ngoài người vận hành vào nơi có nguy cơ bị vật văng, bay trúng.",
+      "Khi dự báo có nguy hiểm do thời tiết xấu như gió mạnh, mưa lớn, phải xác nhận lại kế hoạch thi công và cho làm việc dưới sự chỉ huy của chỉ huy tổ công việc.",
+      "Kế hoạch thi công phải ghi phương pháp và trình tự công việc, chủng loại và năng lực máy móc sử dụng v.v."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả sai.\n(1) Đúng: điều 517-16 Quy tắc ATVSLĐ (労働安全衛生規則) quy định phải định tín hiệu kéo đổ và phổ biến cho công nhân.\n(2) Đúng: điều 171-6 quy định không cho người ngoài người vận hành vào nơi có nguy cơ vật bay, văng.\n(3) Sai: điều 517-15 khoản 2 quy định khi thời tiết xấu (gió mạnh, mưa lớn, tuyết lớn) gây nguy hiểm thì phải DỪNG công việc, không phải tiếp tục dưới sự chỉ huy của 作業主任者.\n(4) Đúng: điều 517-14 quy định kế hoạch gồm phương pháp, trình tự, máy móc (loại, năng lực) và biện pháp chống đổ, rơi (khu vực cấm vào, giằng giữ).\nTừ vựng:\n• 解体作業 (かいたいさぎょう): Công việc phá dỡ\n• 工作物 (こうさくぶつ): Công trình, vật kết cấu\n• 引倒し (ひきたおし): Kéo đổ\n• 合図 (あいず): Tín hiệu\n• 作業主任者 (さぎょうしゅにんしゃ): Chỉ huy tổ công việc"
+  },
+  {
+    "no": 55,
+    "question_vi": "Trong các mô tả sau về đặc tính chất lượng và phương pháp thí nghiệm của mặt đường nhựa, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Để kiểm tra độ cứng của nhựa đường, tiến hành thí nghiệm độ kim lún.",
+      "Để kiểm tra độ bằng phẳng, tiến hành thí nghiệm độ bằng phẳng.",
+      "Để kiểm tra tính kéo dài của nhựa đường, tiến hành thí nghiệm độ giãn dài.",
+      "Để đánh giá cường độ của nền đường (路床), tiến hành thí nghiệm xuyên tiêu chuẩn."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả không thích hợp.\n(1) Đúng: 針入度試験 đo độ cứng của nhựa đường (kim lún càng sâu thì nhựa càng mềm).\n(2) Đúng: độ bằng phẳng được đo bằng 平坦性試験 (ví dụ máy đo 3 m).\n(3) Đúng: 伸度試験 đo độ giãn dài (tính dẻo) của nhựa đường.\n(4) Sai: cường độ nền đường dùng cho thiết kế mặt đường được đánh giá bằng thí nghiệm CBR; 標準貫入試験 (SPT) dùng để khảo sát địa chất dưới sâu (trị số N).\nTừ vựng:\n• 針入度 (しんにゅうど): Độ kim lún\n• 伸度 (しんど): Độ giãn dài\n• 平坦性 (へいたんせい): Độ bằng phẳng\n• 路床 (ろしょう): Nền đường (lớp đáy áo đường)\n• 舗装 (ほそう): Mặt đường, áo đường"
+  },
+  {
+    "no": 56,
+    "question_vi": "Bê tông trộn sẵn theo JIS A 5308 được chỉ định cường độ danh nghĩa 24, độ sụt 12 cm. Trong các kết quả thí nghiệm sau, kết quả nào KHÔNG đạt tiêu chuẩn đánh giá?",
+    "options_vi": [
+      "Hàm lượng ion clorua là 0.8 $\\mathrm{kg/m^3}$.",
+      "Kết quả thí nghiệm độ sụt là 13.0 cm.",
+      "Kết quả thí nghiệm hàm lượng khí là 4.5%.",
+      "Trị trung bình của 3 lần thí nghiệm cường độ chịu nén là 25.0 $\\mathrm{N/mm^2}$."
+    ],
+    "explanation_vi": "Đáp án (1) là kết quả không đạt.\n(1) Sai (không đạt): hàm lượng ion clorua phải ≤ 0.30 $\\mathrm{kg/m^3}$, nên 0.8 $\\mathrm{kg/m^3}$ vượt giới hạn.\n(2) Đúng (đạt): độ sụt chỉ định 12 cm cho sai số ±2.5 cm, tức 9.5～14.5 cm; 13.0 cm đạt.\n(3) Đúng (đạt): hàm lượng khí của bê tông thường là 4.5±1.5%.\n(4) Đúng (đạt): trung bình 3 lần phải ≥ cường độ danh nghĩa 24 $\\mathrm{N/mm^2}$ (và mỗi lần ≥ 85% = 20.4 $\\mathrm{N/mm^2}$); 25.0 đạt.\nTừ vựng:\n• 呼び強度 (よびきょうど): Cường độ danh nghĩa\n• 塩化物イオン含有量 (えんかぶつイオンがんゆうりょう): Hàm lượng ion clorua\n• 空気量 (くうきりょう): Hàm lượng khí\n• 判定基準 (はんていきじゅん): Tiêu chuẩn đánh giá"
+  },
+  {
+    "no": 57,
+    "question_vi": "Trong các mô tả sau về biện pháp chống ồn, rung trong công trình xây dựng, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Để phòng chống ồn, rung, ngoài việc giảm độ lớn còn xem xét rút ngắn thời gian phát sinh.",
+      "Khi dùng máy đào gầu nghịch v.v. xúc đất đào lên xe ben, nâng cao chiều cao rơi để đổ đất cho trơn tru.",
+      "Khi chờ việc, cố gắng tắt động cơ máy xây dựng để không phát sinh ồn, rung.",
+      "Kiểm tra, bảo dưỡng đầy đủ máy xây dựng để không phát sinh ồn, rung do bảo dưỡng kém."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả không thích hợp.\n(1) Đúng: giảm cả cường độ lẫn thời gian phát sinh ồn, rung đều là đối sách.\n(2) Sai: chiều cao rơi càng lớn thì tiếng va đập, rung càng lớn (và bụi nhiều); phải HẠ THẤP chiều cao đổ đất.\n(3) Đúng: tắt động cơ khi không làm việc (アイドリングストップ).\n(4) Đúng: máy được bảo dưỡng tốt sẽ ít ồn, rung.\nTừ vựng:\n• 騒音 (そうおん): Tiếng ồn\n• 振動 (しんどう): Rung động\n• 落下高 (らっかだか): Chiều cao rơi\n• 整備不良 (せいびふりょう): Bảo dưỡng kém"
+  },
+  {
+    "no": 58,
+    "question_vi": "Vật liệu nào sau đây KHÔNG thuộc \"vật liệu xây dựng chỉ định\" (特定建設資材) theo Luật Tái chế vật liệu xây dựng (建設リサイクル法)?",
+    "options_vi": [
+      "Nhựa phế thải",
+      "Gỗ",
+      "Vật liệu xây dựng làm từ bê tông và sắt",
+      "Bê tông nhựa (asphalt concrete)"
+    ],
+    "explanation_vi": "Đáp án (1) là vật liệu không thuộc loại chỉ định.\n4 loại 特定建設資材 theo Lệnh thi hành Luật: bê tông; vật liệu làm từ bê tông và sắt; gỗ; bê tông nhựa.\n(1) Đúng (không thuộc): 廃プラスチック類 không nằm trong 4 loại chỉ định.\n(2) Sai: gỗ (木材) là 特定建設資材.\n(3) Sai: vật liệu từ bê tông và sắt là 特定建設資材.\n(4) Sai: bê tông nhựa (アスファルト・コンクリート) là 特定建設資材.\nTừ vựng:\n• 特定建設資材 (とくていけんせつしざい): Vật liệu xây dựng chỉ định\n• 再資源化 (さいしげんか): Tái chế thành tài nguyên\n• 廃プラスチック類 (はいプラスチックるい): Nhựa phế thải\n• 該当 (がいとう): Thuộc, tương ứng"
+  },
+  {
+    "no": 59,
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn dưới đây về chỉ số côn (コーン指数) cần thiết để máy xây dựng di chuyển, tổ hợp nào THÍCH HỢP?\n・So với máy cạp kéo theo (loại nhỏ), xe ben cần chỉ số côn ［イ］.\n・［ロ］ cần chỉ số côn nhỏ hơn máy ủi cạp.\n・So với máy cạp tự hành (loại nhỏ), máy ủi đầm lầy siêu yếu cần chỉ số côn ［ハ］.\n・［ニ］ cần chỉ số côn lớn hơn máy ủi thường (cấp 21 t).",
+    "options_vi": [
+      "(イ) lớn hơn　(ロ) Máy ủi đầm lầy siêu yếu　(ハ) nhỏ hơn　(ニ) Xe ben",
+      "(イ) nhỏ hơn　(ロ) Máy cạp tự hành (loại nhỏ)　(ハ) lớn hơn　(ニ) Xe ben",
+      "(イ) lớn hơn　(ロ) Máy cạp tự hành (loại nhỏ)　(ハ) nhỏ hơn　(ニ) Máy ủi đầm lầy",
+      "(イ) nhỏ hơn　(ロ) Máy ủi đầm lầy siêu yếu　(ハ) lớn hơn　(ニ) Máy ủi đầm lầy"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\nChỉ số côn tối thiểu tham khảo ($\\mathrm{kN/m^2}$): máy ủi đầm lầy siêu yếu 200; máy ủi đầm lầy 300; máy ủi cạp 600; máy ủi thường cấp 21 t 700; máy cạp kéo theo loại nhỏ 700; máy cạp tự hành loại nhỏ 1000; xe ben 1200.\n(1) Đúng: xe ben (1200) lớn hơn máy cạp kéo theo (700); máy ủi đầm lầy siêu yếu (200) nhỏ hơn máy ủi cạp (600) và máy cạp tự hành (1000); xe ben lớn hơn máy ủi 21 t.\n(2) Sai: (イ) xe ben cần lớn hơn; (ロ) máy cạp tự hành cần lớn hơn máy ủi cạp; (ハ) phải là nhỏ hơn.\n(3) Sai: (ロ) máy cạp tự hành không nhỏ hơn máy ủi cạp; (ニ) máy ủi đầm lầy (300) nhỏ hơn máy ủi 21 t.\n(4) Sai: (イ), (ハ) ngược; (ニ) máy ủi đầm lầy nhỏ hơn máy ủi 21 t.\nTừ vựng:\n• コーン指数 (コーンしすう): Chỉ số côn\n• 走行 (そうこう): Di chuyển, chạy\n• 被けん引式 (ひけんいんしき): Kiểu được kéo\n• 自走式 (じそうしき): Kiểu tự hành\n• 超湿地 (ちょうしっち): Đất đầm lầy siêu yếu"
+  },
+  {
+    "no": 60,
+    "question_vi": "Tổ hợp từ ngữ điền vào các ô trống (イ)～(ニ) trong đoạn văn dưới đây về năng lực làm việc và hiệu suất làm việc của máy làm đất, tổ hợp nào THÍCH HỢP?\n・Năng lực làm việc của máy xây dựng được biểu thị bằng khối lượng công việc trung bình ［イ］ của một máy đơn hoặc một nhóm máy phối hợp.\n・Hiệu suất làm việc của máy ủi đối với cát ［ロ］ hơn so với đá tảng, đá cuội.\n・Năng lực của một chuỗi công việc phối hợp được quyết định bởi năng lực ［ハ］ trong các máy phối hợp.\n・Hiệu suất làm việc của máy chịu ảnh hưởng bởi điều kiện thời tiết, địa hình, ［ニ］ v.v.",
+    "options_vi": [
+      "(イ) trên một đơn vị diện tích　(ロ) lớn　(ハ) lớn nhất　(ニ) số công nhân",
+      "(イ) trên một đơn vị thời gian　(ロ) nhỏ　(ハ) lớn nhất　(ニ) độ rộng của mặt bằng thi công",
+      "(イ) trên một đơn vị thời gian　(ロ) lớn　(ハ) nhỏ nhất　(ニ) độ rộng của mặt bằng thi công",
+      "(イ) trên một đơn vị diện tích　(ロ) nhỏ　(ハ) nhỏ nhất　(ニ) số công nhân"
+    ],
+    "explanation_vi": "Đáp án (3) là tổ hợp đúng.\n(1) Sai: (イ) phải là theo thời gian; (ハ) phải là nhỏ nhất; (ニ) phải là độ rộng mặt bằng.\n(2) Sai: (ロ) cát dễ ủi nên hiệu suất lớn hơn; (ハ) năng lực chuỗi bị quyết định bởi máy có năng lực nhỏ nhất.\n(3) Đúng: năng lực = khối lượng trung bình mỗi giờ; ủi cát hiệu suất cao hơn đá tảng; máy yếu nhất là \"nút cổ chai\"; mặt bằng rộng hẹp ảnh hưởng hiệu suất.\n(4) Sai: (イ) phải là theo thời gian; (ロ) phải là lớn; (ニ) phải là độ rộng mặt bằng.\nTừ vựng:\n• 作業能力 (さぎょうのうりょく): Năng lực làm việc\n• 作業効率 (さぎょうこうりつ): Hiệu suất làm việc\n• 岩塊 (がんかい): Đá tảng\n• 玉石 (たまいし): Đá cuội\n• 時間当たり (じかんあたり): Trên mỗi đơn vị thời gian"
+  },
+  {
+    "no": 61,
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về các loại biểu đồ tiến độ và đặc điểm của chúng, tổ hợp nào gồm TẤT CẢ và chỉ những mô tả THÍCH HỢP?\n① Biểu đồ Gantt: trục dọc là công việc bộ phận, trục ngang ghi số ngày cần thiết bằng thanh ngang.\n② Đường cong luỹ kế khối lượng hoàn thành: biểu thị bằng đường cong tỷ lệ khối lượng hoàn thành luỹ kế của toàn công trình.\n③ Biểu đồ tiến độ dạng đồ thị: biểu thị tiến độ từng loại công việc bằng đường xiên.\n④ Biểu đồ thanh (bar chart): làm rõ nội dung công trình một cách hệ thống, thể hiện quan hệ, trình tự giữa các công việc và thời gian thi công.",
+    "options_vi": [
+      "①②",
+      "①④",
+      "②③",
+      "③④"
+    ],
+    "explanation_vi": "Đáp án (3) là ②③.\n① Sai: biểu đồ Gantt có trục ngang là tỷ lệ hoàn thành (%), còn biểu thị số ngày là bar chart.\n② Đúng: đường cong 出来高累計曲線 thể hiện % khối lượng luỹ kế theo thời gian.\n③ Đúng: グラフ式工程表 vẽ tiến độ từng công việc bằng đường xiên.\n④ Sai: mô tả quan hệ và trình tự giữa các công việc là đặc điểm của sơ đồ mạng (ネットワーク式工程表).\n(1) Sai: có ① (sai).\n(2) Sai: ①④ đều sai.\n(3) Đúng: ② và ③ đều thích hợp.\n(4) Sai: có ④ (sai).\nTừ vựng:\n• 工程表 (こうていひょう): Biểu đồ tiến độ\n• ガントチャート: Biểu đồ Gantt (theo % hoàn thành)\n• 出来高 (できだか): Khối lượng hoàn thành\n• 棒線 (ぼうせん): Đường thanh\n• 斜線 (しゃせん): Đường xiên"
+  },
+  {
+    "no": 62,
+    "question_vi": "Với sơ đồ mạng tiến độ ở hình dưới (A～H là công việc, con số là số ngày), tổ hợp từ ngữ điền vào (イ)～(ニ) nào ĐÚNG?\n・［イ］ và ［ロ］ là công việc nằm trên đường găng.\n・Thời điểm bắt đầu sớm nhất của công việc H là ［ハ］.\n・Tổng thời gian thi công là ［ニ］.",
+    "options_vi": [
+      "(イ) Công việc C　(ロ) Công việc F　(ハ) Ngày 18　(ニ) 22 ngày",
+      "(イ) Công việc C　(ロ) Công việc F　(ハ) Ngày 20　(ニ) 22 ngày",
+      "(イ) Công việc B　(ロ) Công việc E　(ハ) Ngày 18　(ニ) 23 ngày",
+      "(イ) Công việc B　(ロ) Công việc E　(ハ) Ngày 20　(ニ) 23 ngày"
+    ],
+    "explanation_vi": "Đáp án (4) là tổ hợp đúng.\nTính thời điểm sớm nhất: sự kiện ① = 5; ③ = 5+7 = 12; ② = 5+4 = 9; ④ = max(5+6 = 11, 12 theo đường giả) = 12; ⑤ = max(12+8 = 20, 12+7 = 19) = 20; ⑥ = max(20+3 = 23, 9+12 = 21) = 23.\nĐường găng: A → B → E → H (5+7+8+3 = 23 ngày).\n(1) Sai: C, F không nằm trên đường găng; H bắt đầu sớm nhất là ngày 20, tổng 23 ngày.\n(2) Sai: C, F không găng; tổng không phải 22 ngày.\n(3) Sai: H không thể bắt đầu ở ngày 18 vì E kết thúc sớm nhất ngày 20.\n(4) Đúng: B, E găng, H bắt đầu sớm nhất ngày 20, tổng 23 ngày.\nTừ vựng:\n• ネットワーク式工程表 (ネットワークしきこうていひょう): Sơ đồ mạng tiến độ\n• クリティカルパス: Đường găng\n• 最早開始時刻 (さいそうかいしじこく): Thời điểm bắt đầu sớm nhất\n• 工期 (こうき): Thời gian thi công"
+  },
+  {
+    "no": 63,
+    "question_vi": "Theo Quy tắc an toàn vệ sinh lao động, tổ hợp từ ngữ điền vào (イ)～(ニ) trong đoạn văn về phòng chống rơi ngã tại mép sàn thao tác, lỗ mở, tổ hợp nào THÍCH HỢP?\n・Ở mép sàn thao tác, lỗ mở cao từ 2 m trở lên có nguy cơ gây nguy hiểm do rơi ngã, phải lắp ［イ］, ［ロ］, nắp che v.v.\n・Khi việc lắp ［イ］ v.v. rất khó khăn, để bảo đảm an toàn phải ［ハ］ và cho người lao động dùng ［ニ］.\n・Phải kiểm tra bất cứ lúc nào xem ［ニ］ v.v. và thiết bị neo giữ có bất thường không.",
+    "options_vi": [
+      "(イ) Rào chắn　(ロ) Tay vịn　(ハ) Căng lưới phòng hộ　(ニ) Dụng cụ chống rơi ngã đạt tính năng yêu cầu",
+      "(イ) Giàn giáo　(ロ) Thanh chắn giữa　(ハ) Lắp thiết bị lên xuống　(ニ) Thang",
+      "(イ) Rào chắn　(ロ) Tay vịn　(ハ) Lắp thiết bị lên xuống　(ニ) Dụng cụ chống rơi ngã đạt tính năng yêu cầu",
+      "(イ) Giàn giáo　(ロ) Thanh chắn giữa　(ハ) Căng lưới phòng hộ　(ニ) Thang"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\n(1) Đúng: điều 519 quy định khoản 1 phải lắp 囲い, 手すり, 覆い v.v.; khoản 2 khi khó lắp thì phải 防網を張り và cho dùng 要求性能墜落制止用器具; điều 521 khoản 2 yêu cầu kiểm tra thường xuyên dụng cụ và thiết bị neo.\n(2) Sai: điều 519 không yêu cầu lắp giàn giáo, thanh giữa; thiết bị lên xuống và thang không phải biện pháp chống rơi tại mép sàn.\n(3) Sai: (ハ) phải là căng lưới phòng hộ, không phải lắp thiết bị lên xuống.\n(4) Sai: (イ), (ロ) phải là rào chắn, tay vịn; (ニ) không phải thang.\nTừ vựng:\n• 墜落 (ついらく): Rơi ngã\n• 開口部 (かいこうぶ): Lỗ mở\n• 囲い (かこい): Rào chắn, tường bao\n• 防網 (ぼうもう): Lưới phòng hộ\n• 要求性能墜落制止用器具 (ようきゅうせいのうついらくせいしようきぐ): Dụng cụ chống rơi ngã đạt tính năng yêu cầu"
+  },
+  {
+    "no": 64,
+    "replace": [
+      [
+        "①〜\n④",
+        "①〜④"
+      ]
+    ],
+    "question_vi": "Trong công việc dùng máy xây dựng loại xe (車両系建設機械), với 4 mô tả ①～④ dưới đây về việc người sử dụng lao động phải làm, theo Quy tắc ATVSLĐ, SỐ mô tả ĐÚNG là bao nhiêu?\n① Khi người vận hành rời vị trí lái, phải yêu cầu hạ gầu và thiết bị công tác xuống đất, tắt động cơ và kéo phanh di chuyển.\n② Khi bố trí người hướng dẫn, phải quy định tín hiệu thống nhất để ra hiệu; người vận hành phải làm theo tín hiệu đó.\n③ Trước khi bắt đầu công việc trong ngày, phải kiểm tra chức năng phanh và ly hợp.\n④ Không được cho người lao động ngồi ở vị trí ngoài ghế ngồi.",
+    "options_vi": [
+      "1 mô tả",
+      "2 mô tả",
+      "3 mô tả",
+      "4 mô tả"
+    ],
+    "explanation_vi": "Đáp án (4) là 4 mô tả đúng.\n① Đúng: điều 160 Quy tắc ATVSLĐ (hạ thiết bị công tác, dừng động cơ, kéo phanh chống trôi).\n② Đúng: điều 159 (quy định tín hiệu, người vận hành phải tuân theo).\n③ Đúng: điều 170 (kiểm tra phanh, ly hợp trước khi bắt đầu công việc trong ngày).\n④ Đúng: điều 162 (cấm chở người ngoài ghế ngồi).\n(1) Sai: số mô tả đúng không phải 1.\n(2) Sai: số mô tả đúng không phải 2.\n(3) Sai: số mô tả đúng không phải 3.\n(4) Đúng: cả ①②③④ đều đúng.\nTừ vựng:\n• 車両系建設機械 (しゃりょうけいけんせつきかい): Máy xây dựng loại xe\n• 誘導者 (ゆうどうしゃ): Người hướng dẫn, xi-nhan\n• 原動機 (げんどうき): Động cơ\n• 点検 (てんけん): Kiểm tra\n• 乗車席 (じょうしゃせき): Ghế ngồi trên xe"
+  },
+  {
+    "no": 65,
+    "replace": [
+      [
+        "x−R",
+        "$\\bar{x}$−R"
+      ],
+      [
+        "</ruby>xを",
+        "</ruby> $\\bar{x}$ を"
+      ],
+      [
+        "x<ruby>管",
+        "$\\bar{x}$ <ruby>管"
+      ],
+      [
+        "xとR",
+        "$\\bar{x}$ と R"
+      ]
+    ],
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về cách lập biểu đồ kiểm soát $\\bar{x}$−R (xem hình dưới), tổ hợp nào gồm TẤT CẢ và chỉ những mô tả THÍCH HỢP?\n① Tính trị trung bình $\\bar{x}$ của mẫu từng nhóm, rồi tính R là hiệu giữa giá trị đo lớn nhất và trị trung bình của từng nhóm.\n② Giá trị đường tâm của biểu đồ $\\bar{x}$ và biểu đồ R là trung vị của $\\bar{x}$ và của R.\n③ Tính đường giới hạn kiểm soát trên, dưới của biểu đồ $\\bar{x}$ và biểu đồ R bằng công thức giới hạn kiểm soát tương ứng.\n④ Ghi đường tâm, đường giới hạn kiểm soát và các giá trị $\\bar{x}$, R đã tính lên giấy vẽ biểu đồ kiểm soát.",
+    "options_vi": [
+      "①②",
+      "①③",
+      "②④",
+      "③④"
+    ],
+    "explanation_vi": "Đáp án (4) là ③④.\n① Sai: R là phạm vi = giá trị lớn nhất − giá trị NHỎ NHẤT trong nhóm.\n② Sai: đường tâm là trị TRUNG BÌNH của các $\\bar{x}$ (tức $\\bar{\\bar{x}}$) và của các R (tức $\\bar{R}$), không phải trung vị.\n③ Đúng: UCL, LCL tính theo công thức, ví dụ $\\bar{\\bar{x}} \\pm A_2\\bar{R}$ cho biểu đồ $\\bar{x}$; $D_4\\bar{R}$, $D_3\\bar{R}$ cho biểu đồ R.\n④ Đúng: vẽ đường tâm, đường giới hạn rồi chấm các điểm $\\bar{x}$, R lên biểu đồ.\n(1) Sai: ①② đều sai.\n(2) Sai: có ① (sai).\n(3) Sai: có ② (sai).\n(4) Đúng: ③ và ④ đều thích hợp.\nTừ vựng:\n• 管理図 (かんりず): Biểu đồ kiểm soát\n• 平均値 (へいきんち): Trị trung bình\n• 中心線 (ちゅうしんせん): Đường tâm (CL)\n• 管理限界線 (かんりげんかいせん): Đường giới hạn kiểm soát\n• 中央値 (ちゅうおうち): Trung vị"
+  },
+  {
+    "no": 66,
+    "question_vi": "Trong 4 mô tả ①～④ dưới đây về quản lý chất lượng đầm chặt đất đắp, tổ hợp nào gồm TẤT CẢ và chỉ những mô tả THÍCH HỢP?\n① Thi công bằng máy xây dựng ICT được kỳ vọng giúp nâng cao năng suất, đáp ứng cải cách cách làm việc và tận dụng cho quản lý chất lượng.\n② Đầm đất đắp được thực hiện để đạt đặc tính cường độ cần thiết như ổn định mái dốc, tăng sức chịu tải của đất.\n③ Phương thức quy định công nghệ: quy định loại máy đầm, số lượt đầm, chiều dày rải vật liệu đắp v.v.\n④ Phương thức quy định chất lượng: chủ đầu tư quyết định phương pháp đầm và chỉ thị cho nhà thầu.",
+    "options_vi": [
+      "①②",
+      "③④",
+      "①②③",
+      "②③④"
+    ],
+    "explanation_vi": "Đáp án (3) là ①②③.\n① Đúng: thi công ICT giúp tăng năng suất, giảm nhân công và hỗ trợ quản lý chất lượng.\n② Đúng: mục đích đầm chặt là đảm bảo ổn định mái dốc, sức chịu tải, giảm lún.\n③ Đúng: 工法規定方式 quy định máy đầm, số lượt, chiều dày lớp rải.\n④ Sai: trong 品質規定方式, hồ sơ quy định CHẤT LƯỢNG cần đạt (độ chặt, v.v.) còn phương pháp thi công do nhà thầu chọn.\n(1) Sai: thiếu ③ (cũng đúng).\n(2) Sai: có ④ (sai) và thiếu ①②.\n(3) Đúng: ①②③ đều thích hợp.\n(4) Sai: có ④ (sai) và thiếu ①.\nTừ vựng:\n• 盛土 (もりど): Đất đắp\n• 締固め (しめかため): Đầm chặt\n• 工法規定方式 (こうほうきていほうしき): Phương thức quy định công nghệ\n• 品質規定方式 (ひんしつきていほうしき): Phương thức quy định chất lượng\n• 敷均し厚さ (しきならしあつさ): Chiều dày lớp rải"
+  }
+]
