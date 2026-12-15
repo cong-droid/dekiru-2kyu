@@ -12,7 +12,7 @@ Nguồn duy nhất cho mỗi đề là 2 file `2KYU ĐỀ THI/2q-doboku-r<năm>-
 | R5-2 | 61 | Font lỗi (挨, 葵). Đáp án No.12 = **[3, 4]** (ô gộp) → lô ghi `"answer": 3` + giải thích nói cả (3), (4) đều được chấm đúng |
 | R5-1 | 61 | |
 | R4-2 | 61 | Font lỗi: nhãn イロハニ = `L N M X`, chữ số, 挨 |
-| R6-1 | 66 | Đã nạp + verify. **PDF không có lớp chữ** (chữ là nét vẽ): `draft.json` gõ tay từ ảnh trang, hình cắt theo toạ độ đọc tay (`extract_figures.py` không thấy hình nào) → **không** chạy lại parse_exam / extract_figures (sẽ xoá ảnh, ghi đè figures.json). `scripts/output/` không lên git: `draft.json` của đề này không dựng lại được, cần giữ bản sao |
+| R6-1 | 66 | Đã nạp + verify. **PDF không có lớp chữ** (chữ là nét vẽ): `draft.json` gõ tay từ ảnh trang, hình cắt theo toạ độ đọc tay (`extract_figures.py` không thấy hình nào) → **không** chạy lại parse_exam / extract_figures (sẽ xoá ảnh, ghi đè figures.json). dựng lại bằng `scripts/manual/R6-1/build_draft.py` (từ `src.txt` gõ tay) và `scripts/manual/R6-1/crop_figures.py [--upload]` |
 
 Chuyên đề (`category_of`): đề 66 câu 1–16 土木一般 · 17–36 専門土木 · 37–47 法規 · 48–66 施工管理;
 đề 61 câu 1–11 · 12–31 · 32–42 · 43–61.
