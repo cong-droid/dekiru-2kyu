@@ -14,6 +14,8 @@ File lô (JSON, mảng):
     "options_ja": ["...", ...],         # (tuỳ chọn) ghi đè
     "replace": [["cũ", "mới"], ...]     # (tuỳ chọn) thay thế trong question_ja + options_ja của bản nháp
     "cols": "イロ"                       # (tuỳ chọn) đáp án 2 cột "A　…　B" → "イ：A　ロ：B"
+    "answer": 3                         # (chỉ khi PDF cho nhiều đáp án đúng, vd [3, 4]) chọn 1 trong số đó, đánh số từ 1;
+                                        #   explanation_vi phải nói rõ các đáp án được chấp nhận
   }
 correct_answer luôn lấy từ PDF đáp án (0-based), category theo số câu.
 """
@@ -69,15 +71,19 @@ def build_row(it: dict, d: dict) -> dict:
         # "A　…　B" → "イ：A　ロ：B" cho đáp án tổ hợp nhiều cột không có tiêu đề (イ)(ロ)…
         labs = it["cols"]
         o_ja = ["　".join(f"{labs[i]}：{part}" for i, part in enumerate(o.split("　…　"))) for o in o_ja]
-    if d["correct_answer"] is None:
-        sys.exit(f"No.{no}: PDF đáp án có nhiều/không có đáp án {d['answers']} — cần xử lý tay")
+    correct = d["correct_answer"]
+    if correct is None:
+        if it.get("answer") in d["answers"]:
+            correct = it["answer"] - 1
+        else:
+            sys.exit(f"No.{no}: PDF đáp án có nhiều/không có đáp án {d['answers']} — thêm \"answer\" (1 trong số đó) vào lô")
     return {
         "question_number": no,
         "category": d["category"],
         "question_ja": q_ja,
         "question_vi": it["question_vi"],
         "options": [{"ja": j, "vi": v} for j, v in zip(o_ja, it["options_vi"])],
-        "correct_answer": d["correct_answer"],
+        "correct_answer": correct,
         "explanation_vi": it["explanation_vi"],
     }
 

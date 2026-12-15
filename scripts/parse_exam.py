@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import unicodedata
 import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -59,7 +60,9 @@ KOZMIN_FIXES = {"\x02": "「", "\x03": "」"}
 _font_fix: dict[str, dict[str, str]] = {}
 
 
-def category_of(no: int) -> str:
+def category_of(no: int, total: int = 66) -> str:
+    if total <= 61:  # đề cũ 61 câu (R5 trở về trước): 1–11 / 12–31 / 32–42 / 43–61
+        return "土木一般" if no <= 11 else "専門土木" if no <= 31 else "法規" if no <= 42 else "施工管理"
     if no <= 16:
         return "土木一般"
     if no <= 36:
@@ -308,12 +311,83 @@ def parse_answers(pdf: Path, kind: str = "土木") -> dict[int, list[int]]:
             i = j + 1 + k
         else:
             i += 1
-    return answers
+    # Cách chính: ghép theo toạ độ x với hàng 解答 ngay bên dưới (đúng cả khi số câu nằm khối riêng
+    # hoặc ô gộp nhiều đáp án); cách đọc theo chuỗi ở trên chỉ để bù.
+    pos = _answers_by_position(doc, kind)
+    for q, a in answers.items():
+        pos.setdefault(q, a)
+    return dict(sorted(pos.items()))
+
+
+def _answers_by_position(doc, kind: str) -> dict[int, list[int]]:
+    toks = []  # (trang, y, x giữa, số) — mỗi cụm chữ số liền nhau là 1 token
+    section = None
+    for p in doc:
+        heads = sorted((b[1], m.group(1)) for b in p.get_text("blocks")
+                       if (m := SECTION_RE.search(t := b[4].strip())) and (t.startswith("●") or t.startswith("種別")))
+        for b in p.get_text("rawdict")["blocks"]:
+            for l in b.get("lines", []):
+                for sp in l["spans"]:
+                    run = []
+                    for ch in sp["chars"] + [None]:
+                        c = unicodedata.normalize("NFKC", ch["c"]) if ch else ""
+                        if c.isdigit() and (not run or ch["bbox"][0] - run[-1]["bbox"][2] < 2):
+                            run.append(ch)
+                            continue
+                        if run:
+                            y = run[0]["bbox"][1]
+                            cur = section
+                            for hy, name in heads:
+                                if hy <= y + 1:
+                                    cur = name
+                            if cur is None or cur == kind:
+                                v = int(unicodedata.normalize("NFKC", "".join(r["c"] for r in run)))
+                                toks.append((p.number, y, (run[0]["bbox"][0] + run[-1]["bbox"][2]) / 2, v))
+                        run = [ch] if ch and c.isdigit() else []
+        if heads:
+            section = heads[-1][1]
+    rows: dict[tuple[int, int], list] = {}
+    for pg, y, x, v in toks:
+        key = next((k for k in rows if k[0] == pg and abs(k[1] - y) <= 4), (pg, round(y)))
+        rows.setdefault(key, []).append((x, v))
+    keys = sorted(rows)
+    out: dict[int, list[int]] = {}
+    for i, k in enumerate(keys):
+        nums = sorted(rows[k])
+        if sorted(v for _, v in nums) != [v for _, v in nums] or max(v for _, v in nums) < 5:
+            continue  # không phải hàng 番号 (tăng dần)
+        below = [k2 for k2 in keys[i + 1:] if k2[0] == k[0] and 0 < k2[1] - k[1] <= 30]
+        if not below:
+            continue
+        ans = rows[below[0]]
+        if not all(1 <= v <= 4 for _, v in ans):
+            continue
+        if not (len(ans) >= len(nums) and len(ans) <= len(nums) + 3):
+            continue
+        xs = [x for x, _ in nums]
+        for i2, (x, q) in enumerate(nums):
+            near = min(ans, key=lambda a: abs(a[0] - x))
+            if abs(near[0] - x) <= 8:
+                out.setdefault(q, [near[1]])
+                continue
+            # ô gộp: mọi đáp án nằm giữa hai số câu kề bên
+            lo = xs[i2 - 1] if i2 else x - 30
+            hi = xs[i2 + 1] if i2 + 1 < len(xs) else x + 30
+            multi = sorted(v for ax, v in ans if lo + 8 < ax < hi - 8)
+            if multi:
+                out.setdefault(q, multi)
+    return out
+
+
+# Đề đã nạp trước khi có bước dọn rác: file lô của chúng viết theo bản nháp CHƯA dọn → giữ nguyên.
+NO_CLEAN = {"R8-1", "R8-2", "R7-1", "R7-2"}
+_clean = True
 
 
 def parse(exam: str) -> dict[int, dict]:
-    global _font_fix
+    global _font_fix, _clean
     _font_fix = FONT_FIXES.get(exam, {})
+    _clean = exam not in NO_CLEAN
     pdf = ef.PDF_DIR / ef.EXAM_PDFS[exam]
     with tempfile.TemporaryDirectory() as tmp:
         figs = ef.extract(pdf, Path(tmp))
@@ -400,18 +474,68 @@ def parse(exam: str) -> dict[int, dict]:
             else:
                 opts.append("".join(parts).strip())
         ans = answers.get(no, [])
+        q_ja = re.sub(r"</strong>(\s*)<strong>", r"\1", "".join(stem_parts)).strip()
+        auto: list[str] = []
+        if _clean:
+            q_ja, opts, _cols, auto = clean_question(q_ja, opts)
         out[no] = {
             "question_number": no,
             "page": q["page"],
-            "category": category_of(no),
-            "question_ja": re.sub(r"</strong>(\s*)<strong>", r"\1", "".join(stem_parts)).strip(),
+            "category": category_of(no, max(questions)),
+            "question_ja": q_ja,
             "options_ja": opts,
+            "auto_fixes": auto,
             "answers": ans,
             "correct_answer": ans[0] - 1 if len(ans) == 1 else None,
             "missing_ruby": sorted(set(missing)),
             "has_figure": no in figs,
         }
     return out
+
+
+LEADER_RE = re.compile(r"\s*[…‥]{2,}\s*|\s*・{3,}\s*")
+UNIT_SUP_RE = re.compile(r"(?<![$\\{])(N/mm|kg/m|mm|cm|km|m)_\{([23])\}")
+VAR_SUB_RE = re.compile(r"(?<![$A-Za-z_{])([A-Za-zαβγρσθμ])_\{([0-9A-Za-z]{1,3})\}(?!_\{)")
+
+
+def clean_text(s: str) -> str:
+    """Dọn rác parser có quy tắc chắc chắn (dùng cho câu hỏi và đáp án)."""
+    s = LEADER_RE.sub("　…　", s)
+    s = UNIT_SUP_RE.sub(lambda m: f"$\\mathrm{{{m.group(1)}^{m.group(2)}}}$", s)
+    s = VAR_SUB_RE.sub(lambda m: f"${m.group(1)}_{{{m.group(2)}}}$", s)
+    s = re.sub(r"JIS([A-Z])(\d{4})", r"JIS \1 \2", s)
+    return s
+
+
+def clean_question(q_ja: str, opts: list[str]) -> tuple[str, list[str], str | None, list[str]]:
+    """Trả về (câu hỏi, đáp án, cols, ghi chú). cols = nhãn cột nếu đã đổi đáp án sang dạng 'イ：…　ロ：…'."""
+    notes: list[str] = []
+    q = clean_text(q_ja)
+    o = [re.sub(r"^[⑴⑵⑶⑷]\s*", "", clean_text(x)).strip("　 ") for x in opts]
+    o = [re.sub(r"^(　…　)+|(　…　)+$", "", x) for x in o]
+    # khôi phục ô trống mất ngoặc: "・ハの作業" → "・［ハ］の作業" (chỉ khi đề đã có ô ［イ］ và chữ đứng riêng)
+    used = set(re.findall(r"［([イロハニ])］", q))
+    if used:
+        kata = r"[ァ-ヶーA-Za-z]"
+        q2 = re.sub(rf"(?<!{kata})(?<![［（(])([イロハニ])(?![］）)])(?!{kata})", r"［\1］", q)
+        if q2 != q:
+            notes.append("thêm ngoặc ô trống ［］")
+            q = q2
+    cols = None
+    m = re.search(r"(。)\s*((［?イ］?)(［?ロ］?)(［?ハ］?)?(［?ニ］?)?)\s*$", q)
+    if m:
+        labels = re.sub(r"[［］]", "", m.group(2))
+        q = q[: m.start(2)].rstrip()
+        notes.append(f"bỏ nhãn cột '{labels}' cuối câu")
+        if all(x.count("　…　") == len(labels) - 1 and not x.startswith("イ：") for x in o if x):
+            o = ["　".join(f"{labels[i]}：{part}" for i, part in enumerate(x.split("　…　"))) for x in o]
+            cols = labels
+            notes.append(f"đáp án → dạng {labels[0]}：…")
+        else:
+            notes.append(f"KHÔNG tự tách được cột {labels} — kiểm tra tay")
+    if q != q_ja or o != list(opts):
+        notes.append("đã dọn: dấu dẫn / ⑴ / chỉ số → KaTeX")
+    return q, o, cols, notes
 
 
 def render_option(chars: list[Ch], col_x, missing) -> str | list:
@@ -451,19 +575,25 @@ def main():
     ap.add_argument("--from", dest="start", type=int, default=1)
     ap.add_argument("--to", dest="end", type=int, default=999)
     ap.add_argument("--plain", action="store_true", help="in bản chữ thuần (không ruby) để đọc nhanh")
+    ap.add_argument("--force", action="store_true", help="ghi đè draft.json dù đề đã có file lô")
     args = ap.parse_args()
 
     data = parse(args.exam)
     out_dir = ROOT / "scripts" / "output" / args.exam
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "draft.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    has_batches = any((ROOT / "scripts" / "data" / args.exam).glob("batch_*.json"))
+    if has_batches and not args.force:
+        print(f"⚠ {args.exam} đã có file lô → KHÔNG ghi đè draft.json (replace trong lô viết theo bản nháp cũ). "
+              "Chỉ in xem trước; dùng --force nếu thật sự muốn.")
+    else:
+        (out_dir / "draft.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
     for no, q in data.items():
         if not (args.start <= no <= args.end):
             continue
         f = plain if args.plain else (lambda s: s)
         print(f"\n=== No.{no}  [{q['category']}]  p{q['page']}  đáp án={q['answers']}  hình={q['has_figure']}"
-              f"  thiếu_ruby={q['missing_ruby']}")
+              f"  thiếu_ruby={q['missing_ruby']}" + (f"  tự_dọn={q['auto_fixes']}" if q.get("auto_fixes") else ""))
         print(f(q["question_ja"]))
         for i, o in enumerate(q["options_ja"], 1):
             print(f"  ({i}) {f(o)}")

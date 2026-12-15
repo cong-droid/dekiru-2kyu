@@ -44,6 +44,7 @@ EXAM_PDFS = {
     "R6-2": "2q-doboku-r6-koki-mondai.pdf",
     "R5-2": "2q-doboku-r5-koki-mondai.pdf",
     "R4-2": "2q-doboku-r4-koki-mondai.pdf",
+    "R5-1": "2q-doboku-r5-zenki-mondai.pdf",
 }
 
 HEADER_RE = re.compile(r"【\s*No\.?\s*(\d+)\s*】")
@@ -129,6 +130,8 @@ def cluster(rects: list[pymupdf.Rect], gap: float = 22) -> list[pymupdf.Rect]:
 
 def figure_clusters(drawings: list[pymupdf.Rect], region: pymupdf.Rect) -> list[pymupdf.Rect]:
     inside = [d for d in drawings if region.contains(d) or (d & region).get_area() > 0.6 * max(d.get_area(), 1)]
+    # nét tràn xuống dưới vùng là của hình câu sau (vd nét gạch chéo có khung bao lớn) → bỏ
+    inside = [d for d in inside if d.y1 <= region.y1 + 2]
     core = [d for d in inside if not is_blank_box(d) and not is_tiny_line(d)]
     out = []
     for c in cluster(core):
@@ -207,6 +210,8 @@ def extract(pdf_path: Path, out_dir: Path) -> dict[int, dict]:
             # không lấn vào dòng tiêu đề câu hỏi
             box.y0 = max(box.y0, hrect.y1 + 1)
             clip = pymupdf.Rect(box.x0 - PAD, box.y0 - PAD, box.x1 + PAD, box.y1 + PAD) & page.rect
+            # không lấn sang tiêu đề câu kế tiếp (nếu không, parse_exam bỏ mất câu đó)
+            clip.y1 = min(clip.y1, end_y + 2)
 
             name = f"q{no:02d}.png"
             page.get_pixmap(clip=clip, dpi=DPI).save(out_dir / name)

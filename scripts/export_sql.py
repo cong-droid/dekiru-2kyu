@@ -42,7 +42,9 @@ def lit(s: str | None) -> str:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--exam", required=True)
-    ap.add_argument("batch", type=Path, nargs="+")
+    ap.add_argument("batch", type=Path, nargs="*")
+    ap.add_argument("--all", action="store_true",
+                    help="gộp mọi scripts/data/<đề>/batch_*.json → một file supabase/<đề>_all.sql (phải đủ mọi câu)")
     ap.add_argument("--out", type=Path, help="mặc định supabase/<đề>_qNN_MM.sql (--update: <đề>_fix_qNN_MM.sql)")
     ap.add_argument("--update", action="store_true",
                     help="ghi đè các câu đã có (UPDATE theo exam + question_number) thay vì chỉ INSERT câu chưa có")
@@ -50,11 +52,20 @@ def main():
 
     exam = args.exam
     draft = json.loads((ROOT / "scripts" / "output" / exam / "draft.json").read_text(encoding="utf-8"))
-    items = [it for b in args.batch for it in json.loads(b.read_text(encoding="utf-8"))]
+    batches = args.batch
+    if args.all:
+        batches = sorted((ROOT / "scripts" / "data" / exam).glob("batch_*.json"))
+    if not batches:
+        raise SystemExit("Chưa có file lô (truyền đường dẫn hoặc --all).")
+    items = [it for b in batches for it in json.loads(b.read_text(encoding="utf-8"))]
     items.sort(key=lambda it: it["no"])
     nos = [it["no"] for it in items]
     if len(set(nos)) != len(nos):
         raise SystemExit(f"Trùng số câu trong lô: {nos}")
+    if args.all:
+        missing = sorted(set(map(int, draft)) - set(nos))
+        if missing:
+            raise SystemExit(f"--all: còn thiếu câu {missing} — làm xong các lô trước khi xuất.")
 
     rows = build_rows(items, draft)
     base = ef.load_env()["NEXT_PUBLIC_SUPABASE_URL"].rstrip("/")
@@ -134,7 +145,8 @@ where q.exam_id = e.id and e.year_label = {lit(exam)} and jsonb_typeof(q.options
 -- select question_number, category, correct_answer, image_url from public.questions
 --  where exam_id = (select id from public.exams where year_label = {lit(exam)}) order by question_number;
 """)
-    stem = f"{exam.lower()}_{'fix_' if args.update else ''}q{nos[0]:02d}_{nos[-1]:02d}.sql"
+    rng = "all" if args.all else f"q{nos[0]:02d}_{nos[-1]:02d}"
+    stem = f"{exam.lower()}_{'fix_' if args.update else ''}{rng}.sql"
     dst = args.out or ROOT / "supabase" / stem
     dst.write_text("\n".join(out), encoding="utf-8", newline="\n")
     print(f"OK: {len(rows)} câu → {dst.relative_to(ROOT) if dst.is_relative_to(ROOT) else dst}")
