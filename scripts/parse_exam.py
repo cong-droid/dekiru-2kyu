@@ -59,6 +59,13 @@ FONT_FIXES: dict[str, dict[str, dict[str, str]]] = {
         "GothicMB101Pr6N-Medium.": {"\x02": "1", "\x03": "6", "\x04": "2"},
         "ZZ-PIStd-819": {"挨": "−", "姶": "×"},
     },
+    "R5-1": {
+        # "x" in nghiêng = x̄ (tên biến) → để nguyên. "Q" = phút góc ′ ("QQ" = giây ″, gộp trong clean_text).
+        "RyuminPr6N-Reg.": {"<": "1", "@": "2", "S": "3", "R": "4", "I": "5", "U": "7",
+                            "L": "イ", "N": "ロ", "M": "ハ", "T": "ニ", "Q": "′"},
+        "GothicMB101Pr6N-Medium.": {"\x02": "1", "\x03": "5", "\x04": "2"},
+        "ZZ-PIStd-819": {"姶": "×"},
+    },
 }
 # Ký tự đặc biệt dùng chung: dấu dẫn (……) trong font riêng; ngoặc 「」 mất mã — CHỈ ở font KozMin
 # (trong font Gothic đậm, \x02 / \x03 lại là chữ số → giải mã theo đề trong FONT_FIXES).
@@ -511,6 +518,7 @@ def clean_text(s: str) -> str:
     s = UNIT_SUP_RE.sub(lambda m: f"$\\mathrm{{{m.group(1)}^{m.group(2)}}}$", s)
     s = VAR_SUB_RE.sub(lambda m: f"${m.group(1)}_{{{m.group(2)}}}$", s)
     s = re.sub(r"JIS([A-Z])(\d{4})", r"JIS \1 \2", s)
+    s = s.replace("′′", "″")  # R5-1: giây góc là 2 glyph phút
     return s
 
 
