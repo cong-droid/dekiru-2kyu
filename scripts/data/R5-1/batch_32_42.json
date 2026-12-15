@@ -1,0 +1,123 @@
+[
+  {
+    "no": 32,
+    "question_vi": "Trong các mô tả sau về tiền lương (賃金), mô tả nào SAI theo Luật Tiêu chuẩn Lao động (労働基準法)?",
+    "options_vi": [
+      "Tiền lương là toàn bộ những gì người sử dụng lao động trả cho người lao động như khoản đền bù cho sức lao động.",
+      "Người có quyền nuôi dưỡng (cha mẹ) hoặc người giám hộ của người chưa thành niên có thể nhận tiền lương thay cho người chưa thành niên.",
+      "Về mức tiêu chuẩn tối thiểu của tiền lương, áp dụng theo quy định của Luật Tiền lương tối thiểu (最低賃金法).",
+      "Về nguyên tắc, tiền lương phải được trả bằng tiền tệ, trực tiếp cho người lao động và trả đủ toàn bộ số tiền."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: Điều 59 Luật Tiêu chuẩn Lao động quy định người chưa thành niên được tự mình nhận tiền lương; người có quyền nuôi dưỡng (親権者) hoặc người giám hộ (後見人) KHÔNG được nhận thay tiền lương của người chưa thành niên.\n(1) Đúng: Điều 11 định nghĩa tiền lương là mọi khoản (dù gọi là lương, phụ cấp, thưởng…) mà người sử dụng lao động trả cho người lao động như khoản đền bù cho lao động (労働の対償).\n(3) Đúng: Điều 28 quy định tiêu chuẩn tối thiểu của tiền lương theo Luật Tiền lương tối thiểu.\n(4) Đúng: Điều 24 – 5 nguyên tắc trả lương: bằng tiền tệ (通貨払い), trực tiếp (直接払い), trả đủ (全額払い), ít nhất mỗi tháng 1 lần, vào ngày cố định.\nTừ vựng:\n• 賃金 (ちんぎん): Tiền lương\n• 対償 (たいしょう): Khoản đền bù, thù lao\n• 親権者 (しんけんしゃ): Người có quyền nuôi dưỡng (cha mẹ)\n• 後見人 (こうけんにん): Người giám hộ\n• 通貨 (つうか): Tiền tệ"
+  },
+  {
+    "no": 33,
+    "question_vi": "Trong các mô tả sau về bồi thường tai nạn lao động (災害補償), mô tả nào SAI theo Luật Tiêu chuẩn Lao động?",
+    "options_vi": [
+      "Khi người lao động mắc bệnh do công việc, người sử dụng lao động phải hỗ trợ một phần chi phí điều trị cần thiết.",
+      "Quyền được nhận bồi thường khi người lao động bị thương hoặc mắc bệnh do công việc không được phép bị kê biên (tịch thu).",
+      "Khi người lao động bị thương do công việc và đã chữa khỏi nhưng cơ thể còn để lại thương tật, người sử dụng lao động phải bồi thường thương tật tương ứng với mức độ thương tật.",
+      "Khi người lao động chết do công việc, người sử dụng lao động phải bồi thường cho thân nhân (gia đình) người chết."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: Điều 75 (bồi thường điều trị – 療養補償) quy định người sử dụng lao động phải tự mình chi trả để thực hiện điều trị cần thiết, hoặc chịu TOÀN BỘ chi phí điều trị cần thiết; không phải chỉ \"hỗ trợ một phần\".\n(2) Đúng: Điều 83 khoản 2 – quyền nhận bồi thường không được chuyển nhượng và không được kê biên (差し押さえ).\n(3) Đúng: Điều 77 – bồi thường thương tật (障害補償) theo mức độ thương tật còn lại sau khi chữa khỏi.\n(4) Đúng: Điều 79 – bồi thường cho thân nhân (遺族補償) khi người lao động chết do công việc.\nTừ vựng:\n• 災害補償 (さいがいほしょう): Bồi thường tai nạn lao động\n• 療養 (りょうよう): Điều trị, chữa bệnh\n• 疾病 (しっぺい): Bệnh tật\n• 差し押さえ (さしおさえ): Kê biên, tịch thu\n• 遺族 (いぞく): Thân nhân người chết"
+  },
+  {
+    "no": 34,
+    "question_vi": "Theo Luật An toàn và Vệ sinh Lao động (労働安全衛生法), công việc nào sau đây KHÔNG thuộc loại công việc mà doanh nghiệp phải chỉ định trưởng nhóm công việc (作業主任者) đã hoàn thành khoá đào tạo kỹ năng (技能講習)?",
+    "options_vi": [
+      "Công việc lắp dựng kết cấu phần trên của cầu bê tông có chiều cao 3 m",
+      "Công việc lắp dựng hoặc tháo dỡ hệ chống đỡ cốp pha",
+      "Công việc đào đất tự nhiên có chiều cao mặt đào từ 2 m trở lên",
+      "Công việc lắp đặt hoặc tháo dỡ thanh chống ngang hoặc dầm đai (腹起こし) của hệ chống đỡ tường chắn đất"
+    ],
+    "explanation_vi": "Đáp án (1) là công việc KHÔNG cần chỉ định trưởng nhóm.\n(1) Không thuộc: theo Điều 6 Lệnh thi hành Luật ATVSLĐ, công việc lắp dựng, tháo dỡ, cải tạo kết cấu phần trên của cầu bê tông chỉ bắt buộc có 作業主任者 khi chiều cao từ 5 m trở lên, hoặc chiều dài nhịp từ 30 m trở lên. Cao 3 m thì không thuộc diện bắt buộc.\n(2) Thuộc: lắp dựng/tháo dỡ hệ chống đỡ cốp pha (型枠支保工) → 型枠支保工の組立て等作業主任者.\n(3) Thuộc: đào đất tự nhiên có mặt đào cao từ 2 m trở lên → 地山の掘削作業主任者.\n(4) Thuộc: lắp/tháo thanh chống, dầm đai của hệ chống đỡ đất (土止め支保工) → 土止め支保工作業主任者.\nTừ vựng:\n• 作業主任者 (さぎょうしゅにんしゃ): Trưởng nhóm (chủ nhiệm) công việc\n• 技能講習 (ぎのうこうしゅう): Khoá đào tạo kỹ năng\n• 型枠支保工 (かたわくしほこう): Hệ chống đỡ cốp pha\n• 地山 (じやま): Đất tự nhiên (đất nguyên trạng)\n• 腹起こし (はらおこし): Dầm đai (dầm ngang đỡ tường chắn)"
+  },
+  {
+    "no": 35,
+    "question_vi": "Trong các mô tả sau về Luật Kinh doanh Xây dựng (建設業法), mô tả nào SAI?",
+    "options_vi": [
+      "Nhà thầu xây dựng phải nỗ lực đào tạo và đảm bảo nguồn nhân lực cho công trình xây dựng, cùng các biện pháp đảm bảo kỹ thuật thi công khác.",
+      "Khi ký hợp đồng nhận thầu, nhà thầu xây dựng cần lập dự toán theo chi tiết chi phí vật liệu, chi phí nhân công… cho từng loại công việc.",
+      "Kinh doanh xây dựng là hoạt động kinh doanh nhận thầu hoàn thành công trình xây dựng, bất kể dưới danh nghĩa thầu chính, thầu phụ hay bất kỳ danh nghĩa nào khác.",
+      "Khi thi công công trình đã nhận thầu, nhà thầu xây dựng phải bố trí kỹ sư chủ nhiệm (主任技術者) phụ trách quản lý về mặt kế toán của công trình."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: theo Điều 26 và Điều 26-4, kỹ sư chủ nhiệm (主任技術者) phụ trách quản lý về mặt KỸ THUẬT (技術上の管理) của công trình (lập kế hoạch thi công, quản lý tiến độ, chất lượng, chỉ đạo kỹ thuật…), không phải quản lý về mặt kế toán (経理上の管理).\n(1) Đúng: Điều 25-27 – nhà thầu phải nỗ lực đào tạo, đảm bảo nhân lực và kỹ thuật thi công.\n(2) Đúng: Điều 20 khoản 1 – khi ký hợp đồng, lập dự toán theo chi tiết chi phí vật liệu, nhân công… cho từng hạng mục.\n(3) Đúng: Điều 2 khoản 2 – định nghĩa kinh doanh xây dựng.\nTừ vựng:\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ sư chủ nhiệm\n• 請負契約 (うけおいけいやく): Hợp đồng nhận thầu\n• 見積り (みつもり): Dự toán, báo giá\n• 元請 (もとうけ): Thầu chính\n• 下請 (したうけ): Thầu phụ"
+  },
+  {
+    "no": 36,
+    "question_vi": "Khi muốn lắp đặt công trình, vật thể hoặc thiết bị trên đường và sử dụng đường liên tục, hạng mục nào sau đây PHẢI ghi trong đơn xin phép nộp cho cơ quan quản lý đường bộ (道路管理者)?",
+    "options_vi": [
+      "Sơ đồ hệ thống tổ chức thi công",
+      "Số giấy phép kinh doanh xây dựng",
+      "Tên kỹ sư chủ nhiệm",
+      "Phương pháp thực hiện công trình"
+    ],
+    "explanation_vi": "Đáp án (4) là hạng mục phải ghi.\n(4) Đúng: Điều 32 khoản 2 Luật Đường bộ (道路法) quy định đơn xin phép chiếm dụng đường phải ghi: mục đích chiếm dụng, thời gian chiếm dụng, địa điểm chiếm dụng, cấu tạo của công trình/vật thể, phương pháp thực hiện công trình (工事実施の方法), thời gian thi công, phương pháp hoàn trả mặt đường.\n(1) Sai: sơ đồ hệ thống thi công (施工体系図) là yêu cầu của Luật Kinh doanh Xây dựng, không phải nội dung đơn xin chiếm dụng đường.\n(2) Sai: số giấy phép kinh doanh xây dựng không thuộc nội dung bắt buộc.\n(3) Sai: tên kỹ sư chủ nhiệm không thuộc nội dung bắt buộc.\nTừ vựng:\n• 道路管理者 (どうろかんりしゃ): Cơ quan quản lý đường bộ\n• 占用 (せんよう): Chiếm dụng\n• 申請書 (しんせいしょ): Đơn xin phép\n• 工作物 (こうさくぶつ): Công trình, vật kiến trúc\n• 施工体系図 (せこうたいけいず): Sơ đồ hệ thống tổ chức thi công"
+  },
+  {
+    "no": 37,
+    "question_vi": "Trong các mô tả sau về Luật Sông ngòi (河川法), mô tả nào SAI?",
+    "options_vi": [
+      "Về nguyên tắc, sông do Thống đốc tỉnh quản lý gồm sông cấp 2 và cả sông áp dụng tương tự (準用河川).",
+      "Khu vực sông (河川区域) bao gồm khu vực nằm giữa các đê và khu vực đất là mặt bằng của công trình quản lý sông.",
+      "Sông theo Luật Sông ngòi bao gồm cả các công trình quản lý sông như đập, đập dâng (堰), cửa cống, ngưỡng đáy (床止め), đê, kè bờ…",
+      "Mục đích của Luật Sông ngòi ngoài phòng chống lũ và sử dụng nước còn bao gồm cải thiện và bảo tồn môi trường sông."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: sông cấp 1 (一級河川) do Bộ trưởng Bộ Đất đai – Hạ tầng – Giao thông quản lý; sông cấp 2 (二級河川) do Thống đốc tỉnh quản lý; còn sông áp dụng tương tự (準用河川) do Thị trưởng / Trưởng thị trấn, làng (市町村長) quản lý (Điều 100).\n(2) Đúng: Điều 6 – khu vực sông gồm vùng có nước chảy liên tục, vùng giữa các đê (堤外地) và đất làm mặt bằng của công trình quản lý sông.\n(3) Đúng: Điều 3 – sông bao gồm cả công trình quản lý sông (đập, đập dâng, cửa cống, đê, kè bờ, ngưỡng đáy…).\n(4) Đúng: Điều 1 – mục đích gồm phòng chống thiên tai lũ lụt, sử dụng hợp lý nước sông và cải thiện, bảo tồn môi trường sông (bổ sung năm 1997).\nTừ vựng:\n• 河川区域 (かせんくいき): Khu vực sông\n• 準用河川 (じゅんようかせん): Sông áp dụng tương tự\n• 堤防 (ていぼう): Đê\n• 護岸 (ごがん): Kè bờ\n• 河川管理施設 (かせんかんりしせつ): Công trình quản lý sông"
+  },
+  {
+    "no": 38,
+    "question_vi": "Theo Luật Tiêu chuẩn Xây dựng (建築基準法), hạng mục nào sau đây KHÔNG thuộc thiết bị công trình (建築設備)?",
+    "options_vi": [
+      "Ống khói",
+      "Thiết bị thoát nước",
+      "Cầu thang",
+      "Thiết bị điều hoà nóng lạnh"
+    ],
+    "explanation_vi": "Đáp án (3) là hạng mục KHÔNG thuộc thiết bị công trình.\n(3) Đúng (không thuộc): cầu thang (階段) là bộ phận kết cấu chính của toà nhà (主要構造部 – Điều 2 khoản 5), không phải thiết bị công trình.\n(1), (2), (4) Thuộc: Điều 2 khoản 3 Luật Tiêu chuẩn Xây dựng định nghĩa 建築設備 là các thiết bị gắn với công trình như điện, gas, cấp nước, thoát nước (排水), thông gió, sưởi ấm, làm mát (冷暖房), chữa cháy, thoát khói, xử lý nước thải (浄化槽), thang máy, cũng như ống khói (煙突), thu lôi (避雷針).\nTừ vựng:\n• 建築設備 (けんちくせつび): Thiết bị công trình\n• 煙突 (えんとつ): Ống khói\n• 排水 (はいすい): Thoát nước\n• 階段 (かいだん): Cầu thang\n• 冷暖房 (れいだんぼう): Điều hoà nóng lạnh"
+  },
+  {
+    "no": 39,
+    "question_vi": "Trong các mô tả sau về việc xử lý vật liệu nổ (火薬類), mô tả nào SAI theo Luật Quản lý Vật liệu nổ (火薬類取締法)?",
+    "options_vi": [
+      "Người xử lý vật liệu nổ, khi làm mất hoặc bị trộm vật liệu nổ mình sở hữu hoặc chiếm hữu, giấy phép chuyển nhượng, giấy phép nhận chuyển nhượng hoặc giấy chứng nhận vận chuyển, phải khai báo ngay việc đó với Thống đốc tỉnh.",
+      "Người muốn xây dựng, di dời kho vật liệu nổ hoặc thay đổi thiết bị của kho, về nguyên tắc phải được Thống đốc tỉnh cấp phép.",
+      "Người muốn chuyển nhượng hoặc nhận chuyển nhượng vật liệu nổ, về nguyên tắc phải được Thống đốc tỉnh cấp phép.",
+      "Người muốn huỷ bỏ vật liệu nổ, theo quy định của Pháp lệnh Bộ Kinh tế – Thương mại – Công nghiệp, về nguyên tắc phải được Thống đốc tỉnh cấp phép."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: Điều 46 – khi làm mất hoặc bị trộm vật liệu nổ, giấy phép chuyển nhượng/nhận chuyển nhượng hoặc giấy chứng nhận vận chuyển, phải khai báo ngay cho CẢNH SÁT (警察官) hoặc lực lượng bảo vệ bờ biển (海上保安官), không phải Thống đốc tỉnh.\n(2) Đúng: Điều 12 – xây dựng, di dời kho hoặc thay đổi thiết bị kho vật liệu nổ phải được Thống đốc tỉnh cấp phép.\n(3) Đúng: Điều 17 – chuyển nhượng / nhận chuyển nhượng vật liệu nổ phải được Thống đốc tỉnh cấp phép.\n(4) Đúng: Điều 27 – huỷ bỏ vật liệu nổ phải được Thống đốc tỉnh cấp phép theo quy định của Pháp lệnh Bộ Kinh tế – Thương mại – Công nghiệp.\nTừ vựng:\n• 火薬類 (かやくるい): Vật liệu nổ\n• 火薬庫 (かやくこ): Kho vật liệu nổ\n• 紛失 (ふんしつ): Làm mất\n• 盗取 (とうしゅ): Bị trộm\n• 廃棄 (はいき): Huỷ bỏ, tiêu huỷ"
+  },
+  {
+    "no": 40,
+    "question_vi": "Theo Luật Quy chế Tiếng ồn (騒音規制法), người có thẩm quyền chỉ định khu vực cần bảo vệ môi trường sống của cư dân là ai? Chọn đáp án ĐÚNG.",
+    "options_vi": [
+      "Bộ trưởng Bộ Môi trường",
+      "Bộ trưởng Bộ Đất đai – Hạ tầng – Giao thông",
+      "Trưởng thị trấn, làng",
+      "Thống đốc tỉnh hoặc Thị trưởng thành phố"
+    ],
+    "explanation_vi": "Đáp án (4) là đáp án ĐÚNG.\n(4) Đúng: Điều 3 Luật Quy chế Tiếng ồn – Thống đốc tỉnh (都道府県知事), hoặc Thị trưởng (市長) đối với thành phố, chỉ định khu vực cần bảo vệ môi trường sống của cư dân khỏi tiếng ồn (指定地域).\n(1) Sai: Bộ trưởng Bộ Môi trường quy định tiêu chuẩn tiếng ồn, không chỉ định khu vực.\n(2) Sai: Bộ trưởng Bộ Đất đai – Hạ tầng – Giao thông không có thẩm quyền này.\n(3) Sai: Trưởng thị trấn, làng (町村長) nhận hồ sơ khai báo 特定建設作業, nhưng không chỉ định khu vực.\nTừ vựng:\n• 騒音規制法 (そうおんきせいほう): Luật Quy chế Tiếng ồn\n• 生活環境 (せいかつかんきょう): Môi trường sống\n• 保全 (ほぜん): Bảo vệ, bảo toàn\n• 指定 (してい): Chỉ định\n• 都道府県知事 (とどうふけんちじ): Thống đốc tỉnh"
+  },
+  {
+    "no": 41,
+    "question_vi": "Theo Luật Quy chế Rung động (振動規制法), hạng mục nào sau đây KHÔNG thuộc nội dung mà người muốn thực hiện công việc xây dựng đặc định (特定建設作業) trong khu vực chỉ định phải khai báo?",
+    "options_vi": [
+      "Sơ đồ vị trí khu vực lân cận hiện trường công việc xây dựng đặc định",
+      "Thời gian thực hiện công việc xây dựng đặc định",
+      "Biện pháp chống rung của công việc xây dựng đặc định",
+      "Bảng tổ chức thi công tại hiện trường công việc xây dựng đặc định"
+    ],
+    "explanation_vi": "Đáp án (4) là hạng mục KHÔNG phải khai báo.\n(4) Không thuộc: bảng tổ chức thi công (施工体制表) không nằm trong nội dung khai báo theo Luật Quy chế Rung động.\n(1), (2), (3) Thuộc: Điều 14 – trước ngày bắt đầu ít nhất 7 ngày, phải khai báo với Trưởng thị trấn/làng (Thị trưởng) các nội dung: họ tên, địa chỉ; mục đích công trình; loại công việc; địa điểm và thời gian thực hiện (実施期間); biện pháp chống rung (振動防止対策の方法)…, kèm theo sơ đồ vị trí khu vực lân cận hiện trường (見取り図) và lịch trình công việc.\nTừ vựng:\n• 振動規制法 (しんどうきせいほう): Luật Quy chế Rung động\n• 特定建設作業 (とくていけんせつさぎょう): Công việc xây dựng đặc định\n• 見取り図 (みとりず): Sơ đồ vị trí (phác hoạ)\n• 実施期間 (じっしきかん): Thời gian thực hiện\n• 届け出 (とどけで): Khai báo"
+  },
+  {
+    "no": 42,
+    "question_vi": "Theo Luật Quy tắc Cảng (港則法), trong các mô tả sau về xin phép / khai báo, mô tả nào SAI?",
+    "options_vi": [
+      "Khi tàu thuyền muốn vận chuyển hàng nguy hiểm trong cảng đặc định hoặc gần ranh giới cảng đặc định, phải được Cảng trưởng (港長) cấp phép.",
+      "Khi tàu thuyền xếp, chuyển tải hoặc dỡ hàng nguy hiểm tại cảng đặc định, phải khai báo việc đó với Cảng trưởng.",
+      "Người muốn sửa chữa tàu thuyền không phải tàu nhỏ (汽艇等) trong cảng đặc định phải khai báo việc đó với Cảng trưởng.",
+      "Người muốn thi công công trình hoặc tiến hành công việc trong cảng đặc định hoặc gần ranh giới cảng đặc định phải được Cảng trưởng cấp phép."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả SAI.\n(2) Sai: Điều 22 – xếp hàng (積込), chuyển tải (積替) hoặc dỡ hàng (荷卸) nguy hiểm tại cảng đặc định phải được Cảng trưởng CẤP PHÉP (許可), không phải chỉ khai báo (届出).\n(1) Đúng: Điều 22 – vận chuyển hàng nguy hiểm trong cảng đặc định hoặc gần ranh giới phải được Cảng trưởng cấp phép.\n(3) Đúng: Điều 25 – sửa chữa hoặc neo giữ (係船) tàu không phải tàu nhỏ trong cảng đặc định chỉ cần khai báo với Cảng trưởng.\n(4) Đúng: Điều 31 – thi công công trình hoặc tiến hành công việc trong cảng đặc định hoặc gần ranh giới phải được Cảng trưởng cấp phép.\nTừ vựng:\n• 港長 (こうちょう): Cảng trưởng\n• 特定港 (とくていこう): Cảng đặc định\n• 危険物 (きけんぶつ): Hàng nguy hiểm\n• 荷卸 (におろし): Dỡ hàng\n• 修繕 (しゅうぜん): Sửa chữa"
+  }
+]
