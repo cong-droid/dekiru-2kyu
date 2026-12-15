@@ -78,7 +78,7 @@ def main():
         problems.append(f"câu trên DB chưa có trong file lô (không so được nội dung): {no_batch}")
 
     for n, r in sorted(db.items()):
-        if answers.get(n) != [r["correct_answer"] + 1]:
+        if r["correct_answer"] + 1 not in answers.get(n, []):  # ô gộp (vd R5-2 No.12 = [3, 4]): khớp một trong các đáp án
             problems.append(f"No.{n}: correct_answer {r['correct_answer'] + 1} ≠ 正答肢 {answers.get(n)}")
         texts = [r["question_ja"], r["question_vi"], r["explanation_vi"]] + [
             v for o in (r["options"] or []) if isinstance(o, dict) for v in o.values() if isinstance(v, str)]

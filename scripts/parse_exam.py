@@ -66,6 +66,13 @@ FONT_FIXES: dict[str, dict[str, dict[str, str]]] = {
         "GothicMB101Pr6N-Medium.": {"\x02": "1", "\x03": "5", "\x04": "2"},
         "ZZ-PIStd-819": {"姶": "×"},
     },
+    "R5-2": {
+        # "U" = phút góc ′, "V" = giây ″ (một glyph).
+        "RyuminPr6N-Reg.": {"1": "1", "2": "2", "K": "1", "L": "2", "T": "3", "S": "4", "Q": "5", "M": "8",
+                            "N": "イ", "O": "ロ", "P": "ハ", "W": "ニ", "U": "′", "V": "″"},
+        "GothicMB101Pr6N-Medium.": {"\x02": "1", "\x03": "5", "\x04": "2"},
+        "ZZ-PIStd-819": {"挨": "−", "葵": "±"},
+    },
 }
 # Ký tự đặc biệt dùng chung: dấu dẫn (……) trong font riêng; ngoặc 「」 mất mã — CHỈ ở font KozMin
 # (trong font Gothic đậm, \x02 / \x03 lại là chữ số → giải mã theo đề trong FONT_FIXES).
