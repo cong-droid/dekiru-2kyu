@@ -1,0 +1,234 @@
+[
+  {
+    "no": 17,
+    "question_vi": "Trong các mô tả sau về vật liệu thép (鋼材), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Thép thể hiện tính dẻo cho đến khi ứng suất đạt giới hạn đàn hồi, vượt quá giới hạn đó thì thể hiện tính đàn hồi.",
+      "Thép càng chứa ít carbon thì tính kéo dài và tính dát mỏng càng tăng, nhưng độ cứng và cường độ giảm.",
+      "Khi ứng suất của thép đạt điểm chảy trên, biến dạng bắt đầu tăng đột ngột dù ứng suất không tăng.",
+      "Thép có cường độ và độ giãn dài tốt, dễ gia công, là vật liệu không thể thiếu đối với công trình xây dựng."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG thích hợp.\n(1) Sai: nói ngược. Cho đến giới hạn đàn hồi (弾性限界) thép thể hiện tính ĐÀN HỒI (bỏ tải thì trở về hình dạng cũ); vượt quá giới hạn này thì thể hiện tính DẺO (còn lại biến dạng dư).\n(2) Đúng: hàm lượng carbon thấp thì thép mềm, dễ kéo dài và dát mỏng, nhưng độ cứng và cường độ thấp hơn.\n(3) Đúng: tại điểm chảy trên (上降伏点), ứng suất không tăng mà biến dạng tăng nhanh (hiện tượng chảy).\n(4) Đúng: thép bền, dẻo, dễ gia công nên được dùng rộng rãi trong công trình.\nTừ vựng:\n• 弾性限界 (だんせいげんかい): Giới hạn đàn hồi\n• 塑性 (そせい): Tính dẻo\n• 降伏点 (こうふくてん): Điểm chảy\n• 延性 (えんせい): Tính kéo dài\n• 含有量 (がんゆうりょう): Hàm lượng"
+  },
+  {
+    "no": 18,
+    "question_vi": "Trong các mô tả sau về bu lông cường độ cao (高力ボルト) dùng cho cầu đường bộ bằng thép, mô tả nào THÍCH HỢP?",
+    "options_vi": [
+      "Việc tạo lực dọc trục cho bu lông cường độ cao về nguyên tắc được thực hiện bằng cách xoay phần đầu bu lông.",
+      "Khi siết bu lông cường độ cao loại Torshear (トルシア形), dùng cờ lê xung lực (インパクトレンチ) để siết chính thức.",
+      "Liên kết ma sát bằng bu lông cường độ cao truyền ứng suất nhờ lực ma sát giữa các cấu kiện sinh ra do siết bu lông.",
+      "Việc kiểm tra siết bu lông cường độ cao theo phương pháp mô men xoắn được thực hiện sau vài ngày, khi hệ số mô men xoắn đã ổn định."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả thích hợp.\n(3) Đúng: trong liên kết ma sát (摩擦接合), bu lông siết chặt ép các bản thép vào nhau, ứng suất được truyền bằng lực ma sát giữa các mặt tiếp xúc.\n(1) Sai: về nguyên tắc phải xoay ĐAI ỐC (ナット) để tạo lực dọc trục; chỉ khi bất đắc dĩ mới xoay đầu bu lông.\n(2) Sai: bu lông Torshear được siết chính thức bằng máy siết chuyên dụng (専用締付け機) cho đến khi phần đuôi (ピンテール) bị cắt đứt; cờ lê xung lực chỉ dùng khi siết sơ bộ.\n(4) Sai: hệ số mô men xoắn thay đổi theo thời gian, nên phải kiểm tra sớm ngay sau khi siết.\nTừ vựng:\n• 高力ボルト (こうりょくボルト): Bu lông cường độ cao\n• 軸力 (じくりょく): Lực dọc trục\n• 摩擦接合 (まさつせつごう): Liên kết ma sát\n• 本締め (ほんじめ): Siết chính thức\n• 締付け検査 (しめつけけんさ): Kiểm tra siết"
+  },
+  {
+    "no": 19,
+    "question_vi": "Trong các mô tả sau về cơ chế xuống cấp (劣化機構) của bê tông, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Cacbonat hoá (中性化) là hiện tượng tính kiềm của bê tông mất dần do khí CO₂ trong không khí xâm nhập.",
+      "Xâm thực muối (塩害) là hiện tượng ăn mòn cốt thép trong bê tông bị đẩy nhanh bởi ion clorua, gây nứt, bong tróc bê tông.",
+      "Mỏi (疲労) là hiện tượng tải trọng tác dụng lặp đi lặp lại làm phát sinh vết nứt nhỏ trong bê tông, rồi dần thành hư hỏng lớn.",
+      "Xâm thực hoá học (化学的侵食) là hiện tượng silica trong cốt liệu phản ứng hoá học với kiềm trong xi măng, gây nứt và phá huỷ bê tông."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG thích hợp.\n(4) Sai: mô tả này là phản ứng kiềm – silica (アルカリシリカ反応). Xâm thực hoá học là bê tông bị hoà tan hoặc trương nở do axit, muối sunfat… từ bên ngoài tác dụng với thành phần xi măng.\n(1) Đúng: CO₂ xâm nhập làm bê tông mất tính kiềm, cốt thép dễ bị gỉ.\n(2) Đúng: ion clorua thúc đẩy gỉ cốt thép, gỉ nở thể tích gây nứt và bong tách.\n(3) Đúng: tải trọng lặp tạo vết nứt vi mô rồi phát triển thành hư hỏng.\nTừ vựng:\n• 中性化 (ちゅうせいか): Cacbonat hoá (trung tính hoá)\n• 塩害 (えんがい): Xâm thực muối\n• 化学的侵食 (かがくてきしんしょく): Xâm thực hoá học\n• 疲労 (ひろう): Mỏi\n• 剥離 (はくり): Bong tách"
+  },
+  {
+    "no": 20,
+    "question_vi": "Trong các mô tả sau về thi công đê sông (河川堤防), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Mái đê được đầm chặt đầy đủ, dùng máy móc ở mức tối đa có thể.",
+      "Trong công tác đắp áp trúc mái đê (腹付け), đánh cấp dạng bậc thang để tăng liên kết với đê cũ.",
+      "Mái đê đã thi công thường được bảo vệ bằng cách trồng cỏ kín mặt (総芝) hoặc trồng cỏ theo dải (筋芝).",
+      "Khi mở rộng mặt cắt sông, đắp đê mới về phía ngoài đê (堤外地側, phía sông) của đê cũ."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG thích hợp.\n(4) Sai: muốn mở rộng mặt cắt sông thì đê mới phải đắp về phía 堤内地 (phía đồng, khu dân cư được đê bảo vệ). Đắp về 堤外地 (phía sông) sẽ làm mặt cắt sông hẹp lại.\n(1) Đúng: mái đê cần được đầm chặt bằng máy tối đa có thể để tránh thấm, sạt.\n(2) Đúng: đánh cấp (段切り) giúp đất mới bám chặt vào đê cũ.\n(3) Đúng: trồng cỏ chống xói mái đê.\nTừ vựng:\n• 堤防 (ていぼう): Đê\n• 法面 (のりめん): Mái dốc\n• 腹付け (はらづけ): Đắp áp trúc mái đê\n• 段切り (だんぎり): Đánh cấp\n• 堤外地 (ていがいち): Vùng ngoài đê (phía sông)"
+  },
+  {
+    "no": 21,
+    "replace": [
+      [
+        "覆<rt>おお</rt>",
+        "覆<rt>おおい</rt>"
+      ]
+    ],
+    "question_vi": "Trong các mô tả sau về kè bảo vệ bờ sông (河川護岸), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Giằng ngang (横帯工) được bố trí theo từng đoạn nhất định dọc hướng dòng chảy, để hư hỏng của kè không lan sang chỗ khác.",
+      "Giằng dọc (縦帯工) được bố trí ở chân mái kè, nhằm ngăn hư hỏng phần chân mái kè.",
+      "Tường chặn đầu kè (小口止め工) được thi công ở đầu thượng lưu và hạ lưu của lớp phủ mái để bảo vệ kè.",
+      "Công tác gia cố chân (根固工) ngăn xói lòng sông, bảo vệ móng kè và lớp phủ mái."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG thích hợp.\n(2) Sai: giằng dọc (縦帯工) được bố trí ở ĐỈNH mái kè (法肩部) để ngăn hư hỏng phần đỉnh mái, không phải ở chân mái (法尻).\n(1) Đúng: 横帯工 chia kè thành từng đoạn, ngăn hư hỏng lan rộng.\n(3) Đúng: 小口止め工 bảo vệ hai đầu thượng – hạ lưu của kè.\n(4) Đúng: 根固工 đặt trước móng kè để chống xói lòng sông.\nTừ vựng:\n• 護岸 (ごがん): Kè bảo vệ bờ\n• 法覆工 (のりおおいこう): Lớp phủ mái\n• 根固工 (ねがためこう): Công tác gia cố chân kè\n• 法肩 (のりかた): Đỉnh mái dốc\n• 洗掘 (せんくつ): Xói lở"
+  },
+  {
+    "no": 22,
+    "question_vi": "Trong các mô tả sau về đập ngăn bùn cát (砂防堰堤), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Cửa tràn (水通し) có kích thước đủ lớn so với lưu lượng tràn qua đập chính, mặt cắt về nguyên tắc là hình chữ nhật.",
+      "Sân tiêu năng (水叩き) được bố trí để giảm lực va đập của nước rơi sau khi tràn qua đập chính và chống xói.",
+      "Vai đập (袖) của đập chính được bố trí để nước lũ không tràn qua, dốc lên dần về phía hai bờ.",
+      "Lỗ thoát nước (水抜き) được bố trí để chuyển dòng khi thi công đập chính, thoát nước thấm sau khi bùn cát bồi đầy, giảm áp lực nước lên đập."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG thích hợp.\n(1) Sai: mặt cắt cửa tràn về nguyên tắc là hình THANG NGƯỢC (逆台形), không phải hình chữ nhật (矩形).\n(2) Đúng: 水叩き đỡ dòng nước rơi, chống xói chân đập.\n(3) Đúng: vai đập không cho lũ tràn qua nên làm dốc lên về hai bờ.\n(4) Đúng: 水抜き dùng dẫn dòng khi thi công và giảm áp lực nước về sau.\nTừ vựng:\n• 砂防堰堤 (さぼうえんてい): Đập ngăn bùn cát\n• 水通し (みずとおし): Cửa tràn\n• 水叩き (みずたたき): Sân tiêu năng\n• 袖 (そで): Vai đập\n• 矩形 (くけい): Hình chữ nhật"
+  },
+  {
+    "no": 23,
+    "question_vi": "Trong các mô tả sau về công trình phòng chống trượt đất (地すべり防止工), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Công tác cọc (杭工) là phương pháp đưa cọc ống thép… vào mái dốc đang trượt để tăng ổn định mái dốc.",
+      "Công tác mương thoát nước (水路工) là phương pháp gom nước mặt vào mương rồi nhanh chóng cho thấm vào trong khu vực trượt.",
+      "Giếng thu nước (集水井工) là phương pháp đặt giếng chìm (ケーソン), thu và thoát nước ngầm bằng ống thu nước.",
+      "Khoan ngang thoát nước (横ボーリング工) là phương pháp khoan về phía tầng chứa nước để thoát nước ngầm."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG thích hợp.\n(2) Sai: nước mặt gom vào mương phải được nhanh chóng dẫn RA NGOÀI khu vực trượt, không cho thấm vào đất (nước thấm làm trượt đất nặng thêm).\n(1) Đúng: cọc thuộc nhóm công trình ngăn giữ (抑止工), chống lại khối trượt.\n(3) Đúng: 集水井 thu nước ngầm ở sâu qua các ống thu nước.\n(4) Đúng: khoan ngang vào tầng chứa nước để hạ mực nước ngầm.\nTừ vựng:\n• 地すべり (じすべり): Trượt đất\n• 浸透 (しんとう): Thấm\n• 集水井 (しゅうすいせい): Giếng thu nước\n• 帯水層 (たいすいそう): Tầng chứa nước\n• 排除 (はいじょ): Thoát, loại bỏ"
+  },
+  {
+    "no": 24,
+    "question_vi": "Trong các mô tả sau về nền đường (路床) của mặt đường asphalt, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Phương pháp thay đất (置換え工法) là thay một phần hoặc toàn bộ đất nền đường yếu hiện có bằng đất chất lượng tốt.",
+      "Việc xử lý ổn định trong nền đường xây dựng (構築路床) về nguyên tắc được thực hiện tại trạm trộn trung tâm.",
+      "Nền đường xây dựng, với vai trò là lớp đỡ tải trọng giao thông, cần có sức chịu tải và khả năng chống biến dạng phù hợp.",
+      "Ở công đoạn cuối của nền đường, cho xe tải… chạy chậm để thực hiện thí nghiệm lăn kiểm tra (プルーフローリング)."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG thích hợp.\n(2) Sai: xử lý ổn định nền đường về nguyên tắc dùng phương pháp TRỘN TẠI CHỖ (路上混合方式), không phải trộn ở trạm trộn trung tâm.\n(1) Đúng: thay đất là bỏ đất yếu, đắp đất tốt.\n(3) Đúng: 構築路床 phải đủ sức chịu tải và chống biến dạng.\n(4) Đúng: プルーフローリング kiểm tra độ đầm chặt và chỗ yếu của nền đường hoàn thiện.\nTừ vựng:\n• 路床 (ろしょう): Nền đường\n• 置換え工法 (おきかえこうほう): Phương pháp thay đất\n• 安定処理 (あんていしょり): Xử lý ổn định\n• 支持力 (しじりょく): Sức chịu tải\n• 低速走行 (ていそくそうこう): Chạy tốc độ chậm"
+  },
+  {
+    "no": 25,
+    "question_vi": "Trong các mô tả sau về thi công mặt đường asphalt, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Lượng tưới dính bám (タックコート) thông thường tiêu chuẩn là 0.3～0.6 ℓ/m².",
+      "Nhiệt độ hỗn hợp khi rải thông thường không được thấp hơn 110 ℃.",
+      "Lu sơ bộ (初転圧) thông thường dùng lu bánh thép (ロードローラ) 10～12 t.",
+      "Nhiệt độ bề mặt mặt đường khi thông xe thông thường là 70 ℃ trở xuống."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG thích hợp.\n(4) Sai: nhiệt độ bề mặt khi thông xe thông thường phải từ 50 ℃ TRỞ XUỐNG, không phải 70 ℃. Thông xe khi còn nóng dễ gây lún vệt bánh.\n(1) Đúng: lượng tưới dính bám tiêu chuẩn 0.3～0.6 ℓ/m².\n(2) Đúng: nhiệt độ rải không dưới 110 ℃.\n(3) Đúng: lu sơ bộ thường dùng lu bánh thép 10～12 t.\nTừ vựng:\n• 散布量 (さんぷりょう): Lượng phun tưới\n• 敷均し (しきならし): Rải san\n• 初転圧 (しょてんあつ): Lu sơ bộ\n• 交通開放 (こうつうかいほう): Thông xe\n• 表面温度 (ひょうめんおんど): Nhiệt độ bề mặt"
+  },
+  {
+    "no": 26,
+    "question_vi": "Trong các mô tả sau về đặc điểm hư hỏng của mặt đường asphalt, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Gồ ghề theo phương dọc (縦断方向の凹凸) là gồ ghề có bước sóng tương đối dài theo chiều dài đường.",
+      "Nứt chân chim (ヘアクラック) là vết nứt tương đối ngắn, rộng khoảng 1 mm, chủ yếu xuất hiện ở lớp mặt.",
+      "Lún vệt bánh xe (わだち掘れ) là gồ ghề theo phương ngang đường, xuất hiện ở vệt bánh xe và nơi xe chạy chậm.",
+      "Nứt dạng đường (線状ひび割れ) là vết nứt như mai rùa, xuất hiện theo chiều dọc và ngang với bề rộng khoảng 5 mm."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả KHÔNG thích hợp.\n(4) Sai: nứt dạng đường (線状ひび割れ) là vết nứt dài chạy thành đường theo chiều dọc hoặc ngang. Vết nứt giống mai rùa là nứt mai rùa (亀甲状ひび割れ), một dạng hư hỏng khác.\n(1) Đúng: gồ ghề dọc có bước sóng tương đối dài.\n(2) Đúng: ヘアクラック là các vết nứt nhỏ, ngắn ở lớp mặt.\n(3) Đúng: わだち掘れ là lún theo vệt bánh xe, thấy rõ trên mặt cắt ngang.\nTừ vựng:\n• 破損 (はそん): Hư hỏng\n• 凹凸 (おうとつ): Lồi lõm, gồ ghề\n• わだち掘れ (わだちぼれ): Lún vệt bánh xe\n• 線状ひび割れ (せんじょうひびわれ): Nứt dạng đường\n• 甲羅 (こうら): Mai (rùa, cua)"
+  },
+  {
+    "no": 27,
+    "question_vi": "Trong các mô tả sau về đặc điểm của mặt đường bê tông xi măng, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Tấm bê tông của mặt đường bê tông thông thường có bố trí khe nối (目地) để thích ứng với thay đổi nhiệt độ.",
+      "Tấm bê tông của mặt đường bê tông thông thường được đặt lưới thép khi sức chịu tải của nền yếu.",
+      "Mặt đường bê tông đỡ tải trọng giao thông nhờ tính mềm dẻo (たわみ性) của bê tông.",
+      "Mặt đường bê tông thông thường có thời gian bảo dưỡng dài và khó sửa chữa cục bộ."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG thích hợp.\n(3) Sai: mặt đường bê tông là mặt đường CỨNG (剛性舗装), đỡ tải trọng bằng cường độ uốn và độ cứng của tấm bê tông. Mặt đường mềm (たわみ性舗装) là mặt đường asphalt.\n(1) Đúng: khe nối cho phép tấm co giãn khi nhiệt độ thay đổi.\n(2) Đúng: lưới thép (鉄網) giúp hạn chế vết nứt khi nền yếu.\n(4) Đúng: phải chờ bê tông đủ cường độ, sửa chữa từng phần cũng khó.\nTừ vựng:\n• 版 (ばん): Tấm (bản) bê tông\n• 目地 (めじ): Khe nối\n• 鉄網 (てつもう): Lưới thép\n• 養生 (ようじょう): Bảo dưỡng\n• たわみ性 (たわみせい): Tính mềm dẻo"
+  },
+  {
+    "no": 28,
+    "question_vi": "Trong các mô tả sau về thi công đập (ダム), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Đập đá đổ lõi giữa (中央コア型ロックフィルダム) thường dùng vật liệu thấm nước cao ở phần giữa thân đập, còn phần thượng lưu và hạ lưu dùng vật liệu chống thấm cao để đắp.",
+      "Phương pháp RCD, dùng cho thân đập bê tông, là đầm chặt bê tông siêu khô (ít nước) bằng lu rung.",
+      "Công trình đập thường quy mô lớn, kéo dài, nên việc nắm rõ thiết bị, máy móc cần thiết và bố trí thiết bị thi công hợp lý là cần thiết để thi công an toàn, hiệu quả.",
+      "Phương pháp đào theo bậc (ベンチカット), dùng đào móng đập, là khoan lỗ bằng máy khoan, nổ mìn rồi đào hạ dần từ trên xuống."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG thích hợp.\n(1) Sai: nói ngược. Lõi giữa dùng vật liệu chống thấm cao (遮水性, đất sét), phần thượng lưu và hạ lưu dùng vật liệu thấm nước cao (透水性, đá) để giữ ổn định.\n(2) Đúng: RCD dùng bê tông siêu khô, ít nước, đầm bằng lu rung.\n(3) Đúng: lập kế hoạch thiết bị hợp lý giúp thi công an toàn và kinh tế.\n(4) Đúng: ベンチカット đào theo từng bậc từ trên xuống.\nTừ vựng:\n• 堤体 (ていたい): Thân đập\n• 遮水性 (しゃすいせい): Tính chống thấm\n• 透水性 (とうすいせい): Tính thấm nước\n• 超硬練り (ちょうかたねり): Trộn siêu khô\n• 掘削 (くっさく): Đào"
+  },
+  {
+    "no": 29,
+    "question_vi": "Trong các mô tả sau về lưu ý khi thi công bê tông vỏ hầm (覆工コンクリート) trong phương pháp đào hầm qua núi (山岳工法), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Bê tông vỏ hầm được vận chuyển sao cho có thể đổ trong thời gian quy định sau khi trộn.",
+      "Việc đổ bê tông vỏ hầm được thực hiện sau khi chuyển vị của địa tầng xung quanh đã ổn định.",
+      "Bảo dưỡng bê tông vỏ hầm: sau khi đổ, giữ nhiệt độ và độ ẩm càng thấp càng tốt trong thời gian thích hợp.",
+      "Việc tháo ván khuôn bê tông vỏ hầm được thực hiện sau khi bê tông đã đổ đạt cường độ cần thiết."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG thích hợp.\n(3) Sai: khi bảo dưỡng phải giữ nhiệt độ thích hợp và độ ẩm đầy đủ (giữ ẩm), không phải nhiệt độ thấp, độ ẩm thấp — bê tông bị khô sẽ nứt, không đạt cường độ.\n(1) Đúng: phải đổ trong thời gian quy định tính từ lúc trộn.\n(2) Đúng: về nguyên tắc đổ vỏ hầm khi địa tầng đã ngừng biến dạng.\n(4) Đúng: chỉ tháo ván khuôn khi đủ cường độ.\nTừ vựng:\n• 覆工 (ふっこう): Vỏ hầm (lớp lót)\n• 地山 (じやま): Địa tầng tự nhiên\n• 変位 (へんい): Chuyển vị\n• 収束 (しゅうそく): Ổn định, hội tụ\n• 型枠 (かたわく): Ván khuôn"
+  },
+  {
+    "no": 30,
+    "question_vi": "Trong các mô tả sau về công trình tiêu sóng (消波工) ở bờ biển bằng khối bê tông dị hình (khối tiêu sóng), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Xếp lớp (層積み) là cách xếp theo quy tắc, hàng lối ngay ngắn, hình thức đẹp và ổn định tốt.",
+      "Xếp lớp có thể lắp đặt đúng theo thiết kế, thi công ở đoạn cong của đường bờ biển… cũng dễ dàng.",
+      "Xếp rối (乱積み) là xếp không theo hình dạng quy tắc, lắp đặt dễ, nhưng lúc mới đặt thì kém ổn định.",
+      "Xếp rối: mỗi lần chịu sóng lớn các khối lại lún xuống, dần dần ăn khớp tốt hơn và ổn định."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG thích hợp.\n(2) Sai: xếp lớp đòi hỏi đặt đúng vị trí theo quy tắc nên ở đoạn cong của đường bờ biển rất KHÓ thi công.\n(1) Đúng: xếp lớp ngay ngắn, đẹp và ổn định ngay từ đầu.\n(3) Đúng: xếp rối dễ đặt nhưng độ ổn định ban đầu kém.\n(4) Đúng: qua các đợt sóng, các khối lún và cài chặt vào nhau.\nTừ vựng:\n• 消波ブロック (しょうはブロック): Khối tiêu sóng\n• 層積み (そうづみ): Xếp lớp\n• 乱積み (らんづみ): Xếp rối\n• 据付け (すえつけ): Lắp đặt\n• 沈下 (ちんか): Lún"
+  },
+  {
+    "no": 31,
+    "question_vi": "Trong các mô tả sau về thi công bằng tàu nạo vét gầu ngoạm (グラブ浚渫船), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Tàu gầu ngoạm có thể nạo vét cả trước các công trình như bến tàu hoặc ở nơi chật hẹp.",
+      "So với tàu nạo vét kiểu bơm hút, tàu gầu ngoạm dễ hoàn thiện đáy bằng phẳng hơn.",
+      "Đo đạc xác nhận khối lượng hoàn thành (出来形) được thực hiện bằng máy đo sâu hồi âm… trong khi tàu nạo vét còn ở công trường.",
+      "Đội tàu tiêu chuẩn của tàu gầu ngoạm gồm: tàu nạo vét, tàu kéo, sà lan chở đất và tàu thả neo."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG thích hợp.\n(2) Sai: tàu gầu ngoạm múc từng gầu nên đáy lồi lõm, KHÓ hoàn thiện bằng phẳng hơn tàu bơm hút (ポンプ浚渫船).\n(1) Đúng: gầu ngoạm làm được ở chỗ hẹp và sát công trình.\n(3) Đúng: đo khi tàu còn tại chỗ để chỗ chưa đạt có thể nạo vét lại ngay.\n(4) Đúng: đó là thành phần đội tàu tiêu chuẩn.\nTừ vựng:\n• 浚渫 (しゅんせつ): Nạo vét\n• 岸壁 (がんぺき): Tường bến\n• 出来形 (できがた): Hình khối hoàn thành\n• 音響測深機 (おんきょうそくしんき): Máy đo sâu hồi âm\n• 土運船 (どうんせん): Sà lan chở đất"
+  },
+  {
+    "no": 32,
+    "question_vi": "Trong các mô tả sau về thi công đường ray (軌道) trong công trình đường sắt, mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Đá dăm làm lớp ba lát (バラスト道床) nên chọn loại có độ hút nước lớn, cứng chắc, dẻo dai và chịu mài mòn tốt.",
+      "Nền đường sắt (路盤) cần đủ cứng chắc, có độ đàn hồi thích hợp và được tính toán để thoát nhanh nước trong lớp ba lát.",
+      "Tà vẹt (マクラギ) ngoài việc liên kết chắc ray và đủ cường độ, nên chọn loại có tuổi thọ dài.",
+      "Đường ray ba lát dễ bị xê dịch do tải trọng tàu lặp đi lặp lại, cần kiểm tra hằng ngày và bảo trì."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả KHÔNG thích hợp.\n(1) Sai: đá ba lát phải có độ hút nước NHỎ. Đá hút nước nhiều thì cường độ thấp, dễ phong hoá và vỡ.\n(2) Đúng: 路盤 cần cứng chắc, đàn hồi vừa phải và thoát nước tốt.\n(3) Đúng: tà vẹt phải giữ chặt ray, đủ cường độ, bền lâu.\n(4) Đúng: đường ba lát dễ biến dạng nên cần bảo trì thường xuyên.\nTừ vựng:\n• 道床 (どうしょう): Lớp ba lát\n• 砕石 (さいせき): Đá dăm\n• 吸水率 (きゅうすいりつ): Độ hút nước\n• 締結 (ていけつ): Liên kết chặt\n• 耐摩耗性 (たいまもうせい): Tính chịu mài mòn"
+  },
+  {
+    "no": 33,
+    "question_vi": "Trong các mô tả sau về tổ chức bảo đảm an toàn cho công trình thi công trong phạm vi tuyến đường sắt đang khai thác (営業線内工事, đường sắt thường), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Nhân viên cảnh giới tàu (列車見張員) và nhân viên cảnh giới tàu đặc biệt phải bố trí người chuyên trách cho từng công trường.",
+      "Người phụ trách cắt điện (停電責任者) phải bố trí người chuyên trách cho từng công trường.",
+      "Người quản lý thi công đường ray (軌道工事管理者) phải luôn bố trí người chuyên trách cho từng công trường.",
+      "Người quản lý thi công (工事管理者) phải luôn bố trí người chuyên trách cho từng công trường."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG thích hợp.\n(2) Sai: 停電責任者 không bắt buộc phải là người chuyên trách cho từng công trường; người này được bố trí khi có công việc cần cắt điện.\n(1) Đúng: nhân viên cảnh giới tàu phải chuyên trách, không kiêm nhiệm việc khác.\n(3) Đúng: 軌道工事管理者 phải chuyên trách và có mặt thường xuyên tại từng công trường.\n(4) Đúng: 工事管理者 cũng phải chuyên trách và có mặt thường xuyên.\nTừ vựng:\n• 営業線 (えいぎょうせん): Tuyến đang khai thác\n• 列車見張員 (れっしゃみはりいん): Nhân viên cảnh giới tàu\n• 停電責任者 (ていでんせきにんしゃ): Người phụ trách cắt điện\n• 専任 (せんにん): Chuyên trách\n• 常時配置 (じょうじはいち): Bố trí thường trực"
+  },
+  {
+    "no": 34,
+    "question_vi": "Trong các mô tả sau về thi công bằng phương pháp khiên đào (シールド工法), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Sau khi khiên tiến lên, khe hở phát sinh ở chu vi ngoài của vòng vỏ hầm (セグメント) được bơm vữa…",
+      "Phần mũ khiên (フード部) có trang bị các kích để đẩy khiên tiến lên.",
+      "Phần đuôi khiên (テール部) có cơ cấu để thực hiện công tác lắp vỏ hầm.",
+      "Các loại segment dùng làm vỏ hầm có loại bằng bê tông và loại bằng thép."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả KHÔNG thích hợp.\n(2) Sai: kích đẩy (シールドジャッキ) đặt ở phần giữa thân khiên (ガーダー部). Phần mũ (フード部) ở phía trước dùng để đào và giữ ổn định gương đào.\n(1) Đúng: bơm vữa lấp khe hở sau vỏ (裏込め注入) để hạn chế lún mặt đất.\n(3) Đúng: segment được lắp ráp trong phần đuôi khiên.\n(4) Đúng: segment thường bằng bê tông hoặc bằng thép.\nTừ vựng:\n• 推進 (すいしん): Đẩy tiến\n• 空隙 (くうげき): Khe hở\n• 覆工 (ふっこう): Lắp vỏ hầm\n• 注入 (ちゅうにゅう): Bơm phụt\n• 外周 (がいしゅう): Chu vi ngoài"
+  },
+  {
+    "no": 35,
+    "question_vi": "Trong các mô tả sau về công tác đặt ống cấp nước (上水道の管布設工), mô tả nào KHÔNG thích hợp?",
+    "options_vi": [
+      "Khi đặt ống, khoảng cách giữa ống mới và ống ngầm hiện có về nguyên tắc từ 30 cm trở lên.",
+      "Trong công tác chống vách hố đào, khoảng cách ngang của vị trí thanh chống (切梁) tiêu chuẩn là trong vòng 2 m.",
+      "Việc đặt ống về nguyên tắc tiến hành từ nơi cao xuống nơi thấp.",
+      "Lắp đặt ống thép: rải phẳng cát chất lượng tốt làm móng để bảo vệ thân ống."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG thích hợp.\n(3) Sai: ống về nguyên tắc được đặt từ nơi THẤP lên nơi CAO, để nước trong hố đào chảy về phía dưới, không đọng ở chỗ đang thi công.\n(1) Đúng: giữ khoảng cách tối thiểu 30 cm với công trình ngầm khác.\n(2) Đúng: tiêu chuẩn khoảng cách thanh chống theo đề là trong vòng 2 m.\n(4) Đúng: nền cát tốt giúp bảo vệ lớp phủ và thân ống.\nTừ vựng:\n• 布設 (ふせつ): Lắp đặt đường ống\n• 埋設管 (まいせつかん): Ống chôn ngầm\n• 土留工 (どどめこう): Công tác chống vách đất\n• 切梁 (きりばり): Thanh chống ngang\n• 据付け (すえつけ): Lắp đặt, đặt vào vị trí"
+  },
+  {
+    "no": 36,
+    "replace": [
+      [
+        "<ruby>填<rt>",
+        "<ruby>塡<rt>"
+      ]
+    ],
+    "question_vi": "Về phương pháp phục hồi (更生工法) đường ống thoát nước thải, trong các tổ hợp giữa mô tả (イ), (ロ) dưới đây và tên phương pháp, tổ hợp nào THÍCH HỢP?\n(イ) Kéo vật liệu tẩm nhựa đóng rắn hoặc vật liệu định hình bằng nhựa nhiệt dẻo vào từ hố ga, tăng áp, sau khi giãn nở và ép sát thì cho đóng rắn hoặc làm nguội đông cứng để tạo thành đường ống phục hồi.\n(ロ) Kéo luồn vào ống cũ sản phẩm đúc sẵn chế tạo tại nhà máy có đường kính nhỏ hơn ống hiện có, rồi bơm vật liệu lấp đầy như vữa vào khe hở để tạo thành đường ống phục hồi.",
+    "options_vi": [
+      "(イ) Phương pháp tạo hình (形成工法)　(ロ) Phương pháp luồn ống (さや管工法)",
+      "(イ) Phương pháp chế tạo ống tại chỗ (製管工法)　(ロ) Phương pháp luồn ống (さや管工法)",
+      "(イ) Phương pháp tạo hình (形成工法)　(ロ) Phương pháp chế tạo ống tại chỗ (製管工法)",
+      "(イ) Phương pháp chế tạo ống tại chỗ (製管工法)　(ロ) Phương pháp tạo hình (形成工法)"
+    ],
+    "explanation_vi": "Đáp án (1) là tổ hợp đúng.\n(1) Đúng: (イ) kéo vật liệu mềm vào, tăng áp cho ép sát thành ống rồi làm cứng là 形成工法; (ロ) luồn ống đúc sẵn nhỏ hơn vào ống cũ rồi bơm vữa là さや管工法.\n(2) Sai: 製管工法 là quấn/ghép các dải vật liệu (profile) thành ống ngay bên trong ống cũ rồi bơm vữa, không khớp (イ).\n(3) Sai: (ロ) dùng ống đúc sẵn ở nhà máy nên không phải 製管工法.\n(4) Sai: cả hai đều không khớp: (イ) không phải 製管工法, (ロ) không phải 形成工法.\nTừ vựng:\n• 管渠 (かんきょ): Đường ống, cống\n• 更生工法 (こうせいこうほう): Phương pháp phục hồi\n• 含浸 (がんしん): Tẩm thấm\n• 熱可塑性樹脂 (ねつかそせいじゅし): Nhựa nhiệt dẻo\n• 充塡材 (じゅうてんざい): Vật liệu lấp đầy"
+  }
+]

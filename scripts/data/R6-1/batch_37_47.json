@@ -1,0 +1,123 @@
+[
+  {
+    "no": 37,
+    "question_vi": "Về việc trả lương, trong các mô tả sau, mô tả nào SAI theo Luật Tiêu chuẩn Lao động (労働基準法)?",
+    "options_vi": [
+      "Khi người lao động yêu cầu để trang trải chi phí cho trường hợp khẩn cấp như sinh con, bệnh tật, thiên tai…, người sử dụng lao động phải trả tiền lương cho phần lao động đã làm, kể cả khi chưa đến ngày trả lương.",
+      "Về nguyên tắc, tiền lương phải được trả bằng tiền tệ, trực tiếp cho người lao động, ít nhất mỗi tháng 1 lần, vào một ngày cố định.",
+      "Trường hợp cho nghỉ việc do lỗi của người sử dụng lao động, trong thời gian nghỉ người sử dụng lao động phải trả cho người lao động đó khoản trợ cấp từ 60/100 trở lên của tiền lương tối thiểu.",
+      "Khi người sử dụng lao động kéo dài thời gian làm việc (làm thêm giờ), phải trả lương tăng thêm (割増賃金) cho phần thời gian làm thêm đó."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả SAI.\n(3) Sai: theo Điều 26 Luật Tiêu chuẩn Lao động, khi cho nghỉ việc do lỗi của người sử dụng lao động, phải trả trợ cấp nghỉ việc (休業手当) từ 60/100 trở lên của tiền lương BÌNH QUÂN (平均賃金), không phải \"tiền lương tối thiểu\" (最低賃金).\n(1) Đúng: Điều 25 (trả lương trong trường hợp khẩn cấp – 非常時払): khi người lao động yêu cầu để chi cho sinh con, bệnh tật, thiên tai…, phải trả lương cho phần đã làm ngay cả trước ngày trả lương.\n(2) Đúng: Điều 24 – 5 nguyên tắc trả lương: bằng tiền tệ, trực tiếp, trả toàn bộ, mỗi tháng ít nhất 1 lần, vào ngày cố định.\n(4) Đúng: Điều 37 – khi kéo dài giờ làm, làm ngày nghỉ hoặc làm đêm phải trả lương tăng thêm (割増賃金).\nTừ vựng:\n• 休業手当 (きゅうぎょうてあて): Trợ cấp nghỉ việc (do lỗi chủ sử dụng)\n• 平均賃金 (へいきんちんぎん): Tiền lương bình quân\n• 最低賃金 (さいていちんぎん): Tiền lương tối thiểu\n• 割増賃金 (わりましちんぎん): Lương tăng thêm (làm thêm giờ)\n• 既往の労働 (きおうのろうどう): Phần lao động đã thực hiện"
+  },
+  {
+    "no": 38,
+    "question_vi": "Người sử dụng lao động thường xuyên sử dụng từ 10 lao động trở lên phải ghi BẮT BUỘC một số hạng mục vào nội quy lao động (就業規則). Trong các hạng mục sau, hạng mục nào ĐÚNG (là hạng mục bắt buộc) theo Luật Tiêu chuẩn Lao động?",
+    "options_vi": [
+      "Hạng mục về việc quyết định tiền lương (trừ tiền lương tạm thời…)",
+      "Hạng mục về an toàn và vệ sinh",
+      "Hạng mục về đào tạo nghề",
+      "Hạng mục về bồi thường tai nạn"
+    ],
+    "explanation_vi": "Đáp án (1) là hạng mục bắt buộc.\n(1) Đúng: theo Điều 89 Luật Tiêu chuẩn Lao động, các hạng mục ghi BẮT BUỘC (絶対的必要記載事項) gồm: ① giờ bắt đầu/kết thúc làm việc, giờ nghỉ giải lao, ngày nghỉ, kỳ nghỉ, chế độ ca kíp; ② quyết định, cách tính, cách trả, ngày chốt và ngày trả tiền lương (trừ tiền lương tạm thời…), tăng lương; ③ nghỉ việc (kể cả lý do sa thải).\n(2) Sai: an toàn và vệ sinh là hạng mục ghi TƯƠNG ĐỐI (相対的必要記載事項) – chỉ phải ghi khi doanh nghiệp có quy định về việc đó.\n(3) Sai: đào tạo nghề cũng là hạng mục ghi tương đối.\n(4) Sai: bồi thường tai nạn và trợ cấp thương bệnh ngoài công việc cũng là hạng mục ghi tương đối.\nTừ vựng:\n• 就業規則 (しゅうぎょうきそく): Nội quy lao động\n• 記載 (きさい): Ghi, ghi chép\n• 臨時の賃金 (りんじのちんぎん): Tiền lương tạm thời (thưởng…)\n• 職業訓練 (しょくぎょうくんれん): Đào tạo nghề\n• 災害補償 (さいがいほしょう): Bồi thường tai nạn lao động"
+  },
+  {
+    "no": 39,
+    "question_vi": "Trong các mô tả sau về những công việc mà người sử dụng lao động phải tổ chức giáo dục đặc biệt (特別の教育) cho người lao động, mô tả nào KHÔNG THUỘC diện đó theo Luật An toàn Vệ sinh Lao động (労働安全衛生法)?",
+    "options_vi": [
+      "Công việc vận hành cần trục (クレーン) có tải trọng nâng dưới 5 t",
+      "Công việc hàn hồ quang (アーク溶接)",
+      "Công việc vận hành cần trục di động (移動式クレーン) có tải trọng nâng dưới 1 t",
+      "Công việc lắp ráp máy khoan (ボーリングマシン)"
+    ],
+    "explanation_vi": "Đáp án (4) là công việc KHÔNG thuộc diện giáo dục đặc biệt.\n(4) Sai (không thuộc diện): Điều 36 Quy tắc An toàn Vệ sinh Lao động (安衛則) quy định giáo dục đặc biệt cho công việc VẬN HÀNH máy khoan (ボーリングマシンの運転), không phải công việc lắp ráp (組立).\n(1) Đúng (thuộc diện): vận hành cần trục có tải trọng nâng dưới 5 t cần giáo dục đặc biệt (từ 5 t trở lên cần giấy phép).\n(2) Đúng (thuộc diện): công việc hàn hồ quang cần giáo dục đặc biệt.\n(3) Đúng (thuộc diện): vận hành cần trục di động dưới 1 t cần giáo dục đặc biệt (từ 1 t đến dưới 5 t cần khoá kỹ năng 技能講習, từ 5 t trở lên cần giấy phép).\nTừ vựng:\n• 特別の教育 (とくべつのきょういく): Giáo dục (đào tạo) đặc biệt\n• つり上げ荷重 (つりあげかじゅう): Tải trọng nâng\n• 移動式クレーン (いどうしきクレーン): Cần trục di động\n• 溶接 (ようせつ): Hàn\n• 組立 (くみたて): Lắp ráp"
+  },
+  {
+    "no": 40,
+    "question_vi": "Trong các mô tả sau về Luật Xây dựng (建設業法), mô tả nào SAI?",
+    "options_vi": [
+      "Nhà thầu xây dựng đặc định (特定建設業者) nhận thầu công trình trực tiếp từ chủ đầu tư, khi tổng giá trị hợp đồng thầu phụ từ mức do Chính lệnh quy định trở lên, phải bố trí kỹ sư chủ nhiệm (主任技術者).",
+      "Khi ký kết hợp đồng nhận thầu công trình xây dựng, nhất định phải lập hợp đồng nhận thầu bằng văn bản.",
+      "Khi xác định phương pháp thi công…, nhà thầu chính phải hỏi ý kiến nhà thầu phụ trước.",
+      "Khi bố trí đại diện công trường (現場代理人) tại công trường, nhà thầu phải thông báo bằng văn bản cho chủ đầu tư các hạng mục liên quan đến đại diện công trường đó."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả SAI.\n(1) Sai: theo Điều 26 Luật Xây dựng, nhà thầu xây dựng đặc định nhận thầu trực tiếp từ chủ đầu tư, nếu tổng giá trị hợp đồng thầu phụ từ mức Chính lệnh quy định trở lên (hiện là 5.000 vạn yên; công trình xây dựng nhà tổng hợp là 8.000 vạn yên) thì phải bố trí kỹ sư GIÁM SÁT (監理技術者), không phải kỹ sư chủ nhiệm (主任技術者).\n(2) Đúng: Điều 19 – hợp đồng nhận thầu phải được lập bằng văn bản ghi rõ nội dung công trình, giá thầu, thời gian thi công…, ký tên đóng dấu và trao cho nhau (được thay bằng phương thức điện tử nếu bên kia đồng ý).\n(3) Đúng: Điều 24-2 – khi định ra quy trình chi tiết, phương pháp thi công… cần thiết cho phần việc thầu phụ, nhà thầu chính phải hỏi ý kiến nhà thầu phụ trước.\n(4) Đúng: Điều 19-2 – nhà thầu bố trí đại diện công trường phải thông báo bằng văn bản cho bên đặt hàng về quyền hạn của đại diện và cách bên đặt hàng nêu ý kiến.\nTừ vựng:\n• 特定建設業者 (とくていけんせつぎょうしゃ): Nhà thầu xây dựng đặc định\n• 監理技術者 (かんりぎじゅつしゃ): Kỹ sư giám sát\n• 主任技術者 (しゅにんぎじゅつしゃ): Kỹ sư chủ nhiệm\n• 下請契約 (したうけけいやく): Hợp đồng thầu phụ\n• 現場代理人 (げんばだいりにん): Đại diện công trường"
+  },
+  {
+    "no": 41,
+    "question_vi": "Trong các mô tả sau về Luật Xây dựng (建設業法), mô tả nào SAI?",
+    "options_vi": [
+      "Luật Xây dựng quy định về giấy phép kinh doanh xây dựng, hợp đồng nhận thầu, nghĩa vụ của nhà thầu chính, bảo đảm kỹ thuật thi công…",
+      "Kỹ sư chủ nhiệm và kỹ sư giám sát phải thực hiện một cách trung thực việc lập kế hoạch thi công, quản lý tiến độ, quản lý chất lượng và các công việc quản lý kỹ thuật khác của công trình xây dựng.",
+      "Người tham gia thi công công trình xây dựng phải tuân theo sự chỉ đạo mà kỹ sư chủ nhiệm hoặc kỹ sư giám sát đưa ra trong phạm vi chức trách của họ.",
+      "Khi ký kết hợp đồng nhận thầu, nhà thầu xây dựng phải cố gắng lập dự toán cho các hạng mục công việc CHÍNH theo phân tích chi phí vật liệu, chi phí nhân công…"
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả SAI.\n(4) Sai: theo Điều 20 Luật Xây dựng, khi ký hợp đồng nhận thầu, nhà thầu phải cố gắng lập dự toán ghi rõ phân tích chi phí vật liệu, nhân công và các chi phí khác cho TỪNG LOẠI CÔNG VIỆC (工事の種別ごと), cùng số ngày cần thiết cho từng công đoạn – không chỉ cho \"các hạng mục chính\" (主な工種).\n(1) Đúng: Luật Xây dựng quy định giấy phép kinh doanh xây dựng, hợp đồng nhận thầu, nghĩa vụ của nhà thầu chính, bảo đảm kỹ thuật thi công…\n(2) Đúng: Điều 26-4 khoản 1 – nghĩa vụ của kỹ sư chủ nhiệm, kỹ sư giám sát.\n(3) Đúng: Điều 26-4 khoản 2 – người tham gia thi công phải tuân theo chỉ đạo của kỹ sư chủ nhiệm, kỹ sư giám sát.\nTừ vựng:\n• 見積り (みつもり): Dự toán, báo giá\n• 内訳 (うちわけ): Bảng phân tích chi tiết\n• 工種 (こうしゅ): Loại hạng mục công việc\n• 労務費 (ろうむひ): Chi phí nhân công\n• 誠実 (せいじつ): Trung thực, tận tâm"
+  },
+  {
+    "no": 42,
+    "question_vi": "Trong các mô tả sau về Luật Sông ngòi (河川法), mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Luật Sông ngòi là luật nhằm mục đích phòng chống lũ và sử dụng nước, không bao gồm việc cải thiện và bảo tồn môi trường sông.",
+      "Về nguyên tắc, việc quản lý sông do Bộ trưởng Bộ Đất đai, Hạ tầng, Giao thông và Du lịch thực hiện đối với sông cấp 1, và Thống đốc tỉnh (都道府県知事) thực hiện đối với sông cấp 2.",
+      "Khu vực sông (河川区域) là khu vực đất có dòng chảy tồn tại liên tục, nằm giữa các đê, cộng thêm khu vực bảo vệ sông (河川保全区域) phía trong đê.",
+      "Dải cây rừng (樹林帯) được trồng dọc theo đê hoặc hồ chứa của đập đều là công trình quản lý sông."
+    ],
+    "explanation_vi": "Đáp án (2) là mô tả đúng.\n(2) Đúng: theo Điều 9 và Điều 10 Luật Sông ngòi, sông cấp 1 (一級河川) do Bộ trưởng Bộ Đất đai, Hạ tầng, Giao thông và Du lịch quản lý (một phần ở 指定区間 có thể giao cho Thống đốc tỉnh), sông cấp 2 (二級河川) do Thống đốc tỉnh quản lý.\n(1) Sai: Điều 1 (mục đích) của Luật Sông ngòi gồm phòng chống thiên tai do lũ, sử dụng sông hợp lý, duy trì chức năng dòng chảy VÀ cải thiện, bảo tồn môi trường sông (bổ sung từ lần sửa luật năm 1997).\n(3) Sai: khu vực bảo vệ sông (河川保全区域) là khu vực nằm NGOÀI khu vực sông (thường trong phạm vi 50 m tính từ ranh giới khu vực sông), không thuộc khu vực sông.\n(4) Sai: dải cây rừng chỉ là công trình quản lý sông khi là dải cây theo quy định của Bộ, có tác dụng duy trì/tăng chức năng trị thuỷ của đê hoặc chức năng của hồ chứa; dải cây do người khác lập chỉ thành công trình quản lý sông khi có sự đồng ý của cơ quan quản lý sông, nên nói \"tất cả\" là sai.\nTừ vựng:\n• 一級河川 (いっきゅうかせん): Sông cấp 1\n• 河川区域 (かせんくいき): Khu vực sông\n• 河川保全区域 (かせんほぜんくいき): Khu vực bảo vệ sông\n• 河川管理施設 (かせんかんりしせつ): Công trình quản lý sông\n• 堤内地 (ていないち): Vùng đất phía trong đê (phía khu dân cư)"
+  },
+  {
+    "no": 43,
+    "question_vi": "Theo Luật Tiêu chuẩn Xây dựng (建築基準法), cấu kiện nào sau đây KHÔNG THUỘC bộ phận kết cấu chính (主要構造部)?",
+    "options_vi": [
+      "Tường",
+      "Cột phụ (間柱 – cột nhỏ đỡ tấm tường)",
+      "Dầm",
+      "Mái"
+    ],
+    "explanation_vi": "Đáp án (2) là cấu kiện không thuộc bộ phận kết cấu chính.\n(2) Đúng (không thuộc): theo Điều 2 khoản 5 Luật Tiêu chuẩn Xây dựng, bộ phận kết cấu chính gồm tường, cột, sàn, dầm, mái và cầu thang; nhưng loại trừ các bộ phận không quan trọng về kết cấu như tường ngăn không chịu lực, cột phụ (間柱), cột ốp (付け柱), sàn tầng thấp nhất, dầm phụ (小ばり), mái hiên (ひさし), cầu thang nhỏ cục bộ, cầu thang ngoài nhà…\n(1) Sai (thuộc): tường là bộ phận kết cấu chính.\n(3) Sai (thuộc): dầm (はり) là bộ phận kết cấu chính.\n(4) Sai (thuộc): mái là bộ phận kết cấu chính.\nTừ vựng:\n• 主要構造部 (しゅようこうぞうぶ): Bộ phận kết cấu chính\n• 間柱 (まばしら): Cột phụ (giữa các cột chính)\n• はり (梁): Dầm\n• 屋根 (やね): Mái\n• 階段 (かいだん): Cầu thang"
+  },
+  {
+    "no": 44,
+    "question_vi": "Trong các mô tả sau về hành vi lắp đặt công trình hoặc thiết bị trên đường và sử dụng đường liên tục, trường hợp nào KHÔNG CẦN giấy phép chiếm dụng đường (占用の許可) theo Luật Đường bộ và các văn bản liên quan (道路法令)?",
+    "options_vi": [
+      "Trường hợp lắp đặt biển báo đường, mốc gốc đường (道路元標), cột cây số và các công trình phụ trợ khác của đường",
+      "Trường hợp lắp đặt ống cấp nước, ống thoát nước, ống gas, cột điện, dây điện và tháp quảng cáo",
+      "Trường hợp lắp đặt biển hiệu, cột cờ, đồng hồ đỗ xe (パーキング・メーター), băng rôn và cổng chào",
+      "Trường hợp lắp đặt hàng rào tạm thi công, giàn giáo, lán trực và các thiết bị phục vụ thi công khác"
+    ],
+    "explanation_vi": "Đáp án (1) là trường hợp không cần giấy phép chiếm dụng.\n(1) Đúng (không cần): biển báo đường, mốc gốc đường, cột cây số… là công trình phụ trợ của đường (道路の附属物, Điều 2 khoản 2 Luật Đường bộ). Chúng do cơ quan quản lý đường lắp đặt như một phần của đường, nên không phải là \"chiếm dụng\" và không cần giấy phép chiếm dụng.\n(2) Sai (cần): ống nước, ống thoát nước, ống gas, cột điện, dây điện, tháp quảng cáo là đối tượng chiếm dụng theo Điều 32 khoản 1 Luật Đường bộ.\n(3) Sai (cần): biển hiệu, cột cờ, đồng hồ đỗ xe, băng rôn, cổng chào là đối tượng chiếm dụng theo Điều 7 Lệnh thi hành Luật Đường bộ.\n(4) Sai (cần): hàng rào tạm, giàn giáo, lán trực và thiết bị thi công khác cũng là đối tượng chiếm dụng theo Điều 7 Lệnh thi hành.\nTừ vựng:\n• 占用 (せんよう): Chiếm dụng (đường)\n• 道路の附属物 (どうろのふぞくぶつ): Công trình phụ trợ của đường\n• 道路標識 (どうろひょうしき): Biển báo đường\n• 里程標 (りていひょう): Cột cây số\n• 板囲 (いたがこい): Hàng rào tạm (bằng tấm)"
+  },
+  {
+    "no": 45,
+    "question_vi": "Trong các mô tả sau về tiêu chuẩn quy định đối với công việc xây dựng đặc định (特定建設作業) trong khu vực được chỉ định theo Luật Kiểm soát Tiếng ồn (騒音規制法), mô tả nào ĐÚNG?",
+    "options_vi": [
+      "Độ lớn tiếng ồn tại đường ranh giới khu đất thi công công việc xây dựng đặc định không được vượt quá 75 dB.",
+      "Khung giờ cấm làm việc ban đêm, đêm khuya về nguyên tắc là từ 10 giờ tối đến 7 giờ sáng hôm sau.",
+      "Thời gian làm việc trong 1 ngày về nguyên tắc không được vượt quá 8 giờ.",
+      "Về nguyên tắc, công việc xây dựng đặc định tại cùng một địa điểm không được kéo dài liên tục quá 6 ngày."
+    ],
+    "explanation_vi": "Đáp án (4) là mô tả đúng.\n(4) Đúng: theo tiêu chuẩn của Luật Kiểm soát Tiếng ồn, công việc xây dựng đặc định tại cùng một địa điểm không được thực hiện liên tục quá 6 ngày (ngoài ra không được làm vào Chủ nhật, ngày lễ).\n(1) Sai: giới hạn tiếng ồn tại ranh giới khu đất là 85 dB, không phải 75 dB.\n(2) Sai: khu vực số 1 (1号区域) cấm làm từ 7 giờ tối đến 7 giờ sáng hôm sau; khu vực số 2 (2号区域) cấm từ 10 giờ tối đến 6 giờ sáng hôm sau.\n(3) Sai: thời gian làm việc trong 1 ngày không vượt quá 10 giờ ở khu vực số 1 và 14 giờ ở khu vực số 2, không phải 8 giờ.\nTừ vựng:\n• 騒音規制法 (そうおんきせいほう): Luật Kiểm soát Tiếng ồn\n• 特定建設作業 (とくていけんせつさぎょう): Công việc xây dựng đặc định\n• 指定地域 (していちいき): Khu vực được chỉ định\n• 敷地の境界線 (しきちのきょうかいせん): Đường ranh giới khu đất\n• 連続 (れんぞく): Liên tục"
+  },
+  {
+    "no": 46,
+    "question_vi": "Máy xây dựng nào sau đây là ĐỐI TƯỢNG của công việc xây dựng đặc định (特定建設作業) được quy định trong Luật Kiểm soát Rung động (振動規制法)?\nTuy nhiên, trừ công việc kết thúc ngay trong ngày bắt đầu, và là công việc có khoảng cách di chuyển tối đa giữa 2 điểm trong 1 ngày không vượt quá 50 m.",
+    "options_vi": [
+      "Máy phá cầm tay (手持ち式ブレーカ)",
+      "Xe lu rung (振動ローラ)",
+      "Máy ủi (ブルドーザ)",
+      "Máy phá mặt đường (舗装版破砕機)"
+    ],
+    "explanation_vi": "Đáp án (4) là máy thuộc đối tượng.\n(4) Đúng: theo Lệnh thi hành Luật Kiểm soát Rung động (Bảng phụ lục 2), công việc xây dựng đặc định gồm: ① dùng búa đóng cọc, máy nhổ cọc (trừ loại もんけん, loại ép tĩnh, loại dùng khí nén cho cọc nhổ); ② phá công trình bằng quả cầu thép; ③ dùng máy phá mặt đường (舗装版破砕機) với khoảng cách di chuyển trong 1 ngày không quá 50 m; ④ dùng máy phá (ブレーカー, trừ loại cầm tay) với khoảng cách di chuyển trong 1 ngày không quá 50 m.\n(1) Sai: máy phá loại cầm tay được loại trừ khỏi đối tượng.\n(2) Sai: xe lu rung không có trong danh sách công việc xây dựng đặc định của Luật Kiểm soát Rung động.\n(3) Sai: máy ủi không có trong danh sách của Luật Kiểm soát Rung động (máy ủi là đối tượng của Luật Kiểm soát Tiếng ồn).\nTừ vựng:\n• 振動規制法 (しんどうきせいほう): Luật Kiểm soát Rung động\n• 舗装版破砕機 (ほそうばんはさいき): Máy phá mặt đường\n• 手持ち式 (てもちしき): Loại cầm tay\n• 振動ローラ (しんどうローラ): Xe lu rung\n• 移動距離 (いどうきょり): Khoảng cách di chuyển"
+  },
+  {
+    "no": 47,
+    "question_vi": "Trong các mô tả sau về việc xin phép hoặc khai báo với Trưởng cảng (港長) tại cảng đặc định (特定港), mô tả nào ĐÚNG theo Luật Quy tắc Cảng (港則法)?",
+    "options_vi": [
+      "Tàu thuyền muốn xếp, chuyển tải hoặc dỡ hàng nguy hiểm tại cảng đặc định phải được Trưởng cảng cấp phép.",
+      "Người muốn thi công hoặc làm việc trong cảng đặc định hoặc gần ranh giới cảng đặc định phải khai báo với Trưởng cảng.",
+      "Người muốn quy định tín hiệu riêng (私設信号) dùng trong cảng đặc định phải khai báo với Trưởng cảng.",
+      "Tàu thuyền khi đã vào cảng đặc định hoặc khi sắp rời cảng đặc định phải được Trưởng cảng cấp phép."
+    ],
+    "explanation_vi": "Đáp án (1) là mô tả đúng.\n(1) Đúng: theo Điều 23 Luật Quy tắc Cảng, tàu thuyền muốn xếp, chuyển tải hoặc dỡ hàng nguy hiểm tại cảng đặc định phải được Trưởng cảng CẤP PHÉP (許可).\n(2) Sai: thi công hoặc làm việc trong cảng đặc định hoặc gần ranh giới cảng phải được Trưởng cảng CẤP PHÉP (Điều 31), không phải chỉ khai báo.\n(3) Sai: quy định tín hiệu riêng dùng trong cảng đặc định cũng phải được Trưởng cảng CẤP PHÉP (Điều 29).\n(4) Sai: khi vào hoặc rời cảng đặc định, tàu thuyền chỉ cần KHAI BÁO (届出) với Trưởng cảng (Điều 4), không cần giấy phép.\nTừ vựng:\n• 港則法 (こうそくほう): Luật Quy tắc Cảng\n• 港長 (こうちょう): Trưởng cảng\n• 特定港 (とくていこう): Cảng đặc định\n• 危険物 (きけんぶつ): Hàng nguy hiểm\n• 届け出 (とどけで): Khai báo"
+  }
+]
