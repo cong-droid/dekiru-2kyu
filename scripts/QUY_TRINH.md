@@ -9,7 +9,7 @@ Nguồn duy nhất cho mỗi đề là 2 file `2KYU ĐỀ THI/2q-doboku-r<năm>-
 | Đề | Câu | Trạng thái / lưu ý PDF |
 |---|---|---|
 | R8-1, R8-2, R7-1, R7-2 | 66 | Đã nạp + verify. Draft cũ giữ nguyên (`NO_CLEAN` trong `parse_exam.py`), **không** chạy lại parse_exam |
-| R6-2 | 66 | Font lỗi: nhãn イロハニ = `& * + '`, chữ số, 挨/姶 (dấu −…) → giải mã trước |
+| R6-2 | 66 | Đã soạn + SQL `supabase/r6-2_all.sql` (chờ chạy SQL, upload ảnh, verify). Font đã giải mã trong `FONT_FIXES` |
 | R5-2 | 61 | Font lỗi (挨, 葵). Đáp án No.12 = **[3, 4]** (ô gộp) → lô ghi `"answer": 3` + giải thích nói cả (3), (4) đều được chấm đúng |
 | R5-1 | 61 | |
 | R4-2 | 61 | Font lỗi: nhãn イロハニ = `L N M X`, chữ số, 挨 |

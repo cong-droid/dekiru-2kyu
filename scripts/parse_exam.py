@@ -52,6 +52,13 @@ FONT_FIXES: dict[str, dict[str, dict[str, str]]] = {
         "GothicMB101Pr6N-Medium.": {"\x04": "9", "\x05": "6", "\x06": "7"},
         "ZZ-PIStd-819": {"挨": "−"},
     },
+    "R6-2": {
+        # p, v, w, x, z in nghiêng = tên biến → để nguyên. "Z"/"[" = phút/giây góc (′ ″).
+        "RyuminPr6N-Reg.": {"T": "1", "W": "2", "X": "3", "K": "4", "V": "5", "U": "8",
+                            "&": "イ", "*": "ロ", "+": "ハ", "'": "ニ", "P": "ホ", "Z": "′", "[": "″"},
+        "GothicMB101Pr6N-Medium.": {"\x02": "1", "\x03": "6", "\x04": "2"},
+        "ZZ-PIStd-819": {"挨": "−", "姶": "×"},
+    },
 }
 # Ký tự đặc biệt dùng chung: dấu dẫn (……) trong font riêng; ngoặc 「」 mất mã — CHỈ ở font KozMin
 # (trong font Gothic đậm, \x02 / \x03 lại là chữ số → giải mã theo đề trong FONT_FIXES).

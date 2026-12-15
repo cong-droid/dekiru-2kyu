@@ -202,6 +202,16 @@ def extract(pdf_path: Path, out_dir: Path) -> dict[int, dict]:
             for f in stem_figs + opt_figs:
                 box = f if box is None else box | f
             box = grow_with_context(box, drawings, rows, region)
+            # Dòng chữ đề phía trên hình bị kéo vào (qua Furigana của nó, vd R6-2 No.22, hay chuỗi dòng cùng
+            # bề ngang, vd R7-1 No.5): dòng tràn ra ngoài bề ngang hình hoặc kết thúc bằng 。/， nằm ở phần
+            # trên khung → cắt dưới nó. (Không dùng mép nét vẽ: khung bao pattern gạch chéo vượt lên cả chữ.)
+            cut_y = None
+            for r in ([] if opt_figs else rows):  # đáp án là hình: giữ nguyên
+                rr = r.rect
+                if not region.contains(rr) or rr.y1 <= box.y0 or rr.y1 > box.y0 + 0.4 * box.height:
+                    continue
+                if rr.x0 < box.x0 - 25 or rr.x1 > box.x1 + 25 or r.text.rstrip()[-1:] in "。，、":
+                    cut_y = max(cut_y or 0, rr.y1 + 1)
             if opt_figs:
                 # đáp án là hình: giữ trọn khu vực đáp án (kể cả nhãn ⑴～⑷)
                 for r in rows:
@@ -210,6 +220,8 @@ def extract(pdf_path: Path, out_dir: Path) -> dict[int, dict]:
             # không lấn vào dòng tiêu đề câu hỏi
             box.y0 = max(box.y0, hrect.y1 + 1)
             clip = pymupdf.Rect(box.x0 - PAD, box.y0 - PAD, box.x1 + PAD, box.y1 + PAD) & page.rect
+            if cut_y is not None:
+                clip.y0 = max(clip.y0, cut_y)
             # không lấn sang tiêu đề câu kế tiếp (nếu không, parse_exam bỏ mất câu đó)
             clip.y1 = min(clip.y1, end_y + 2)
 
