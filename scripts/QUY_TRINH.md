@@ -10,7 +10,7 @@ Nguồn duy nhất cho mỗi đề là 2 file `2KYU ĐỀ THI/2q-doboku-r<năm>-
 |---|---|---|
 | R8-1, R8-2, R7-1, R7-2, R6-2 | 66 | Đã nạp + verify. Draft cũ giữ nguyên (`NO_CLEAN` trong `parse_exam.py`), **không** chạy lại parse_exam |
 | R5-2 | 61 | Font lỗi (挨, 葵). Đáp án No.12 = **[3, 4]** (ô gộp) → lô ghi `"answer": 3` + giải thích nói cả (3), (4) đều được chấm đúng |
-| R5-1 | 61 | |
+| R5-1 | 61 | Đã nạp + verify. Font lỗi: chữ số `< @ S R I U`, nhãn イロハニ = `L N M T`, `Q` = ′ (giây ″ = 2 glyph ′, gộp trong `clean_text`). No.55 dựng tay công thức `\frac` |
 | R4-2 | 61 | Font lỗi: nhãn イロハニ = `L N M X`, chữ số, 挨 |
 | R6-1 | 66 | Đã nạp + verify. **PDF không có lớp chữ** (chữ là nét vẽ): `draft.json` gõ tay từ ảnh trang, hình cắt theo toạ độ đọc tay (`extract_figures.py` không thấy hình nào) → **không** chạy lại parse_exam / extract_figures (sẽ xoá ảnh, ghi đè figures.json). dựng lại bằng `scripts/manual/R6-1/build_draft.py` (từ `src.txt` gõ tay) và `scripts/manual/R6-1/crop_figures.py [--upload]` |
 
