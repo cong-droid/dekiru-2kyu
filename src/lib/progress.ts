@@ -1,3 +1,4 @@
+import { addDailyAnswers } from "./daily";
 import { fetchQuestionCategories } from "./data";
 import { getSupabase, isSupabaseConfigured } from "./supabase";
 import type { Id, ProgressEntry, QuizStyle } from "./types";
@@ -139,6 +140,7 @@ export async function recordAnswers(records: AnswerRecord[], mode: QuizStyle, us
     store[k] = { selected: r.selected, isCorrect: r.isCorrect, updatedAt: now, ...next };
   }
   writeLocal(store);
+  addDailyAnswers(records.length, userId);
 
   if (!userId || !isSupabaseConfigured || records.every((r) => String(r.questionId).startsWith("s"))) return;
   const sb = getSupabase();
@@ -212,6 +214,11 @@ async function mergedProgress(userId?: string | null): Promise<Map<string, Merge
     }
   }
   return merged;
+}
+
+/** Số câu khác nhau đã làm (gộp máy + tài khoản). */
+export async function countAnswered(userId?: string | null): Promise<number> {
+  return (await mergedProgress(userId)).size;
 }
 
 export interface CategoryStat {

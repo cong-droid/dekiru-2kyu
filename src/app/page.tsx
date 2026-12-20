@@ -5,6 +5,7 @@ import { useSyncExternalStore, type ReactNode } from "react";
 import { CalendarDays, ChevronRight, Layers, PlayCircle, RotateCcw, Zap } from "lucide-react";
 import { progressSnapshot, statsFromSnapshot, subscribeProgress } from "@/lib/progress";
 import { useAuth } from "@/components/AuthProvider";
+import { DailyGoal } from "@/components/DailyGoal";
 import { ExamCountdown } from "@/components/ExamCountdown";
 import { supabaseConfigError } from "@/lib/supabase";
 import { resumeFromSnapshot, resumeHref, resumeSnapshot, subscribeResume } from "@/lib/resume";
@@ -65,6 +66,8 @@ export default function Home() {
           <ChevronRight className="size-5 shrink-0 text-muted" />
         </Link>
       )}
+
+      <DailyGoal />
 
       <ExamCountdown />
 

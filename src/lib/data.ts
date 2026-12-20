@@ -218,6 +218,17 @@ export async function fetchQuestionCategories(ids: Id[]): Promise<Map<string, st
   return out;
 }
 
+/** Tổng số câu trong ngân hàng đề (lỗi / trống → số câu mẫu). */
+export async function fetchTotalQuestionCount(): Promise<number> {
+  try {
+    const { count, error } = await getSupabase().from("questions").select("id", { count: "exact", head: true });
+    if (error) throw error;
+    return count || SAMPLE_QUESTIONS.length;
+  } catch {
+    return SAMPLE_QUESTIONS.length;
+  }
+}
+
 /** Đếm số câu theo từng chuyên đề. */
 export async function fetchCategoryCounts(keys: string[]): Promise<Loaded<Record<string, number>>> {
   try {
