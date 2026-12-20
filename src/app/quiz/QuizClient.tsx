@@ -22,6 +22,7 @@ import { DemoBanner, Spinner } from "@/components/ui";
 import { categoryVi } from "@/lib/categories";
 import {
   fetchExam,
+  fetchExamLabels,
   fetchQuestionsByCategory,
   fetchQuestionsByExam,
   fetchQuestionsByIds,
@@ -81,7 +82,10 @@ export function QuizClient() {
   const [pending, setPending] = useState<ResumeState | null>(null);
 
   const [furigana, setFurigana] = usePref("furigana", true);
-  const [vi, setVi] = usePref("vi", false);
+  /** Thi thử (lúc đang làm): tuỳ chọn riêng, mặc định tắt — bản dịch đáp án dễ lộ đáp án đúng. */
+  const [vi, setVi] = usePref(style === "timed" && phase === "doing" ? "vi.timed" : "vi", false);
+  /** exam_id → "R7前期": ghi nguồn đề khi câu hỏi trộn từ nhiều đề. */
+  const [examLabels, setExamLabels] = useState<Map<string, string> | null>(null);
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const explainRef = useRef<HTMLDivElement>(null);
@@ -164,6 +168,18 @@ export function QuizClient() {
   }, [source, style, examId, cat, pickN, ready, resume, href]);
 
   const questions = useMemo(() => loaded?.data ?? [], [loaded]);
+
+  /* ----- Nguồn đề (chỉ cần khi không làm theo một đề) ----- */
+  useEffect(() => {
+    if (source === "exam" || examLabels || !loaded?.data.length) return;
+    let alive = true;
+    void fetchExamLabels().then((m) => {
+      if (alive) setExamLabels(m);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [source, examLabels, loaded]);
   const q = questions[idx];
   const total = questions.length;
   const selected = answers[idx];
@@ -370,6 +386,9 @@ export function QuizClient() {
         <article className="rounded-2xl border border-line bg-card p-4 shadow-sm">
           <div className="mb-2 flex flex-wrap items-center gap-2 text-xs">
             <span className="rounded-md bg-safety px-2 py-0.5 font-bold text-charcoal">
+              {source !== "exam" && q.exam_id != null && examLabels?.get(String(q.exam_id)) ? (
+                <>{examLabels.get(String(q.exam_id))} </>
+              ) : null}
               問{q.question_number ?? idx + 1}
             </span>
             {q.category && (

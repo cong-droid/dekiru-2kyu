@@ -246,3 +246,16 @@ export async function fetchCategoryCounts(keys: string[]): Promise<Loaded<Record
     return { data: counts, demo: true, error: errMsg(e) };
   }
 }
+
+/** Tên đề rút gọn để ghi nguồn câu hỏi: year_label "R7-1" → "R7前期", "R7-2" → "R7後期". */
+export function examShortLabel(e: Pick<Exam, "year_label" | "title">): string {
+  const m = /^R(\d+)-([12])$/.exec((e.year_label ?? "").trim());
+  if (m) return `R${m[1]}${m[2] === "1" ? "前期" : "後期"}`;
+  return e.year_label || e.title;
+}
+
+/** Bảng exam_id → tên đề rút gọn (dùng khi câu hỏi lấy từ nhiều đề). */
+export async function fetchExamLabels(): Promise<Map<string, string>> {
+  const { data } = await fetchExams();
+  return new Map(data.map((e) => [String(e.id), examShortLabel(e)]));
+}
