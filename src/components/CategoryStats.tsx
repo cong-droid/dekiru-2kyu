@@ -6,6 +6,7 @@ import { BarChart3, Target } from "lucide-react";
 import { useAuth } from "@/components/AuthProvider";
 import { CATEGORIES } from "@/lib/categories";
 import { getCategoryStats, subscribeProgress, type CategoryStat } from "@/lib/progress";
+import { LoginNudge } from "./LoginNudge";
 
 /** Mốc đỗ: đúng ≥ 60%. */
 const PASS = 60;
@@ -20,7 +21,7 @@ export function CategoryStats() {
   const [stats, setStats] = useState<Record<string, CategoryStat> | null>(null);
 
   useEffect(() => {
-    if (!ready) return;
+    if (!ready || !user?.id) return;
     let alive = true;
     const load = () =>
       getCategoryStats(user?.id).then((s) => {
@@ -33,6 +34,16 @@ export function CategoryStats() {
       unsub();
     };
   }, [ready, user?.id]);
+
+  if (ready && !user) {
+    return (
+      <LoginNudge
+        className="mx-4"
+        title="Thống kê chuyên đề"
+        text="Đăng nhập Google để lưu kết quả và xem tỉ lệ đúng của từng nhóm, cùng gợi ý nhóm yếu nhất."
+      />
+    );
+  }
 
   if (!stats) {
     return <div className="mx-4 h-56 animate-pulse rounded-2xl border border-line bg-card" aria-hidden />;

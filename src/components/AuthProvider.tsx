@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Session, User } from "@supabase/supabase-js";
 import { getSupabase, isSupabaseConfigured } from "@/lib/supabase";
+import { syncLocalOwner } from "@/lib/localStore";
 
 interface AuthState {
   user: User | null;
@@ -36,16 +37,27 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     // Thiếu cấu hình Supabase (vd. chưa khai báo biến trên Vercel) → vẫn cho làm bài bằng dữ liệu mẫu, không sập trang
-    if (!isSupabaseConfigured) return;
+    if (!isSupabaseConfigured) {
+      syncLocalOwner(null);
+      return;
+    }
     let unsubscribe = () => {};
     try {
       const sb = getSupabase();
       sb.auth
         .getSession()
-        .then(({ data }) => setSession(data.session))
-        .catch((e) => console.warn("Không lấy được phiên đăng nhập:", e))
+        .then(({ data }) => {
+          // Lịch sử trên máy chỉ thuộc về tài khoản đang đăng nhập (khách: xoá) — làm trước khi báo ready.
+          syncLocalOwner(data.session?.user.id ?? null);
+          setSession(data.session);
+        })
+        .catch((e) => {
+          console.warn("Không lấy được phiên đăng nhập:", e);
+          syncLocalOwner(null);
+        })
         .finally(() => setReady(true));
       const { data: sub } = sb.auth.onAuthStateChange((event, s) => {
+        if (event !== "INITIAL_SESSION") syncLocalOwner(s?.user.id ?? null);
         setSession(s);
         if (event === "SIGNED_IN" && s?.user) void upsertProfile(s.user);
       });

@@ -4,8 +4,8 @@
  * - Mục tiêu ngày = số câu chưa làm / số ngày còn đến ngày thi (làm tròn lên, ít nhất 10);
  *   chốt lần đầu tính trong ngày rồi giữ nguyên cả ngày.
  * - Streak = số ngày liên tiếp đạt mục tiêu của chính ngày đó; hôm nay chưa đạt thì chuỗi chưa đứt.
- * Luôn lưu localStorage; đăng nhập thì đồng bộ bảng `daily_activity` (supabase/daily_activity.sql),
- * gộp theo số lớn hơn mỗi ngày. Chưa có bảng → chỉ lưu trên máy.
+ * Chỉ lưu khi đã đăng nhập: bản đệm localStorage + bảng `daily_activity` (supabase/daily_activity.sql),
+ * gộp theo số lớn hơn mỗi ngày. Chưa có bảng → chỉ lưu bản đệm trên máy. Khách: không lưu.
  */
 import { NEXT_EXAM, daysBetween, todayKeyJST } from "./examDates";
 import { getSupabase, isSupabaseConfigured } from "./supabase";
@@ -78,24 +78,25 @@ export function dailyFromSnapshot(snapshot: string | null, today: string | null)
 
 /** Cộng `n` câu vào hôm nay (gọi mỗi khi lưu kết quả trả lời). */
 export function addDailyAnswers(n: number, userId?: string | null) {
-  if (n <= 0) return;
+  if (n <= 0 || !userId) return;
   const today = todayKeyJST();
   const s = readLocal();
   const e = s[today] ?? { done: 0, goal: 0 };
   s[today] = { ...e, done: e.done + n };
   writeLocal(s);
-  if (userId) void syncDaily(userId, today);
+  void syncDaily(userId, today);
 }
 
 /** Chốt mục tiêu hôm nay nếu chưa có. */
 export function ensureTodayGoal(goal: number, userId?: string | null) {
+  if (!userId) return;
   const today = todayKeyJST();
   const s = readLocal();
   const e = s[today] ?? { done: 0, goal: 0 };
   if (e.goal) return;
   s[today] = { ...e, goal };
   writeLocal(s);
-  if (userId) void syncDaily(userId, today);
+  void syncDaily(userId, today);
 }
 
 /* ---------- Đồng bộ Supabase ---------- */

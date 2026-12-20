@@ -219,7 +219,8 @@ export function QuizClient() {
 
   /* ----- Lưu bài đang làm dở ----- */
   const persist = useCallback(() => {
-    if (phase !== "doing" || !questions.length || !Object.keys(answers).length) return;
+    // Bài làm dở cũng là lịch sử: chỉ lưu khi đã đăng nhập.
+    if (!user || phase !== "doing" || !questions.length || !Object.keys(answers).length) return;
     const byId: Record<string, number> = {};
     for (const [i, sel] of Object.entries(answers)) byId[String(questions[Number(i)].id)] = sel;
     saveResume({
@@ -232,7 +233,7 @@ export function QuizClient() {
       limitMin,
       remainingSec: style === "timed" && deadline ? Math.max(0, Math.round((deadline - Date.now()) / 1000)) : undefined,
     });
-  }, [phase, questions, answers, href, title, style, idx, limitMin, deadline]);
+  }, [user, phase, questions, answers, href, title, style, idx, limitMin, deadline]);
 
   useEffect(() => {
     persist();
@@ -319,7 +320,11 @@ export function QuizClient() {
     return (
       <div className="flex flex-1 flex-col items-center justify-center gap-3 px-8 py-16 text-center">
         <p className="text-lg font-bold">Chưa có câu hỏi nào</p>
-        <p className="text-sm text-muted">{source === "wrong" ? "Kho câu hay sai đang trống." : "Đề này chưa có dữ liệu."}</p>
+        <p className="text-sm text-muted">{source === "wrong"
+            ? user
+              ? "Kho câu hay sai đang trống."
+              : "Đăng nhập Google để lưu câu làm sai và ôn lại."
+            : "Đề này chưa có dữ liệu."}</p>
         <Link href="/" className="rounded-xl bg-safety px-5 py-3 font-bold text-charcoal">
           Về trang chủ
         </Link>
@@ -409,6 +414,8 @@ export function QuizClient() {
           </Link>
         </div>
       )}
+
+      {phase === "doing" && <LoginNudge compact />}
 
       {/* Nội dung câu hỏi: trên cùng; đáp án dồn xuống nửa dưới */}
       <div className="flex min-h-[calc(100dvh-15rem)] flex-1 flex-col gap-4 px-4 pt-4 pb-4">
@@ -517,7 +524,6 @@ export function QuizClient() {
             )}
           </div>
         )}
-        {reveal && phase === "doing" && <LoginNudge />}
       </div>
 
       {/* Thanh thao tác dính đáy — vùng ngón cái */}

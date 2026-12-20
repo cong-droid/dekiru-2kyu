@@ -7,6 +7,7 @@ import { progressSnapshot, statsFromSnapshot, subscribeProgress } from "@/lib/pr
 import { useAuth } from "@/components/AuthProvider";
 import { DailyGoal } from "@/components/DailyGoal";
 import { ExamCountdown } from "@/components/ExamCountdown";
+import { LoginNudge } from "@/components/LoginNudge";
 import { supabaseConfigError } from "@/lib/supabase";
 import { resumeFromSnapshot, resumeHref, resumeSnapshot, subscribeResume } from "@/lib/resume";
 
@@ -24,10 +25,11 @@ const minuteSnapshot = () => Math.floor(Date.now() / 60_000) * 60_000;
 export default function Home() {
   const snap = useSyncExternalStore(subscribeProgress, progressSnapshot, () => null);
   const nowMs = useSyncExternalStore(subscribeMinute, minuteSnapshot, () => null);
-  const stats = statsFromSnapshot(snap, nowMs);
+  const { user, ready } = useAuth();
+  // Lịch sử chỉ có khi đã đăng nhập (bản đệm trên máy thuộc về tài khoản đang đăng nhập).
+  const stats = statsFromSnapshot(user ? snap : null, nowMs);
   const resumeSnap = useSyncExternalStore(subscribeResume, resumeSnapshot, () => null);
-  const resume = resumeFromSnapshot(resumeSnap, nowMs);
-  const { user } = useAuth();
+  const resume = user ? resumeFromSnapshot(resumeSnap, nowMs) : null;
   const rate = stats.answered ? Math.round((stats.correct / stats.answered) * 100) : 0;
 
   return (
@@ -41,12 +43,12 @@ export default function Home() {
           <span className="text-safety">đỗ ngay</span> lần đầu! 💪
         </h1>
         <div className="mt-4 grid grid-cols-3 gap-2 text-center">
-          <Stat value={stats.answered} label="Câu đã làm" />
-          <Stat value={`${rate}%`} label="Tỉ lệ đúng" />
-          <Stat value={stats.wrong} label="Câu hay sai" accent />
+          <Stat value={user ? stats.answered : "–"} label="Câu đã làm" />
+          <Stat value={user ? `${rate}%` : "–"} label="Tỉ lệ đúng" />
+          <Stat value={user ? stats.wrong : "–"} label="Câu hay sai" accent />
         </div>
-        {!user && (
-          <p className="mt-3 text-xs text-white/60">Tiến độ đang lưu trên máy này. Đăng nhập Google để lưu vào tài khoản.</p>
+        {ready && !user && (
+          <p className="mt-3 text-xs text-white/60">Đăng nhập Google để lưu lịch sử và xem tiến độ của bạn.</p>
         )}
       </section>
 
@@ -67,7 +69,14 @@ export default function Home() {
         </Link>
       )}
 
-      <DailyGoal />
+      {user ? (
+        <DailyGoal />
+      ) : (
+        <LoginNudge
+          title="Đăng nhập để lưu tiến độ"
+          text="Không cần đăng nhập vẫn làm bài được, nhưng chỉ khi đăng nhập Google thì lịch sử làm bài, kho câu sai, mục tiêu mỗi ngày và bài làm dở mới được lưu."
+        />
+      )}
 
       <ExamCountdown />
 
@@ -105,7 +114,9 @@ export default function Home() {
           icon={<RotateCcw className="size-7" />}
           title="Kho câu hay sai"
           desc={
-            stats.due
+            !user
+              ? "Đăng nhập để lưu câu làm sai và ôn lại"
+              : stats.due
               ? `${stats.due} câu đến hạn ôn hôm nay`
               : stats.wrong
                 ? `${stats.wrong} câu trong kho · chưa đến hạn ôn`

@@ -127,9 +127,12 @@ export interface AnswerRecord {
   isCorrect: boolean;
 }
 
-/** Lưu kết quả: luôn vào localStorage; nếu có userId thì đồng bộ thêm lên bảng user_progress. */
+/**
+ * Lưu kết quả — CHỈ khi đã đăng nhập: bảng user_progress + bản đệm localStorage của tài khoản đó.
+ * Khách (không userId): không lưu gì (xem src/lib/localStore.ts).
+ */
 export async function recordAnswers(records: AnswerRecord[], mode: QuizStyle, userId?: string | null) {
-  if (!records.length) return;
+  if (!records.length || !userId) return;
   const store = readLocal();
   const nowMs = Date.now();
   const now = new Date(nowMs).toISOString();
@@ -142,7 +145,7 @@ export async function recordAnswers(records: AnswerRecord[], mode: QuizStyle, us
   writeLocal(store);
   addDailyAnswers(records.length, userId);
 
-  if (!userId || !isSupabaseConfigured || records.every((r) => String(r.questionId).startsWith("s"))) return;
+  if (!isSupabaseConfigured || records.every((r) => String(r.questionId).startsWith("s"))) return;
   const sb = getSupabase();
   await Promise.all(
     records
@@ -193,6 +196,7 @@ type Merged = Pick<ProgressEntry, "isCorrect" | "wrongCount" | "streakCorrect" |
 /** Gộp dữ liệu máy này với dữ liệu tài khoản (nếu đăng nhập), ưu tiên bản mới hơn. */
 async function mergedProgress(userId?: string | null): Promise<Map<string, Merged>> {
   const merged = new Map<string, Merged>();
+  if (!userId) return merged; // khách: không có lịch sử
   for (const [k, v] of Object.entries(readLocal())) merged.set(k, v);
 
   if (userId && isSupabaseConfigured) {

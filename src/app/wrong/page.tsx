@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { PartyPopper, Play } from "lucide-react";
 import { useAuth } from "@/components/AuthProvider";
 import { DemoBanner, PageTitle, Spinner } from "@/components/ui";
+import { LoginNudge } from "@/components/LoginNudge";
 import { fetchQuestionsByIds } from "@/lib/data";
 import { CLEAR_STREAK, getWrongBank, type WrongItem } from "@/lib/progress";
 import type { Question } from "@/lib/types";
@@ -19,7 +20,7 @@ export default function WrongPage() {
   const [demo, setDemo] = useState(false);
 
   useEffect(() => {
-    if (!ready) return;
+    if (!ready || !user?.id) return;
     let alive = true;
     (async () => {
       const bank = await getWrongBank(user?.id);
@@ -48,9 +49,16 @@ export default function WrongPage() {
 
   return (
     <>
-      <PageTitle title="Kho câu hay sai" subtitle={user ? "Đồng bộ theo tài khoản" : "Lưu trên máy này"} />
+      <PageTitle title="Kho câu hay sai" subtitle={user ? "Đồng bộ theo tài khoản" : "Cần đăng nhập"} />
       {demo && <DemoBanner />}
-      {!items ? (
+      {ready && !user ? (
+        <div className="px-4 pt-2">
+          <LoginNudge
+            title="Đăng nhập để dùng Kho câu hay sai"
+            text="Câu làm sai chỉ được lưu và nhắc ôn lại khi bạn đăng nhập Google."
+          />
+        </div>
+      ) : !items ? (
         <Spinner />
       ) : items.length === 0 ? (
         <div className="flex flex-1 flex-col items-center justify-center gap-3 px-8 py-16 text-center">

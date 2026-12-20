@@ -25,8 +25,11 @@ bản dịch + giải thích tiếng Việt.
   (options có thể là mảng chuỗi, mảng object `{ja, vi}`, hoặc chuỗi JSON; `correct_answer` trong DB là chỉ số mảng
   **đánh số từ 0** → app đổi sang số thứ tự từ 1; `user_progress.selected_answer` cũng lưu từ 0).
   Nếu Supabase lỗi/trống → dùng `src/lib/sampleData.ts` (5 câu mẫu, có banner báo "dữ liệu mẫu").
-- `src/lib/progress.ts` — tiến độ: luôn lưu localStorage (khách vẫn có "Kho câu hay sai");
-  khi đăng nhập thì ghi thêm vào bảng `user_progress` (select → update/insert, không phụ thuộc unique index).
+- `src/lib/progress.ts` — tiến độ: **chỉ lưu khi đã đăng nhập** — bảng `user_progress` (select → update/insert,
+  không phụ thuộc unique index) + bản đệm localStorage. Khách làm bài được nhưng không lưu gì (tiến độ, kho câu sai,
+  mục tiêu ngày `daily.ts`, bài làm dở `resume.ts`); giao diện hiện `<LoginNudge>` thay cho lịch sử.
+  `src/lib/localStore.ts` (`syncLocalOwner`, gọi trong `AuthProvider`): bản đệm trên máy thuộc về đúng tài khoản đang
+  đăng nhập — khách / đăng xuất / đổi tài khoản → xoá.
 - `src/components/AuthProvider.tsx` — context session Supabase, đăng nhập Google OAuth
   (`redirectTo = window.location.origin`), upsert `profiles` sau khi đăng nhập.
 - Mọi nội dung câu hỏi / đáp án / bản dịch / giải thích PHẢI render qua `<RichText>` (`src/components/RichText.tsx`):
@@ -79,4 +82,4 @@ bản dịch + giải thích tiếng Việt.
 - Màn hình làm bài: thao tác chính (đáp án, Trước/Sau, nộp bài) nằm ở nửa dưới, vùng chạm ≥ 48px,
   thanh điều hướng dính đáy có `pb-[env(safe-area-inset-bottom)]`.
 - Văn bản giao diện bằng tiếng Việt; nội dung đề giữ tiếng Nhật. Hoạ tiết sọc vàng-đen (`.hazard-stripe`) dùng tiết chế.
-- Không bắt đăng nhập để làm bài; nút "Đăng nhập bằng Google" ở header.
+- Không bắt đăng nhập để làm bài, nhưng chỉ người đăng nhập mới được lưu lịch sử; nút "Đăng nhập bằng Google" ở header.
