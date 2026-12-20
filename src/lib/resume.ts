@@ -69,10 +69,18 @@ export function clearResume(href?: string) {
 }
 
 /** Đường dẫn gốc của bài từ query hiện tại (bỏ `resume`, giữ thứ tự tham số cố định). */
-export function quizHref(params: { source: string; id?: string; cat?: string; n?: number; style: QuizStyle }) {
+export function quizHref(params: {
+  source: string;
+  id?: string;
+  cat?: string;
+  sub?: string;
+  n?: number;
+  style: QuizStyle;
+}) {
   const q = new URLSearchParams({ source: params.source });
   if (params.source === "exam" && params.id) q.set("id", params.id);
   if (params.source === "topic" && params.cat) q.set("cat", params.cat);
+  if (params.source === "topic" && params.sub) q.set("sub", params.sub);
   if (params.source === "topic" && params.n) q.set("n", String(params.n));
   q.set("style", params.style);
   return `/quiz?${q.toString()}`;

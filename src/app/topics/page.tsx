@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { BookOpen, ChevronRight, ClipboardCheck, Construction, Scale } from "lucide-react";
-import { fetchCategoryCounts, type Loaded } from "@/lib/data";
-import { CATEGORIES, type Category } from "@/lib/categories";
+import { fetchCategoryCounts, fetchSubcategoryCounts, type Loaded } from "@/lib/data";
+import { CATEGORIES, SUBCATEGORIES, type Category } from "@/lib/categories";
 import { examMinutes } from "@/lib/timing";
 import { DemoBanner, ModePicker, PageTitle } from "@/components/ui";
 import { CategoryStats } from "@/components/CategoryStats";
@@ -27,6 +28,20 @@ export default function TopicsPage() {
   }, []);
 
   const count = (k: string) => res?.data[k];
+
+  /** Số câu theo tiểu mục của chuyên đề đang chọn; null = chưa có dữ liệu tiểu mục → ẩn. */
+  const [subs, setSubs] = useState<{ cat: string; counts: Record<string, number> | null } | null>(null);
+  useEffect(() => {
+    if (!picked) return;
+    let alive = true;
+    void fetchSubcategoryCounts(picked.key).then((counts) => {
+      if (alive) setSubs({ cat: picked.key, counts });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [picked]);
+  const subCounts = picked && subs?.cat === picked.key ? subs.counts : null;
 
   return (
     <>
@@ -70,8 +85,41 @@ export default function TopicsPage() {
         baseQuery={`source=topic&cat=${encodeURIComponent(picked?.key ?? "")}`}
         minutes={examMinutes(picked ? count(picked.key) : 0)}
         timedCounts={timedCounts(picked ? (count(picked.key) ?? 0) : 0)}
+        extra={picked && subCounts ? <SubcategoryList cat={picked.key} counts={subCounts} /> : null}
         onClose={() => setPicked(null)}
       />
     </>
+  );
+}
+
+/** Luyện riêng từng tiểu mục của chuyên đề (chỉ hiện khi đã chạy supabase/subcategory.sql). */
+function SubcategoryList({ cat, counts }: { cat: string; counts: Record<string, number> }) {
+  const known = SUBCATEGORIES[cat] ?? [];
+  const list = [
+    ...known.filter((s) => counts[s.key]),
+    ...Object.keys(counts)
+      .filter((k) => !known.some((s) => s.key === k))
+      .map((k) => ({ key: k, vi: "" })),
+  ];
+  if (!list.length) return null;
+  return (
+    <div className="mt-5">
+      <p className="mb-2 text-xs font-semibold tracking-wider text-safety uppercase">Luyện theo tiểu mục</p>
+      <div className="grid grid-cols-2 gap-2">
+        {list.map((s) => (
+          <Link
+            key={s.key}
+            href={`/quiz?source=topic&cat=${encodeURIComponent(cat)}&sub=${encodeURIComponent(s.key)}&style=practice`}
+            className="flex min-h-14 flex-col justify-center rounded-xl border border-line bg-surface px-3 py-2 active:scale-[0.98]"
+          >
+            <span className="flex items-baseline justify-between gap-2">
+              <span className="text-sm leading-tight font-bold">{s.key}</span>
+              <span className="shrink-0 text-xs text-muted tabular-nums">{counts[s.key]}</span>
+            </span>
+            {s.vi && <span className="text-xs leading-tight text-muted">{s.vi}</span>}
+          </Link>
+        ))}
+      </div>
+    </div>
   );
 }

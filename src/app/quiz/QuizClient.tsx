@@ -19,10 +19,11 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/components/AuthProvider";
 import { DemoBanner, Spinner } from "@/components/ui";
-import { categoryVi } from "@/lib/categories";
+import { categoryVi, subcategoryVi } from "@/lib/categories";
 import {
   fetchExam,
   fetchExamInfo,
+  fetchQuestionSubcategories,
   fetchQuestionsByCategory,
   fetchQuestionsByExam,
   fetchQuestionsByIds,
@@ -63,13 +64,15 @@ export function QuizClient() {
   const style: QuizStyle = sp.get("style") === "timed" ? "timed" : "practice";
   const examId = sp.get("id") ?? "";
   const cat = sp.get("cat") ?? "";
+  /** Tiểu mục (chỉ cho source=topic). */
+  const sub = sp.get("sub") ?? "";
   /** Số câu lấy ngẫu nhiên (chỉ cho source=topic); 0 = cả chuyên đề. */
   const pickN = Math.max(0, Math.min(200, parseInt(sp.get("n") ?? "", 10) || 0));
   /** Mở lại bài đang làm dở (từ thẻ "Tiếp tục" ở trang chủ). */
   const resume = sp.get("resume") === "1";
   const href = useMemo(
-    () => quizHref({ source, id: examId, cat, n: pickN, style }),
-    [source, examId, cat, pickN, style],
+    () => quizHref({ source, id: examId, cat, sub, n: pickN, style }),
+    [source, examId, cat, sub, pickN, style],
   );
 
   const [loaded, setLoaded] = useState<Loaded<Question[]> | null>(null);
@@ -89,6 +92,8 @@ export function QuizClient() {
   const [vi, setVi] = usePref(style === "timed" && phase === "doing" ? "vi.timed" : "vi", false);
   /** exam_id → "R7前期" + year_label: ghi nguồn đề, tra nhóm 必須/選択. */
   const [examInfo, setExamInfo] = useState<Map<string, ExamInfo> | null>(null);
+  /** id câu → tiểu mục. */
+  const [subOf, setSubOf] = useState<Map<string, string>>(() => new Map());
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const explainRef = useRef<HTMLDivElement>(null);
@@ -133,9 +138,13 @@ export function QuizClient() {
         t = exam?.title ?? "Đề thi";
         limit = exam?.time_limit_minutes ?? 0;
       } else if (source === "topic") {
-        res = await fetchQuestionsByCategory(cat);
+        res = await fetchQuestionsByCategory(cat, sub || undefined);
         if (pickN && res.data.length > pickN) res = { ...res, data: shuffle(res.data).slice(0, pickN) };
-        t = pickN ? `${cat} · ${pickN} câu ngẫu nhiên` : `${cat} · ${categoryVi(cat)}`;
+        t = sub
+          ? `${sub} · ${subcategoryVi(sub) || cat}`
+          : pickN
+            ? `${cat} · ${pickN} câu ngẫu nhiên`
+            : `${cat} · ${categoryVi(cat)}`;
       } else if (source === "wrong") {
         const all = await getWrongBank(user?.id);
         // Ưu tiên câu đến hạn ôn; nếu chưa câu nào đến hạn thì cho làm cả kho.
@@ -168,7 +177,7 @@ export function QuizClient() {
     };
     // user?.id chỉ cần cho kho câu sai
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [source, style, examId, cat, pickN, ready, resume, href]);
+  }, [source, style, examId, cat, sub, pickN, ready, resume, href]);
 
   const questions = useMemo(() => loaded?.data ?? [], [loaded]);
 
@@ -183,6 +192,18 @@ export function QuizClient() {
       alive = false;
     };
   }, [examInfo, loaded]);
+
+  /* ----- Tiểu mục của từng câu (chưa chạy supabase/subcategory.sql → rỗng) ----- */
+  useEffect(() => {
+    if (!loaded?.data.length) return;
+    let alive = true;
+    void fetchQuestionSubcategories(loaded.data.map((qq) => qq.id)).then((m) => {
+      if (alive) setSubOf(m);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [loaded]);
 
   const examOf = (qq: Question | undefined) => (qq?.exam_id != null ? examInfo?.get(String(qq.exam_id)) : undefined);
   /** Làm theo một đề: cách chia 必須/選択 của đề đó (cho bảng câu + dòng hướng dẫn). */
@@ -413,7 +434,7 @@ export function QuizClient() {
             )}
             {q.category && (
               <span className="rounded-md border border-line px-2 py-0.5 text-muted">
-                {q.category} · {categoryVi(q.category)}
+                {q.category} · {subOf.get(String(q.id)) ?? categoryVi(q.category)}
               </span>
             )}
           </div>

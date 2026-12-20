@@ -62,6 +62,7 @@ export function ModePicker({
   baseQuery,
   minutes,
   timedCounts,
+  extra,
   onClose,
 }: {
   open: boolean;
@@ -71,6 +72,8 @@ export function ModePicker({
   minutes: number;
   /** Thi thử chọn số câu (vd chuyên đề 88–160 câu): mỗi lựa chọn → `&n=…`, thời gian theo `examMinutes`. */
   timedCounts?: number[];
+  /** Nội dung thêm dưới các chế độ (vd danh sách tiểu mục của chuyên đề). */
+  extra?: ReactNode;
   onClose: () => void;
 }) {
   const router = useRouter();
@@ -79,7 +82,7 @@ export function ModePicker({
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true">
       <button className="absolute inset-0 bg-black/50" aria-label="Đóng" onClick={onClose} />
-      <div className="animate-sheet relative w-full max-w-xl rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl">
+      <div className="animate-sheet relative max-h-[90dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl">
         <div className="mx-auto mb-4 h-1.5 w-12 rounded-full bg-line" />
         <div className="mb-4 flex items-start gap-3">
           <div className="min-w-0 flex-1">
@@ -131,6 +134,7 @@ export function ModePicker({
             />
           )}
         </div>
+        {extra}
       </div>
     </div>
   );

@@ -150,11 +150,60 @@ export function fetchQuestionsByExam(examId: string) {
   );
 }
 
-export function fetchQuestionsByCategory(cat: string) {
+/** Câu của một chuyên đề; `sub` = chỉ một tiểu mục (cột questions.subcategory, xem supabase/subcategory.sql). */
+export function fetchQuestionsByCategory(cat: string, sub?: string) {
   return runQuestionQuery(
-    (q) => q.eq("category", cat).order("exam_id", { ascending: true }).order("question_number", { ascending: true }),
-    () => SAMPLE_QUESTIONS.filter((s) => s.category === cat),
+    (q) => {
+      let b = q.eq("category", cat);
+      if (sub) b = b.eq("subcategory", sub);
+      return b.order("exam_id", { ascending: true }).order("question_number", { ascending: true });
+    },
+    () => (sub ? [] : SAMPLE_QUESTIONS.filter((s) => s.category === cat)),
   );
+}
+
+/**
+ * Số câu theo tiểu mục của một chuyên đề. null = chưa có cột subcategory (chưa chạy SQL) / lỗi / chưa gán
+ * → giao diện ẩn phần tiểu mục.
+ */
+export async function fetchSubcategoryCounts(cat: string): Promise<Record<string, number> | null> {
+  try {
+    const { data, error } = await getSupabase().from("questions").select("subcategory").eq("category", cat).limit(2000);
+    if (error) throw error;
+    const out: Record<string, number> = {};
+    for (const r of data ?? []) {
+      const k = (r as { subcategory: string | null }).subcategory;
+      if (k) out[k] = (out[k] ?? 0) + 1;
+    }
+    return Object.keys(out).length ? out : null;
+  } catch {
+    return null;
+  }
+}
+
+/** id câu → tiểu mục (để ghi trên nhãn câu hỏi). Lỗi / chưa có cột → bảng rỗng. */
+export async function fetchQuestionSubcategories(ids: Id[]): Promise<Map<string, string>> {
+  const out = new Map<string, string>();
+  const real = ids.filter((id) => !SAMPLE_QUESTIONS.some((q) => String(q.id) === String(id)));
+  if (!real.length) return out;
+  const CHUNK = 150;
+  try {
+    const sb = getSupabase();
+    const results = await Promise.all(
+      Array.from({ length: Math.ceil(real.length / CHUNK) }, (_, i) =>
+        sb.from("questions").select("id, subcategory").in("id", real.slice(i * CHUNK, (i + 1) * CHUNK) as string[]),
+      ),
+    );
+    for (const { data, error } of results) {
+      if (error) throw error;
+      for (const r of (data ?? []) as { id: Id; subcategory: string | null }[]) {
+        if (r.subcategory) out.set(String(r.id), r.subcategory);
+      }
+    }
+  } catch {
+    /* chưa chạy supabase/subcategory.sql */
+  }
+  return out;
 }
 
 export function fetchQuestionsByIds(ids: Id[]) {
