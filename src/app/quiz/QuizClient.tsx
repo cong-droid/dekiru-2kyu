@@ -32,7 +32,17 @@ import {
   type ExamInfo,
   type Loaded,
 } from "@/lib/data";
-import { sectionGuide, sectionOf, sectionRange, sectionsFor, sectionSize, sectionTag, type ExamSection } from "@/lib/examSections";
+import {
+  scoreLikeExam,
+  sectionGuide,
+  sectionOf,
+  sectionRange,
+  sectionsFor,
+  sectionSize,
+  sectionTag,
+  type ExamScore,
+  type ExamSection,
+} from "@/lib/examSections";
 import { getWrongBank, recordAnswers } from "@/lib/progress";
 import { clearResume, loadResume, quizHref, resumeHref, saveResume, type ResumeState } from "@/lib/resume";
 import { optionViExtra, toPlainText } from "@/lib/richText";
@@ -308,6 +318,19 @@ export function QuizClient() {
   };
 
   /* ----- Kết quả ----- */
+  /** Làm theo cả một đề: chấm như thi thật (必須 + số câu 選択 được chọn). null = không áp dụng. */
+  const examScore = useMemo(
+    () =>
+      scoreLikeExam(
+        examSections,
+        questions.map((qq, i) => ({
+          no: qq.question_number,
+          answered: answers[i] !== undefined,
+          correct: answers[i] === qq.correct_answer,
+        })),
+      ),
+    [examSections, questions, answers],
+  );
   const score = useMemo(
     () => questions.reduce((s, qq, i) => s + (answers[i] === qq.correct_answer ? 1 : 0), 0),
     [questions, answers],
@@ -340,6 +363,7 @@ export function QuizClient() {
         questions={questions}
         answers={answers}
         score={score}
+        examScore={examScore}
         onReview={(i) => {
           setPhase("review");
           goTo(i);
@@ -757,12 +781,55 @@ function QuestionGrid({
   );
 }
 
+/** Điểm từng nhóm 必須 / 選択 khi chấm như thi thật. */
+function ExamScoreCard({ s, rawCorrect, answered, total }: { s: ExamScore; rawCorrect: number; answered: number; total: number }) {
+  const anyOver = s.sections.some((r) => r.over);
+  return (
+    <section className="rounded-2xl border border-line bg-card p-4 shadow-sm">
+      <h2 className="font-bold">Điểm theo từng nhóm</h2>
+      <p className="mt-0.5 text-xs text-muted">
+        必須 tính mọi câu · 選択 chỉ tính số câu được chọn (theo thứ tự câu đã làm)
+      </p>
+      <ul className="mt-3 flex flex-col gap-2">
+        {s.sections.map((r) => (
+          <li key={r.section.from} className="flex items-center gap-2 text-sm">
+            <span
+              className={`shrink-0 rounded-md px-1.5 py-0.5 text-xs font-bold ${
+                r.section.required ? "bg-warning/15 text-warning" : "bg-safety/15 text-safety-deep dark:text-safety"
+              }`}
+            >
+              {sectionTag(r.section)}
+            </span>
+            <span className="min-w-0 flex-1 truncate text-muted">{sectionRange(r.section)}</span>
+            <span className="shrink-0 tabular-nums">
+              <span className="font-bold">{r.correct}</span>
+              <span className="text-muted">/{r.need}</span>
+              {r.answered < r.need && <span className="ml-1 text-xs text-muted">(bỏ trống {r.need - r.answered})</span>}
+              {r.over && <span className="ml-1 text-xs font-bold text-warning">(làm {r.answered} câu)</span>}
+            </span>
+          </li>
+        ))}
+      </ul>
+      {anyOver && (
+        <p className="mt-3 rounded-xl border-l-4 border-warning bg-warning/10 px-3 py-2 text-xs leading-relaxed">
+          Có nhóm 選択 làm quá số câu cho phép. Ở đây chỉ tính các câu đầu tiên đến đủ số câu; khi thi thật, làm quá sẽ
+          bị trừ điểm (減点).
+        </p>
+      )}
+      <p className="mt-3 text-xs text-muted">
+        Tổng cộng: đúng {rawCorrect}/{answered} câu đã làm (đề có {total} câu).
+      </p>
+    </section>
+  );
+}
+
 function ResultView({
   title,
   style,
   questions,
   answers,
   score,
+  examScore,
   onReview,
   onRetry,
 }: {
@@ -771,12 +838,16 @@ function ResultView({
   questions: Question[];
   answers: Record<number, number>;
   score: number;
+  examScore: ExamScore | null;
   onReview: (i: number) => void;
   onRetry: () => void;
 }) {
-  const total = questions.length;
-  const pct = Math.round((score / total) * 100);
-  const passed = score / total >= PASS_RATE;
+  // Cả một đề: điểm như thi thật (mẫu số = số câu phải làm). Bộ câu khác: đúng / tổng số câu.
+  const shown = examScore ? examScore.score : score;
+  const total = examScore ? examScore.max : questions.length;
+  const pct = Math.round((shown / total) * 100);
+  const passed = examScore ? examScore.passed : shown / total >= PASS_RATE;
+  const answeredCount = Object.keys(answers).length;
 
   return (
     <div className="flex flex-col gap-4 px-4 py-5">
@@ -789,16 +860,21 @@ function ResultView({
         <Trophy className={`mx-auto mb-2 size-12 ${passed ? "" : "text-warning"}`} />
         <p className="text-sm font-semibold opacity-80">{title}</p>
         <p className="my-1 text-5xl font-extrabold tabular-nums">
-          {score}
+          {shown}
           <span className="text-2xl opacity-60">/{total}</span>
         </p>
         <p className="text-lg font-bold">
           {pct}% · {passed ? "ĐẠT 🎉" : "Chưa đạt — cố lên! 💪"}
         </p>
         <p className="mt-1 text-xs opacity-70">
-          Mốc đỗ tham khảo: 60% số câu · Chế độ {style === "timed" ? "Thi thử bấm giờ" : "Luyện từng câu"}
+          {examScore
+            ? `Chấm như thi thật: mốc đỗ ${examScore.passMark}/${examScore.max} câu (60%)`
+            : "Mốc đỗ tham khảo: 60% số câu"}{" "}
+          · Chế độ {style === "timed" ? "Thi thử bấm giờ" : "Luyện từng câu"}
         </p>
       </section>
+
+      {examScore && <ExamScoreCard s={examScore} rawCorrect={score} answered={answeredCount} total={questions.length} />}
 
       <div className="grid grid-cols-2 gap-2">
         <button

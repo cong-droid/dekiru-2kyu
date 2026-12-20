@@ -88,3 +88,63 @@ export function sectionGuide(s: ExamSection) {
 }
 
 export { range as sectionRange };
+
+/* ---------- Chấm điểm như thi thật ----------
+ * Mốc đỗ 第一次検定 (MLIT / JCTC): 60% số câu phải làm — R6 trở đi 45 問中 27 問以上, R5: 40 問中 24 問以上.
+ * 必須: tính mọi câu. 選択: chỉ tính `pick` câu đầu tiên đã làm (theo số câu). Làm quá số câu thì thi thật bị
+ * 減点 nhưng đề không công bố cách trừ → app không tự đặt cách trừ, chỉ đánh dấu `over`.
+ */
+export const PASS_RATIO = 0.6;
+
+export interface SectionScore {
+  section: ExamSection;
+  /** Số câu phải làm của nhóm (必須 = cả nhóm, 選択 = pick). */
+  need: number;
+  answered: number;
+  /** Số câu được tính điểm (≤ need). */
+  counted: number;
+  correct: number;
+  /** Nhóm 選択 làm quá số câu cho phép. */
+  over: boolean;
+}
+
+export interface ExamScore {
+  sections: SectionScore[];
+  score: number;
+  /** Số câu phải làm (mẫu số). */
+  max: number;
+  passMark: number;
+  passed: boolean;
+}
+
+/**
+ * `items` = các câu của bài theo thứ tự bất kỳ: số câu (question_number), đã chọn chưa, đúng không.
+ * Trả về null nếu bài không đủ câu của đề (vd bộ câu ngẫu nhiên) — khi đó không chấm theo đề thật.
+ */
+export function scoreLikeExam(
+  sections: ExamSection[] | null,
+  items: { no: number | null; answered: boolean; correct: boolean }[],
+): ExamScore | null {
+  if (!sections) return null;
+  const { mustAnswer, total } = examQuota(sections);
+  const byNo = new Map(items.filter((it) => it.no != null).map((it) => [it.no as number, it]));
+  if (byNo.size !== total || sections.some((s) => !Array.from({ length: sectionSize(s) }, (_, i) => s.from + i).every((n) => byNo.has(n)))) {
+    return null;
+  }
+  const rows = sections.map((s): SectionScore => {
+    const need = s.required ? sectionSize(s) : (s.pick ?? 0);
+    const done = Array.from({ length: sectionSize(s) }, (_, i) => byNo.get(s.from + i)!).filter((it) => it.answered);
+    const counted = s.required ? done : done.slice(0, need);
+    return {
+      section: s,
+      need,
+      answered: done.length,
+      counted: counted.length,
+      correct: counted.filter((it) => it.correct).length,
+      over: !s.required && done.length > need,
+    };
+  });
+  const score = rows.reduce((n, r) => n + r.correct, 0);
+  const passMark = Math.ceil((mustAnswer * PASS_RATIO * 10 - 1e-9) / 10);
+  return { sections: rows, score, max: mustAnswer, passMark, passed: score >= passMark };
+}
