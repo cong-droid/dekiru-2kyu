@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { useSyncExternalStore, type ReactNode } from "react";
-import { CalendarDays, ChevronRight, Layers, RotateCcw, Zap } from "lucide-react";
+import { CalendarDays, ChevronRight, Layers, PlayCircle, RotateCcw, Zap } from "lucide-react";
 import { progressSnapshot, statsFromSnapshot, subscribeProgress } from "@/lib/progress";
 import { useAuth } from "@/components/AuthProvider";
 import { ExamCountdown } from "@/components/ExamCountdown";
 import { supabaseConfigError } from "@/lib/supabase";
+import { resumeFromSnapshot, resumeHref, resumeSnapshot, subscribeResume } from "@/lib/resume";
 
 /** Mốc phút hiện tại — để đếm câu đến hạn ôn mà không gọi Date.now() trong lúc render. */
 function subscribeMinute(cb: () => void) {
@@ -23,6 +24,8 @@ export default function Home() {
   const snap = useSyncExternalStore(subscribeProgress, progressSnapshot, () => null);
   const nowMs = useSyncExternalStore(subscribeMinute, minuteSnapshot, () => null);
   const stats = statsFromSnapshot(snap, nowMs);
+  const resumeSnap = useSyncExternalStore(subscribeResume, resumeSnapshot, () => null);
+  const resume = resumeFromSnapshot(resumeSnap, nowMs);
   const { user } = useAuth();
   const rate = stats.answered ? Math.round((stats.correct / stats.answered) * 100) : 0;
 
@@ -45,6 +48,23 @@ export default function Home() {
           <p className="mt-3 text-xs text-white/60">Tiến độ đang lưu trên máy này. Đăng nhập Google để lưu vào tài khoản.</p>
         )}
       </section>
+
+      {resume && (
+        <Link
+          href={resumeHref(resume)}
+          className="flex min-h-16 items-center gap-3 rounded-2xl border-2 border-safety bg-safety/10 p-3 shadow-sm transition active:scale-[0.98]"
+        >
+          <PlayCircle className="size-9 shrink-0 text-safety-deep dark:text-safety" />
+          <span className="min-w-0 flex-1">
+            <span className="block truncate font-bold">Tiếp tục {resume.title}</span>
+            <span className="block text-sm text-muted">
+              Câu {resume.idx + 1}/{resume.ids.length} · đã làm {Object.keys(resume.answers).length}
+              {resume.style === "timed" ? " · thi thử (đồng hồ đang dừng)" : ""}
+            </span>
+          </span>
+          <ChevronRight className="size-5 shrink-0 text-muted" />
+        </Link>
+      )}
 
       <ExamCountdown />
 

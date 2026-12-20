@@ -30,6 +30,7 @@ import {
   type Loaded,
 } from "@/lib/data";
 import { getWrongBank, recordAnswers } from "@/lib/progress";
+import { clearResume, loadResume, quizHref, resumeHref, saveResume, type ResumeState } from "@/lib/resume";
 import { toPlainText } from "@/lib/richText";
 import { RichText } from "@/components/RichText";
 import { QuestionImage } from "@/components/QuestionImage";
@@ -60,6 +61,12 @@ export function QuizClient() {
   const cat = sp.get("cat") ?? "";
   /** Số câu lấy ngẫu nhiên (chỉ cho source=topic); 0 = cả chuyên đề. */
   const pickN = Math.max(0, Math.min(200, parseInt(sp.get("n") ?? "", 10) || 0));
+  /** Mở lại bài đang làm dở (từ thẻ "Tiếp tục" ở trang chủ). */
+  const resume = sp.get("resume") === "1";
+  const href = useMemo(
+    () => quizHref({ source, id: examId, cat, n: pickN, style }),
+    [source, examId, cat, pickN, style],
+  );
 
   const [loaded, setLoaded] = useState<Loaded<Question[]> | null>(null);
   const [title, setTitle] = useState("");
@@ -70,6 +77,8 @@ export function QuizClient() {
   const [now, setNow] = useState(0);
   const [showGrid, setShowGrid] = useState(false);
   const [limitMin, setLimitMin] = useState(0);
+  /** Bài cùng đường dẫn đang làm dở (khi mở bài mới mà chưa chọn "Tiếp tục"). */
+  const [pending, setPending] = useState<ResumeState | null>(null);
 
   const [furigana, setFurigana] = usePref("furigana", true);
   const [vi, setVi] = usePref("vi", false);
@@ -85,6 +94,32 @@ export function QuizClient() {
       let res: Loaded<Question[]>;
       let t = "";
       let limit = 0;
+      const saved = loadResume(href);
+      if (resume && saved) {
+        const r = await fetchQuestionsByIds(saved.ids);
+        const order = new Map(saved.ids.map((id, i) => [id, i]));
+        res = { ...r, data: [...r.data].sort((a, b) => (order.get(String(a.id)) ?? 0) - (order.get(String(b.id)) ?? 0)) };
+        if (!alive) return;
+        const ans: Record<number, number> = {};
+        res.data.forEach((qq, i) => {
+          const a = saved.answers[String(qq.id)];
+          if (a) ans[i] = a;
+        });
+        const mins = saved.limitMin || examMinutes(res.data.length);
+        setLoaded(res);
+        setTitle(saved.title);
+        setIdx(Math.min(Math.max(saved.idx, 0), Math.max(res.data.length - 1, 0)));
+        setAnswers(ans);
+        setPhase("doing");
+        setPending(null);
+        setLimitMin(mins);
+        if (style === "timed" && res.data.length) {
+          const start = Date.now();
+          setNow(start);
+          setDeadline(start + (saved.remainingSec ?? mins * 60) * 1000);
+        }
+        return;
+      }
       if (source === "exam") {
         const [r, exam] = await Promise.all([fetchQuestionsByExam(examId), fetchExam(examId)]);
         res = r;
@@ -112,6 +147,7 @@ export function QuizClient() {
       setIdx(0);
       setAnswers({});
       setPhase("doing");
+      setPending(saved);
       const mins = limit || examMinutes(res.data.length);
       setLimitMin(mins);
       if (style === "timed" && res.data.length) {
@@ -125,7 +161,7 @@ export function QuizClient() {
     };
     // user?.id chỉ cần cho kho câu sai
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [source, style, examId, cat, pickN, ready]);
+  }, [source, style, examId, cat, pickN, ready, resume, href]);
 
   const questions = useMemo(() => loaded?.data ?? [], [loaded]);
   const q = questions[idx];
@@ -137,9 +173,41 @@ export function QuizClient() {
   /* ----- Đồng hồ thi thử ----- */
   const remaining = deadline ? (deadline - now) / 1000 : 0;
 
+  /* ----- Lưu bài đang làm dở ----- */
+  const persist = useCallback(() => {
+    if (phase !== "doing" || !questions.length || !Object.keys(answers).length) return;
+    const byId: Record<string, number> = {};
+    for (const [i, sel] of Object.entries(answers)) byId[String(questions[Number(i)].id)] = sel;
+    saveResume({
+      href,
+      title,
+      style,
+      ids: questions.map((qq) => String(qq.id)),
+      answers: byId,
+      idx,
+      limitMin,
+      remainingSec: style === "timed" && deadline ? Math.max(0, Math.round((deadline - Date.now()) / 1000)) : undefined,
+    });
+  }, [phase, questions, answers, href, title, style, idx, limitMin, deadline]);
+
+  useEffect(() => {
+    persist();
+    // Thi thử: lưu lại giây còn lại khi rời trang / ẩn tab
+    const onHide = () => {
+      if (document.visibilityState === "hidden") persist();
+    };
+    window.addEventListener("pagehide", persist);
+    document.addEventListener("visibilitychange", onHide);
+    return () => {
+      window.removeEventListener("pagehide", persist);
+      document.removeEventListener("visibilitychange", onHide);
+    };
+  }, [persist]);
+
   const submit = useCallback(() => {
     setPhase("result");
     setShowGrid(false);
+    clearResume(href);
     if (style === "timed") {
       const recs = Object.entries(answers).map(([i, sel]) => {
         const qq = questions[Number(i)];
@@ -147,7 +215,7 @@ export function QuizClient() {
       });
       void recordAnswers(recs, "timed", user?.id);
     }
-  }, [answers, questions, style, user?.id]);
+  }, [answers, questions, style, user?.id, href]);
 
   useEffect(() => {
     if (!deadline || phase !== "doing") return;
@@ -190,7 +258,7 @@ export function QuizClient() {
   };
 
   const exit = () => {
-    if (phase === "doing" && style === "timed" && answeredCount > 0 && !confirm("Thoát bài thi? Kết quả sẽ không được lưu.")) return;
+    if (phase === "doing" && style === "timed") persist();
     router.push(source === "exam" ? "/exams" : source === "topic" ? "/topics" : source === "wrong" ? "/wrong" : "/");
   };
 
@@ -281,6 +349,21 @@ export function QuizClient() {
       </div>
 
       {loaded.demo && <DemoBanner compact />}
+
+      {pending && phase === "doing" && answeredCount === 0 && (
+        <div className="mx-4 mt-3 flex items-center gap-3 rounded-2xl border border-safety/50 bg-safety/10 px-4 py-2.5 text-sm">
+          <span className="min-w-0 flex-1">
+            Bạn đang làm dở bài này (câu {pending.idx + 1}/{pending.ids.length}, đã làm {Object.keys(pending.answers).length}).
+          </span>
+          <Link
+            href={resumeHref(pending)}
+            replace
+            className="flex h-10 shrink-0 items-center rounded-xl bg-safety px-3 font-bold text-charcoal"
+          >
+            Tiếp tục
+          </Link>
+        </div>
+      )}
 
       {/* Nội dung câu hỏi: trên cùng; đáp án dồn xuống nửa dưới */}
       <div className="flex min-h-[calc(100dvh-15rem)] flex-1 flex-col gap-4 px-4 pt-4 pb-4">
