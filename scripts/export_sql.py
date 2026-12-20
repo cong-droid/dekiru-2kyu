@@ -9,7 +9,7 @@ Dùng chung định dạng file lô + bộ kiểm tra với push_questions.py.
 - Nhận nhiều file lô một lần (gộp thành 1 file SQL).
 - Tạo dòng exams cho đề nếu chưa có (theo year_label); câu hỏi chỉ INSERT nếu (exam_id, question_number)
   chưa tồn tại → chạy lại an toàn, không đụng đề khác. Muốn sửa câu đã nạp thì dùng push_questions.py.
-- image_url: câu có hình (draft.has_figure) → URL public question-images/<đề>/qNN.png
+- image_url: câu có hình (draft.has_figure) → URL public question-images/<đề>/qNN.png?w=..&h=..
   (ảnh do extract_figures.py --exam <đề> --upload đưa lên). Ghi đè trong lô bằng "image_url": "..." | null.
 """
 
@@ -71,7 +71,7 @@ def main():
     base = ef.load_env()["NEXT_PUBLIC_SUPABASE_URL"].rstrip("/")
     for it, row in zip(items, rows):
         d = draft[str(it["no"])]
-        default = f"{base}/storage/v1/object/public/{ef.BUCKET}/{exam}/q{it['no']:02d}.png" if d["has_figure"] else None
+        default = ef.figure_url(base, exam, it["no"]) if d["has_figure"] else None
         row["image_url"] = it.get("image_url", default)
 
     order_index = list(ef.EXAM_PDFS).index(exam) + 1

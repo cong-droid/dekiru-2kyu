@@ -29,6 +29,16 @@ const FALLBACK_RATIO = 16 / 9;
 /** Tỉ lệ thật của ảnh đã tải trong phiên — quay lại câu cũ thì khung đúng kích thước ngay. */
 const knownRatios = new Map<string, number>();
 
+/** Tỉ lệ rộng/cao ghi sẵn trong URL (`?w=824&h=547`, do scripts/extract_figures.py sinh). null nếu không có. */
+export function ratioFromUrl(src: string): number | null {
+  const q = src.indexOf("?");
+  if (q < 0) return null;
+  const params = new URLSearchParams(src.slice(q + 1).split("#")[0]);
+  const w = Number(params.get("w"));
+  const h = Number(params.get("h"));
+  return w > 0 && h > 0 && Number.isFinite(w / h) ? w / h : null;
+}
+
 function LoadedImage({ src }: { src: string }) {
   const [state, setState] = useState<"loading" | "ok" | "error">("loading");
   const settle = useCallback(
@@ -54,7 +64,11 @@ function LoadedImage({ src }: { src: string }) {
     // Ảnh lỗi → bỏ hẳn khung. Không dùng loading="lazy" để ảnh tải ngay.
     <figure
       className={`relative mt-3 overflow-hidden rounded-xl border border-line ${loading ? "animate-pulse bg-surface" : "bg-white"}`}
-      style={loading ? { aspectRatio: knownRatios.get(src) ?? FALLBACK_RATIO, maxHeight: "60dvh" } : undefined}
+      style={
+        loading
+          ? { aspectRatio: knownRatios.get(src) ?? ratioFromUrl(src) ?? FALLBACK_RATIO, maxHeight: "60dvh" }
+          : undefined
+      }
       aria-busy={loading || undefined}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}

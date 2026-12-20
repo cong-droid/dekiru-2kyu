@@ -60,8 +60,7 @@ def main():
     expected = {r["question_number"]: r for r in build_rows(items, draft)}
     for it in items:
         d = draft[str(it["no"])]
-        img = (f"{base}/storage/v1/object/public/{ef.BUCKET}/{exam}/q{it['no']:02d}.png"
-               if d["has_figure"] else None)
+        img = ef.figure_url(base, exam, it["no"]) if d["has_figure"] else None
         expected[it["no"]]["image_url"] = it.get("image_url", img)
     answers = pe.parse_answers(ef.PDF_DIR / pe.ANSWER_PDFS[exam])
 

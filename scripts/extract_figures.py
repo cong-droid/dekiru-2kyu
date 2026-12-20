@@ -34,6 +34,26 @@ ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "2KYU ĐỀ THI"
 BUCKET = "question-images"
 
+
+def png_size(path: Path) -> tuple[int, int] | None:
+    """Kích thước (rộng, cao) pixel của file PNG, đọc từ header IHDR. None nếu không có / không phải PNG."""
+    try:
+        head = path.read_bytes()[:24]
+    except OSError:
+        return None
+    if len(head) < 24 or head[:8] != b"\x89PNG\r\n\x1a\n":
+        return None
+    return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+
+
+def figure_url(base: str, exam: str, no: int) -> str:
+    """URL public hình câu `no` của đề, kèm ?w=..&h=.. (pixel của scripts/output/<đề>/qNN.png nếu có)
+    để app dựng khung giữ chỗ đúng tỉ lệ trước khi ảnh tải xong (QuestionImage đọc 2 tham số này)."""
+    name = f"q{no:02d}.png"
+    url = f"{base.rstrip('/')}/storage/v1/object/public/{BUCKET}/{exam}/{name}"
+    size = png_size(ROOT / "scripts" / "output" / exam / name)
+    return f"{url}?w={size[0]}&h={size[1]}" if size else url
+
 # year_label → file PDF đề (前期 = kỳ 1, 後期 = kỳ 2)
 EXAM_PDFS = {
     "R8-1": "2q-doboku-r8-zenki-mondai.pdf",
@@ -291,7 +311,7 @@ def upload_and_update(exam_label: str, found: dict[int, dict], out_dir: Path) ->
         if st >= 300:
             print(f"  ✗ upload {path}: HTTP {st} {res}")
             continue
-        found[no]["url"] = f"{base}/storage/v1/object/public/{BUCKET}/{path}"
+        found[no]["url"] = figure_url(base, exam_label, no)
         uploaded.append(no)
     print(f"\nĐã upload {len(uploaded)} ảnh vào {BUCKET}/{exam_label}/")
 
