@@ -1,3 +1,4 @@
+import { fetchQuestionCategories } from "./data";
 import { getSupabase, isSupabaseConfigured } from "./supabase";
 import type { Id, ProgressEntry, QuizStyle } from "./types";
 
@@ -185,13 +186,10 @@ export interface WrongItem {
   due: boolean;
 }
 
-/**
- * Kho câu hay sai: các câu đã từng sai và chưa đúng đủ CLEAR_STREAK lần liên tiếp.
- * Gộp dữ liệu máy này với dữ liệu tài khoản (nếu đăng nhập), ưu tiên bản mới hơn.
- * Thứ tự: câu đến hạn trước (sai nhiều trước), rồi câu chưa đến hạn (gần hạn trước).
- */
-export async function getWrongBank(userId?: string | null): Promise<WrongItem[]> {
-  type Merged = Pick<ProgressEntry, "isCorrect" | "wrongCount" | "streakCorrect" | "nextReviewAt" | "updatedAt">;
+type Merged = Pick<ProgressEntry, "isCorrect" | "wrongCount" | "streakCorrect" | "nextReviewAt" | "updatedAt">;
+
+/** Gộp dữ liệu máy này với dữ liệu tài khoản (nếu đăng nhập), ưu tiên bản mới hơn. */
+async function mergedProgress(userId?: string | null): Promise<Map<string, Merged>> {
   const merged = new Map<string, Merged>();
   for (const [k, v] of Object.entries(readLocal())) merged.set(k, v);
 
@@ -213,7 +211,36 @@ export async function getWrongBank(userId?: string | null): Promise<WrongItem[]>
       /* offline — dùng dữ liệu máy */
     }
   }
+  return merged;
+}
 
+export interface CategoryStat {
+  answered: number;
+  correct: number;
+}
+
+/** Tỉ lệ đúng theo chuyên đề, tính theo lần trả lời gần nhất của mỗi câu. */
+export async function getCategoryStats(userId?: string | null): Promise<Record<string, CategoryStat>> {
+  const merged = await mergedProgress(userId);
+  const cats = await fetchQuestionCategories([...merged.keys()]);
+  const out: Record<string, CategoryStat> = {};
+  for (const [id, e] of merged) {
+    const c = cats.get(id);
+    if (!c) continue;
+    const s = (out[c] ??= { answered: 0, correct: 0 });
+    s.answered++;
+    if (e.isCorrect) s.correct++;
+  }
+  return out;
+}
+
+/**
+ * Kho câu hay sai: các câu đã từng sai và chưa đúng đủ CLEAR_STREAK lần liên tiếp.
+ * Gộp dữ liệu máy này với dữ liệu tài khoản (nếu đăng nhập), ưu tiên bản mới hơn.
+ * Thứ tự: câu đến hạn trước (sai nhiều trước), rồi câu chưa đến hạn (gần hạn trước).
+ */
+export async function getWrongBank(userId?: string | null): Promise<WrongItem[]> {
+  const merged = await mergedProgress(userId);
   const nowMs = Date.now();
   return [...merged.entries()]
     .map(([questionId, v]) => ({ questionId, updatedAt: v.updatedAt, ...reviewState(v) }))

@@ -6,6 +6,7 @@ import { fetchCategoryCounts, type Loaded } from "@/lib/data";
 import { CATEGORIES, type Category } from "@/lib/categories";
 import { examMinutes } from "@/lib/timing";
 import { DemoBanner, ModePicker, PageTitle } from "@/components/ui";
+import { CategoryStats } from "@/components/CategoryStats";
 
 const ICONS = [BookOpen, Construction, Scale, ClipboardCheck];
 
@@ -23,6 +24,7 @@ export default function TopicsPage() {
     <>
       <PageTitle title="Luyện theo Chuyên đề" subtitle="4 nhóm kiến thức của đề thi" />
       {res?.demo && <DemoBanner error={res.error} />}
+      <CategoryStats />
       <div className="grid grid-cols-2 gap-3 px-4 pt-2 pb-8">
         {CATEGORIES.map((c, i) => {
           const Icon = ICONS[i];

@@ -167,7 +167,7 @@ export function fetchQuestionsByIds(ids: Id[]) {
   }));
 }
 
-function shuffle<T>(arr: T[]): T[] {
+export function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -187,6 +187,35 @@ export async function fetchRandomQuestions(n = 10): Promise<Loaded<Question[]>> 
   } catch (e) {
     return { data: shuffle(SAMPLE_QUESTIONS), demo: true, error: errMsg(e) };
   }
+}
+
+/** Chuyên đề của các câu (chỉ đọc id, category) — cho thống kê theo chuyên đề. */
+export async function fetchQuestionCategories(ids: Id[]): Promise<Map<string, string>> {
+  const out = new Map<string, string>();
+  const real: Id[] = [];
+  for (const id of ids) {
+    const s = SAMPLE_QUESTIONS.find((q) => String(q.id) === String(id));
+    if (s) {
+      if (s.category) out.set(String(id), s.category);
+    } else real.push(id);
+  }
+  if (!real.length) return out;
+  const CHUNK = 150; // giữ URL của .in(...) ngắn
+  const chunks: Id[][] = [];
+  for (let i = 0; i < real.length; i += CHUNK) chunks.push(real.slice(i, i + CHUNK));
+  try {
+    const sb = getSupabase();
+    const results = await Promise.all(
+      chunks.map((c) => sb.from("questions").select("id, category").in("id", c as string[])),
+    );
+    for (const { data, error } of results) {
+      if (error) throw error;
+      for (const r of data ?? []) if (r.category) out.set(String(r.id), String(r.category));
+    }
+  } catch {
+    /* offline / chưa cấu hình — chỉ thống kê được câu mẫu */
+  }
+  return out;
 }
 
 /** Đếm số câu theo từng chuyên đề. */

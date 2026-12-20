@@ -26,6 +26,7 @@ import {
   fetchQuestionsByExam,
   fetchQuestionsByIds,
   fetchRandomQuestions,
+  shuffle,
   type Loaded,
 } from "@/lib/data";
 import { getWrongBank, recordAnswers } from "@/lib/progress";
@@ -57,6 +58,8 @@ export function QuizClient() {
   const style: QuizStyle = sp.get("style") === "timed" ? "timed" : "practice";
   const examId = sp.get("id") ?? "";
   const cat = sp.get("cat") ?? "";
+  /** Số câu lấy ngẫu nhiên (chỉ cho source=topic); 0 = cả chuyên đề. */
+  const pickN = Math.max(0, Math.min(200, parseInt(sp.get("n") ?? "", 10) || 0));
 
   const [loaded, setLoaded] = useState<Loaded<Question[]> | null>(null);
   const [title, setTitle] = useState("");
@@ -89,7 +92,8 @@ export function QuizClient() {
         limit = exam?.time_limit_minutes ?? 0;
       } else if (source === "topic") {
         res = await fetchQuestionsByCategory(cat);
-        t = `${cat} · ${categoryVi(cat)}`;
+        if (pickN && res.data.length > pickN) res = { ...res, data: shuffle(res.data).slice(0, pickN) };
+        t = pickN ? `${cat} · ${pickN} câu ngẫu nhiên` : `${cat} · ${categoryVi(cat)}`;
       } else if (source === "wrong") {
         const all = await getWrongBank(user?.id);
         // Ưu tiên câu đến hạn ôn; nếu chưa câu nào đến hạn thì cho làm cả kho.
@@ -121,7 +125,7 @@ export function QuizClient() {
     };
     // user?.id chỉ cần cho kho câu sai
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [source, style, examId, cat, ready]);
+  }, [source, style, examId, cat, pickN, ready]);
 
   const questions = useMemo(() => loaded?.data ?? [], [loaded]);
   const q = questions[idx];
