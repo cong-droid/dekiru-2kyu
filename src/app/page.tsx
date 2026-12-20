@@ -8,9 +8,21 @@ import { useAuth } from "@/components/AuthProvider";
 import { ExamCountdown } from "@/components/ExamCountdown";
 import { supabaseConfigError } from "@/lib/supabase";
 
+/** Mốc phút hiện tại — để đếm câu đến hạn ôn mà không gọi Date.now() trong lúc render. */
+function subscribeMinute(cb: () => void) {
+  const id = window.setInterval(cb, 60_000);
+  document.addEventListener("visibilitychange", cb);
+  return () => {
+    window.clearInterval(id);
+    document.removeEventListener("visibilitychange", cb);
+  };
+}
+const minuteSnapshot = () => Math.floor(Date.now() / 60_000) * 60_000;
+
 export default function Home() {
   const snap = useSyncExternalStore(subscribeProgress, progressSnapshot, () => null);
-  const stats = statsFromSnapshot(snap);
+  const nowMs = useSyncExternalStore(subscribeMinute, minuteSnapshot, () => null);
+  const stats = statsFromSnapshot(snap, nowMs);
   const { user } = useAuth();
   const rate = stats.answered ? Math.round((stats.correct / stats.answered) * 100) : 0;
 
@@ -69,9 +81,15 @@ export default function Home() {
           href="/wrong"
           icon={<RotateCcw className="size-7" />}
           title="Kho câu hay sai"
-          desc={stats.wrong ? `${stats.wrong} câu đang chờ bạn làm lại` : "Câu làm sai sẽ tự động vào đây"}
+          desc={
+            stats.due
+              ? `${stats.due} câu đến hạn ôn hôm nay`
+              : stats.wrong
+                ? `${stats.wrong} câu trong kho · chưa đến hạn ôn`
+                : "Câu làm sai sẽ tự động vào đây"
+          }
           tone="warning"
-          badge={stats.wrong || undefined}
+          badge={stats.due || undefined}
         />
       </section>
     </div>

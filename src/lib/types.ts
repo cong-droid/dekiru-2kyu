@@ -36,4 +36,8 @@ export interface ProgressEntry {
   isCorrect: boolean;
   wrongCount: number;
   updatedAt: string;
+  /** Số lần đúng liên tiếp tính từ lần sai gần nhất (chỉ đếm khi câu đến hạn ôn). Thiếu = dữ liệu cũ. */
+  streakCorrect?: number;
+  /** ISO — lúc câu đến hạn ôn lại. null/thiếu = đến hạn ngay (nếu còn trong kho). */
+  nextReviewAt?: string | null;
 }

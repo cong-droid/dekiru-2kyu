@@ -91,7 +91,9 @@ export function QuizClient() {
         res = await fetchQuestionsByCategory(cat);
         t = `${cat} · ${categoryVi(cat)}`;
       } else if (source === "wrong") {
-        const bank = await getWrongBank(user?.id);
+        const all = await getWrongBank(user?.id);
+        // Ưu tiên câu đến hạn ôn; nếu chưa câu nào đến hạn thì cho làm cả kho.
+        const bank = all.some((b) => b.due) ? all.filter((b) => b.due) : all;
         const r = await fetchQuestionsByIds(bank.map((b) => b.questionId));
         const order = new Map(bank.map((b, i) => [b.questionId, i]));
         res = { ...r, data: [...r.data].sort((a, b) => (order.get(String(a.id)) ?? 0) - (order.get(String(b.id)) ?? 0)) };
