@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AlertTriangle, ChevronLeft, ListChecks, Timer, X } from "lucide-react";
 import type { ReactNode } from "react";
+import { examMinutes } from "@/lib/timing";
 
 export function PageTitle({ title, subtitle, back = "/" }: { title: string; subtitle?: string; back?: string }) {
   return (
@@ -60,6 +61,7 @@ export function ModePicker({
   subtitle,
   baseQuery,
   minutes,
+  timedCounts,
   onClose,
 }: {
   open: boolean;
@@ -67,6 +69,8 @@ export function ModePicker({
   subtitle?: string;
   baseQuery: string;
   minutes: number;
+  /** Thi thử chọn số câu (vd chuyên đề 88–160 câu): mỗi lựa chọn → `&n=…`, thời gian theo `examMinutes`. */
+  timedCounts?: number[];
   onClose: () => void;
 }) {
   const router = useRouter();
@@ -95,12 +99,37 @@ export function ModePicker({
             onClick={() => go("practice")}
             primary
           />
-          <SheetOption
-            icon={<Timer className="size-6" />}
-            title="Thi thử bấm giờ"
-            desc={`Làm hết rồi nộp bài · ${minutes} phút · chấm điểm cuối`}
-            onClick={() => go("timed")}
-          />
+          {timedCounts?.length ? (
+            <div className="rounded-2xl border-2 border-warning/60 bg-warning/10 p-4">
+              <div className="mb-3 flex items-center gap-4">
+                <Timer className="size-6 shrink-0 text-warning" />
+                <span>
+                  <span className="block font-bold">Thi thử bấm giờ</span>
+                  <span className="block text-sm text-muted">Câu ngẫu nhiên · khoảng 2 phút/câu · chấm điểm cuối</span>
+                </span>
+              </div>
+              <div className="grid grid-cols-3 gap-2">
+                {timedCounts.map((n) => (
+                  <button
+                    key={n}
+                    type="button"
+                    onClick={() => router.push(`/quiz?${baseQuery}&n=${n}&style=timed`)}
+                    className="flex min-h-14 flex-col items-center justify-center rounded-xl border border-warning/60 bg-card px-2 py-1.5 active:scale-[0.97]"
+                  >
+                    <span className="font-bold">{n} câu</span>
+                    <span className="text-xs text-muted">{examMinutes(n)} phút</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <SheetOption
+              icon={<Timer className="size-6" />}
+              title="Thi thử bấm giờ"
+              desc={`Làm hết rồi nộp bài · ${minutes} phút · chấm điểm cuối`}
+              onClick={() => go("timed")}
+            />
+          )}
         </div>
       </div>
     </div>

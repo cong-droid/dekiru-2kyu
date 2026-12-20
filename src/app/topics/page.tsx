@@ -10,6 +10,14 @@ import { CategoryStats } from "@/components/CategoryStats";
 
 const ICONS = [BookOpen, Construction, Scale, ClipboardCheck];
 
+/** Số câu cho thi thử theo chuyên đề (cả nhóm 88–160 câu thì quá dài). */
+const TIMED_COUNTS = [10, 20, 30];
+
+function timedCounts(total: number): number[] {
+  const opts = TIMED_COUNTS.filter((n) => n < total);
+  return opts.length ? opts : total > 0 ? [total] : [];
+}
+
 export default function TopicsPage() {
   const [res, setRes] = useState<Loaded<Record<string, number>> | null>(null);
   const [picked, setPicked] = useState<Category | null>(null);
@@ -61,6 +69,7 @@ export default function TopicsPage() {
         subtitle={picked ? `${count(picked.key) ?? 0} câu` : undefined}
         baseQuery={`source=topic&cat=${encodeURIComponent(picked?.key ?? "")}`}
         minutes={examMinutes(picked ? count(picked.key) : 0)}
+        timedCounts={timedCounts(picked ? (count(picked.key) ?? 0) : 0)}
         onClose={() => setPicked(null)}
       />
     </>
