@@ -5,6 +5,7 @@ import { useSyncExternalStore, type ReactNode } from "react";
 import { CalendarDays, ChevronRight, Layers, RotateCcw, Zap } from "lucide-react";
 import { progressSnapshot, statsFromSnapshot, subscribeProgress } from "@/lib/progress";
 import { useAuth } from "@/components/AuthProvider";
+import { ExamCountdown } from "@/components/ExamCountdown";
 import { supabaseConfigError } from "@/lib/supabase";
 
 export default function Home() {
@@ -32,6 +33,8 @@ export default function Home() {
           <p className="mt-3 text-xs text-white/60">Tiến độ đang lưu trên máy này. Đăng nhập Google để lưu vào tài khoản.</p>
         )}
       </section>
+
+      <ExamCountdown />
 
       {supabaseConfigError && (
         <p role="status" className="rounded-2xl border border-warning/40 bg-warning/10 px-4 py-3 text-sm text-warning">
