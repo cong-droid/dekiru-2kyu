@@ -42,10 +42,10 @@ EXAM_PDFS = {
     "R7-2": "2q-doboku-r7-koki-mondai.pdf",
     "R6-1": "2q-doboku-r6-zenki-mondai.pdf",
     "R6-2": "2q-doboku-r6-koki-mondai.pdf",
+    "R5-1": "2q-doboku-r5-zenki-mondai.pdf",
     "R5-2": "2q-doboku-r5-koki-mondai.pdf",
     "R4-2": "2q-doboku-r4-koki-mondai.pdf",
-    "R5-1": "2q-doboku-r5-zenki-mondai.pdf",
-}
+}  # thứ tự = exams.order_index (export_sql.py): mới → cũ, 前期 trước 後期
 
 HEADER_RE = re.compile(r"【\s*No\.?\s*(\d+)\s*】")
 OPTION1_RE = re.compile(r"^\s*(⑴|[\(（]\s*1\s*[\)）])")

@@ -12,7 +12,7 @@
 begin;
 
 insert into public.exams (title, year_label, grade, exam_stage, total_questions, time_limit_minutes, is_free, order_index)
-select '令和5年度 前期 (Reiwa 5 - Kỳ trước)', 'R5-1', '2kyu', '1次', 61, 130, true, 9
+select '令和5年度 前期 (Reiwa 5 - Kỳ trước)', 'R5-1', '2kyu', '1次', 61, 130, true, 7
 where not exists (select 1 from public.exams where year_label = 'R5-1');
 
 -- No.1
