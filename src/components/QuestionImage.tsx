@@ -24,26 +24,52 @@ export function QuestionImage({ url }: { url: string | null | undefined }) {
   return <LoadedImage key={src} src={src} />;
 }
 
+/** Tỉ lệ khung giữ chỗ khi chưa biết kích thước ảnh (trung vị hình đề thi ≈ 1,8). */
+const FALLBACK_RATIO = 16 / 9;
+/** Tỉ lệ thật của ảnh đã tải trong phiên — quay lại câu cũ thì khung đúng kích thước ngay. */
+const knownRatios = new Map<string, number>();
+
 function LoadedImage({ src }: { src: string }) {
   const [state, setState] = useState<"loading" | "ok" | "error">("loading");
+  const settle = useCallback(
+    (img: HTMLImageElement) => {
+      if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+        knownRatios.set(src, img.naturalWidth / img.naturalHeight);
+        setState("ok");
+      } else setState("error");
+    },
+    [src],
+  );
   // Ảnh có thể tải xong (hoặc lỗi) trước khi React gắn onLoad/onError → kiểm tra ngay khi gắn vào DOM
-  const ref = useCallback((img: HTMLImageElement | null) => {
-    if (img?.complete) setState(img.naturalWidth > 0 ? "ok" : "error");
-  }, []);
+  const ref = useCallback(
+    (img: HTMLImageElement | null) => {
+      if (img?.complete) settle(img);
+    },
+    [settle],
+  );
   if (state === "error") return null;
+  const loading = state === "loading";
   return (
-    // Khung chỉ hiện khi ảnh tải xong, tránh khung trống / icon ảnh vỡ.
-    // Không dùng loading="lazy": ảnh lazy trong khung display:none sẽ không bao giờ được tải.
-    <figure className={state === "ok" ? "mt-3 overflow-hidden rounded-xl border border-line bg-white" : "hidden"}>
+    // Trong lúc tải: khung giữ chỗ (skeleton) cùng chỗ với ảnh để các đáp án không bị đẩy xuống khi ảnh hiện ra.
+    // Ảnh lỗi → bỏ hẳn khung. Không dùng loading="lazy" để ảnh tải ngay.
+    <figure
+      className={`relative mt-3 overflow-hidden rounded-xl border border-line ${loading ? "animate-pulse bg-surface" : "bg-white"}`}
+      style={loading ? { aspectRatio: knownRatios.get(src) ?? FALLBACK_RATIO, maxHeight: "60dvh" } : undefined}
+      aria-busy={loading || undefined}
+    >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}
         alt="Hình minh hoạ câu hỏi"
         ref={ref}
         decoding="async"
-        onLoad={() => setState("ok")}
+        onLoad={(e) => settle(e.currentTarget)}
         onError={() => setState("error")}
-        className="mx-auto block h-auto max-h-[60dvh] w-full object-contain"
+        className={
+          loading
+            ? "absolute inset-0 h-full w-full object-contain opacity-0"
+            : "mx-auto block h-auto max-h-[60dvh] w-full object-contain"
+        }
       />
     </figure>
   );
