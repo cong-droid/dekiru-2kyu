@@ -61,3 +61,30 @@ export function toPlainText(input: string | null | undefined): string {
     .replace(/\s+/g, " ")
     .trim();
 }
+
+/**
+ * Bản dịch hiển thị dưới một lựa chọn: khi lựa chọn là công thức ($…$) và bản dịch lặp lại y nguyên
+ * phần tiếng Nhật rồi thêm chú thích (vd "$e = \frac{V_w}{V_s}$ (thể tích nước / …)"), chỉ giữ phần chú thích;
+ * lặp y nguyên mà không có chú thích → null (không hiện). Các trường hợp khác giữ nguyên bản dịch.
+ * So khớp bỏ qua khoảng trắng.
+ */
+export function optionViExtra(ja: string | null | undefined, vi: string | null | undefined): string | null {
+  const v = normalizeText(vi).trim();
+  if (!v) return null;
+  const j = normalizeText(ja).trim();
+  if (!j.includes("$")) return v;
+  let i = 0;
+  let k = 0;
+  while (k < j.length) {
+    if (/\s/.test(j[k])) {
+      k++;
+      continue;
+    }
+    while (i < v.length && /\s/.test(v[i])) i++;
+    if (v[i] !== j[k]) return v;
+    i++;
+    k++;
+  }
+  const rest = v.slice(i).trim();
+  return /[\p{L}\p{N}]/u.test(rest) ? rest : null;
+}

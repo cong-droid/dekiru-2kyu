@@ -32,9 +32,10 @@ import {
 } from "@/lib/data";
 import { getWrongBank, recordAnswers } from "@/lib/progress";
 import { clearResume, loadResume, quizHref, resumeHref, saveResume, type ResumeState } from "@/lib/resume";
-import { toPlainText } from "@/lib/richText";
+import { optionViExtra, toPlainText } from "@/lib/richText";
 import { RichText } from "@/components/RichText";
 import { QuestionImage } from "@/components/QuestionImage";
+import { LoginNudge } from "@/components/LoginNudge";
 import { examMinutes } from "@/lib/timing";
 import type { Question, QuizStyle } from "@/lib/types";
 import { usePref } from "@/lib/usePref";
@@ -438,7 +439,9 @@ export function QuizClient() {
                 </span>
                 <span className="min-w-0 flex-1 pt-0.5">
                   <RichText jp text={opt.ja} className="block text-[15px]" />
-                  {vi && opt.vi && <RichText text={opt.vi} className="mt-0.5 block text-sm leading-snug text-muted" />}
+                  {vi && optionViExtra(opt.ja, opt.vi) && (
+                    <RichText text={optionViExtra(opt.ja, opt.vi)} className="mt-0.5 block text-sm leading-snug text-muted" />
+                  )}
                 </span>
               </button>
             );
@@ -474,6 +477,7 @@ export function QuizClient() {
             )}
           </div>
         )}
+        {reveal && phase === "doing" && <LoginNudge />}
       </div>
 
       {/* Thanh thao tác dính đáy — vùng ngón cái */}
@@ -730,6 +734,8 @@ function ResultView({
           Trang chủ
         </Link>
       </div>
+
+      <LoginNudge />
 
       <h2 className="mt-2 text-sm font-bold tracking-wider text-muted uppercase">Xem lại từng câu</h2>
       <ul className="grid grid-cols-1 gap-2 pb-8">
