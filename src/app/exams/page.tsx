@@ -5,7 +5,17 @@ import { ChevronRight, FileText } from "lucide-react";
 import { fetchExams, type Loaded } from "@/lib/data";
 import type { Exam } from "@/lib/types";
 import { examMinutes } from "@/lib/timing";
+import { examQuota, sectionsFor } from "@/lib/examSections";
 import { DemoBanner, ModePicker, PageTitle, Spinner } from "@/components/ui";
+
+/** "R7-1 · Đề 66 câu · chỉ cần làm 45 câu" (số câu phải làm theo cách chia 必須/選択 của đề). */
+function examSubtitle(e: Exam | null): string | undefined {
+  if (!e) return undefined;
+  const sec = sectionsFor(e.year_label);
+  if (!sec) return e.year_label ?? undefined;
+  const { mustAnswer, total } = examQuota(sec);
+  return [e.year_label, `Đề ${total} câu · chỉ cần làm ${mustAnswer} câu`].filter(Boolean).join(" · ");
+}
 
 export default function ExamsPage() {
   const [res, setRes] = useState<Loaded<Exam[]> | null>(null);
@@ -65,7 +75,7 @@ export default function ExamsPage() {
       <ModePicker
         open={!!picked}
         title={picked?.title ?? ""}
-        subtitle={picked?.year_label ?? undefined}
+        subtitle={examSubtitle(picked)}
         baseQuery={`source=exam&id=${encodeURIComponent(String(picked?.id ?? ""))}`}
         minutes={picked?.time_limit_minutes || examMinutes(picked?.total_questions)}
         onClose={() => setPicked(null)}

@@ -254,8 +254,13 @@ export function examShortLabel(e: Pick<Exam, "year_label" | "title">): string {
   return e.year_label || e.title;
 }
 
-/** Bảng exam_id → tên đề rút gọn (dùng khi câu hỏi lấy từ nhiều đề). */
-export async function fetchExamLabels(): Promise<Map<string, string>> {
+/** Bảng exam_id → tên đề rút gọn + year_label (ghi nguồn câu hỏi, tra cách chia 必須/選択). */
+export interface ExamInfo {
+  short: string;
+  year: string | null;
+}
+
+export async function fetchExamInfo(): Promise<Map<string, ExamInfo>> {
   const { data } = await fetchExams();
-  return new Map(data.map((e) => [String(e.id), examShortLabel(e)]));
+  return new Map(data.map((e) => [String(e.id), { short: examShortLabel(e), year: e.year_label }]));
 }

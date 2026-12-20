@@ -22,14 +22,16 @@ import { DemoBanner, Spinner } from "@/components/ui";
 import { categoryVi } from "@/lib/categories";
 import {
   fetchExam,
-  fetchExamLabels,
+  fetchExamInfo,
   fetchQuestionsByCategory,
   fetchQuestionsByExam,
   fetchQuestionsByIds,
   fetchRandomQuestions,
   shuffle,
+  type ExamInfo,
   type Loaded,
 } from "@/lib/data";
+import { sectionGuide, sectionOf, sectionRange, sectionsFor, sectionSize, sectionTag, type ExamSection } from "@/lib/examSections";
 import { getWrongBank, recordAnswers } from "@/lib/progress";
 import { clearResume, loadResume, quizHref, resumeHref, saveResume, type ResumeState } from "@/lib/resume";
 import { optionViExtra, toPlainText } from "@/lib/richText";
@@ -85,8 +87,8 @@ export function QuizClient() {
   const [furigana, setFurigana] = usePref("furigana", true);
   /** Thi thử (lúc đang làm): tuỳ chọn riêng, mặc định tắt — bản dịch đáp án dễ lộ đáp án đúng. */
   const [vi, setVi] = usePref(style === "timed" && phase === "doing" ? "vi.timed" : "vi", false);
-  /** exam_id → "R7前期": ghi nguồn đề khi câu hỏi trộn từ nhiều đề. */
-  const [examLabels, setExamLabels] = useState<Map<string, string> | null>(null);
+  /** exam_id → "R7前期" + year_label: ghi nguồn đề, tra nhóm 必須/選択. */
+  const [examInfo, setExamInfo] = useState<Map<string, ExamInfo> | null>(null);
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const explainRef = useRef<HTMLDivElement>(null);
@@ -170,17 +172,21 @@ export function QuizClient() {
 
   const questions = useMemo(() => loaded?.data ?? [], [loaded]);
 
-  /* ----- Nguồn đề (chỉ cần khi không làm theo một đề) ----- */
+  /* ----- Thông tin đề (nguồn câu hỏi, nhóm 必須/選択) ----- */
   useEffect(() => {
-    if (source === "exam" || examLabels || !loaded?.data.length) return;
+    if (examInfo || !loaded?.data.length) return;
     let alive = true;
-    void fetchExamLabels().then((m) => {
-      if (alive) setExamLabels(m);
+    void fetchExamInfo().then((m) => {
+      if (alive) setExamInfo(m);
     });
     return () => {
       alive = false;
     };
-  }, [source, examLabels, loaded]);
+  }, [examInfo, loaded]);
+
+  const examOf = (qq: Question | undefined) => (qq?.exam_id != null ? examInfo?.get(String(qq.exam_id)) : undefined);
+  /** Làm theo một đề: cách chia 必須/選択 của đề đó (cho bảng câu + dòng hướng dẫn). */
+  const examSections = source === "exam" ? sectionsFor(examOf(questions[0])?.year) : null;
   const q = questions[idx];
   const total = questions.length;
   const selected = answers[idx];
@@ -326,6 +332,7 @@ export function QuizClient() {
     );
   }
 
+  const qSection = sectionOf(sectionsFor(examOf(q)?.year), q.question_number);
   const isLast = idx === total - 1;
   const lowTime = style === "timed" && remaining < 300;
 
@@ -384,14 +391,26 @@ export function QuizClient() {
 
       {/* Nội dung câu hỏi: trên cùng; đáp án dồn xuống nửa dưới */}
       <div className="flex min-h-[calc(100dvh-15rem)] flex-1 flex-col gap-4 px-4 pt-4 pb-4">
+        {examSections && qSection && q.question_number === qSection.from && (
+          <p className="rounded-xl border-l-4 border-warning bg-warning/10 px-3 py-2 text-sm font-semibold">
+            {sectionGuide(qSection)}
+          </p>
+        )}
         <article className="rounded-2xl border border-line bg-card p-4 shadow-sm">
           <div className="mb-2 flex flex-wrap items-center gap-2 text-xs">
             <span className="rounded-md bg-safety px-2 py-0.5 font-bold text-charcoal">
-              {source !== "exam" && q.exam_id != null && examLabels?.get(String(q.exam_id)) ? (
-                <>{examLabels.get(String(q.exam_id))} </>
-              ) : null}
+              {source !== "exam" && examOf(q) ? <>{examOf(q)!.short} </> : null}
               問{q.question_number ?? idx + 1}
             </span>
+            {qSection && (
+              <span
+                className={`rounded-md px-2 py-0.5 font-bold ${
+                  qSection.required ? "bg-warning/15 text-warning" : "bg-safety/15 text-safety-deep dark:text-safety"
+                }`}
+              >
+                {sectionTag(qSection)}
+              </span>
+            )}
             {q.category && (
               <span className="rounded-md border border-line px-2 py-0.5 text-muted">
                 {q.category} · {categoryVi(q.category)}
@@ -559,6 +578,7 @@ export function QuizClient() {
           answers={answers}
           questions={questions}
           review={phase === "review"}
+          sections={examSections}
           onPick={goTo}
           onClose={() => setShowGrid(false)}
         />
@@ -637,6 +657,7 @@ function QuestionGrid({
   answers,
   questions,
   review,
+  sections,
   onPick,
   onClose,
 }: {
@@ -645,9 +666,35 @@ function QuestionGrid({
   answers: Record<number, number>;
   questions: Question[];
   review: boolean;
+  /** Làm theo một đề: chia bảng theo nhóm 必須/選択, đếm số câu đã làm mỗi nhóm. */
+  sections?: ExamSection[] | null;
   onPick: (i: number) => void;
   onClose: () => void;
 }) {
+  const cell = (i: number) => {
+    const a = answers[i];
+    let cls = "border-line bg-surface";
+    if (review) cls = a === questions[i].correct_answer ? "border-ok bg-ok text-white" : "border-ng bg-ng/80 text-white";
+    else if (a !== undefined) cls = "border-safety bg-safety text-charcoal";
+    return (
+      <button
+        key={i}
+        onClick={() => onPick(i)}
+        className={`h-11 rounded-xl border-2 text-sm font-bold ${cls} ${i === current ? "ring-2 ring-warning ring-offset-2 ring-offset-card" : ""}`}
+      >
+        {sections ? (questions[i].question_number ?? i + 1) : i + 1}
+      </button>
+    );
+  };
+  const all = Array.from({ length: total }, (_, i) => i);
+  const groups = sections
+    ? sections
+        .map((s) => ({ s, idxs: all.filter((i) => sectionOf([s], questions[i].question_number)) }))
+        .filter((g) => g.idxs.length)
+    : [];
+  const grouped = new Set(groups.flatMap((g) => g.idxs));
+  const rest = all.filter((i) => !grouped.has(i));
+
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true">
       <button className="absolute inset-0 bg-black/50" aria-label="Đóng" onClick={onClose} />
@@ -658,23 +705,26 @@ function QuestionGrid({
             Đã làm {Object.keys(answers).length}/{total}
           </span>
         </div>
-        <div className="grid grid-cols-6 gap-2 sm:grid-cols-8">
-          {Array.from({ length: total }, (_, i) => {
-            const a = answers[i];
-            let cls = "border-line bg-surface";
-            if (review) cls = a === questions[i].correct_answer ? "border-ok bg-ok text-white" : "border-ng bg-ng/80 text-white";
-            else if (a !== undefined) cls = "border-safety bg-safety text-charcoal";
-            return (
-              <button
-                key={i}
-                onClick={() => onPick(i)}
-                className={`h-11 rounded-xl border-2 text-sm font-bold ${cls} ${i === current ? "ring-2 ring-warning ring-offset-2 ring-offset-card" : ""}`}
-              >
-                {i + 1}
-              </button>
-            );
-          })}
-        </div>
+        {groups.map(({ s, idxs }) => {
+          const done = idxs.filter((i) => answers[i] !== undefined).length;
+          const need = s.required ? sectionSize(s) : (s.pick ?? 0);
+          const over = !s.required && done > need;
+          return (
+            <section key={s.from} className="mb-4">
+              <p className="mb-2 flex items-center gap-2 text-xs">
+                <span className={`rounded-md px-1.5 py-0.5 font-bold ${s.required ? "bg-warning/15 text-warning" : "bg-safety/15 text-safety-deep dark:text-safety"}`}>
+                  {sectionTag(s)}
+                </span>
+                <span className="text-muted">{sectionRange(s)}</span>
+                <span className={`ml-auto font-semibold tabular-nums ${over ? "text-warning" : done >= need ? "text-ok" : "text-muted"}`}>
+                  {over ? `Làm quá: ${done}/${need} — bị trừ điểm` : `Đã làm ${done}/${need}`}
+                </span>
+              </p>
+              <div className="grid grid-cols-6 gap-2 sm:grid-cols-8">{idxs.map(cell)}</div>
+            </section>
+          );
+        })}
+        {rest.length > 0 && <div className="grid grid-cols-6 gap-2 sm:grid-cols-8">{rest.map(cell)}</div>}
       </div>
     </div>
   );
