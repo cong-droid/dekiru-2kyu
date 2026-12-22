@@ -28,7 +28,11 @@ export function ShareButton() {
     try {
       await navigator.clipboard.writeText(url);
     } catch {
-      window.prompt("Sao chép link để chia sẻ:", url);
+      try {
+        window.prompt("Sao chép link để chia sẻ:", url);
+      } catch {
+        /* trình duyệt nhúng không có prompt() — bỏ qua */
+      }
       return;
     }
     setCopied(true);
