@@ -1,12 +1,15 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { ChevronRight, FileText } from "lucide-react";
 import { fetchExams, type Loaded } from "@/lib/data";
 import type { Exam } from "@/lib/types";
 import { examMinutes } from "@/lib/timing";
 import { examQuota, sectionsFor } from "@/lib/examSections";
 import { examTitle, pick, plural, useLang, type Lang } from "@/lib/i18n";
+import { attemptsByExam, attemptsSnapshot, subscribeAttempts, syncAttempts } from "@/lib/attempts";
+import { useAuth } from "@/components/AuthProvider";
+import { ExamHistory } from "@/components/ExamHistory";
 import { DemoBanner, ModePicker, PageTitle, Spinner } from "@/components/ui";
 
 /** "R7-1 · Đề 66 câu · chỉ cần làm 45 câu" (số câu phải làm theo cách chia 必須/選択 của đề). */
@@ -27,6 +30,25 @@ export default function ExamsPage() {
   const { lang, t } = useLang();
   const [res, setRes] = useState<Loaded<Exam[]> | null>(null);
   const [picked, setPicked] = useState<Exam | null>(null);
+  const { user } = useAuth();
+  const snap = useSyncExternalStore(subscribeAttempts, attemptsSnapshot, () => null);
+  const attempts = useMemo(() => attemptsByExam(user ? snap : null), [user, snap]);
+  const userId = user?.id;
+  useEffect(() => {
+    if (userId) void syncAttempts(userId);
+  }, [userId]);
+
+  /** "Cao nhất 28/45 · Đạt · 3 lần thi" */
+  const bestLine = (e: Exam) => {
+    const list = attempts.get(String(e.id));
+    if (!list) return null;
+    const best = list.reduce((a, b) => (b.score > a.score ? b : a));
+    return [
+      t("Cao nhất", "Best") + ` ${best.score}/${best.max}`,
+      best.score >= best.passMark ? t("Đạt", "Passed") : t("Chưa đạt", "Not passed"),
+      t(`${list.length} lần thi`, plural(list.length, "attempt")),
+    ].join(" · ");
+  };
 
   useEffect(() => {
     fetchExams().then(setRes);
@@ -69,6 +91,7 @@ export default function ExamsPage() {
                         {e.total_questions ? (
                           <span className="block text-sm text-muted">{t(`${e.total_questions} câu`, plural(e.total_questions, "question"))}</span>
                         ) : null}
+                        {bestLine(e) && <span className="block text-sm font-semibold">{bestLine(e)}</span>}
                       </span>
                       <ChevronRight className="size-5 text-muted" />
                     </button>
@@ -85,6 +108,7 @@ export default function ExamsPage() {
         subtitle={examSubtitle(picked, lang)}
         baseQuery={`source=exam&id=${encodeURIComponent(String(picked?.id ?? ""))}`}
         minutes={picked?.time_limit_minutes || examMinutes(picked?.total_questions)}
+        top={picked && <ExamHistory key={String(picked.id)} attempts={attempts.get(String(picked.id)) ?? []} className="mb-4" />}
         onClose={() => setPicked(null)}
       />
     </>

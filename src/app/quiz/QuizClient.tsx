@@ -54,7 +54,9 @@ import { optionViExtra, toPlainText } from "@/lib/richText";
 import { RichText } from "@/components/RichText";
 import { QuestionImage } from "@/components/QuestionImage";
 import { LoginNudge } from "@/components/LoginNudge";
+import { ExamHistory } from "@/components/ExamHistory";
 import { ReportButton } from "@/components/ReportButton";
+import { attemptsByExam, attemptsSnapshot, recordAttempt, subscribeAttempts } from "@/lib/attempts";
 import { examMinutes } from "@/lib/timing";
 import type { EnglishText, Question, QuizStyle } from "@/lib/types";
 import { usePref } from "@/lib/usePref";
@@ -285,6 +287,20 @@ export function QuizClient() {
     };
   }, [persist]);
 
+  /** Làm theo cả một đề: chấm như thi thật (必須 + số câu 選択 được chọn). null = không áp dụng. */
+  const examScore = useMemo(
+    () =>
+      scoreLikeExam(
+        examSections,
+        questions.map((qq, i) => ({
+          no: qq.question_number,
+          answered: answers[i] !== undefined,
+          correct: answers[i] === qq.correct_answer,
+        })),
+      ),
+    [examSections, questions, answers],
+  );
+
   const submit = useCallback(() => {
     setPhase("result");
     setShowGrid(false);
@@ -295,8 +311,13 @@ export function QuizClient() {
         return { questionId: qq.id, selected: sel, isCorrect: sel === qq.correct_answer };
       });
       void recordAnswers(recs, "timed", user?.id);
+      // Trọn một đề: lưu điểm như thi thật vào lịch sử thi thử (nộp giấy trắng thì không tính).
+      if (examScore && recs.length && deadline && !loaded?.demo) {
+        const left = Math.max(0, (deadline - Date.now()) / 1000);
+        recordAttempt(examId, examScore, limitMin * 60 - left, user?.id);
+      }
     }
-  }, [answers, questions, style, user?.id, href]);
+  }, [answers, questions, style, user?.id, href, examScore, deadline, loaded, examId, limitMin]);
 
   useEffect(() => {
     if (!deadline || phase !== "doing") return;
@@ -344,19 +365,6 @@ export function QuizClient() {
   };
 
   /* ----- Kết quả ----- */
-  /** Làm theo cả một đề: chấm như thi thật (必須 + số câu 選択 được chọn). null = không áp dụng. */
-  const examScore = useMemo(
-    () =>
-      scoreLikeExam(
-        examSections,
-        questions.map((qq, i) => ({
-          no: qq.question_number,
-          answered: answers[i] !== undefined,
-          correct: answers[i] === qq.correct_answer,
-        })),
-      ),
-    [examSections, questions, answers],
-  );
   const score = useMemo(
     () => questions.reduce((s, qq, i) => s + (answers[i] === qq.correct_answer ? 1 : 0), 0),
     [questions, answers],
@@ -394,6 +402,7 @@ export function QuizClient() {
         answers={answers}
         score={score}
         examScore={examScore}
+        examId={style === "timed" && source === "exam" && user ? examId : null}
         onReview={(i) => {
           setPhase("review");
           goTo(i);
@@ -980,6 +989,7 @@ function ResultView({
   answers,
   score,
   examScore,
+  examId,
   onReview,
   onRetry,
 }: {
@@ -989,10 +999,14 @@ function ResultView({
   answers: Record<number, number>;
   score: number;
   examScore: ExamScore | null;
+  /** Đề có lịch sử thi thử để vẽ biểu đồ (đã đăng nhập, vừa thi thử trọn đề); null = không hiện. */
+  examId: string | null;
   onReview: (i: number) => void;
   onRetry: () => void;
 }) {
   const { t } = useLang();
+  const snap = useSyncExternalStore(subscribeAttempts, attemptsSnapshot, () => null);
+  const attempts = useMemo(() => (examId ? (attemptsByExam(snap).get(examId) ?? []) : []), [snap, examId]);
   // Cả một đề: điểm như thi thật (mẫu số = số câu phải làm). Bộ câu khác: đúng / tổng số câu.
   const shown = examScore ? examScore.score : score;
   const total = examScore ? examScore.max : questions.length;
@@ -1030,6 +1044,8 @@ function ResultView({
       </section>
 
       {examScore && <ExamScoreCard s={examScore} rawCorrect={score} answered={answeredCount} total={questions.length} />}
+
+      <ExamHistory attempts={attempts} />
 
       <div className="grid grid-cols-2 gap-2">
         <button

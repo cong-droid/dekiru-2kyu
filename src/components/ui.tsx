@@ -69,6 +69,7 @@ export function ModePicker({
   baseQuery,
   minutes,
   timedCounts,
+  top,
   extra,
   onClose,
 }: {
@@ -79,6 +80,8 @@ export function ModePicker({
   minutes: number;
   /** Thi thử chọn số câu (vd chuyên đề 88–160 câu): mỗi lựa chọn → `&n=…`, thời gian theo `examMinutes`. */
   timedCounts?: number[];
+  /** Nội dung trên các chế độ (vd điểm các lần thi thử của đề). */
+  top?: ReactNode;
   /** Nội dung thêm dưới các chế độ (vd danh sách tiểu mục của chuyên đề). */
   extra?: ReactNode;
   onClose: () => void;
@@ -102,6 +105,7 @@ export function ModePicker({
             <X className="size-5" />
           </button>
         </div>
+        {top}
         <div className="grid grid-cols-1 gap-3">
           <SheetOption
             icon={<ListChecks className="size-6" />}
