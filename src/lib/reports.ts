@@ -4,7 +4,7 @@ import type { Id } from "./types";
 
 /**
  * Báo lỗi câu hỏi → bảng `reports` (supabase/reports.sql). Khách cũng gửi được; app chỉ có quyền insert,
- * `user_id` do DB tự điền. Chưa chạy SQL / mất mạng → `sendReport` trả về false để giao diện báo chưa gửi được.
+ * `user_id` do DB tự điền. Chưa chạy SQL / mất mạng → `sendReport` trả về mã lỗi để giao diện báo chưa gửi được.
  */
 export const REPORT_KINDS = ["translation", "answer", "furigana", "image", "other"] as const;
 export type ReportKind = (typeof REPORT_KINDS)[number];
@@ -34,15 +34,20 @@ function readReported(): string[] {
 
 export const isReported = (id: Id) => readReported().includes(String(id));
 
-export async function sendReport(r: { questionId: Id; kind: ReportKind; note: string; lang: Lang }): Promise<boolean> {
-  if (!isSupabaseConfigured) return false;
+/** Gửi được → null; hỏng → mã lỗi ngắn (mã của Supabase, hoặc NETWORK khi yêu cầu không tới được máy chủ). */
+export async function sendReport(r: { questionId: Id; kind: ReportKind; note: string; lang: Lang }): Promise<string | null> {
+  if (!isSupabaseConfigured) return "CONFIG";
   try {
-    const { error } = await getSupabase()
+    const { error, status } = await getSupabase()
       .from("reports")
       .insert({ question_id: r.questionId, kind: r.kind, note: r.note.trim().slice(0, REPORT_NOTE_MAX) || null, lang: r.lang });
-    if (error) return false;
-  } catch {
-    return false;
+    if (error) {
+      console.warn("Không gửi được báo lỗi:", status, error.code, error.message);
+      return error.code || (status ? `HTTP ${status}` : "NETWORK");
+    }
+  } catch (e) {
+    console.warn("Không gửi được báo lỗi:", e);
+    return "NETWORK";
   }
   try {
     localStorage.setItem(REPORTED_KEY, JSON.stringify([...new Set([...readReported(), String(r.questionId)])]));
@@ -50,5 +55,5 @@ export async function sendReport(r: { questionId: Id; kind: ReportKind; note: st
     /* chế độ riêng tư — báo cáo vẫn đã gửi */
   }
   window.dispatchEvent(new Event(REPORTED_EVENT));
-  return true;
+  return null;
 }

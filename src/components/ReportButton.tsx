@@ -14,6 +14,7 @@ export function ReportButton({ questionId, shownLang }: { questionId: Id; shownL
   const [kind, setKind] = useState<ReportKind | null>(null);
   const [note, setNote] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "error" | "sent">("idle");
+  const [errorCode, setErrorCode] = useState("");
 
   useEffect(() => {
     if (!open) return;
@@ -43,9 +44,10 @@ export function ReportButton({ questionId, shownLang }: { questionId: Id; shownL
   const submit = async () => {
     if (!kind || needNote || sending) return;
     setStatus("sending");
-    const ok = await sendReport({ questionId, kind, note, lang: shownLang });
-    setStatus(ok ? "sent" : "error");
-    if (ok) setOpen(false);
+    const failed = await sendReport({ questionId, kind, note, lang: shownLang });
+    setErrorCode(failed ?? "");
+    setStatus(failed ? "error" : "sent");
+    if (!failed) setOpen(false);
   };
 
   return (
@@ -113,7 +115,12 @@ export function ReportButton({ questionId, shownLang }: { questionId: Id; shownL
             {status === "error" && (
               <p role="alert" className="mt-2 flex gap-2 rounded-xl bg-warning/10 p-3 text-sm font-semibold text-warning">
                 <AlertTriangle className="mt-0.5 size-4 shrink-0" />
-                {t("Chưa gửi được. Kiểm tra mạng rồi thử lại nhé.", "Not sent. Check your connection and try again.")}
+                <span>
+                  {errorCode === "NETWORK"
+                    ? t("Chưa gửi được. Kiểm tra mạng rồi thử lại nhé.", "Not sent. Check your connection and try again.")
+                    : t("Chưa gửi được do lỗi máy chủ. Thử lại sau nhé.", "Not sent because of a server error. Please try again later.")}{" "}
+                  <span className="font-normal">{t("Mã lỗi:", "Error code:")} {errorCode}</span>
+                </span>
               </p>
             )}
 
