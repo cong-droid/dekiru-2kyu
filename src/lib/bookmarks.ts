@@ -62,6 +62,42 @@ function remoteReady(userId?: string | null): userId is string {
   return !!userId && isSupabaseConfigured && !tableMissing;
 }
 
+/* ---------- Thao tác chưa gửi được lên tài khoản (mạng lỗi, quyền…) — gửi lại ở lần đồng bộ sau ---------- */
+export const BOOKMARK_PENDING_KEY = "dekiru.bookmarks.pending.v1";
+type Pending = Record<string, "add" | "del">;
+
+function readPending(): Pending {
+  try {
+    const v = JSON.parse(localStorage.getItem(BOOKMARK_PENDING_KEY) || "{}");
+    return v && typeof v === "object" ? (v as Pending) : {};
+  } catch {
+    return {};
+  }
+}
+
+function writePending(p: Pending) {
+  try {
+    if (Object.keys(p).length) localStorage.setItem(BOOKMARK_PENDING_KEY, JSON.stringify(p));
+    else localStorage.removeItem(BOOKMARK_PENDING_KEY);
+  } catch {
+    /* bỏ qua */
+  }
+}
+
+/**
+ * Gửi một thao tác lên bảng. Chỉ dùng insert / delete (bảng chỉ cấp 2 quyền này + select):
+ * upsert sẽ cần quyền UPDATE và luôn bị từ chối. Đã có sẵn (23505) cũng tính là thành công.
+ */
+async function pushOp(userId: string, questionId: Id, op: "add" | "del"): Promise<boolean> {
+  const sb = getSupabase();
+  const { error } =
+    op === "add"
+      ? await sb.from("bookmarks").insert({ user_id: userId, question_id: questionId })
+      : await sb.from("bookmarks").delete().eq("user_id", userId).eq("question_id", questionId);
+  if (isMissingTable(error)) tableMissing = true;
+  return !error || error.code === "23505";
+}
+
 /**
  * Bật/tắt lưu một câu. Trả về trạng thái mới (true = đã lưu).
  * Khách (không userId): không lưu gì, trả về false.
@@ -75,19 +111,24 @@ export async function toggleBookmark(questionId: Id, userId?: string | null): Pr
   else delete store[id];
   writeLocal(store);
 
-  if (remoteReady(userId)) {
-    const sb = getSupabase();
-    const { error } = saved
-      ? await sb.from("bookmarks").upsert({ user_id: userId, question_id: questionId }, { onConflict: "user_id,question_id" })
-      : await sb.from("bookmarks").delete().eq("user_id", userId).eq("question_id", questionId);
-    if (isMissingTable(error)) tableMissing = true;
+  const pending = readPending();
+  pending[id] = saved ? "add" : "del";
+  writePending(pending);
+  if (remoteReady(userId) && (await pushOp(userId, questionId, pending[id]))) {
+    const p = readPending();
+    // Chỉ xoá nếu trong lúc chờ người dùng chưa bấm đổi lại.
+    if (p[id] === (saved ? "add" : "del")) {
+      delete p[id];
+      writePending(p);
+    }
   }
   return saved;
 }
 
 /**
  * Đồng bộ với tài khoản rồi trả về danh sách id câu đã lưu, câu lưu gần nhất trước.
- * Đọc được bảng → bản trên tài khoản là chuẩn (máy khác có thể đã bỏ lưu); lỗi → dùng bản trên máy.
+ * Đọc được bảng → bản trên tài khoản là chuẩn (máy khác có thể đã bỏ lưu), cộng các thao tác trên máy
+ * chưa gửi được (gửi lại luôn). Lỗi đọc → dùng bản trên máy.
  */
 export async function loadBookmarks(userId?: string | null): Promise<string[]> {
   if (!userId) return [];
@@ -99,12 +140,21 @@ export async function loadBookmarks(userId?: string | null): Promise<string[]> {
       .eq("user_id", userId);
     if (isMissingTable(error)) tableMissing = true;
     else if (!error && data) {
-      store = Object.fromEntries(
+      const local = readLocal();
+      const next: Store = Object.fromEntries(
         (data as { question_id: Id; created_at: string | null }[]).map((r) => [
           String(r.question_id),
           r.created_at ?? new Date(0).toISOString(),
         ]),
       );
+      const pending = readPending();
+      for (const [id, op] of Object.entries(pending)) {
+        if (op === "add") next[id] = local[id] ?? next[id] ?? new Date().toISOString();
+        else delete next[id];
+        if (await pushOp(userId, id, op)) delete pending[id];
+      }
+      writePending(pending);
+      store = next;
       writeLocal(store);
     }
   }
