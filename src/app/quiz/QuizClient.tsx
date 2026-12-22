@@ -20,8 +20,10 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/components/AuthProvider";
 import { DemoBanner, Spinner } from "@/components/ui";
-import { categoryVi, subcategoryVi } from "@/lib/categories";
+import { categoryName } from "@/lib/categories";
+import { plural, useLang } from "@/lib/i18n";
 import {
+  fetchEnglishTexts,
   fetchExam,
   fetchExamInfo,
   fetchQuestionSubcategories,
@@ -46,13 +48,13 @@ import {
 } from "@/lib/examSections";
 import { getWrongBank, recordAnswers } from "@/lib/progress";
 import { bookmarkSnapshot, loadBookmarks, parseBookmarks, subscribeBookmarks, toggleBookmark } from "@/lib/bookmarks";
-import { clearResume, loadResume, quizHref, resumeHref, saveResume, type ResumeState } from "@/lib/resume";
+import { clearResume, loadResume, quizHref, quizTitle, resumeHref, saveResume, type ResumeState } from "@/lib/resume";
 import { optionViExtra, toPlainText } from "@/lib/richText";
 import { RichText } from "@/components/RichText";
 import { QuestionImage } from "@/components/QuestionImage";
 import { LoginNudge } from "@/components/LoginNudge";
 import { examMinutes } from "@/lib/timing";
-import type { Question, QuizStyle } from "@/lib/types";
+import type { EnglishText, Question, QuizStyle } from "@/lib/types";
 import { usePref } from "@/lib/usePref";
 
 type Phase = "doing" | "result" | "review";
@@ -71,6 +73,7 @@ export function QuizClient() {
   const sp = useSearchParams();
   const router = useRouter();
   const { user, ready } = useAuth();
+  const { lang, t } = useLang();
 
   const source = sp.get("source") ?? "random";
   const style: QuizStyle = sp.get("style") === "timed" ? "timed" : "practice";
@@ -88,7 +91,9 @@ export function QuizClient() {
   );
 
   const [loaded, setLoaded] = useState<Loaded<Question[]> | null>(null);
-  const [title, setTitle] = useState("");
+  /** Tên đề (chỉ có khi source=exam); tên các bài khác suy từ `href` theo ngôn ngữ đang chọn. */
+  const [examName, setExamName] = useState("");
+  const title = quizTitle(href, examName, lang);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [phase, setPhase] = useState<Phase>("doing");
@@ -111,6 +116,8 @@ export function QuizClient() {
   const [examInfo, setExamInfo] = useState<Map<string, ExamInfo> | null>(null);
   /** id câu → tiểu mục. */
   const [subOf, setSubOf] = useState<Map<string, string>>(() => new Map());
+  /** Bản tiếng Anh của bộ câu đang mở (chỉ tải khi chọn tiếng Anh). */
+  const [english, setEnglish] = useState<{ of: Loaded<Question[]>; map: Map<string, EnglishText> } | null>(null);
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const explainRef = useRef<HTMLDivElement>(null);
@@ -121,7 +128,7 @@ export function QuizClient() {
     let alive = true;
     (async () => {
       let res: Loaded<Question[]>;
-      let t = "";
+      let name = "";
       let limit = 0;
       const saved = loadResume(href);
       if (resume && saved) {
@@ -136,7 +143,7 @@ export function QuizClient() {
         });
         const mins = saved.limitMin || examMinutes(res.data.length);
         setLoaded(res);
-        setTitle(saved.title);
+        setExamName(source === "exam" ? saved.title : "");
         setIdx(Math.min(Math.max(saved.idx, 0), Math.max(res.data.length - 1, 0)));
         setAnswers(ans);
         setPhase("doing");
@@ -152,16 +159,11 @@ export function QuizClient() {
       if (source === "exam") {
         const [r, exam] = await Promise.all([fetchQuestionsByExam(examId), fetchExam(examId)]);
         res = r;
-        t = exam?.title ?? "Đề thi";
+        name = exam?.title ?? "";
         limit = exam?.time_limit_minutes ?? 0;
       } else if (source === "topic") {
         res = await fetchQuestionsByCategory(cat, sub || undefined);
         if (pickN && res.data.length > pickN) res = { ...res, data: shuffle(res.data).slice(0, pickN) };
-        t = sub
-          ? `${sub} · ${subcategoryVi(sub) || cat}`
-          : pickN
-            ? `${cat} · ${pickN} câu ngẫu nhiên`
-            : `${cat} · ${categoryVi(cat)}`;
       } else if (source === "wrong") {
         const all = await getWrongBank(user?.id);
         // Ưu tiên câu đến hạn ôn; nếu chưa câu nào đến hạn thì cho làm cả kho.
@@ -169,20 +171,17 @@ export function QuizClient() {
         const r = await fetchQuestionsByIds(bank.map((b) => b.questionId));
         const order = new Map(bank.map((b, i) => [b.questionId, i]));
         res = { ...r, data: [...r.data].sort((a, b) => (order.get(String(a.id)) ?? 0) - (order.get(String(b.id)) ?? 0)) };
-        t = "Kho câu hay sai";
       } else if (source === "bookmark") {
         const ids = await loadBookmarks(user?.id);
         const r = await fetchQuestionsByIds(ids);
         const order = new Map(ids.map((id, i) => [id, i]));
         res = { ...r, data: [...r.data].sort((a, b) => (order.get(String(a.id)) ?? 0) - (order.get(String(b.id)) ?? 0)) };
-        t = "Câu đã lưu";
       } else {
         res = await fetchRandomQuestions(10);
-        t = "Luyện nhanh 10 câu";
       }
       if (!alive) return;
       setLoaded(res);
-      setTitle(t);
+      setExamName(name);
       setIdx(0);
       setAnswers({});
       setPhase("doing");
@@ -228,6 +227,18 @@ export function QuizClient() {
     };
   }, [loaded]);
 
+  /* ----- Bản tiếng Anh (câu chưa dịch → hiện bản tiếng Việt kèm ghi chú) ----- */
+  useEffect(() => {
+    if (lang !== "en" || !loaded?.data.length) return;
+    let alive = true;
+    void fetchEnglishTexts(loaded.data.map((qq) => qq.id)).then((map) => {
+      if (alive) setEnglish({ of: loaded, map });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [lang, loaded]);
+
   const examOf = (qq: Question | undefined) => (qq?.exam_id != null ? examInfo?.get(String(qq.exam_id)) : undefined);
   /** Làm theo một đề: cách chia 必須/選択 của đề đó (cho bảng câu + dòng hướng dẫn). */
   const examSections = source === "exam" ? sectionsFor(examOf(questions[0])?.year) : null;
@@ -248,7 +259,7 @@ export function QuizClient() {
     for (const [i, sel] of Object.entries(answers)) byId[String(questions[Number(i)].id)] = sel;
     saveResume({
       href,
-      title,
+      title: examName || title,
       style,
       ids: questions.map((qq) => String(qq.id)),
       answers: byId,
@@ -256,7 +267,7 @@ export function QuizClient() {
       limitMin,
       remainingSec: style === "timed" && deadline ? Math.max(0, Math.round((deadline - Date.now()) / 1000)) : undefined,
     });
-  }, [user, phase, questions, answers, href, title, style, idx, limitMin, deadline]);
+  }, [user, phase, questions, answers, href, examName, title, style, idx, limitMin, deadline]);
 
   useEffect(() => {
     persist();
@@ -350,23 +361,23 @@ export function QuizClient() {
   );
 
   /* ================= Render ================= */
-  if (!loaded) return <Spinner label="Đang chuẩn bị đề…" />;
+  if (!loaded) return <Spinner label={t("Đang chuẩn bị đề…", "Preparing questions…")} />;
 
   if (!total) {
     return (
       <div className="flex flex-1 flex-col items-center justify-center gap-3 px-8 py-16 text-center">
-        <p className="text-lg font-bold">Chưa có câu hỏi nào</p>
+        <p className="text-lg font-bold">{t("Chưa có câu hỏi nào", "No questions yet")}</p>
         <p className="text-sm text-muted">{source === "wrong"
             ? user
-              ? "Kho câu hay sai đang trống."
-              : "Đăng nhập Google để lưu câu làm sai và ôn lại."
+              ? t("Kho câu hay sai đang trống.", "Your mistake bank is empty.")
+              : t("Đăng nhập Google để lưu câu làm sai và ôn lại.", "Sign in with Google to save and review your mistakes.")
             : source === "bookmark"
               ? user
-                ? "Chưa lưu câu nào. Bấm ⭐ ở câu bất kỳ để lưu lại."
-                : "Đăng nhập Google để lưu câu và luyện lại."
-              : "Đề này chưa có dữ liệu."}</p>
+                ? t("Chưa lưu câu nào. Bấm ⭐ ở câu bất kỳ để lưu lại.", "No saved questions. Tap ⭐ on any question to save it.")
+                : t("Đăng nhập Google để lưu câu và luyện lại.", "Sign in with Google to save questions and practice them again.")
+              : t("Đề này chưa có dữ liệu.", "This exam has no questions yet.")}</p>
         <Link href="/" className="rounded-xl bg-safety px-5 py-3 font-bold text-charcoal">
-          Về trang chủ
+          {t("Về trang chủ", "Back to home")}
         </Link>
       </div>
     );
@@ -401,6 +412,14 @@ export function QuizClient() {
 
   const qSection = sectionOf(sectionsFor(examOf(q)?.year), q.question_number);
   const isLast = idx === total - 1;
+  /* Bản dịch hiển thị: tiếng Anh nếu có; đang tải → chưa hiện gì; câu chưa dịch → tiếng Việt kèm ghi chú. */
+  const englishMap = english?.of === loaded ? english.map : null;
+  const enText = lang === "en" ? englishMap?.get(String(q.id)) : undefined;
+  const loadingEnglish = lang === "en" && !englishMap;
+  const untranslated = lang === "en" && !!englishMap && !enText;
+  const tl = loadingEnglish
+    ? null
+    : (enText ?? { question: q.question_vi, options: q.options.map((o) => o.vi), explanation: q.explanation_vi });
   const lowTime = style === "timed" && remaining < 300;
 
   return (
@@ -408,16 +427,16 @@ export function QuizClient() {
       {/* Thanh trạng thái */}
       <div className="sticky top-[calc(3.75rem+env(safe-area-inset-top))] z-20 border-b border-line bg-bg/95 px-4 py-2 backdrop-blur">
         <div className="flex items-center gap-2">
-          <button onClick={exit} aria-label="Thoát" className="grid size-9 place-items-center rounded-lg bg-surface">
+          <button onClick={exit} aria-label={t("Thoát", "Exit")} className="grid size-9 place-items-center rounded-lg bg-surface">
             <X className="size-5" />
           </button>
           <div className="min-w-0 flex-1">
             <p className="truncate text-xs text-muted">
-              {phase === "review" ? "Xem lại · " : ""}
+              {phase === "review" ? t("Xem lại · ", "Review · ") : ""}
               {title}
             </p>
             <p className="text-sm font-bold">
-              Câu {idx + 1}
+              {t("Câu", "Question")} {idx + 1}
               <span className="font-normal text-muted">/{total}</span>
             </p>
           </div>
@@ -444,14 +463,17 @@ export function QuizClient() {
       {pending && phase === "doing" && answeredCount === 0 && (
         <div className="mx-4 mt-3 flex items-center gap-3 rounded-2xl border border-safety/50 bg-safety/10 px-4 py-2.5 text-sm">
           <span className="min-w-0 flex-1">
-            Bạn đang làm dở bài này (câu {pending.idx + 1}/{pending.ids.length}, đã làm {Object.keys(pending.answers).length}).
+            {t(
+              `Bạn đang làm dở bài này (câu ${pending.idx + 1}/${pending.ids.length}, đã làm ${Object.keys(pending.answers).length}).`,
+              `You have an unfinished session (question ${pending.idx + 1}/${pending.ids.length}, ${Object.keys(pending.answers).length} answered).`,
+            )}
           </span>
           <Link
             href={resumeHref(pending)}
             replace
             className="flex h-10 shrink-0 items-center rounded-xl bg-safety px-3 font-bold text-charcoal"
           >
-            Tiếp tục
+            {t("Tiếp tục", "Continue")}
           </Link>
         </div>
       )}
@@ -462,7 +484,7 @@ export function QuizClient() {
       <div className="flex min-h-[calc(100dvh-15rem)] flex-1 flex-col gap-4 px-4 pt-4 pb-4">
         {examSections && qSection && q.question_number === qSection.from && (
           <p className="rounded-xl border-l-4 border-warning bg-warning/10 px-3 py-2 text-sm font-semibold">
-            {sectionGuide(qSection)}
+            {sectionGuide(qSection, lang)}
           </p>
         )}
         <article className="rounded-2xl border border-line bg-card p-4 shadow-sm">
@@ -482,7 +504,7 @@ export function QuizClient() {
             )}
             {q.category && (
               <span className="rounded-md border border-line px-2 py-0.5 text-muted">
-                {q.category} · {subOf.get(String(q.id)) ?? categoryVi(q.category)}
+                {q.category} · {subOf.get(String(q.id)) ?? categoryName(q.category, lang)}
               </span>
             )}
             <BookmarkStar
@@ -495,19 +517,26 @@ export function QuizClient() {
           </div>
           {starHint && !user && (
             <p role="status" className="mb-2 rounded-xl bg-safety/10 px-3 py-2 text-sm">
-              Đăng nhập Google để lưu câu này và luyện lại sau.
+              {t("Đăng nhập Google để lưu câu này và luyện lại sau.", "Sign in with Google to save this question for later.")}
             </p>
           )}
           <RichText as="div" jp text={q.question_ja} className="text-[17px] font-medium" />
           <QuestionImage url={q.image_url} />
-          {vi && q.question_vi && (
-            <p className="mt-3 rounded-xl border-l-4 border-safety bg-safety/10 p-3 text-[15px] leading-relaxed">
-              🇻🇳 <RichText text={q.question_vi} />
-            </p>
+          {vi && tl?.question && (
+            <div className="mt-3 rounded-xl border-l-4 border-safety bg-safety/10 p-3 text-[15px] leading-relaxed">
+              {untranslated && <UntranslatedNote />}
+              <p>
+                {/* Nhãn chữ, không dùng emoji cờ: Windows hiện cờ thành "GB" / "VN" */}
+                <span className="mr-1.5 inline-block rounded bg-safety px-1.5 align-[1px] text-[11px] font-bold leading-[18px] text-charcoal">
+                  {enText ? "EN" : "VI"}
+                </span>
+                <RichText text={tl.question} />
+              </p>
+            </div>
           )}
         </article>
 
-        <div className="mt-auto grid grid-cols-1 gap-2.5" role="radiogroup" aria-label="Các đáp án">
+        <div className="mt-auto grid grid-cols-1 gap-2.5" role="radiogroup" aria-label={t("Các đáp án", "Answer choices")}>
           {q.options.map((opt, i) => {
             const n = i + 1;
             const isSel = selected === n;
@@ -539,8 +568,8 @@ export function QuizClient() {
                 </span>
                 <span className="min-w-0 flex-1 pt-0.5">
                   <RichText jp text={opt.ja} className="block text-[15px]" />
-                  {vi && optionViExtra(opt.ja, opt.vi) && (
-                    <RichText text={optionViExtra(opt.ja, opt.vi)} className="mt-0.5 block text-sm leading-snug text-muted" />
+                  {vi && optionViExtra(opt.ja, tl?.options[i]) && (
+                    <RichText text={optionViExtra(opt.ja, tl?.options[i])} className="mt-0.5 block text-sm leading-snug text-muted" />
                   )}
                 </span>
               </button>
@@ -557,23 +586,26 @@ export function QuizClient() {
           >
             <p className="mb-2 flex items-center gap-2 font-bold">
               {selected === undefined ? (
-                <span className="text-muted">Chưa trả lời</span>
+                <span className="text-muted">{t("Chưa trả lời", "Not answered")}</span>
               ) : selected === q.correct_answer ? (
-                <span className="text-ok">✓ Chính xác!</span>
+                <span className="text-ok">{t("✓ Chính xác!", "✓ Correct!")}</span>
               ) : (
-                <span className="text-ng">✗ Chưa đúng</span>
+                <span className="text-ng">{t("✗ Chưa đúng", "✗ Incorrect")}</span>
               )}
               <span className="ml-auto text-sm font-semibold">
-                Đáp án đúng: <span className="rounded bg-ok px-1.5 py-0.5 text-white">{q.correct_answer}</span>
+                {t("Đáp án đúng:", "Correct answer:")} <span className="rounded bg-ok px-1.5 py-0.5 text-white">{q.correct_answer}</span>
               </span>
             </p>
             <p className="mb-1 flex items-center gap-1.5 text-sm font-bold text-safety-deep dark:text-safety">
-              <Lightbulb className="size-4" /> Giải thích
+              <Lightbulb className="size-4" /> {t("Giải thích", "Explanation")}
             </p>
-            {q.explanation_vi ? (
-              <RichText as="div" text={q.explanation_vi} className="text-[15px] leading-relaxed" />
+            {untranslated && q.explanation_vi && <UntranslatedNote />}
+            {loadingEnglish ? (
+              <p className="text-[15px] text-muted">{t("Đang tải…", "Loading…")}</p>
+            ) : tl?.explanation ? (
+              <RichText as="div" text={tl.explanation} className="text-[15px] leading-relaxed" />
             ) : (
-              <p className="text-[15px] text-muted">Chưa có giải thích cho câu này.</p>
+              <p className="text-[15px] text-muted">{t("Chưa có giải thích cho câu này.", "No explanation for this question yet.")}</p>
             )}
           </div>
         )}
@@ -584,12 +616,12 @@ export function QuizClient() {
         <div className="mx-auto max-w-xl px-4 pt-2">
           <div className="mb-2 flex items-center gap-2">
             <Switch label="Furigana" sub="ふりがな" on={furigana} onChange={setFurigana} />
-            <Switch label="Tiếng Việt" icon={<Languages className="size-3.5" />} on={vi} onChange={setVi} />
+            <Switch label={t("Tiếng Việt", "English")} icon={<Languages className="size-3.5" />} on={vi} onChange={setVi} />
             {(style === "timed" || phase === "review") && (
               <button
                 type="button"
                 onClick={() => setShowGrid(true)}
-                aria-label="Danh sách câu"
+                aria-label={t("Danh sách câu", "Question list")}
                 className="ml-auto grid size-9 place-items-center rounded-lg border border-line bg-card"
               >
                 <Grid3x3 className="size-4" />
@@ -601,7 +633,7 @@ export function QuizClient() {
               type="button"
               onClick={() => goTo(idx - 1)}
               disabled={idx === 0}
-              aria-label="Câu trước"
+              aria-label={t("Câu trước", "Previous question")}
               className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-line bg-card disabled:opacity-40"
             >
               <ChevronLeft className="size-6" />
@@ -609,41 +641,48 @@ export function QuizClient() {
             {phase === "review" ? (
               isLast ? (
                 <MainBtn onClick={() => setPhase("result")} icon={<Trophy className="size-5" />}>
-                  Về kết quả
+                  {t("Về kết quả", "Back to results")}
                 </MainBtn>
               ) : (
                 <MainBtn onClick={() => goTo(idx + 1)} icon={<ChevronRight className="size-5" />}>
-                  Câu tiếp
+                  {t("Câu tiếp", "Next")}
                 </MainBtn>
               )
             ) : style === "practice" ? (
               isLast ? (
                 <MainBtn onClick={submit} disabled={selected === undefined} icon={<Flag className="size-5" />}>
-                  Xem kết quả
+                  {t("Xem kết quả", "See results")}
                 </MainBtn>
               ) : (
                 <MainBtn onClick={() => goTo(idx + 1)} muted={selected === undefined} icon={<ChevronRight className="size-5" />}>
-                  {selected === undefined ? "Bỏ qua" : "Câu tiếp"}
+                  {selected === undefined ? t("Bỏ qua", "Skip") : t("Câu tiếp", "Next")}
                 </MainBtn>
               )
             ) : (
               <>
                 {!isLast && (
                   <MainBtn onClick={() => goTo(idx + 1)} icon={<ChevronRight className="size-5" />}>
-                    Câu tiếp
+                    {t("Câu tiếp", "Next")}
                   </MainBtn>
                 )}
                 <button
                   type="button"
                   onClick={() => {
                     const left = total - answeredCount;
-                    if (confirm(left ? `Còn ${left} câu chưa làm. Nộp bài?` : "Nộp bài và chấm điểm?")) submit();
+                    if (
+                      confirm(
+                        left
+                          ? t(`Còn ${left} câu chưa làm. Nộp bài?`, `${plural(left, "question")} unanswered. Submit anyway?`)
+                          : t("Nộp bài và chấm điểm?", "Submit and see your score?"),
+                      )
+                    )
+                      submit();
                   }}
                   className={`flex h-14 items-center justify-center gap-2 rounded-2xl bg-warning px-4 font-bold text-white active:scale-[0.98] ${
                     isLast ? "flex-1 text-lg" : ""
                   }`}
                 >
-                  <Send className="size-5" /> Nộp
+                  <Send className="size-5" /> {t("Nộp", "Submit")}
                 </button>
               </>
             )}
@@ -668,6 +707,11 @@ export function QuizClient() {
 }
 
 /* ---------------- Thành phần phụ ---------------- */
+
+/** Đang dùng tiếng Anh nhưng câu này chưa có bản dịch → nội dung bên dưới là tiếng Việt. */
+function UntranslatedNote() {
+  return <p className="mb-1 text-xs font-semibold text-muted">No English translation yet — showing Vietnamese.</p>;
+}
 
 function MainBtn({
   children,
@@ -751,6 +795,7 @@ function QuestionGrid({
   onPick: (i: number) => void;
   onClose: () => void;
 }) {
+  const { t } = useLang();
   const cell = (i: number) => {
     const a = answers[i];
     let cls = "border-line bg-surface";
@@ -777,12 +822,12 @@ function QuestionGrid({
 
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true">
-      <button className="absolute inset-0 bg-black/50" aria-label="Đóng" onClick={onClose} />
+      <button className="absolute inset-0 bg-black/50" aria-label={t("Đóng", "Close")} onClick={onClose} />
       <div className="animate-sheet relative max-h-[75dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
         <div className="mb-3 flex items-center justify-between">
-          <h2 className="font-bold">Danh sách câu</h2>
+          <h2 className="font-bold">{t("Danh sách câu", "Question list")}</h2>
           <span className="text-sm text-muted">
-            Đã làm {Object.keys(answers).length}/{total}
+            {t("Đã làm", "Answered")} {Object.keys(answers).length}/{total}
           </span>
         </div>
         {groups.map(({ s, idxs }) => {
@@ -797,7 +842,9 @@ function QuestionGrid({
                 </span>
                 <span className="text-muted">{sectionRange(s)}</span>
                 <span className={`ml-auto font-semibold tabular-nums ${over ? "text-warning" : done >= need ? "text-ok" : "text-muted"}`}>
-                  {over ? `Làm quá: ${done}/${need} — bị trừ điểm` : `Đã làm ${done}/${need}`}
+                  {over
+                    ? t(`Làm quá: ${done}/${need} — bị trừ điểm`, `Too many: ${done}/${need} — points deducted`)
+                    : t(`Đã làm ${done}/${need}`, `Answered ${done}/${need}`)}
                 </span>
               </p>
               <div className="grid grid-cols-6 gap-2 sm:grid-cols-8">{idxs.map(cell)}</div>
@@ -812,12 +859,16 @@ function QuestionGrid({
 
 /** Điểm từng nhóm 必須 / 選択 khi chấm như thi thật. */
 function ExamScoreCard({ s, rawCorrect, answered, total }: { s: ExamScore; rawCorrect: number; answered: number; total: number }) {
+  const { t } = useLang();
   const anyOver = s.sections.some((r) => r.over);
   return (
     <section className="rounded-2xl border border-line bg-card p-4 shadow-sm">
-      <h2 className="font-bold">Điểm theo từng nhóm</h2>
+      <h2 className="font-bold">{t("Điểm theo từng nhóm", "Score by section")}</h2>
       <p className="mt-0.5 text-xs text-muted">
-        必須 tính mọi câu · 選択 chỉ tính số câu được chọn (theo thứ tự câu đã làm)
+        {t(
+          "必須 tính mọi câu · 選択 chỉ tính số câu được chọn (theo thứ tự câu đã làm)",
+          "必須: every question counts · 選択: only the allowed number counts (in question order)",
+        )}
       </p>
       <ul className="mt-3 flex flex-col gap-2">
         {s.sections.map((r) => (
@@ -833,20 +884,29 @@ function ExamScoreCard({ s, rawCorrect, answered, total }: { s: ExamScore; rawCo
             <span className="shrink-0 tabular-nums">
               <span className="font-bold">{r.correct}</span>
               <span className="text-muted">/{r.need}</span>
-              {r.answered < r.need && <span className="ml-1 text-xs text-muted">(bỏ trống {r.need - r.answered})</span>}
-              {r.over && <span className="ml-1 text-xs font-bold text-warning">(làm {r.answered} câu)</span>}
+              {r.answered < r.need && <span className="ml-1 text-xs text-muted">
+                  ({t("bỏ trống", "blank:")} {r.need - r.answered})
+                </span>}
+              {r.over && <span className="ml-1 text-xs font-bold text-warning">
+                  ({t(`làm ${r.answered} câu`, `${r.answered} answered`)})
+                </span>}
             </span>
           </li>
         ))}
       </ul>
       {anyOver && (
         <p className="mt-3 rounded-xl border-l-4 border-warning bg-warning/10 px-3 py-2 text-xs leading-relaxed">
-          Có nhóm 選択 làm quá số câu cho phép. Ở đây chỉ tính các câu đầu tiên đến đủ số câu; khi thi thật, làm quá sẽ
-          bị trừ điểm (減点).
+          {t(
+            "Có nhóm 選択 làm quá số câu cho phép. Ở đây chỉ tính các câu đầu tiên đến đủ số câu; khi thi thật, làm quá sẽ bị trừ điểm (減点).",
+            "You answered too many questions in a 選択 section. Only the first ones up to the limit count here; in the real exam, points are deducted (減点).",
+          )}
         </p>
       )}
       <p className="mt-3 text-xs text-muted">
-        Tổng cộng: đúng {rawCorrect}/{answered} câu đã làm (đề có {total} câu).
+        {t(
+          `Tổng cộng: đúng ${rawCorrect}/${answered} câu đã làm (đề có ${total} câu).`,
+          `Overall: ${rawCorrect} correct out of ${answered} answered (${total} questions in the exam).`,
+        )}
       </p>
     </section>
   );
@@ -871,6 +931,7 @@ function ResultView({
   onReview: (i: number) => void;
   onRetry: () => void;
 }) {
+  const { t } = useLang();
   // Cả một đề: điểm như thi thật (mẫu số = số câu phải làm). Bộ câu khác: đúng / tổng số câu.
   const shown = examScore ? examScore.score : score;
   const total = examScore ? examScore.max : questions.length;
@@ -893,13 +954,17 @@ function ResultView({
           <span className="text-2xl opacity-60">/{total}</span>
         </p>
         <p className="text-lg font-bold">
-          {pct}% · {passed ? "ĐẠT 🎉" : "Chưa đạt — cố lên! 💪"}
+          {pct}% · {passed ? t("ĐẠT 🎉", "PASSED 🎉") : t("Chưa đạt — cố lên! 💪", "Not yet — keep going! 💪")}
         </p>
         <p className="mt-1 text-xs opacity-70">
           {examScore
-            ? `Chấm như thi thật: mốc đỗ ${examScore.passMark}/${examScore.max} câu (60%)`
-            : "Mốc đỗ tham khảo: 60% số câu"}{" "}
-          · Chế độ {style === "timed" ? "Thi thử bấm giờ" : "Luyện từng câu"}
+            ? t(
+                `Chấm như thi thật: mốc đỗ ${examScore.passMark}/${examScore.max} câu (60%)`,
+                `Scored like the real exam: pass mark ${examScore.passMark}/${examScore.max} (60%)`,
+              )
+            : t("Mốc đỗ tham khảo: 60% số câu", "Reference pass mark: 60%")}{" "}
+          · {t("Chế độ ", "")}
+          {style === "timed" ? t("Thi thử bấm giờ", "Timed mock exam") : t("Luyện từng câu", "Practice")}
         </p>
       </section>
 
@@ -910,16 +975,16 @@ function ResultView({
           onClick={onRetry}
           className="flex h-14 items-center justify-center gap-2 rounded-2xl border border-line bg-card font-bold active:scale-[0.98]"
         >
-          <RotateCcw className="size-5" /> Làm lại
+          <RotateCcw className="size-5" /> {t("Làm lại", "Retry")}
         </button>
         <Link href="/" className="flex h-14 items-center justify-center rounded-2xl bg-safety font-bold text-charcoal active:scale-[0.98]">
-          Trang chủ
+          {t("Trang chủ", "Home")}
         </Link>
       </div>
 
       <LoginNudge />
 
-      <h2 className="mt-2 text-sm font-bold tracking-wider text-muted uppercase">Xem lại từng câu</h2>
+      <h2 className="mt-2 text-sm font-bold tracking-wider text-muted uppercase">{t("Xem lại từng câu", "Review each question")}</h2>
       <ul className="grid grid-cols-1 gap-2 pb-8">
         {questions.map((qq, i) => {
           const a = answers[i];
@@ -939,7 +1004,8 @@ function ResultView({
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block text-xs text-muted">
-                    Câu {i + 1} · Bạn chọn {a ?? "—"} · Đáp án {qq.correct_answer}
+                    {t("Câu", "Question")} {i + 1} · {t("Bạn chọn", "You chose")} {a ?? "—"} · {t("Đáp án", "Answer")}{" "}
+                    {qq.correct_answer}
                   </span>
                   <span className="line-clamp-2 text-sm">{toPlainText(qq.question_ja)}</span>
                 </span>
@@ -955,13 +1021,14 @@ function ResultView({
 
 /** Nút ⭐ lưu câu: vùng chạm 48px, phần thừa chồng lên lề thẻ để không làm cao dòng nhãn. */
 function BookmarkStar({ saved, onToggle }: { saved: boolean; onToggle: () => void }) {
+  const { t } = useLang();
   return (
     <button
       type="button"
       onClick={onToggle}
       aria-pressed={saved}
-      aria-label={saved ? "Bỏ lưu câu này" : "Lưu câu này"}
-      title={saved ? "Bỏ lưu" : "Lưu câu"}
+      aria-label={saved ? t("Bỏ lưu câu này", "Unsave this question") : t("Lưu câu này", "Save this question")}
+      title={saved ? t("Bỏ lưu", "Unsave") : t("Lưu câu", "Save")}
       className="-my-3 -mr-3 ml-auto grid size-12 shrink-0 place-items-center rounded-xl transition active:scale-90"
     >
       <Star className={`size-6 ${saved ? "fill-safety text-safety" : "text-muted"}`} strokeWidth={2.2} />

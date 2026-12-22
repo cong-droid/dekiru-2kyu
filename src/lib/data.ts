@@ -1,6 +1,7 @@
 import { getSupabase } from "./supabase";
-import { SAMPLE_EXAM, SAMPLE_QUESTIONS } from "./sampleData";
-import type { Exam, Id, Question, QuizOption } from "./types";
+import { tr } from "./i18n";
+import { SAMPLE_EN, SAMPLE_EXAM, SAMPLE_QUESTIONS } from "./sampleData";
+import type { EnglishText, Exam, Id, Question, QuizOption } from "./types";
 
 const EXAM_COLUMNS = "id, title, year_label, total_questions, time_limit_minutes, order_index";
 const Q_COLUMNS =
@@ -102,7 +103,7 @@ export async function fetchExams(): Promise<Loaded<Exam[]>> {
       .order("order_index", { ascending: true, nullsFirst: false })
       .order("year_label", { ascending: false });
     if (error) throw error;
-    if (!data?.length) return { data: [SAMPLE_EXAM], demo: true, error: "Bảng exams đang trống." };
+    if (!data?.length) return { data: [SAMPLE_EXAM], demo: true, error: tr("Bảng exams đang trống.", "The exams table is empty.") };
     return { data: data as Exam[], demo: false };
   } catch (e) {
     return { data: [SAMPLE_EXAM], demo: true, error: errMsg(e) };
@@ -134,7 +135,7 @@ async function runQuestionQuery(
     const rows = (data as Record<string, unknown>[]) ?? [];
     if (!rows.length) {
       const fb = fallback();
-      return fb.length ? { data: fb, demo: true, error: "Chưa có câu hỏi trong Supabase." } : { data: [], demo: false };
+      return fb.length ? { data: fb, demo: true, error: tr("Chưa có câu hỏi trong Supabase.", "No questions in Supabase yet.") } : { data: [], demo: false };
     }
     return { data: rows.map(normalizeQuestion), demo: false };
   } catch (e) {
@@ -206,6 +207,52 @@ export async function fetchQuestionSubcategories(ids: Id[]): Promise<Map<string,
   return out;
 }
 
+/** DB chưa có cột tiếng Anh → khỏi hỏi lại trong phiên này. */
+let englishMissing = false;
+
+/**
+ * id câu → bản tiếng Anh, đọc từ các cột questions.question_en / options_en (mảng chuỗi) / explanation_en.
+ * Tách khỏi truy vấn chính để app vẫn chạy khi DB chưa có cột và người dùng tiếng Việt không phải tải thêm.
+ * Câu chưa dịch thì không có trong bảng → giao diện hiện bản tiếng Việt kèm ghi chú.
+ */
+export async function fetchEnglishTexts(ids: Id[]): Promise<Map<string, EnglishText>> {
+  const out = new Map<string, EnglishText>();
+  const real: Id[] = [];
+  for (const id of ids) {
+    const s = SAMPLE_EN[String(id)];
+    if (s) out.set(String(id), s);
+    else real.push(id);
+  }
+  if (!real.length || englishMissing) return out;
+  const CHUNK = 150;
+  try {
+    const sb = getSupabase();
+    const results = await Promise.all(
+      Array.from({ length: Math.ceil(real.length / CHUNK) }, (_, i) =>
+        sb
+          .from("questions")
+          .select("id, question_en, options_en, explanation_en")
+          .in("id", real.slice(i * CHUNK, (i + 1) * CHUNK) as string[]),
+      ),
+    );
+    for (const { data, error } of results) {
+      if (error) {
+        if (error.code === "42703") englishMissing = true; // undefined_column
+        throw error;
+      }
+      for (const r of (data ?? []) as Record<string, unknown>[]) {
+        const question = str(r.question_en);
+        const explanation = str(r.explanation_en);
+        if (!question || !explanation || !Array.isArray(r.options_en)) continue;
+        out.set(String(r.id), { question, explanation, options: r.options_en.map((o) => str(o) ?? "") });
+      }
+    }
+  } catch {
+    /* chưa có cột tiếng Anh / mất mạng → dùng bản tiếng Việt */
+  }
+  return out;
+}
+
 export function fetchQuestionsByIds(ids: Id[]) {
   const sample = SAMPLE_QUESTIONS.filter((s) => ids.some((i) => String(i) === String(s.id)));
   const real = ids.filter((i) => !SAMPLE_QUESTIONS.some((s) => String(s.id) === String(i)));
@@ -230,7 +277,7 @@ export async function fetchRandomQuestions(n = 10): Promise<Loaded<Question[]>> 
     const { data, error } = await getSupabase().from("questions").select("id").limit(5000);
     if (error) throw error;
     const ids = shuffle((data ?? []).map((r) => r.id as Id)).slice(0, n);
-    if (!ids.length) return { data: shuffle(SAMPLE_QUESTIONS), demo: true, error: "Chưa có câu hỏi trong Supabase." };
+    if (!ids.length) return { data: shuffle(SAMPLE_QUESTIONS), demo: true, error: tr("Chưa có câu hỏi trong Supabase.", "No questions in Supabase yet.") };
     const res = await fetchQuestionsByIds(ids);
     return { ...res, data: shuffle(res.data) };
   } catch (e) {
@@ -288,7 +335,7 @@ export async function fetchCategoryCounts(keys: string[]): Promise<Loaded<Record
     const err = results.find((r) => r.error)?.error;
     if (err) throw err;
     const counts = Object.fromEntries(keys.map((k, i) => [k, results[i].count ?? 0]));
-    if (Object.values(counts).every((c) => c === 0)) throw new Error("Chưa có câu hỏi trong Supabase.");
+    if (Object.values(counts).every((c) => c === 0)) throw new Error(tr("Chưa có câu hỏi trong Supabase.", "No questions in Supabase yet."));
     return { data: counts, demo: false };
   } catch (e) {
     const counts = Object.fromEntries(keys.map((k) => [k, SAMPLE_QUESTIONS.filter((s) => s.category === k).length]));

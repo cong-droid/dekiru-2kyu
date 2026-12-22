@@ -62,8 +62,9 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-// Đặt class dark/light trước khi vẽ trang để không bị nháy màu
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;var e=document.documentElement;e.classList.toggle('dark',d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',d?'#111827':'#F9FAFB');}catch(_){}})();`;
+// Đặt class dark/light trước khi vẽ trang để không bị nháy màu.
+// Đã chọn tiếng Anh: HTML tĩnh là tiếng Việt → ẩn tới khi React vẽ lại (LangToggle bỏ data-lang-wait; quá 2 giây tự hiện).
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;var e=document.documentElement;e.classList.toggle('dark',d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',d?'#111827':'#F9FAFB');if(localStorage.getItem('dekiru.lang')==='en'){e.lang='en';e.setAttribute('data-lang-wait','');setTimeout(function(){e.removeAttribute('data-lang-wait')},2000);}}catch(_){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

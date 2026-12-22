@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { Moon, Sun } from "lucide-react";
+import { useLang } from "@/lib/i18n";
 
 function subscribe(cb: () => void) {
   const mo = new MutationObserver(cb);
@@ -12,6 +13,7 @@ function subscribe(cb: () => void) {
 const isDark = () => document.documentElement.classList.contains("dark");
 
 export function ThemeToggle() {
+  const { t } = useLang();
   const dark = useSyncExternalStore(subscribe, isDark, () => true);
 
   const toggle = () => {
@@ -27,8 +29,8 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label={dark ? "Chuyển sang chế độ Sáng" : "Chuyển sang chế độ Tối"}
-      title={dark ? "Chế độ Sáng" : "Chế độ Tối"}
+      aria-label={dark ? t("Chuyển sang chế độ Sáng", "Switch to light mode") : t("Chuyển sang chế độ Tối", "Switch to dark mode")}
+      title={dark ? t("Chế độ Sáng", "Light mode") : t("Chế độ Tối", "Dark mode")}
       className="grid size-10 shrink-0 place-items-center rounded-xl border border-line bg-card text-fg transition active:scale-95"
     >
       {dark ? <Sun className="size-5 text-safety" /> : <Moon className="size-5 text-charcoal" />}

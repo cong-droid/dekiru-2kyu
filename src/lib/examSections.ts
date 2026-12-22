@@ -1,3 +1,5 @@
+import type { Lang } from "./i18n";
+
 /**
  * Cách chia 必須 / 選択 của từng đề, đọc từ trang 1 (【注意】) PDF đề gốc trong `2KYU ĐỀ THI/`.
  * Đề mới: đọc trang 1 rồi thêm dòng vào BY_YEAR (khoá = exams.year_label). Không đoán.
@@ -80,7 +82,12 @@ export function sectionTag(s: ExamSection) {
 const range = (s: ExamSection) => `No.${s.from}–${s.to}`;
 
 /** Dòng hướng dẫn khi vào câu đầu của nhóm. */
-export function sectionGuide(s: ExamSection) {
+export function sectionGuide(s: ExamSection, lang: Lang) {
+  if (lang === "en") {
+    return s.required
+      ? `${range(s)}: 必須 (required) — answer all ${sectionSize(s)} questions${s.name ? ` (${s.name})` : ""}.`
+      : `${range(s)}: 選択 (elective) — answer only ${s.pick} of ${sectionSize(s)} questions (points are deducted if you answer ${(s.pick ?? 0) + 1} or more).`;
+  }
   if (s.required) {
     return `${range(s)}: 必須 — làm hết ${sectionSize(s)} câu${s.name ? ` (${s.name})` : ""}.`;
   }

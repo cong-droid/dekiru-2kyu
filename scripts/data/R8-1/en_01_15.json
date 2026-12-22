@@ -1,0 +1,167 @@
+[
+  {
+    "no": 1,
+    "question_en": "Using the symbols in the schematic diagram of soil composition, which formula correctly gives the degree of saturation $S_r$?",
+    "options_en": [
+      "$S_r = \\frac{V_w}{V_v} \\times 100$ (volume of water / volume of voids)",
+      "$S_r = \\frac{m_w}{m_s} \\times 100$ (mass of water / mass of soil particles)",
+      "$S_r = \\frac{V_v}{V} \\times 100$ (volume of voids / total volume)",
+      "$S_r = \\frac{m_s}{V_s} \\times 100$ (mass of soil particles / volume of soil particles)"
+    ],
+    "explanation_en": "Correct answer: (1).\nThe degree of saturation $S_r$ is the percentage of the void volume $V_v$ (= $V_a + V_w$) that is filled with water: $S_r = \\frac{V_w}{V_v} \\times 100$ (%). $S_r = 100\\%$ means fully saturated soil; $S_r = 0\\%$ means completely dry soil.\n(2) Wrong: $\\frac{m_w}{m_s} \\times 100$ is the water content $w$ (含水比), which is based on mass, not the degree of saturation.\n(3) Wrong: $\\frac{V_v}{V} \\times 100$ is the porosity $n$ (間隙率).\n(4) Wrong: $\\frac{m_s}{V_s}$ is the density of soil particles $\\rho_s$ (土粒子の密度), in $\\text{g/cm}^3$, and is not multiplied by 100.\nVocabulary:\n• 飽和度 (ほうわど): Degree of saturation\n• 間隙 (かんげき): Voids, pores\n• 含水比 (がんすいひ): Water content\n• 間隙率 (かんげきりつ): Porosity\n• 土粒子 (どりゅうし): Soil particle"
+  },
+  {
+    "no": 2,
+    "question_en": "Which combination of words correctly fills blanks イ to ニ in the following text about the grain size accumulation curve of soil?\n・A soil like curve ①, with a gentle slope, contains particles over a wide range of sizes. Smaller particles fill the voids between larger ones, so a high density can be obtained. The grain size distribution is therefore [イ].\n・A soil like curve ②, with a steep curve over a narrow range of sizes, has uniform particles whose voids are hard to fill. The grain size distribution is therefore [ロ].\n・The uniformity coefficient $U_c$ shows the slope of the curve and is given by $U_c = \\frac{D_{60}}{D_{10}}$. The [ハ] this value is, the wider the range of particle sizes; the [ニ] it is, the more uniform the particle size.",
+    "options_en": [
+      "イ: good　ロ: poor　ハ: larger　ニ: smaller",
+      "イ: poor　ロ: good　ハ: smaller　ニ: larger",
+      "イ: poor　ロ: good　ハ: larger　ニ: smaller",
+      "イ: good　ロ: poor　ハ: smaller　ニ: larger"
+    ],
+    "explanation_en": "Correct answer: (1).\n・(イ) Curve ① is gentle: particle sizes are widely spread and small grains fill the voids between large ones → easy to compact, high density → GOOD grading (よい).\n・(ロ) Curve ② is steep: particle sizes are uniform and the voids are hard to fill → POOR grading (悪い).\n・(ハ)(ニ) $U_c = \\frac{D_{60}}{D_{10}}$ ($D_{60}$, $D_{10}$: particle sizes at 60% and 10% passing). The LARGER $U_c$ is, the wider the range of sizes (大きい); the SMALLER it is, the more uniform the sizes (小さい). In general, $U_c \\geq 10$ is regarded as well graded.\n(2), (3) Wrong: they reverse good and poor for curves ① and ②. (2), (4) Wrong: they reverse the meaning of a large and small $U_c$.\nVocabulary:\n• 粒径加積曲線 (りゅうけいかせききょくせん): Grain size accumulation curve\n• 粒度分布 (りゅうどぶんぷ): Grain size distribution, grading\n• 均等係数 (きんとうけいすう): Uniformity coefficient\n• 間隙 (かんげき): Voids\n• 締固め (しめかため): Compaction"
+  },
+  {
+    "no": 3,
+    "question_en": "Which bending moment diagram is appropriate when a uniformly distributed load $w$ acts on the simple beam shown below?\nIgnore the self-weight of the beam.",
+    "options_en": [
+      "Figure (1): straight-line diagram, positive (+) at end A and negative (−) at end B",
+      "Figure (2): bent-line diagram, negative (−) at both ends and positive (+) at midspan",
+      "Figure (3): trapezoidal diagram, positive (+), zero at both supports",
+      "Figure (4): parabolic diagram, positive (+), maximum at midspan"
+    ],
+    "explanation_en": "Correct answer: (4).\nFor a simple beam of span $L$ under a uniformly distributed load $w$, the support reactions are $R_A = R_B = \\frac{wL}{2}$. The moment at distance $x$ from A is $M(x) = \\frac{wL}{2}x - \\frac{w x^2}{2}$ → a quadratic function (parabola), with $M = 0$ at both supports and a maximum at midspan of $M_{max} = \\frac{wL^2}{8}$. The sign is positive (tension on the bottom side).\n(1) Wrong: the moment is not zero at supports A and B and it changes sign, which contradicts the pin and roller supports of a simple beam (M = 0).\n(2) Wrong: negative moments at both ends are typical of a beam fixed at both ends, not a simple beam; also, a bent straight line is not a parabola.\n(3) Wrong: a trapezoidal diagram (straight lines) belongs to a beam under two symmetrical concentrated loads; a uniformly distributed load gives a curve.\nVocabulary:\n• 単純梁 (たんじゅんばり): Simple beam\n• 等分布荷重 (とうぶんぷかじゅう): Uniformly distributed load\n• 曲げモーメント図 (まげモーメントず): Bending moment diagram\n• 反力 (はんりょく): Reaction force\n• 放物線 (ほうぶつせん): Parabola"
+  },
+  {
+    "no": 4,
+    "question_en": "When the seesaw in the figure below is balanced, which value of the load $P_1$ at the point of action is correct?",
+    "options_en": [
+      "$P_1 = 15$ kN",
+      "$P_1 = 20$ kN",
+      "$P_1 = 25$ kN",
+      "$P_1 = 30$ kN"
+    ],
+    "explanation_en": "Correct answer: (2).\nStep 1: Read the figure. $P_1$ is 2 m to the left of the fulcrum (支点); $P_2 = 10$ kN is 2 m to the right; $P_3 = 5$ kN is 2 + 2 = 4 m to the right.\nStep 2: Moment equilibrium about the fulcrum: counterclockwise moment = clockwise moment.\n$P_1 \\times 2 = P_2 \\times 2 + P_3 \\times 4$\nStep 3: Substitute the values: $P_1 \\times 2 = 10 \\times 2 + 5 \\times 4 = 20 + 20 = 40$ (kN·m) → $P_1 = \\frac{40}{2} = 20$ kN.\n(1) 15 kN: the moment is 30 kN·m < 40 kN·m, so the right side goes down. (3) 25 kN and (4) 30 kN: the moments are 50 and 60 kN·m > 40 kN·m, so the left side goes down → not balanced.\nVocabulary:\n• 釣り合い (つりあい): Balance, equilibrium\n• 支点 (してん): Fulcrum, support\n• 作用点 (さようてん): Point of action\n• 力点 (りきてん): Point of effort\n• モーメント: Moment"
+  },
+  {
+    "no": 5,
+    "question_en": "When the velocity of the water passing through the steady-flow pipe shown below is $v_1 = 3.0$ m/s, which value of $v_2$ is correct?\nIgnore the energy loss due to the enlargement of the section.",
+    "options_en": [
+      "$v_2 = 0.16$ m/s",
+      "$v_2 = 0.32$ m/s",
+      "$v_2 = 0.60$ m/s",
+      "$v_2 = 0.75$ m/s"
+    ],
+    "explanation_en": "Correct answer: (4).\nStep 1: In steady flow the discharge is constant (continuity equation): $Q = A_1 v_1 = A_2 v_2$.\nStep 2: For a circular section $A = \\frac{\\pi D^2}{4}$, so $\\frac{A_1}{A_2} = \\left(\\frac{D_1}{D_2}\\right)^2 = \\left(\\frac{10}{20}\\right)^2 = \\frac{1}{4}$.\nStep 3: $v_2 = v_1 \\times \\frac{A_1}{A_2} = 3.0 \\times \\frac{1}{4} = 0.75$ m/s.\n(1) 0.16 m/s, (2) 0.32 m/s and (3) 0.60 m/s are all wrong: they do not match the calculation. A common mistake is to use the diameter ratio $\\frac{10}{20}$ (→ 1.5 m/s) instead of the area ratio (diameter squared).\nVocabulary:\n• 定常流 (ていじょうりゅう): Steady flow\n• 流速 (りゅうそく): Flow velocity\n• 流量 (りゅうりょう): Discharge, flow rate\n• 断面積 (だんめんせき): Cross-sectional area\n• 連続の式 (れんぞくのしき): Continuity equation"
+  },
+  {
+    "no": 6,
+    "question_en": "Which of the following statements about construction machinery used for earthworks is NOT appropriate?",
+    "options_en": [
+      "A backhoe is suitable for excavating below the level of the machine.",
+      "A loading shovel is suitable for excavating above the level of the machine.",
+      "A road roller can change the ground contact pressure of its tires.",
+      "A vibratory roller can compact with more than its own weight thanks to the exciting force generated by its vibration mechanism."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: the machine whose ground contact pressure can be changed, by adjusting tire pressure and ballast (バラスト), is the pneumatic tire roller (タイヤローラ). A road roller (ロードローラ: macadam or tandem type) has steel drums, not tires.\n(1) Correct: a backhoe's bucket faces the machine and digs by pulling → suited to digging below the machine (foundations, trenches).\n(2) Correct: a loading shovel's bucket faces forward and digs by pushing upward → suited to digging above the machine (cut slopes, quarrying).\n(4) Correct: a vibratory roller uses an exciting force, so it compacts more strongly than its weight alone would; it is effective on sandy soil and graded crushed stone.\nVocabulary:\n• 掘削 (くっさく): Excavation\n• 転圧 (てんあつ): Rolling compaction\n• 接地圧 (せっちあつ): Ground contact pressure\n• 起振力 (きしんりょく): Exciting (vibrating) force\n• 自重 (じじゅう): Self-weight"
+  },
+  {
+    "no": 7,
+    "question_en": "Which combination of soil \"Test name\" and \"Use of test results\" is NOT appropriate?\n[Test name] [Use of test results]",
+    "options_en": [
+      "CBR test … Design of asphalt pavement",
+      "Soil permeability test … Assessment of ground liquefaction",
+      "Soil consolidation test … Estimation of settlement of cohesive ground",
+      "Soil compaction test using a rammer … Compaction control of embankments"
+    ],
+    "explanation_en": "(2) is the combination that is NOT appropriate.\n(2) Wrong: the permeability test (透水試験) gives the coefficient of permeability $k$, used to evaluate how easily water passes through the soil, calculate inflow into excavations and design groundwater lowering. Liquefaction assessment (液状化の判定) uses the grain size test (粒度試験) and the N-value from the standard penetration test (標準貫入試験).\n(1) Correct: the CBR of the subgrade (設計CBR) is used to determine the thickness of asphalt pavement layers.\n(3) Correct: the consolidation test gives the compression index and coefficient of consolidation → used to estimate the amount and time of settlement of cohesive (clay) ground.\n(4) Correct: the compaction test gives the maximum dry density and optimum water content → the reference for density control during embankment construction.\nVocabulary:\n• 透水試験 (とうすいしけん): Permeability test\n• 液状化 (えきじょうか): Liquefaction\n• 圧密試験 (あつみつしけん): Consolidation test\n• 沈下量 (ちんかりょう): Amount of settlement\n• 締固め (しめかため): Compaction"
+  },
+  {
+    "no": 8,
+    "question_en": "Which of the following statements about road embankment construction is appropriate?",
+    "options_en": [
+      "For the subgrade (路床), the finished thickness of one layer after compaction is generally 30 cm or less.",
+      "For the embankment body (路体), the finished thickness of one layer after compaction is generally 50 cm or less.",
+      "In embankment construction, the fill material is spread horizontally and compacted evenly.",
+      "When the natural water content of the fill material is outside the range of the placement water content, its grading must be adjusted."
+    ],
+    "explanation_en": "(3) is the appropriate statement.\n(3) Correct: fill must be spread in horizontal layers of even thickness and compacted uniformly so that the embankment is evenly dense and differential settlement is avoided.\n(1) Wrong: for the subgrade (路床), the finished thickness of one layer is generally 20 cm or less (not 30 cm).\n(2) Wrong: for the embankment body (路体), the finished thickness of one layer is generally 30 cm or less (not 50 cm).\n(4) Wrong: when the natural water content is outside the placement range, the WATER CONTENT must be adjusted (含水比調整): aerate and dry the soil (ばっ気乾燥) if it is too wet, or sprinkle water (散水) if it is too dry. Adjusting the grading is not the remedy.\nVocabulary:\n• 盛土 (もりど): Embankment, fill\n• 路床 (ろしょう): Subgrade (about 1 m of soil directly below the pavement)\n• 路体 (ろたい): Embankment body (the part below the subgrade)\n• 敷き均し (しきならし): Spreading and leveling\n• 含水比 (がんすいひ): Water content"
+  },
+  {
+    "no": 9,
+    "question_en": "Which of the following statements about improvement methods for soft ground is NOT appropriate?",
+    "options_en": [
+      "Surface treatment methods include the sand mat method, in which lime or cement is mixed into the surface layer.",
+      "Replacement methods include the excavation and replacement method, in which soft ground is excavated and replaced with good-quality material.",
+      "Dewatering methods include the deep well method, in which water is drained using submersible pumps, etc.",
+      "Solidification methods include the deep mixing method, in which a stabilizer and soft soil are mixed in the ground."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: the sand mat method (サンドマット工法) spreads a layer of sand about 0.5–1.2 m thick over soft ground to act as an upper drainage layer and let construction machines travel. Mixing lime or cement into the surface soil is the surface mixing method (表層混合処理工法).\n(2) Correct: the excavation and replacement method (掘削置換工法) removes the soft soil and replaces it with good-quality material.\n(3) Correct: the deep well method (ディープウェル工法) pumps water from wells with submersible pumps to lower the groundwater level, which raises the effective stress and promotes consolidation.\n(4) Correct: the deep mixing method (深層混合処理工法) mixes a stabilizer (cement, lime) with soft soil in the ground to form columns or blocks of improved soil.\nVocabulary:\n• 軟弱地盤 (なんじゃくじばん): Soft ground\n• 表層処理工法 (ひょうそうしょりこうほう): Surface treatment method\n• 置換工法 (ちかんこうほう): Replacement method\n• 脱水工法 (だっすいこうほう): Dewatering method\n• 固結工法 (こけつこうほう): Solidification method"
+  },
+  {
+    "no": 10,
+    "question_en": "Which concrete admixture evenly produces a large number of fine, independent air bubbles in concrete?",
+    "options_en": [
+      "Water-reducing agent",
+      "Shrinkage-reducing agent",
+      "Air-entraining (AE) agent",
+      "Superplasticizer (flowing agent)"
+    ],
+    "explanation_en": "(3) is the appropriate answer.\n(3) Correct: an AE agent (AE剤) evenly produces many tiny independent bubbles (エントレインドエア). They act like small ball bearings, improving workability (ワーカビリティー) and greatly increasing resistance to freezing and thawing (凍結融解抵抗性).\n(1) Wrong: a water-reducing agent (減水剤) disperses cement particles so that less mixing water is needed for the same slump; its purpose is not to create air bubbles.\n(2) Wrong: a shrinkage-reducing agent (収縮低減剤) lowers the surface tension of the pore water to reduce drying shrinkage and limit cracking.\n(4) Wrong: a superplasticizer (流動化剤) is added to already mixed concrete to temporarily increase its fluidity (slump).\nVocabulary:\n• 混和剤 (こんわざい): (Chemical) admixture\n• 気泡 (きほう): Air bubble\n• 減水剤 (げんすいざい): Water-reducing agent\n• 収縮 (しゅうしゅく): Shrinkage\n• 流動化剤 (りゅうどうかざい): Superplasticizer"
+  },
+  {
+    "no": 11,
+    "question_en": "Which of the following statements about placing concrete is appropriate?",
+    "options_en": [
+      "Placed concrete is moved sideways within the formwork.",
+      "Before placing, check the arrangement of reinforcement and formwork, cleanliness, etc.",
+      "The height from the outlet of the pump pipe, etc. to the placing surface is 2.0 m or less.",
+      "When placing in two or more layers, the height of each layer is 1.0 m or less."
+    ],
+    "explanation_en": "(2) is the appropriate statement.\n(2) Correct: before placing, check that the position and spacing of the reinforcement and the formwork match the drawings, and that the inside of the formwork is clean (no debris, standing water, etc.).\n(1) Wrong: concrete must not be moved sideways in the formwork with an internal vibrator, etc., because this causes segregation (材料分離). Place it close to its final position.\n(3) Wrong: the standard height from the outlet of a pump pipe, chute or hopper to the placing surface is 1.5 m or less, to prevent segregation.\n(4) Wrong: when placing in layers, the standard height of each layer is 40–50 cm or less (so that the internal vibrator can compact it fully), not 1.0 m.\nVocabulary:\n• 打込み (うちこみ): Placing concrete\n• 型枠 (かたわく): Formwork\n• 鉄筋 (てっきん): Reinforcing bar\n• 吐出口 (はきだしぐち): Outlet, discharge port\n• 材料分離 (ざいりょうぶんり): Segregation"
+  },
+  {
+    "no": 12,
+    "question_en": "Which of the following statements about various types of concrete is NOT appropriate?",
+    "options_en": [
+      "With mass concrete, attention must be paid to cracks caused by compressive stress due to the heat of hydration of cement.",
+      "Expansive concrete uses the effect of expansion to prevent cracks caused by volume change from forming or growing.",
+      "Cold weather concreting is carried out when the daily mean temperature is expected to be 4℃ or lower.",
+      "Superplasticized (flowing) concrete is premixed fresh concrete to which a superplasticizer is added to increase fluidity; its slump is in principle 18 cm or less."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: in mass concrete (マスコンクリート), the heat of hydration makes the inside hotter than the surface. The temperature difference and restrained contraction on cooling produce TENSILE stress (引張応力), which causes thermal cracks (温度ひび割れ). Concrete is strong in compression, so compressive stress is not the cause.\n(2) Correct: expansive concrete uses an expansive additive (膨張材) to compensate for shrinkage and prevent cracks due to volume change.\n(3) Correct: when the daily mean temperature is expected to be 4℃ or lower, cold weather concreting (寒中コンクリート) is required to prevent early freezing.\n(4) Correct: the slump of superplasticized concrete (流動化コンクリート) after the agent is added is in principle 18 cm or less.\nVocabulary:\n• マスコンクリート: Mass concrete\n• 水和熱 (すいわねつ): Heat of hydration\n• 圧縮応力 (あっしゅくおうりょく): Compressive stress\n• 膨張 (ぼうちょう): Expansion\n• 寒中コンクリート (かんちゅう): Cold weather concrete"
+  },
+  {
+    "no": 13,
+    "question_en": "Which of the following statements about curing concrete is NOT appropriate?",
+    "options_en": [
+      "During the curing period, protect the concrete so that no harmful stress or deformation is applied to it.",
+      "The standard number of days of moist curing is longer for ordinary Portland cement than for blended cement.",
+      "Keep the concrete moist so that the hydration reaction proceeds sufficiently.",
+      "To keep the concrete moist, use water sprinkling, curing mats, etc."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: blended cement (混合セメント: type B Portland blast-furnace slag cement and fly ash cement) gains strength more slowly, so it needs LONGER moist curing. The standard periods (daily mean temperature of 15℃ or higher) are 5 days for ordinary Portland cement, 7 days for type B blended cement and 3 days for high-early-strength cement. The statement is reversed.\n(1) Correct: during curing, avoid vibration, impact and loading that would cause harmful stress or deformation.\n(3) Correct: moist curing keeps the water needed for cement hydration, so the concrete reaches its strength and durability.\n(4) Correct: moisture is kept by sprinkling, curing mats, wet burlap, ponding or spraying a curing compound.\nVocabulary:\n• 養生 (ようじょう): Curing\n• 湿潤養生 (しつじゅんようじょう): Moist curing\n• 混合セメント: Blended cement\n• 普通ポルトランドセメント: Ordinary Portland cement\n• 散水 (さんすい): Water sprinkling"
+  },
+  {
+    "no": 14,
+    "question_en": "Which of the following statements about the inner excavation (nakabori) method for precast piles is NOT appropriate?",
+    "options_en": [
+      "The pile is sunk while the soil inside the precast pile is excavated with an earth auger.",
+      "Pile tip treatment methods include the final driving method and the cement milk jet mixing method.",
+      "A greater bearing capacity is obtained than with driving or vibration methods.",
+      "Noise and vibration during construction are lower than with driving or vibration methods."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: excavating inside the pile disturbs and loosens the soil around and below the pile tip, so the bearing capacity is generally SMALLER than that of driven piles (hammer or vibration), which compact the surrounding soil. This is why pile tip treatment is needed.\n(1) Correct: this is the principle of the 中掘り method: soil inside a hollow pile (steel pipe or spun concrete) is removed with an earth auger while the pile is sunk.\n(2) Correct: tip treatment includes final driving with a hammer (最終打撃方式), cement milk jet mixing (セメントミルク噴出攪拌方式) and concrete placing at the tip.\n(4) Correct: with no continuous hammering, noise and vibration are low, which suits urban areas.\nVocabulary:\n• 既製杭 (きせいぐい): Precast pile\n• 中掘り (なかぼり): Inner excavation (of a pile)\n• 貫入 (かんにゅう): Penetration, sinking\n• 支持力 (しじりょく): Bearing capacity\n• 騒音 (そうおん)・振動 (しんどう): Noise, vibration"
+  },
+  {
+    "no": 15,
+    "question_en": "Which combination of cast-in-place pile \"Method\" and \"Main equipment/material for protecting the borehole wall\" is appropriate?\n[Method] [Main equipment/material for protecting the borehole wall]",
+    "options_en": [
+      "Earth drill method … Stand pipe",
+      "Shinso (deep foundation shaft) method … Earth retaining material (liner plate)",
+      "All-casing method … Stabilizing fluid (bentonite slurry)",
+      "Reverse circulation method … Casing tube"
+    ],
+    "explanation_en": "(2) is the appropriate combination.\n(2) Correct: in the 深礎 method, the shaft is dug by hand or small machine while corrugated steel rings (ライナープレート) are installed to hold the wall.\n(1) Wrong: the earth drill method (アースドリル工法) protects the wall with a short surface casing (表層ケーシング) and stabilizing fluid (bentonite).\n(3) Wrong: the all-casing method (オールケーシング工法) protects the wall with casing tubes (ケーシングチューブ) over the full depth.\n(4) Wrong: the reverse circulation method (リバースサーキュレーション工法) uses a stand pipe (スタンドパイプ) at the top and hydrostatic pressure (water level in the hole at least 2 m above groundwater).\nVocabulary:\n• 場所打ち杭 (ばしょうちぐい): Cast-in-place pile\n• 孔壁 (こうへき): Borehole wall\n• 安定液 (あんていえき): Stabilizing fluid (bentonite)\n• 土留め (どどめ): Earth retaining\n• ケーシング: Casing"
+  }
+]

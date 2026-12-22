@@ -10,7 +10,8 @@ import { ExamCountdown } from "@/components/ExamCountdown";
 import { LoginNudge } from "@/components/LoginNudge";
 import { supabaseConfigError } from "@/lib/supabase";
 import { bookmarkSnapshot, loadBookmarks, parseBookmarks, subscribeBookmarks } from "@/lib/bookmarks";
-import { resumeFromSnapshot, resumeHref, resumeSnapshot, subscribeResume } from "@/lib/resume";
+import { plural, useLang } from "@/lib/i18n";
+import { quizTitle, resumeFromSnapshot, resumeHref, resumeSnapshot, subscribeResume } from "@/lib/resume";
 
 /** Mốc phút hiện tại — để đếm câu đến hạn ôn mà không gọi Date.now() trong lúc render. */
 function subscribeMinute(cb: () => void) {
@@ -27,6 +28,7 @@ export default function Home() {
   const snap = useSyncExternalStore(subscribeProgress, progressSnapshot, () => null);
   const nowMs = useSyncExternalStore(subscribeMinute, minuteSnapshot, () => null);
   const { user, ready } = useAuth();
+  const { lang, t } = useLang();
   // Lịch sử chỉ có khi đã đăng nhập (bản đệm trên máy thuộc về tài khoản đang đăng nhập).
   const stats = statsFromSnapshot(user ? snap : null, nowMs);
   const resumeSnap = useSyncExternalStore(subscribeResume, resumeSnapshot, () => null);
@@ -45,17 +47,26 @@ export default function Home() {
         <div className="hazard-stripe absolute -top-6 -right-10 h-14 w-48 rotate-12 opacity-80" />
         <p className="text-xs font-bold tracking-widest text-safety uppercase">2級土木施工管理技士 · 第一次検定</p>
         <h1 className="mt-1 text-2xl leading-tight font-extrabold">
-          Ôn thi mỗi ngày,
+          {t("Ôn thi mỗi ngày,", "Study every day,")}
           <br />
-          <span className="text-safety">đỗ ngay</span> lần đầu! 💪
+          {t(
+            <>
+              <span className="text-safety">đỗ ngay</span> lần đầu! 💪
+            </>,
+            <>
+              <span className="text-safety">pass</span> the first time! 💪
+            </>,
+          )}
         </h1>
         <div className="mt-4 grid grid-cols-3 gap-2 text-center">
-          <Stat value={user ? stats.answered : "–"} label="Câu đã làm" />
-          <Stat value={user ? `${rate}%` : "–"} label="Tỉ lệ đúng" />
-          <Stat value={user ? stats.wrong : "–"} label="Câu hay sai" accent />
+          <Stat value={user ? stats.answered : "–"} label={t("Câu đã làm", "Answered")} />
+          <Stat value={user ? `${rate}%` : "–"} label={t("Tỉ lệ đúng", "Accuracy")} />
+          <Stat value={user ? stats.wrong : "–"} label={t("Câu hay sai", "Mistakes")} accent />
         </div>
         {ready && !user && (
-          <p className="mt-3 text-xs text-white/60">Đăng nhập Google để lưu lịch sử và xem tiến độ của bạn.</p>
+          <p className="mt-3 text-xs text-white/60">
+            {t("Đăng nhập Google để lưu lịch sử và xem tiến độ của bạn.", "Sign in with Google to save your history and see your progress.")}
+          </p>
         )}
       </section>
 
@@ -66,10 +77,10 @@ export default function Home() {
         >
           <PlayCircle className="size-9 shrink-0 text-safety-deep dark:text-safety" />
           <span className="min-w-0 flex-1">
-            <span className="block truncate font-bold">Tiếp tục {resume.title}</span>
+            <span className="block truncate font-bold">{t("Tiếp tục", "Continue")} {quizTitle(resume.href, resume.title, lang)}</span>
             <span className="block text-sm text-muted">
-              Câu {resume.idx + 1}/{resume.ids.length} · đã làm {Object.keys(resume.answers).length}
-              {resume.style === "timed" ? " · thi thử (đồng hồ đang dừng)" : ""}
+              {t("Câu", "Question")} {resume.idx + 1}/{resume.ids.length} · {t("đã làm", "answered")} {Object.keys(resume.answers).length}
+              {resume.style === "timed" ? t(" · thi thử (đồng hồ đang dừng)", " · mock exam (timer paused)") : ""}
             </span>
           </span>
           <ChevronRight className="size-5 shrink-0 text-muted" />
@@ -80,8 +91,11 @@ export default function Home() {
         <DailyGoal />
       ) : (
         <LoginNudge
-          title="Đăng nhập để lưu tiến độ"
-          text="Không cần đăng nhập vẫn làm bài được, nhưng chỉ khi đăng nhập Google thì lịch sử làm bài, kho câu sai, mục tiêu mỗi ngày và bài làm dở mới được lưu."
+          title={t("Đăng nhập để lưu tiến độ", "Sign in to save your progress")}
+          text={t(
+            "Không cần đăng nhập vẫn làm bài được, nhưng chỉ khi đăng nhập Google thì lịch sử làm bài, kho câu sai, mục tiêu mỗi ngày và bài làm dở mới được lưu.",
+            "You can practice without an account, but your history, mistake bank, daily goal and unfinished sessions are only saved when you sign in with Google.",
+          )}
         />
       )}
 
@@ -89,45 +103,46 @@ export default function Home() {
 
       {supabaseConfigError && (
         <p role="status" className="rounded-2xl border border-warning/40 bg-warning/10 px-4 py-3 text-sm text-warning">
-          ⚠️ Chưa kết nối được máy chủ dữ liệu — đang dùng câu hỏi mẫu. ({supabaseConfigError})
+          ⚠️ {t("Chưa kết nối được máy chủ dữ liệu — đang dùng câu hỏi mẫu.", "Could not reach the data server — using sample questions.")} (
+          {supabaseConfigError[lang]})
         </p>
       )}
 
       <section className="grid grid-cols-1 gap-3">
-        <h2 className="text-sm font-bold tracking-wider text-muted uppercase">Chế độ luyện tập</h2>
+        <h2 className="text-sm font-bold tracking-wider text-muted uppercase">{t("Chế độ luyện tập", "Practice modes")}</h2>
         <ModeCard
           href="/exams"
           icon={<CalendarDays className="size-7" />}
-          title="Luyện theo Năm / Kỳ thi"
-          desc="Đề thật 前期・後期 qua các năm"
+          title={t("Luyện theo Năm / Kỳ thi", "By year / exam")}
+          desc={t("Đề thật 前期・後期 qua các năm", "Real 前期・後期 exams from past years")}
           tone="safety"
         />
         <ModeCard
           href="/topics"
           icon={<Layers className="size-7" />}
-          title="Luyện theo Chuyên đề"
+          title={t("Luyện theo Chuyên đề", "By topic")}
           desc="土木一般 · 専門土木 · 法規 · 施工管理"
           tone="safety"
         />
         <ModeCard
           href="/quiz?source=random&style=practice"
           icon={<Zap className="size-7" />}
-          title="Luyện nhanh 10 câu"
-          desc="Ngẫu nhiên từ toàn bộ ngân hàng đề"
+          title={t("Luyện nhanh 10 câu", "Quick 10 questions")}
+          desc={t("Ngẫu nhiên từ toàn bộ ngân hàng đề", "Random picks from the whole question bank")}
           tone="warning"
         />
         <ModeCard
           href="/wrong"
           icon={<RotateCcw className="size-7" />}
-          title="Kho câu hay sai"
+          title={t("Kho câu hay sai", "Mistake bank")}
           desc={
             !user
-              ? "Đăng nhập để lưu câu làm sai và ôn lại"
+              ? t("Đăng nhập để lưu câu làm sai và ôn lại", "Sign in to save and review your mistakes")
               : stats.due
-              ? `${stats.due} câu đến hạn ôn hôm nay`
+              ? t(`${stats.due} câu đến hạn ôn hôm nay`, `${plural(stats.due, "question")} due for review today`)
               : stats.wrong
-                ? `${stats.wrong} câu trong kho · chưa đến hạn ôn`
-                : "Câu làm sai sẽ tự động vào đây"
+                ? t(`${stats.wrong} câu trong kho · chưa đến hạn ôn`, `${plural(stats.wrong, "question")} saved · none due yet`)
+                : t("Câu làm sai sẽ tự động vào đây", "Questions you miss are added here")
           }
           tone="warning"
           badge={stats.due || undefined}
@@ -135,13 +150,13 @@ export default function Home() {
         <ModeCard
           href="/quiz?source=bookmark&style=practice"
           icon={<Star className="size-7" />}
-          title={savedCount ? `Câu đã lưu (${savedCount})` : "Câu đã lưu"}
+          title={t("Câu đã lưu", "Saved questions") + (savedCount ? ` (${savedCount})` : "")}
           desc={
             !user
-              ? "Đăng nhập để lưu câu khó và luyện lại"
+              ? t("Đăng nhập để lưu câu khó và luyện lại", "Sign in to save hard questions and practice them again")
               : savedCount
-                ? "Luyện lại các câu bạn đã đánh dấu ⭐"
-                : "Bấm ⭐ ở câu bất kỳ để lưu lại"
+                ? t("Luyện lại các câu bạn đã đánh dấu ⭐", "Practice the questions you starred ⭐")
+                : t("Bấm ⭐ ở câu bất kỳ để lưu lại", "Tap ⭐ on any question to save it")
           }
           tone="safety"
         />

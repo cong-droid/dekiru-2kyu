@@ -29,6 +29,13 @@ export interface Question {
   image_url: string | null;
 }
 
+/** Bản dịch tiếng Anh của một câu (đủ cả câu hỏi, lựa chọn, giải thích). */
+export interface EnglishText {
+  question: string;
+  options: string[];
+  explanation: string;
+}
+
 export type QuizStyle = "practice" | "timed";
 
 export interface ProgressEntry {

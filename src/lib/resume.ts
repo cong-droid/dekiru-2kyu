@@ -2,6 +2,8 @@
  * Bài đang làm dở — chỉ giữ 1 bài gần nhất, lưu localStorage trên máy này.
  * Lưu theo id câu (không theo vị trí) để mở lại đúng bộ câu, kể cả bộ ngẫu nhiên / kho câu sai.
  */
+import { categoryName, subcategoryName } from "./categories";
+import { examTitle, pick, type Lang } from "./i18n";
 import type { QuizStyle } from "./types";
 
 const KEY = "dekiru.resume";
@@ -12,6 +14,7 @@ const MAX_AGE_MS = 14 * 24 * 3600_000;
 export interface ResumeState {
   /** Đường dẫn gốc của bài (không có `resume=1`). */
   href: string;
+  /** Tên đề (chỉ dùng khi source=exam; bài khác tính lại từ `href`, xem `quizTitle`). */
   title: string;
   style: QuizStyle;
   /** Thứ tự id câu của bài. */
@@ -84,6 +87,27 @@ export function quizHref(params: {
   if (params.source === "topic" && params.n) q.set("n", String(params.n));
   q.set("style", params.style);
   return `/quiz?${q.toString()}`;
+}
+
+/** Tên bài theo ngôn ngữ đang chọn: theo đề → tên đề; các bài khác → suy từ tham số trong `href`. */
+export function quizTitle(href: string, exam: string, lang: Lang): string {
+  const p = new URLSearchParams(href.split("?")[1] ?? "");
+  const cat = p.get("cat") ?? "";
+  const sub = p.get("sub");
+  const n = p.get("n");
+  switch (p.get("source")) {
+    case "exam":
+      return exam ? examTitle(exam, lang) : pick(lang, "Đề thi", "Exam");
+    case "topic":
+      if (sub) return `${sub} · ${subcategoryName(sub, lang) || cat}`;
+      return `${cat} · ${n ? pick(lang, `${n} câu ngẫu nhiên`, `${n} random questions`) : categoryName(cat, lang)}`;
+    case "wrong":
+      return pick(lang, "Kho câu hay sai", "Mistake bank");
+    case "bookmark":
+      return pick(lang, "Câu đã lưu", "Saved questions");
+    default:
+      return pick(lang, "Luyện nhanh 10 câu", "Quick 10 questions");
+  }
 }
 
 export function resumeHref(s: ResumeState) {

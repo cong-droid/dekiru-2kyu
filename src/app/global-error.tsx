@@ -1,13 +1,16 @@
 "use client"; // Error boundary phải là Client Component
 
+import { useLang } from "@/lib/i18n";
+
 /*
  * Lỗi ngay trong root layout (Header/AuthProvider…). Trang này thay cả layout nên không có
  * globals.css / font — chỉ dùng style nội tuyến, tối giản.
  */
 export default function GlobalError({ error, retry }: { error: unknown; retry: () => void }) {
+  const { lang, t } = useLang();
   const message = error instanceof Error ? error.message : String(error);
   return (
-    <html lang="vi">
+    <html lang={lang}>
       <body
         style={{
           margin: 0,
@@ -21,11 +24,11 @@ export default function GlobalError({ error, retry }: { error: unknown; retry: (
           textAlign: "center",
         }}
       >
-        <title>Lỗi · Dekiru 2kyu</title>
+        <title>{t("Lỗi · Dekiru 2kyu", "Error · Dekiru 2kyu")}</title>
         <div style={{ maxWidth: 420 }}>
           <p style={{ fontSize: 40, margin: 0 }}>🚧</p>
-          <h1 style={{ fontSize: 20, margin: "8px 0" }}>Dekiru 2kyu đang gặp sự cố</h1>
-          <p style={{ color: "#9CA3AF", fontSize: 14, margin: 0 }}>Bạn tải lại trang giúp mình nhé.</p>
+          <h1 style={{ fontSize: 20, margin: "8px 0" }}>{t("Dekiru 2kyu đang gặp sự cố", "Dekiru 2kyu ran into a problem")}</h1>
+          <p style={{ color: "#9CA3AF", fontSize: 14, margin: 0 }}>{t("Bạn tải lại trang giúp mình nhé.", "Please reload the page.")}</p>
           {message && (
             <p style={{ color: "#9CA3AF", fontSize: 12, fontFamily: "monospace", wordBreak: "break-all" }}>{message}</p>
           )}
@@ -45,7 +48,7 @@ export default function GlobalError({ error, retry }: { error: unknown; retry: (
               cursor: "pointer",
             }}
           >
-            Tải lại
+            {t("Tải lại", "Reload")}
           </button>
         </div>
       </body>

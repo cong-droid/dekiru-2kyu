@@ -53,7 +53,9 @@ KHÔNG xuất SQL (phiên chính xuất một file cho cả đề). Câu 専門�
 4. `scripts/extract_figures.py --exam <ĐỀ> --upload` (khi người dùng đồng ý), rồi `scripts/verify_db.py --exam <ĐỀ>`
    phải báo ✓. Câu lệch → sửa file lô → `export_sql.py --exam <ĐỀ> --update <batch.json>` →
    `supabase/<đề>_fix_qAA_BB.sql` → chạy → verify lại.
-5. Commit nội dung đề (file lô + SQL) riêng với commit script. Không commit `lamweb.xlsx`, thư mục PDF.
+5. Bản tiếng Anh: viết `scripts/data/<ĐỀ>/en_*.json` (từ vựng lấy theo `scripts/data/en_glossary.json`) →
+   `scripts/export_en_sql.py --exam <ĐỀ>` → người dùng chạy `supabase/<đề>_en.sql`.
+6. Commit nội dung đề (file lô + SQL) riêng với commit script. Không commit `lamweb.xlsx`, thư mục PDF.
 
 ## 4. Mẫu lời dặn cho phiên làm lô
 Thay `<ĐỀ>` (vd R6-2), `<TÊN>` (vd 令和6年度 後期), `<PDF>` (vd r6-koki), `<AA>`–`<BB>`, `<CHUYÊN ĐỀ>`,

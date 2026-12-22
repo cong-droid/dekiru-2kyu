@@ -51,6 +51,11 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Chờ React đổi sang tiếng Anh (xem script trong layout.tsx) */
+html[data-lang-wait] body {
+  visibility: hidden;
+}
+
 /* Hoạ tiết sọc cảnh báo vàng – đen */
 .hazard-stripe {
   background-image: repeating-linear-gradient(-45deg, #f59e0b 0 12px, #111827 12px 24px);

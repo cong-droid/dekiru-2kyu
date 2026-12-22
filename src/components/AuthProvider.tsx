@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Session, User } from "@supabase/supabase-js";
+import { tr } from "@/lib/i18n";
 import { getSupabase, isSupabaseConfigured } from "@/lib/supabase";
 import { syncLocalOwner } from "@/lib/localStore";
 
@@ -80,7 +81,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         });
         if (error) throw error;
       } catch (e) {
-        alert("Không đăng nhập được: " + (e instanceof Error ? e.message : String(e)));
+        alert(tr("Không đăng nhập được: ", "Could not sign in: ") + (e instanceof Error ? e.message : String(e)));
       }
     },
     signOut: async () => {

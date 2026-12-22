@@ -1,0 +1,167 @@
+[
+  {
+    "no": 16,
+    "question_en": "Which combination of earth retaining wall \"Type\" and \"Characteristics\" is appropriate?\n[Type] [Characteristics]",
+    "options_en": [
+      "Column-type pile wall … High rigidity; suitable for deep excavation.",
+      "Diaphragm wall … Applicable to all kinds of ground and more economical than the others.",
+      "Steel sheet pile … Small deflection during excavation and easy to construct.",
+      "Soldier piles and lagging … High watertightness; suitable for ground with a high groundwater level."
+    ],
+    "explanation_en": "(1) is the appropriate combination.\n(1) Correct: a column-type pile wall (柱列杭, e.g. a soil-cement column wall with H-section cores) has high rigidity and good watertightness, and can be used for deep excavations.\n(2) Wrong: a diaphragm wall (連続地中壁) has very high rigidity and watertightness and suits many kinds of ground and very deep excavations, but its cost is HIGH, so it is not more economical than the others.\n(3) Wrong: steel sheet piles (鋼矢板) are watertight and relatively easy to install, but their rigidity is low, so deflection during excavation is LARGE.\n(4) Wrong: soldier piles and lagging (親杭・横矢板) have gaps between the boards and are NOT watertight, so they are unsuitable for ground with a high groundwater level (soil and sand wash out easily).\nVocabulary:\n• 土留め壁 (どどめかべ): Earth retaining wall\n• 剛性 (ごうせい): Rigidity\n• 鋼矢板 (こうやいた): Steel sheet pile\n• たわみ: Deflection\n• 遮水性 (しゃすいせい): Watertightness"
+  },
+  {
+    "no": 17,
+    "question_en": "Which of the following statements about steel is NOT appropriate?",
+    "options_en": [
+      "Steel shows plasticity until the stress reaches the elastic limit, and elasticity beyond it.",
+      "In the plastic range, even if the stress is returned to zero, the strain does not return to zero and a permanent strain remains.",
+      "Durability is required so that strength, toughness, etc. are maintained over a long period.",
+      "Steel suffering from severe fatigue may fail suddenly."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: it is reversed. Below the elastic limit (弾性限度), steel is ELASTIC (it returns to its original shape when unloaded, and stress is proportional to strain by Hooke's law). Beyond that limit, it becomes PLASTIC (塑性).\n(2) Correct: in the plastic range, a permanent strain (永久ひずみ) remains after the load is removed.\n(3) Correct: structural steel needs durability (against rust, fatigue, etc.) to keep its strength and toughness (靭性) throughout the life of the structure.\n(4) Correct: under repeated loads, fatigue cracks (疲労亀裂) can form and steel can fail suddenly even at a stress below its yield strength.\nVocabulary:\n• 鋼材 (こうざい): Steel material\n• 応力度 (おうりょくど): Stress (intensity)\n• 弾性 (だんせい): Elasticity\n• 塑性 (そせい): Plasticity\n• ひずみ: Strain\n• 疲労 (ひろう): Fatigue"
+  },
+  {
+    "no": 18,
+    "question_en": "Which of the following statements about high-strength bolts used in steel road bridges is NOT appropriate?",
+    "options_en": [
+      "High-strength bolts must be long enough to tighten the members sufficiently.",
+      "High-strength bolts must be tightened so that the design bolt axial force is obtained.",
+      "The tightening inspection of high-strength bolts by the torque method is carried out several days later, when the torque coefficient has stabilized.",
+      "The tightening inspection by the turn-of-nut method confirms that the rotation angle of the markings is within the specified range."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: the torque coefficient (トルク係数値) changes with time (lubricant drying, rust, etc.), so inspection by the torque method (トルク法) must be done PROMPTLY after tightening (締付け後速やかに), not several days later.\n(1) Correct: the bolt must be long enough that the required length of thread projects beyond the nut after tightening.\n(2) Correct: a friction joint works properly only when the design axial force is obtained (bolts are usually tightened to about 10% more).\n(4) Correct: with the turn-of-nut method (回転法), the rotation angle of the markings (マーキング) on the bolt, nut and splice plate is checked visually.\nVocabulary:\n• 高力ボルト (こうりょくボルト): High-strength bolt\n• 軸力 (じくりょく): Axial force\n• トルク法: Torque method\n• 回転法 (かいてんほう): Turn-of-nut method\n• 締付け (しめつけ): Tightening"
+  },
+  {
+    "no": 19,
+    "question_en": "Which of the following statements about the durability of concrete structures is NOT appropriate?",
+    "options_en": [
+      "As a measure against frost damage, use an AE agent or an AE water-reducing agent.",
+      "As a measure against alkali-silica reaction, use normal high-early-strength Portland cement.",
+      "As the carbonation of concrete progresses, the reinforcing bars corrode more easily.",
+      "Chemical attack is likely to occur in hot spring areas, sewer pipes, etc."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: measures against alkali-silica reaction (アルカリシリカ反応, ASR) are: using non-reactive (無害) aggregate, using blended cement that suppresses the reaction (type B or C blast-furnace slag cement or fly ash cement), or limiting the total alkali in the concrete to 3.0 kg/m³ or less. Normal high-early-strength Portland cement is not an ASR measure.\n(1) Correct: the air bubbles created by an AE agent absorb the pressure of freezing water → they prevent frost damage (凍害).\n(3) Correct: CO₂ reduces the alkalinity of concrete (carbonation, 中性化) and destroys the passive film protecting the steel → the bars rust easily.\n(4) Correct: acids and sulfates in hot spring areas and H₂S gas in sewers cause chemical attack (化学的侵食).\nVocabulary:\n• 耐久性 (たいきゅうせい): Durability\n• 凍害 (とうがい): Frost damage\n• アルカリシリカ反応: Alkali-silica reaction\n• 中性化 (ちゅうせいか): Carbonation (neutralization)\n• 腐食 (ふしょく): Corrosion"
+  },
+  {
+    "no": 20,
+    "question_en": "Which of the following statements about soil materials used for river levees is NOT appropriate?",
+    "options_en": [
+      "Materials whose slopes do not slide easily when saturated with water are preferable.",
+      "Materials of a single particle size are preferable for achieving satisfactory compaction.",
+      "Materials without compressive deformation or swelling that would impair the stability of the levee body are preferable.",
+      "Materials that do not easily develop slope slides, cracks, etc. under environmental changes such as flooding and drying are preferable."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: soil of a single particle size is very hard to compact because there are no small grains to fill the voids. Good levee material is well graded (粒度分布のよい), contains many particle sizes, compacts easily and has low permeability.\n(1) Correct: when floodwater seeps in and saturates the levee, the material must be strong enough that the slope does not slide.\n(3) Correct: avoid highly compressible or swelling materials (organic soil, swelling clay, etc.), which make the levee settle and deform.\n(4) Correct: a levee is repeatedly wetted and dried, so the material must resist slope slides (法すべり) and cracking.\nVocabulary:\n• 河川堤防 (かせんていぼう): River levee\n• 飽和 (ほうわ): Saturation\n• 法面 (のりめん): Slope face\n• 粒径 (りゅうけい): Particle size\n• 膨張性 (ぼうちょうせい): Swelling property"
+  },
+  {
+    "no": 21,
+    "question_en": "Which of the following statements about slope covering works for river revetments is NOT appropriate?",
+    "options_en": [
+      "Kenchi block masonry is generally constructed where the slope is gentle and the flow velocity is low.",
+      "Concrete grid frame works are difficult to construct where the slope is steep.",
+      "Transverse belt works are installed at regular intervals along the flow direction to isolate sections so that displacement or damage of the revetment does not spread.",
+      "Longitudinal belt works are installed at the top of the slope of the revetment; they make construction there easier and prevent the top of the slope from being destroyed."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: kenchi block masonry (間知ブロック積工) is a stacked type (積工) used on STEEP slopes (steeper than 1:1) and where the flow velocity is HIGH. Where the slope is gentle and the flow slow, block pitching (ブロック張工) or concrete slabs are normally used.\n(2) Correct: concrete grid frames cast on the slope are hard to build on steep slopes (the concrete is hard to place and hold), so they are used on gentle slopes.\n(3) Correct: transverse belt works (横帯工) divide the revetment into sections along the flow so that damage in one section does not spread.\n(4) Correct: longitudinal belt works (縦帯工) are placed at the top of the slope (法肩), making construction easier and protecting that part from failure.\nVocabulary:\n• 護岸 (ごがん): Revetment, bank protection\n• 法覆工 (のりおおいこう): Slope covering works\n• 法勾配 (のりこうばい): Slope gradient\n• 流速 (りゅうそく): Flow velocity\n• 法肩 (のりかた): Top (shoulder) of slope"
+  },
+  {
+    "no": 22,
+    "question_en": "Which of the following statements about the structure of sabo dams is appropriate?",
+    "options_en": [
+      "A sabo dam is a structure for quickly passing downstream the sand and gravel flowing out of a mountain stream.",
+      "The embedment of the dam foundation is generally deeper when the foundation ground is rock than when it is sand and gravel.",
+      "A sub-dam is installed to prevent debris flow from directly hitting the main dam.",
+      "An apron is installed to soften the impact of water falling from the main dam and prevent scouring."
+    ],
+    "explanation_en": "(4) is the appropriate statement.\n(4) Correct: the apron (水叩き) is a concrete slab downstream of the main dam that takes the impact of falling water and prevents scouring (洗掘) at the dam toe.\n(1) Wrong: a sabo dam stores and regulates sediment (土砂の貯留・調節) and stabilizes the stream bed; it does not pass sand and gravel quickly downstream.\n(2) Wrong: the standard embedment is 1 m or more in rock and 2 m or more in sand and gravel → it is SHALLOWER in rock.\n(3) Wrong: the sub-dam (副堰堤) is placed downstream of the main dam and, together with the apron, prevents scouring of the main dam foundation by falling water; it does not protect the main dam from debris flow.\nVocabulary:\n• 砂防堰堤 (さぼうえんてい): Sabo (erosion control) dam\n• 渓流 (けいりゅう): Mountain stream\n• 根入れ (ねいれ): Embedment depth\n• 土石流 (どせきりゅう): Debris flow\n• 洗掘 (せんくつ): Scouring"
+  },
+  {
+    "no": 23,
+    "question_en": "Which of the following statements about landslide prevention works is NOT appropriate?",
+    "options_en": [
+      "Landslide prevention works are broadly divided into control works and restraint works; control works include channel works and soil removal works, and restraint works include pile works and shaft works.",
+      "Horizontal boring works remove groundwater by drilling toward the aquifer based on the results of groundwater surveys, etc.",
+      "Pile works increase slope stability with steel pipe piles, etc.; the piles are installed where the slip surface in the lower part of the landslide is steep.",
+      "Drainage tunnel works drain water through a tunnel by boring from the tunnel into the aquifer, and are used for large landslides, etc."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: piles (杭工) must be placed in the lower part of the landslide where the slip surface is GENTLE (緩やか) and the ground below it is firm enough to hold the piles. Where the slip surface is steep, the driving force is large and the piles fail easily.\n(1) Correct: 抑制工 change natural conditions (water, topography) to reduce movement: drainage channels, horizontal boring, removing soil from the head of the slide, etc.; 抑止工 resist the sliding force with structures: piles, shafts, anchors.\n(2) Correct: horizontal boring (横ボーリング工) drills nearly horizontal holes into the aquifer and inserts perforated pipes to drain groundwater.\n(4) Correct: drainage tunnels (排水トンネル工) are used when the landslide is large and the aquifer is deep, so that horizontal boring from the surface is not effective.\nVocabulary:\n• 地すべり (じすべり): Landslide\n• 抑制工 (よくせいこう): Control works\n• 抑止工 (よくしこう): Restraint works\n• 帯水層 (たいすいそう): Aquifer\n• すべり面 (すべりめん): Slip surface"
+  },
+  {
+    "no": 24,
+    "question_en": "Which of the following statements about subgrade construction for asphalt road pavement is NOT appropriate?",
+    "options_en": [
+      "A constructed subgrade, as the layer supporting traffic loads, must have adequate bearing capacity and resistance to deformation.",
+      "When there is a considerable period between completion of the constructed subgrade and paving, the finished surface is protected.",
+      "The replacement method replaces part or all of the soft existing subgrade soil with good-quality soil.",
+      "The stabilization method mixes the existing subgrade soil with granular materials such as crushed stone and cobbles."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: the stabilization method (安定処理工法) mixes the existing subgrade soil with a STABILIZER such as cement or lime (セメント・石灰) to increase strength and reduce sensitivity to water. Mixing in crushed stone or cobbles is not stabilization.\n(1) Correct: the constructed subgrade carries the whole pavement and the traffic load, so it needs sufficient bearing capacity (CBR) and resistance to deformation.\n(2) Correct: if left for a long time, rain and traffic damage the surface, so it must be protected (sheets, a protective layer, drainage slopes, etc.).\n(3) Correct: the replacement method (置換え工法) excavates the soft subgrade soil and replaces it with good soil.\nVocabulary:\n• 構築路床 (こうちくろしょう): Constructed (improved) subgrade\n• 支持力 (しじりょく): Bearing capacity\n• 置換え (おきかえ): Replacement\n• 安定処理 (あんていしょり): Stabilization\n• 砕石 (さいせき): Crushed stone"
+  },
+  {
+    "no": 25,
+    "question_en": "Which of the following statements about the construction of asphalt road pavement is NOT appropriate?",
+    "options_en": [
+      "The standard application rate of tack coat is generally $0.3 \\sim 0.6\\ \\ell/\\mathrm{m}^2$.",
+      "The temperature of the mixture during spreading is generally kept from falling below 110℃.",
+      "If the rolling temperature is too high, hair cracks or deformation may occur.",
+      "Compaction is carried out in the order: initial rolling, secondary rolling, joint rolling, finish rolling."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: the correct order is joint rolling (継目転圧) → initial rolling (初転圧) → secondary rolling (二次転圧) → finish rolling (仕上げ転圧). The joints are rolled first so that they are tight and flat.\n(1) Correct: tack coat (タックコート) uses asphalt emulsion at a standard rate of $0.3 \\sim 0.6\\ \\ell/\\mathrm{m}^2$.\n(2) Correct: the mixture is generally kept at 110℃ or above during spreading (initial rolling at 110–140℃, end of secondary rolling at 70–90℃).\n(3) Correct: rolling while the mixture is too hot pushes it out of place and causes hair cracks (ヘアクラック) and deformation.\nVocabulary:\n• タックコート: Tack coat\n• 散布量 (さんぷりょう): Application rate\n• 敷均し (しきならし): Spreading\n• 転圧 (てんあつ): Rolling\n• 継目 (つぎめ): Joint"
+  },
+  {
+    "no": 26,
+    "question_en": "Which of the following statements about the maintenance and repair of asphalt road pavement is NOT appropriate?",
+    "options_en": [
+      "The surface treatment method provides a seal layer less than 3 cm thick on the existing pavement.",
+      "The thin overlay method lays a hot asphalt mixture less than 3 cm thick on the existing pavement.",
+      "The milling method cuts away the raised parts of the road surface, etc. to eliminate steps and unevenness.",
+      "The patching method fills local depressions, steps, etc. with sealing material as an emergency measure."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: the patching method (パッチング工法) fills local potholes, depressions and steps with an ASPHALT MIXTURE (hot or cold) as an emergency measure. Filling with sealing material (シール材) is the crack sealing method (シール材注入工法).\n(1) Correct: surface treatment (表面処理工法) forms a seal layer (封かん層) less than 3 cm thick, such as a seal coat or slurry seal.\n(2) Correct: a thin overlay (薄層オーバーレイ工法) lays hot asphalt mixture less than 3 cm thick.\n(3) Correct: milling (切削工法) removes raised parts and ruts to make the surface flat.\nVocabulary:\n• 維持修繕 (いじしゅうぜん): Maintenance and repair\n• 封かん層 (ふうかんそう): Seal layer\n• 切削 (せっさく): Milling, cutting\n• 凹凸 (おうとつ): Unevenness\n• 充塡 (じゅうてん): Filling"
+  },
+  {
+    "no": 27,
+    "question_en": "Which of the following statements about the construction of ordinary concrete road pavement is NOT appropriate?",
+    "options_en": [
+      "Concrete is spread with an appropriate surcharge (extra height) so that the whole slab has as uniform a density as possible.",
+      "After surface finishing, the concrete slab is kept dry until it reaches the specified strength.",
+      "Subbase paper, etc. is laid on the subbase so that the concrete slab can expand and contract with temperature changes.",
+      "Joint grooves are made with a cutter by cutting vertically at the specified positions to the required width and depth."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: after surface finishing, the slab must be kept MOIST (湿潤養生: curing membrane, wet mats, sprinkling, etc.) until it reaches the specified strength. Letting it dry causes plastic and drying shrinkage cracks and reduces strength.\n(1) Correct: concrete is spread with a suitable surcharge (余盛) so that after compaction it is evenly dense and reaches the design level.\n(3) Correct: subbase paper (路盤紙) or plastic film reduces friction between the slab and subbase so the slab can move freely, and stops the subbase from absorbing water from the concrete.\n(4) Correct: cut joints (カッタ目地) must be vertical, correctly positioned, and wide and deep enough that cracks occur at the joint.\nVocabulary:\n• コンクリート舗装 (ほそう): Concrete pavement\n• 余盛 (よもり): Surcharge, extra height\n• 乾燥 (かんそう): Drying\n• 路盤紙 (ろばんし): Subbase paper\n• 目地 (めじ): Joint"
+  },
+  {
+    "no": 28,
+    "question_en": "Which of the following statements about the construction of fill dams is NOT appropriate?",
+    "options_en": [
+      "In a central core type rockfill dam, impervious soil material is generally used in the center of the dam body.",
+      "Embankment materials for a fill dam are easily obtained near the dam, so haul distances are short and materials can be procured economically.",
+      "Fill dam construction is mainly earthwork by heavy machinery, so temporary facility costs such as concrete plants can be lower than for concrete dams.",
+      "Compared with concrete dams, fill dams generally have a larger dam volume and also require greater foundation rock strength."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: a fill dam does have a larger volume, but its slopes are gentle and its load is spread over a wide area, so it needs LESS foundation strength than a concrete dam and can be built on relatively weak ground. It is concrete dams (especially gravity dams) that need hard bedrock.\n(1) Correct: a central core rockfill dam (中央コア型) has an impervious earth core in the middle, with filter layers and rockfill on both sides.\n(2) Correct: soil and rock can be taken from near the dam site, so transport costs are low.\n(3) Correct: the work is done mainly with excavators, dump trucks and rollers, so large concrete plants are hardly needed.\nVocabulary:\n• フィルダム: Fill dam (embankment dam)\n• 遮水 (しゃすい): Water sealing\n• 盛立 (もりたて): Embankment placing\n• 堤体積 (ていたいせき): Dam body volume\n• 基礎岩盤 (きそがんばん): Foundation rock"
+  },
+  {
+    "no": 29,
+    "question_en": "Which of the following statements about excavation in the mountain tunneling method is NOT appropriate?",
+    "options_en": [
+      "Drill-and-blast excavation is used when the ground is hard rock, etc.",
+      "Mechanical excavation has advantages such as less overbreak.",
+      "The pilot heading method excavates the full cross section of the tunnel at once.",
+      "The bench cut method generally divides the tunnel section into an upper half and a lower half for excavation."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: the pilot heading method (導坑先進工法) first drives a small tunnel (導坑) for geological investigation, drainage, etc., and then enlarges it to the full section. Excavating the whole section at once is the full-face method (全断面工法).\n(1) Correct: blasting is effective in hard and medium-hard rock.\n(2) Correct: mechanical excavation (roadheaders, breakers, etc.) disturbs the surrounding rock less, with less overbreak, vibration and noise.\n(4) Correct: the bench cut method (ベンチカット工法) divides the section into upper and lower parts (or more benches) and is widely used where the ground cannot stand on its own over the full face.\nVocabulary:\n• 山岳工法 (さんがくこうほう): Mountain tunneling method\n• 発破 (はっぱ): Blasting\n• 余掘り (よぼり): Overbreak\n• 導坑 (どうこう): Pilot heading\n• 全断面 (ぜんだんめん): Full face, full section"
+  },
+  {
+    "no": 30,
+    "question_en": "Which of the following statements about coastal wave-dissipating works using precast armor units (wave-dissipating blocks) is NOT appropriate?",
+    "options_en": [
+      "Random placement is easier to install than layered placement and is stable when installed.",
+      "Randomly placed blocks settle each time they are hit by high waves, gradually interlock better and become stable.",
+      "Layered placement takes more work to install than random placement and is difficult on curved sections of the coastline, etc.",
+      "Layered placement arranges the blocks regularly; they are neatly lined up, look good and are stable."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: random placement (乱積み) is indeed easier, but WHEN FIRST INSTALLED the blocks are not yet well interlocked, so stability is POOR. It only becomes stable gradually after settling under waves (as in (2)).\n(2) Correct: this is characteristic of random placement: the blocks settle and interlock better after repeated high waves.\n(3) Correct: in layered placement (層積み), each block must be set in a regular pattern, which takes effort and is difficult on curved shorelines.\n(4) Correct: layered placement is neat, looks good and is stable from the start.\nVocabulary:\n• 消波ブロック (しょうは): Wave-dissipating block\n• 乱積み (らんづみ): Random placement\n• 層積み (そうづみ): Layered placement\n• 据付け (すえつけ): Installation\n• かみ合わせ: Interlocking"
+  }
+]

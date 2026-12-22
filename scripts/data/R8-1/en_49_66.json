@@ -1,0 +1,200 @@
+[
+  {
+    "no": 49,
+    "question_en": "Which of the following statements about the Standard Terms and Conditions for Public Works Contracts is INCORRECT?",
+    "options_en": [
+      "Unless otherwise specified in the terms and conditions and the design documents, the contractor decides, on its own responsibility, temporary works, construction methods and all other means necessary to complete the work.",
+      "If the contractor finds during construction that the design documents are unclear, it must immediately notify the supervisor and request confirmation.",
+      "When necessary, the contractor may notify the client of the details of the change and change the design documents.",
+      "If a part of the work does not conform to the design documents and the supervisor requests that it be remade, the contractor must comply."
+    ],
+    "explanation_en": "(3) is the INCORRECT statement.\n(3) Wrong: the right to change the design documents belongs to the CLIENT (発注者). When necessary, the client notifies the contractor of the change and changes the design documents (Art. 19). The contractor cannot change them simply by giving notice.\n(1) Correct: this is the principle of contractor autonomy: construction methods and temporary works are decided by the contractor on its own responsibility (Art. 1).\n(2) Correct: if the design documents are unclear, differ from site conditions, etc., the contractor must immediately notify the supervisor and request confirmation (Art. 18).\n(4) Correct: work that does not conform to the design documents must be remade at the supervisor's request (Art. 17).\nVocabulary:\n• 公共工事標準請負契約約款 (こうきょうこうじひょうじゅんうけおいけいやくやっかん): Standard Terms and Conditions for Public Works Contracts\n• 受注者 (じゅちゅうしゃ): Contractor\n• 発注者 (はっちゅうしゃ): Client, ordering party\n• 設計図書 (せっけいとしょ): Design documents\n• 監督員 (かんとくいん): Supervisor"
+  },
+  {
+    "no": 50,
+    "question_en": "The figure below shows the cross section of a standard leaning-type retaining wall built on a cut slope. In which option are BOTH pairs of part \"Name\" and \"Symbol\" appropriate?",
+    "options_en": [
+      "Retaining wall height: H1, toe slab: B1",
+      "Retaining wall height: H1, heel of base slab: B1",
+      "Retaining wall height: H2, toe slab: B2",
+      "Retaining wall height: H2, heel of base slab: B2"
+    ],
+    "explanation_en": "(1) is the appropriate answer.\n• The retaining wall height (擁壁高) is measured from the bottom of the base to the top of the wall = H1. H2 is only the height from the ground surface in front to the top (exposed height), not the wall height.\n• B1 is the part of the base that projects in front of the wall face (on the front ground side) = toe slab (つま先版).\n• B2 is the rear corner of the base, on the backfill/natural ground side = heel of the base slab (底版かかと).\n→ Correct pair: 擁壁高 H1 and つま先版 B1.\n(2) Wrong: B1 is the toe, not the heel.\n(3), (4) Wrong: the retaining wall height is H1, not H2.\nVocabulary:\n• もたれ式擁壁 (もたれしきようへき): Leaning-type retaining wall (leans on the slope)\n• 切土法面 (きりどのりめん): Cut slope\n• つま先版 (つまさきばん): Toe slab\n• かかと: Heel\n• 天端幅 (てんばはば): Crown (top) width\n• 裏込め材 (うらごめざい): Backfill material"
+  },
+  {
+    "no": 51,
+    "question_en": "Which combination of construction machine \"Name\" and \"Performance indication\" is NOT appropriate?\n[Name] [Performance indication]",
+    "options_en": [
+      "Concrete breaker … Mass [kg]",
+      "Concrete pump truck … Placing capacity [$\\mathrm{m}^3/\\mathrm{h}$]",
+      "Asphalt finisher … Paving width [m]",
+      "Crane … Boom length [m]"
+    ],
+    "explanation_en": "(4) is the combination that is NOT appropriate.\n(4) Wrong: the performance of a crane (クレーン) is indicated by its maximum lifting load (つり上げ荷重 [t]), not its boom length.\n(1) Correct: a concrete breaker (コンクリートブレーカ) is indicated by its mass [kg].\n(2) Correct: a concrete pump truck is indicated by its placing (pumping) capacity [$\\mathrm{m}^3/\\mathrm{h}$].\n(3) Correct: an asphalt finisher (アスファルトフィニッシャ) is indicated by its paving width [m].\nAlso: backhoe – bucket capacity [$\\mathrm{m}^3$]; bulldozer – mass [t]; roller – mass [t]; dump truck – loading capacity [t].\nVocabulary:\n• 性能表示 (せいのうひょうじ): Performance indication\n• 質量 (しつりょう): Mass\n• 打込み能力 (うちこみのうりょく): Placing capacity\n• 施工幅 (せこうはば): Working (paving) width\n• つり上げ荷重 (つりあげかじゅう): Lifting load"
+  },
+  {
+    "no": 52,
+    "question_en": "Which of the following statements about preparing a construction plan is NOT appropriate?",
+    "options_en": [
+      "In the preliminary survey, the contract conditions, design drawings and specifications are examined and the work quantities are confirmed.",
+      "In the schedule plan, which is part of the construction technology plan, the daily output of the machines, equipment and workers to be used is calculated, and the start and finish times of each work type are decided.",
+      "In the temporary facility plan, structural calculations are made according to the purpose and period of use of the temporary facilities, so that they conform to the quality control plan.",
+      "In the management plan, measures against pollution, traffic problems, etc. are prepared so that the environment around the site is not affected."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: the temporary facility plan (仮設備計画) requires structural calculations according to the purpose and period of use, and must comply with safety LAWS AND REGULATIONS such as the Ordinance on Industrial Safety and Health (労働安全衛生規則等の法令に合致), not \"conform to the quality control plan\".\n(1) Correct: the preliminary survey covers the contract, drawings, specifications and quantities, as well as site conditions.\n(2) Correct: the schedule plan sets the timing of each work type based on daily output.\n(4) Correct: the management plan includes environmental measures: noise, vibration, traffic, etc.\nVocabulary:\n• 施工計画 (せこうけいかく): Construction plan\n• 事前調査 (じぜんちょうさ): Preliminary survey\n• 仕様書 (しようしょ): Specifications\n• 工程計画 (こうていけいかく): Schedule plan\n• 仮設備 (かせつび): Temporary facilities\n• 公害 (こうがい): Pollution"
+  },
+  {
+    "no": 53,
+    "question_en": "Under the Industrial Safety and Health Act, which of the following statements about the measures an employer must take for work platforms on scaffolds 2 m or more in height (excluding suspended scaffolds) is INCORRECT?",
+    "options_en": [
+      "In principle, the gap between the floor boards and the uprights is less than 12 cm.",
+      "The width of the work platform is 30 cm or more.",
+      "The gap between floor boards is 3 cm or less.",
+      "In principle, toe boards that prevent objects from falling off the work platform are 10 cm or more in height."
+    ],
+    "explanation_en": "(2) is the INCORRECT statement.\n(2) Wrong: the work platform must be 40 cm or more wide (not 30 cm) (Ordinance on Industrial Safety and Health, Art. 563).\n(1) Correct: the gap between the floor boards and uprights (建地) is less than 12 cm.\n(3) Correct: the gap between floor boards is 3 cm or less.\n(4) Correct: toe boards (幅木) are 10 cm or more high where objects may fall.\nNumbers to remember: width ≥ 40 cm; gap between boards ≤ 3 cm; gap between boards and uprights < 12 cm; handrail height ≥ 85 cm; mid-rail 35–50 cm; toe board ≥ 10 cm.\nVocabulary:\n• 足場 (あしば): Scaffold\n• 作業床 (さぎょうしょう): Work platform\n• 床材 (ゆかざい): Floor board\n• 建地 (たてじ): Upright, standard\n• 幅木 (はばき): Toe board"
+  },
+  {
+    "no": 54,
+    "question_en": "Under the Industrial Safety and Health Act, which of the following statements about what an employer must do to prevent dangers in demolishing concrete structures 5 m or more in height is INCORRECT?",
+    "options_en": [
+      "When pulling down outer walls, columns, etc., fixed signals for the pulling down must be decided and made known to the workers concerned.",
+      "When working with demolition machines, persons other than the operations chief must not be allowed to enter places where flying objects, etc. may cause danger.",
+      "When danger is expected because of bad weather such as strong wind, heavy rain or heavy snow, the work must be stopped.",
+      "To prevent danger to workers from collapse of the structure or flying or falling objects, the shape, etc. of the structure must be surveyed in advance, a work plan must be made, and the work must be done according to it."
+    ],
+    "explanation_en": "(2) is the INCORRECT statement.\n(2) Wrong: when demolition machines are used, NO WORKER may enter places where there is danger from flying objects, etc. (労働者を立ち入らせてはならない). There is no exception for the operations chief (作業主任者), who may not enter the danger zone either.\n(1) Correct: pulling down walls and columns requires fixed signals that are made known to the workers concerned.\n(3) Correct: work must be stopped when bad weather makes it dangerous.\n(4) Correct: a prior survey and a work plan (作業計画) are required, and the work must follow the plan.\nVocabulary:\n• 解体 (かいたい): Demolition\n• 工作物 (こうさくぶつ): Structure\n• 引倒し (ひきたおし): Pulling down\n• 合図 (あいず): Signal\n• 飛来 (ひらい): Flying (objects)\n• 悪天候 (あくてんこう): Bad weather"
+  },
+  {
+    "no": 55,
+    "question_en": "Which of the following statements about the quality characteristics and test methods of asphalt pavement is appropriate?",
+    "options_en": [
+      "To check the ductility of asphalt, the Marshall stability test is performed.",
+      "To check the hardness of asphalt, the abrasion test is performed.",
+      "To check the flatness of asphalt pavement, the proof rolling test is performed.",
+      "To evaluate the strength of the subgrade of asphalt pavement, the CBR test is performed."
+    ],
+    "explanation_en": "(4) is the appropriate statement.\n(4) Correct: the strength (bearing capacity) of the subgrade (路床) is evaluated by the CBR test and used to design the pavement thickness.\n(1) Wrong: the ductility (伸度) of asphalt is checked by the ductility test (伸度試験). The Marshall test is used for mix design and for checking the stability of asphalt mixtures.\n(2) Wrong: the hardness of asphalt is checked by the penetration test (針入度試験). The abrasion test (すり減り試験) is for aggregate, or for the wear resistance of mixtures.\n(3) Wrong: flatness is checked with a 3 m profilometer (3mプロフィルメータ). Proof rolling (プルーフローリング) checks deflection and deformation of the subgrade and base course.\nVocabulary:\n• 品質特性 (ひんしつとくせい): Quality characteristic\n• 伸度 (しんど): Ductility\n• 針入度 (しんにゅうど): Penetration\n• 平坦性 (へいたんせい): Flatness\n• マーシャル安定度試験: Marshall stability test"
+  },
+  {
+    "no": 56,
+    "question_en": "Which of the following statements about the acceptance inspection of ready-mixed concrete (JIS A 5308) is NOT appropriate?",
+    "options_en": [
+      "For concrete with a slump of 12 cm, the allowable upper limit of slump is 15.0 cm.",
+      "The chloride content, as the amount of chloride ions, is in principle $0.30\\ \\mathrm{kg/m^3}$ or less.",
+      "For concrete with an air content of 4.5%, the allowable upper limit of air content is 6.0%.",
+      "The result of one compressive strength test is 85% or more of the nominal strength specified by the purchaser."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: for a slump of 8 to 18 cm, the tolerance is ±2.5 cm. For a slump of 12 cm, the upper limit is $12 + 2.5 = 14.5$ cm, not 15.0 cm.\n(2) Correct: the chloride ion content at the point of delivery is in principle $0.30\\ \\mathrm{kg/m^3}$ or less (up to $0.60\\ \\mathrm{kg/m^3}$ with the purchaser's approval).\n(3) Correct: the tolerance for air content is ±1.5%. For 4.5%, the upper limit is $4.5 + 1.5 = 6.0$%.\n(4) Correct: compressive strength: each test ≥ 85% of the nominal strength, and the average of 3 tests ≥ the nominal strength.\nNumbers to remember (slump tolerance): 2.5 cm → ±1; 5 to 6.5 cm → ±1.5; 8 to 18 cm → ±2.5; 21 cm → ±1.5.\nVocabulary:\n• レディーミクストコンクリート: Ready-mixed concrete\n• 受入検査 (うけいれけんさ): Acceptance inspection\n• 許容 (きょよう): Allowable\n• 塩化物イオン (えんかぶつイオン): Chloride ion\n• 空気量 (くうきりょう): Air content\n• 呼び強度 (よびきょうど): Nominal strength"
+  },
+  {
+    "no": 57,
+    "question_en": "Which of the following statements about noise and vibration in construction work is NOT appropriate?",
+    "options_en": [
+      "For work that produces loud noise or strong vibration, care is needed, such as planning the work so that the season, time of day and place can be chosen to minimize the effect on houses.",
+      "Crawler-type construction machines generally produce lower noise and vibration levels than wheel-type machines.",
+      "While construction machines are waiting and not operating, their engines are stopped as much as possible, etc. so that no noise or vibration is produced.",
+      "When excavating and pushing soil with a bulldozer, avoid overloading, avoid high-speed reversing and operate carefully."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: it is reversed. The steel tracks of crawler-type machines (履帯式) strike the sprockets and the ground, so they are generally NOISIER and produce more vibration than wheel-type machines (車輪式). Where conditions allow, wheel-type machines are preferable.\n(1) Correct: for noisy, high-vibration work, choose the time and place so as to reduce the effect on residents.\n(3) Correct: stopping engines while waiting (アイドリングストップ) reduces noise, vibration and exhaust gas.\n(4) Correct: bulldozers should not be overloaded or reversed at high speed, because this causes loud noise and strong vibration.\nVocabulary:\n• 騒音 (そうおん): Noise\n• 振動 (しんどう): Vibration\n• 履帯式 (りたいしき): Crawler type\n• 車輪式 (しゃりんしき): Wheel type\n• 押し土 (おしど): Pushing soil (dozing)"
+  },
+  {
+    "no": 58,
+    "question_en": "Which of the following is a specified construction material under the Act on Recycling of Construction-Related Materials (Construction Recycling Act)?",
+    "options_en": [
+      "Waste plastic",
+      "Waste oil",
+      "Wood",
+      "Rubber scrap"
+    ],
+    "explanation_en": "(3) Wood is correct.\nThere are 4 specified construction materials (特定建設資材) under the Construction Recycling Act:\n① Concrete (コンクリート)\n② Construction materials made of concrete and iron (コンクリート及び鉄から成る建設資材)\n③ Wood (木材)\n④ Asphalt concrete (アスファルト・コンクリート)\n(1), (2), (4) Wrong: waste plastic, waste oil and rubber scrap are industrial waste but not 特定建設資材, so this Act does not require them to be sorted during demolition and recycled.\nVocabulary:\n• 建設リサイクル法 (けんせつリサイクルほう): Construction Recycling Act\n• 特定建設資材 (とくていけんせつしざい): Specified construction materials\n• 再資源化 (さいしげんか): Recycling\n• 廃プラスチック (はいプラスチック): Waste plastic\n• 廃油 (はいゆ): Waste oil\n• 木材 (もくざい): Wood, timber"
+  },
+  {
+    "no": 59,
+    "question_en": "How many of statements ① to ④ about the working efficiency of construction machines in construction planning are appropriate?\n① The working capacity of construction machines is expressed as the average amount of work per hour of a single machine or a combination of machines.\n② Workability refers to the ability of construction machines to travel and is generally judged by the cone index.\n③ Rippability refers to the degree to which work can be done with a ripper mounted on a large bulldozer.\n④ The working efficiency of dump trucks varies with roadside conditions along the haul road, road surface conditions, day or night, etc.",
+    "options_en": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "explanation_en": "Answer (3): three statements are appropriate (①③④).\n② Wrong: the ability of construction machines to travel over the ground is called trafficability (トラフィカビリティー) and is judged by the cone index (コーン指数). Workability (ワーカビリティー) is the ease of working with fresh concrete.\n① Correct: working capacity = average amount of work per hour (m³/h, etc.) of a machine or combination of machines.\n③ Correct: rippability (リッパビリティー) is how easily rock or soil can be loosened with the ripper of a large bulldozer; it is usually judged by the elastic wave velocity.\n④ Correct: dump truck efficiency depends on road conditions (residential areas, traffic), the road surface, day or night, etc.\nVocabulary:\n• 作業効率 (さぎょうこうりつ): Working efficiency\n• 作業能力 (さぎょうのうりょく): Working capacity\n• コーン指数 (コーンしすう): Cone index\n• リッパ: Ripper\n• 運搬路 (うんぱんろ): Haul road"
+  },
+  {
+    "no": 60,
+    "question_en": "Which combination of words correctly fills blanks イ to ニ in the following text about the construction system ledger and construction system chart in public works?\n・In principle, a copy of the construction system ledger must be submitted to [イ].\n・The construction system ledger must state [ロ].\n・The construction system chart can be called a summary of [ハ] and must always be prepared.\n・When there is a change, the construction system chart must be revised [ニ].",
+    "options_en": [
+      "イ: the prime contractor　ロ: names of subcontractors　ハ: the design drawings　ニ: by the final inspection of the work",
+      "イ: the client　ロ: subcontractors' past work records　ハ: the design drawings　ニ: by the final inspection of the work",
+      "イ: the client　ロ: names of subcontractors　ハ: the construction system ledger　ニ: promptly",
+      "イ: the prime contractor　ロ: subcontractors' past work records　ハ: the construction system ledger　ニ: promptly"
+    ],
+    "explanation_en": "(3) is the appropriate combination.\nイ = 発注者 (the client): in public works, the prime contractor must submit a copy of the construction system ledger to the client (Act for Promoting Proper Tendering and Contracting for Public Works).\nロ = 下請負人の名称 (names of subcontractors): the ledger states each subcontractor's name, work content, construction period, chief engineer, etc. \"Past work records\" are not a required item.\nハ = 施工体制台帳 (construction system ledger): the construction system chart (施工体系図) is a summary of the ledger that shows the relationships between contractors as a tree, and must be posted where it is easily seen at the site.\nニ = 速やか (promptly): when there is a change, the chart must be revised promptly.\n→ (1), (2) and (4) each contain at least one wrong item.\nVocabulary:\n• 施工体制台帳 (せこうたいせいだいちょう): Construction system ledger\n• 施工体系図 (せこうたいけいず): Construction system chart\n• 写し (うつし): Copy\n• 名称 (めいしょう): Name\n• 要約版 (ようやくばん): Summary version"
+  },
+  {
+    "no": 61,
+    "question_en": "Which combination lists ALL and ONLY the appropriate statements about the types and characteristics of schedule charts?\n① A bar chart shows the number of days needed for each work item with bars.\n② A Gantt chart systematically shows the relationships, order and number of days of the work activities.\n③ A graph-type schedule chart shows the progress of each work type with diagonal lines.\n④ A cumulative progress curve shows the cumulative progress ratio of the whole work with a curve.",
+    "options_en": [
+      "①②",
+      "②③",
+      "①③④",
+      "②③④"
+    ],
+    "explanation_en": "(3) ①③④ is correct.\n② Wrong: the chart that systematically shows the relationships, order and days of activities is the network diagram (ネットワーク式工程表). A Gantt chart (ガントチャート) has the work items on the vertical axis and the percentage of completion of each item on the horizontal axis; it does not show the days needed or the relationships between activities.\n① Correct: a bar chart has time (days) on the horizontal axis and shows the duration of each item with bars, so it is easy to understand.\n③ Correct: a graph-type chart (グラフ式) shows the progress of each work type with diagonal lines (horizontal axis: time; vertical axis: percentage of completion).\n④ Correct: a cumulative progress curve (出来高累計曲線, S-curve) shows the cumulative progress ratio of the whole work.\nVocabulary:\n• 工程表 (こうていひょう): Schedule chart\n• バーチャート: Bar chart\n• ガントチャート: Gantt chart\n• 斜線 (しゃせん): Diagonal line\n• 出来高 (できだか): Work completed (output)"
+  },
+  {
+    "no": 62,
+    "question_en": "Which combination of words correctly fills blanks イ to ニ in the following text about the network diagram below? In the figure, A to H between events are activities and the numbers are durations in days.\n・[イ] and [ロ] are activities on the critical path.\n・The earliest start time of activity H is [ハ].\n・The total duration of this schedule is [ニ].",
+    "options_en": [
+      "イ: activity B　ロ: activity F　ハ: 16 days　ニ: 20 days",
+      "イ: activity D　ロ: activity G　ハ: 15 days　ニ: 21 days",
+      "イ: activity B　ロ: activity F　ハ: 16 days　ニ: 21 days",
+      "イ: activity D　ロ: activity G　ハ: 15 days　ニ: 20 days"
+    ],
+    "explanation_en": "(3) is correct.\nCalculate the earliest time (最早開始時刻) of each event:\n• Event ①: A = 5\n• Event ③: 5 + B(5) = 10\n• Event ②: 5 + D(7) = 12\n• Event ④: max(5 + C(4) = 9; 10 + dummy(0) = 10) = 10\n• Event ⑤: max(10 + E(5) = 15; 10 + F(6) = 16) = 16 → the earliest start of H is day 16 (ハ)\n• Event ⑥: max(16 + H(5) = 21; 12 + G(8) = 20) = 21 → total duration 21 days (ニ)\nCritical path (クリティカルパス): ⓪→①→③⇢④→⑤→⑥ = A → B → (dummy) → F → H = 5 + 5 + 0 + 6 + 5 = 21 days → B and F are on the critical path (イ, ロ).\nA → D → G takes only 5 + 7 + 8 = 20 days, so it is not the critical path.\nVocabulary:\n• ネットワーク式工程表: Network diagram\n• クリティカルパス: Critical path\n• 最早開始時刻 (さいそうかいしじこく): Earliest start time\n• 工期 (こうき): Construction period, duration\n• ダミー: Dummy activity (dashed arrow)"
+  },
+  {
+    "no": 63,
+    "question_en": "Under the Industrial Safety and Health Act, which combination of words correctly fills blanks イ to ニ in the following text about the safety and health management system at workplaces where several employers work together?\n・An employer who contracts out part of the work carried out at one place to contractors is called [イ].\n・Among [イ], those engaged in construction and certain other industries are called [ロ].\n・To prevent industrial accidents, [ロ] must operate [ハ].\n・[ロ] must patrol the workplace at least once [ニ].",
+    "options_en": [
+      "イ: a principal employer　ロ: specified principal employers　ハ: a consultative organization　ニ: every working day",
+      "イ: a specified principal employer　ロ: principal employers　ハ: skill training courses　ニ: every working day",
+      "イ: a principal employer　ロ: specified principal employers　ハ: skill training courses　ニ: every week",
+      "イ: a specified principal employer　ロ: principal employers　ハ: a consultative organization　ニ: every week"
+    ],
+    "explanation_en": "(1) is correct.\nイ = 元方事業者 (principal employer): an employer who contracts out part of the work carried out at one place to other contractors (Art. 15).\nロ = 特定元方事業者 (specified principal employer): a principal employer in the construction or shipbuilding industry.\nハ = 協議組織 (consultative organization): the specified principal employer must set up and operate a consultative organization in which the contractors take part (Art. 30).\nニ = 毎作業日に (every working day): the workplace must be patrolled at least once every working day.\nOther duties of the 特定元方事業者: communication and coordination between works; guidance and support for the contractors' safety education, etc.\n→ (2), (4) swap イ and ロ; (2), (3) have the wrong ハ; (3), (4) have the wrong ニ.\nVocabulary:\n• 元方事業者 (もとかたじぎょうしゃ): Principal employer\n• 特定元方事業者 (とくていもとかたじぎょうしゃ): Specified principal employer\n• 協議組織 (きょうぎそしき): Consultative organization\n• 巡視 (じゅんし): Patrol\n• 混在 (こんざい): Mixed presence (several companies working together)"
+  },
+  {
+    "no": 64,
+    "question_en": "Under the Industrial Safety and Health Act, which combination of words correctly fills blanks イ to ニ in the following text about what an employer must do for work using vehicle-type construction machines?\n・The work plan must show the type and capacity of the machine to be used, [イ] and the work method.\n・Where the operator may be endangered by the machine overturning or falling, the employer must endeavor not to use vehicle-type construction machines other than those that have a roll-over protective structure and are equipped with [ロ].\n・When a guide is assigned for operation, fixed signals must be decided and [ハ] must be made to give the signals.\n・The functions of the brakes and clutch must be inspected [ニ].",
+    "options_en": [
+      "イ: the travel route　ロ: safety blocks　ハ: the operator　ニ: before starting work that day",
+      "イ: the owner of the machine　ロ: a seat belt　ハ: the operator　ニ: the day before the work",
+      "イ: the owner of the machine　ロ: safety blocks　ハ: the guide　ニ: the day before the work",
+      "イ: the travel route　ロ: a seat belt　ハ: the guide　ニ: before starting work that day"
+    ],
+    "explanation_en": "(4) is correct.\nイ = 運行経路 (travel route): the work plan must state the type and capacity of the machine, the travel route and the work method (Ordinance on Industrial Safety and Health, Art. 155).\nロ = シートベルト (seat belt): where there is a risk of overturning or falling, the employer must endeavor to use machines with a roll-over protective structure (ROPS) and a seat belt.\nハ = 誘導者 (guide): the guide gives the signals and the operator must follow them (Art. 159).\nニ = その日の作業開始前 (before starting work that day): the brakes and clutch are inspected before work starts each day (Art. 170).\n→ (1), (2) and (3) contain wrong items: \"owner of the machine\", \"safety blocks\", \"the operator gives the signals\" or \"the day before\".\nVocabulary:\n• 車両系建設機械 (しゃりょうけいけんせつきかい): Vehicle-type construction machine\n• 運行経路 (うんこうけいろ): Travel route\n• 転倒時保護構造 (てんとうじほごこうぞう): Roll-over protective structure (ROPS)\n• 誘導者 (ゆうどうしゃ): Guide, signal person\n• 点検 (てんけん): Inspection"
+  },
+  {
+    "no": 65,
+    "question_en": "Which combination lists ALL and ONLY the appropriate statements about histograms used in quality control?\n① A histogram is the simplest and most efficient statistical method for finding out the variation of measured values.\n② A histogram is a column chart showing how data are distributed.\n③ A symmetrical histogram whose mean is at the center of the specification limits indicates good quality control.\n④ In a histogram, the vertical axis shows the mean and the horizontal axis shows the measured values.",
+    "options_en": [
+      "①④",
+      "②③",
+      "①②③",
+      "②③④"
+    ],
+    "explanation_en": "(3) ①②③ is correct.\n④ Wrong: in a histogram, the horizontal axis shows the measured values (divided into classes) and the vertical axis shows the FREQUENCY (度数), the number of data in each class, not the mean.\n① Correct: a histogram is the simplest and most effective tool for seeing the variation (ばらつき) of data.\n② Correct: a histogram is a column chart (柱状図) showing the shape of the data distribution.\n③ Correct: a symmetrical bell shape with the mean midway between the upper and lower specification limits and sufficient margin → the process is well controlled.\nVocabulary:\n• ヒストグラム: Histogram\n• ばらつき: Variation, scatter\n• 柱状図 (ちゅうじょうず): Column chart\n• 規格値 (きかくち): Specification value\n• 度数 (どすう): Frequency"
+  },
+  {
+    "no": 66,
+    "question_en": "Which combination lists ALL and ONLY the appropriate statements among ① to ④ about quality control of embankment compaction?\n① The method specification system states the embankment quality in the specifications and leaves the compaction method to the contractor.\n② The quality specification system specifies the type of compaction machine, number of passes, spreading thickness of the fill material, etc.\n③ Embankment compaction is carried out to obtain the required strength characteristics, for purposes such as slope stability and increasing the bearing capacity of the soil.\n④ ICT earthwork uses electronic information in civil engineering works to achieve efficient and highly accurate construction.",
+    "options_en": [
+      "①②",
+      "③④",
+      "①②③",
+      "②③④"
+    ],
+    "explanation_en": "(2) ③④ is correct.\n① Wrong: this describes the QUALITY specification system (品質規定方式): the quality of the embankment (degree of compaction, water content, etc.) is specified, and the compaction method is left to the contractor.\n② Wrong: this describes the METHOD specification system (工法規定方式): the type of compaction machine, number of passes, spreading thickness, etc. are specified (usually managed with GNSS/TS).\n→ The names in ① and ② have been swapped.\n③ Correct: the purposes of compaction are slope stability, higher bearing capacity, and less settlement and permeability.\n④ Correct: ICT土工 uses UAV or laser scanner surveys, ICT-controlled machines, 3D models, etc. for efficient, highly accurate construction.\nVocabulary:\n• 工法規定方式 (こうほうきていほうしき): Method specification system\n• 品質規定方式 (ひんしつきていほうしき): Quality specification system\n• 締固め回数 (しめかためかいすう): Number of compaction passes\n• 支持力 (しじりょく): Bearing capacity\n• ICT土工 (ICTどこう): ICT earthwork"
+  }
+]

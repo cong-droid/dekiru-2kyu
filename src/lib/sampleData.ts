@@ -1,4 +1,4 @@
-import type { Exam, Question } from "./types";
+import type { EnglishText, Exam, Question } from "./types";
 
 /**
  * Dữ liệu mẫu — chỉ dùng khi chưa đọc được Supabase (chưa cấp quyền / bảng trống).
@@ -109,3 +109,43 @@ export const SAMPLE_QUESTIONS: Question[] = [
     image_url: null,
   },
 ];
+
+/** Bản tiếng Anh của các câu mẫu, theo id. */
+export const SAMPLE_EN: Record<string, EnglishText> = {
+  s1: {
+    question: "Which test is used to check the softness (consistency) of fresh concrete?",
+    options: ["Slump test", "Compressive strength test", "Plate loading test", "CBR test"],
+    explanation:
+      "The slump test (スランプ試験) measures how far fresh concrete settles after the cone is lifted, which shows its consistency. Compressive strength is measured on hardened specimens; the plate loading and CBR tests are for ground and subgrade.",
+  },
+  s2: {
+    question: "Which value is obtained from the standard penetration test (SPT)?",
+    options: ["N-value", "CBR", "Cone index", "Coefficient of subgrade reaction"],
+    explanation:
+      "The SPT counts the hammer blows (63.5 kg, 76 cm drop) needed to drive the sampler 30 cm. That count is the N-value, used to judge how dense or stiff the soil is.",
+  },
+  s3: {
+    question: "Which tightening order is appropriate for high-strength bolts on a steel bridge?",
+    options: [
+      "Tighten from the center of the joint toward the ends.",
+      "Tighten from the ends of the joint toward the center.",
+      "Tighten in order starting from one end.",
+      "The order does not matter.",
+    ],
+    explanation:
+      "Tightening from the center outward brings the splice plates into even contact, with no bulge or gap trapped in the middle. Working from the ends inward tends to warp the plates.",
+  },
+  s4: {
+    question:
+      "Under the Industrial Safety and Health Act, from what height must a work platform be provided when there is a risk of falling?",
+    options: ["1.5 m or higher", "2 m or higher", "3 m or higher", "5 m or higher"],
+    explanation:
+      "2 m is the key figure for work at height: where there is a risk of falling at 2 m or higher, a work platform (作業床) is required. If a platform is not feasible, use safety nets, fall-arrest harnesses, etc.",
+  },
+  s5: {
+    question: "Which schedule chart clearly shows the relationships between activities and makes the critical path easy to identify?",
+    options: ["Bar chart (Gantt chart)", "Network diagram", "Diagonal-line chart", "Cumulative progress curve (S-curve)"],
+    explanation:
+      "A network diagram (ネットワーク式) shows which activities come before and after others, so the critical path (クリティカルパス) can be found. A bar chart is easy to read but does not show dependencies clearly.",
+  },
+};

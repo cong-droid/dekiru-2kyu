@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import { useLang } from "@/lib/i18n";
 
 /**
  * Chuyển image_url trong DB thành URL tải được. Trả về null nếu không hợp lệ.
@@ -40,6 +41,7 @@ export function ratioFromUrl(src: string): number | null {
 }
 
 function LoadedImage({ src }: { src: string }) {
+  const { t } = useLang();
   const [state, setState] = useState<"loading" | "ok" | "error">("loading");
   const settle = useCallback(
     (img: HTMLImageElement) => {
@@ -74,7 +76,7 @@ function LoadedImage({ src }: { src: string }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}
-        alt="Hình minh hoạ câu hỏi"
+        alt={t("Hình minh hoạ câu hỏi", "Figure for this question")}
         ref={ref}
         decoding="async"
         onLoad={(e) => settle(e.currentTarget)}

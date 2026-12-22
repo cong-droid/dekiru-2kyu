@@ -34,6 +34,14 @@ bản dịch + giải thích tiếng Việt.
   `dekiru.bookmarks.pending.v1` và gửi lại ở lần `loadBookmarks` sau). Nút ⭐ trong `QuizClient`, thẻ "Câu đã lưu" ở trang chủ.
 - **Ghi Supabase: `upsert` cần quyền + policy UPDATE.** Bảng chỉ cấp insert/delete (như `bookmarks`) → dùng `insert`
   (lỗi `23505` = đã có) / `delete`, không dùng `upsert` (bị từ chối âm thầm). Bảng mới: ghi quyền đúng với lệnh app dùng.
+- `src/lib/i18n.ts` — ngôn ngữ giao diện Việt (mặc định) / Anh, lưu `dekiru.lang`, nút EN/VI ở header (`LangToggle`).
+  Chữ giao diện LUÔN viết theo cặp tại chỗ: `const { lang, t } = useLang(); t("Trang chủ", "Home")`; ngoài component dùng `tr(vi, en)`;
+  số nhiều `plural(n, "question")`. Không lưu chữ đã dịch vào state (tên bài: `quizTitle` trong `resume.ts`, tên đề: `examTitle`).
+  Nội dung câu tiếng Anh: `fetchEnglishTexts` đọc cột `questions.question_en`, `options_en` (jsonb mảng chuỗi), `explanation_en`
+  → câu thiếu bản Anh hiện tiếng Việt kèm ghi chú.
+  Bản dịch viết ở `scripts/data/<đề>/en_*.json` (`no`, `question_en`, `options_en`, `explanation_en`), rồi `python scripts/export_en_sql.py --exam R8-1`
+  đối chiếu với DB (chỉ đọc) → `supabase/<đề>_en.sql` (tự thêm 3 cột) để chạy tay. Đã dịch + xuất SQL: cả 8 đề R5-1 → R8-2. Từ vựng dùng chung ở `scripts/data/en_glossary.json`. Giải thích mở đầu bằng số đáp án,
+  cuối là `Vocabulary:` cùng các từ với bản Việt; lựa chọn sai dịch đúng như đề, không tự sửa.
 - `src/components/ShareButton.tsx` — nút chia sẻ ở header (Web Share API → chép link); Open Graph khai báo trong `layout.tsx`.
 - `src/components/AuthProvider.tsx` — context session Supabase, đăng nhập Google OAuth
   (`redirectTo = window.location.origin`), upsert `profiles` sau khi đăng nhập.
@@ -88,5 +96,5 @@ bản dịch + giải thích tiếng Việt.
 - Mobile-first: thiết kế cho 360–430px trước, nội dung giới hạn `max-w-xl` trên màn hình lớn.
 - Màn hình làm bài: thao tác chính (đáp án, Trước/Sau, nộp bài) nằm ở nửa dưới, vùng chạm ≥ 48px,
   thanh điều hướng dính đáy có `pb-[env(safe-area-inset-bottom)]`.
-- Văn bản giao diện bằng tiếng Việt; nội dung đề giữ tiếng Nhật. Hoạ tiết sọc vàng-đen (`.hazard-stripe`) dùng tiết chế.
+- Văn bản giao diện có đủ tiếng Việt + tiếng Anh (`t(vi, en)`); nội dung đề giữ tiếng Nhật. Hoạ tiết sọc vàng-đen (`.hazard-stripe`) dùng tiết chế.
 - Không bắt đăng nhập để làm bài, nhưng chỉ người đăng nhập mới được lưu lịch sử; nút "Đăng nhập bằng Google" ở header.

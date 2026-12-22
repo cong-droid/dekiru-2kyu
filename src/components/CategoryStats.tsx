@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { BarChart3, Target } from "lucide-react";
 import { useAuth } from "@/components/AuthProvider";
 import { CATEGORIES } from "@/lib/categories";
+import { plural, useLang } from "@/lib/i18n";
 import { getCategoryStats, subscribeProgress, type CategoryStat } from "@/lib/progress";
 import { LoginNudge } from "./LoginNudge";
 
@@ -18,6 +19,7 @@ const pct = (s: CategoryStat) => Math.round((s.correct / s.answered) * 100);
 
 export function CategoryStats() {
   const { user, ready } = useAuth();
+  const { lang, t } = useLang();
   const [stats, setStats] = useState<Record<string, CategoryStat> | null>(null);
 
   useEffect(() => {
@@ -39,8 +41,11 @@ export function CategoryStats() {
     return (
       <LoginNudge
         className="mx-4"
-        title="Thống kê chuyên đề"
-        text="Đăng nhập Google để lưu kết quả và xem tỉ lệ đúng của từng nhóm, cùng gợi ý nhóm yếu nhất."
+        title={t("Thống kê chuyên đề", "Topic stats")}
+        text={t(
+          "Đăng nhập Google để lưu kết quả và xem tỉ lệ đúng của từng nhóm, cùng gợi ý nhóm yếu nhất.",
+          "Sign in with Google to save your results, see your accuracy by topic and find your weakest one.",
+        )}
       />
     );
   }
@@ -60,9 +65,11 @@ export function CategoryStats() {
     <section className="mx-4 rounded-2xl border border-line bg-card p-4 shadow-sm">
       <h2 className="flex items-center gap-2 font-bold">
         <BarChart3 className="size-5 text-safety-deep dark:text-safety" />
-        Thống kê chuyên đề
+        {t("Thống kê chuyên đề", "Topic stats")}
       </h2>
-      <p className="mt-0.5 text-xs text-muted">Tỉ lệ đúng theo lần làm gần nhất · vạch = mốc đỗ {PASS}%</p>
+      <p className="mt-0.5 text-xs text-muted">
+        {t("Tỉ lệ đúng theo lần làm gần nhất · vạch = mốc đỗ", "Accuracy on your latest attempts · line = pass mark")} {PASS}%
+      </p>
 
       <ul className="mt-3 flex flex-col gap-3">
         {rows.map((r) => {
@@ -73,11 +80,11 @@ export function CategoryStats() {
               <div className="flex items-baseline justify-between gap-2 text-sm">
                 <span className="min-w-0 truncate">
                   <span className="font-bold">{r.key}</span>
-                  <span className="text-muted"> · {r.vi}</span>
+                  <span className="text-muted"> · {r[lang]}</span>
                 </span>
                 <span className="shrink-0 tabular-nums">
                   {p === null ? (
-                    <span className="text-muted">chưa làm</span>
+                    <span className="text-muted">{t("chưa làm", "not started")}</span>
                   ) : (
                     <>
                       <span className={`font-extrabold ${passed ? "text-ok" : "text-warning"}`}>{p}%</span>
@@ -92,7 +99,7 @@ export function CategoryStats() {
               <div
                 className="relative mt-1.5 h-2.5 rounded-full bg-surface ring-1 ring-line"
                 role="meter"
-                aria-label={`${r.key}: tỉ lệ đúng`}
+                aria-label={`${r.key}: ${t("tỉ lệ đúng", "accuracy")}`}
                 aria-valuemin={0}
                 aria-valuemax={100}
                 aria-valuenow={p ?? 0}
@@ -116,13 +123,16 @@ export function CategoryStats() {
           className="mt-4 flex min-h-12 items-center justify-center gap-2 rounded-xl bg-warning px-4 font-bold text-white active:scale-[0.98]"
         >
           <Target className="size-5" />
-          Luyện {DRILL_N} câu nhóm yếu nhất · {weakest.key}
+          {t(`Luyện ${DRILL_N} câu nhóm yếu nhất`, `${DRILL_N} questions on your weakest topic`)} · {weakest.key}
         </Link>
       ) : (
         <p className="mt-4 rounded-xl bg-surface px-3 py-2.5 text-center text-xs text-muted">
           {anyAnswered
-            ? `Làm thêm để mỗi nhóm có ít nhất ${MIN_FOR_WEAKEST} câu, app sẽ gợi ý nhóm yếu nhất.`
-            : "Làm vài câu để xem tỉ lệ đúng từng nhóm."}
+            ? t(
+                `Làm thêm để mỗi nhóm có ít nhất ${MIN_FOR_WEAKEST} câu, app sẽ gợi ý nhóm yếu nhất.`,
+                `Answer at least ${plural(MIN_FOR_WEAKEST, "question")} per topic to see your weakest one.`,
+              )
+            : t("Làm vài câu để xem tỉ lệ đúng từng nhóm.", "Answer a few questions to see your accuracy by topic.")}
         </p>
       )}
     </section>

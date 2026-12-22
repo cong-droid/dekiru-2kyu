@@ -1,3 +1,5 @@
+import type { Lang } from "./i18n";
+
 /**
  * Mốc kỳ thi 2級土木施工管理技士 第一次検定 hiển thị trên trang chủ.
  * Ngày theo giờ Nhật (JST), dạng "YYYY-MM-DD". Mỗi kỳ mới chỉ cần sửa file này.
@@ -38,9 +40,12 @@ export function todayKeyJST(now = Date.now()): string {
   return new Date(now + JST_OFFSET).toISOString().slice(0, 10);
 }
 
-/** "2027-03-17" → "17/3" (kèm năm nếu `withYear`). */
-export function formatDayVi(key: string, withYear = false): string {
+const MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** "2027-03-17" → "17/3" · tiếng Anh "Mar 17" (kèm năm nếu `withYear`). */
+export function formatDay(key: string, lang: Lang, withYear = false): string {
   const [y, m, d] = key.split("-").map(Number);
+  if (lang === "en") return `${MONTHS_EN[m - 1]} ${d}${withYear ? `, ${y}` : ""}`;
   return withYear ? `${d}/${m}/${y}` : `${d}/${m}`;
 }
 

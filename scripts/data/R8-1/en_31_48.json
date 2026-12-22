@@ -1,0 +1,200 @@
+[
+  {
+    "no": 31,
+    "question_en": "Which of the following statements about work with a grab dredger is NOT appropriate?",
+    "options_en": [
+      "Overdredging is carried out so that no spots shallower than the planned water depth remain.",
+      "The as-built survey is carried out with an echo sounder, etc. while the grab dredger is still at the work site.",
+      "The standard fleet for grab dredging consists of a grab dredger, a tugboat, a soil barge and an anchor-handling boat.",
+      "A grab dredger cannot be used for dredging in front of structures such as quay walls or in confined areas."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: a grab dredger (グラブ浚渫船) lowers its bucket vertically, so it can dredge accurately right in front of quay walls and revetments and in confined areas. This is its advantage.\n(1) Correct: overdredging (余掘) ensures that no spot is shallower than the planned depth, because the dredged bottom can never be perfectly flat.\n(2) Correct: the as-built survey is done while the dredger is still on site so that any shallow spots can be dredged again immediately.\n(3) Correct: a standard grab dredger is not self-propelled, so the fleet includes the dredger, a tugboat (引船), a soil barge (土運船) and an anchor-handling boat (揚びょう船).\nVocabulary:\n• 浚渫 (しゅんせつ): Dredging\n• 余掘 (よぼり): Overdredging\n• 出来形 (できがた): As-built shape\n• 音響測深機 (おんきょうそくしんき): Echo sounder\n• 岸壁 (がんぺき): Quay wall"
+  },
+  {
+    "no": 32,
+    "question_en": "Which of the following statements about track construction in railway works is NOT appropriate?",
+    "options_en": [
+      "Sleepers are selected that are strong enough to support train loads and have a long service life.",
+      "To drain water in the ballast quickly, the roadbed surface is finished level.",
+      "Crushed stone for the ballast must be hard and highly wear-resistant, and is compacted carefully.",
+      "Adjustment of the gaps at rail joints is carried out before summer and winter, when rail expansion and contraction are large."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: to quickly drain water coming down through the ballast (道床), the roadbed surface (路盤面) must be finished with a cross slope (about 3%) toward the sides, not level.\n(1) Correct: sleepers (マクラギ) must be strong enough to carry the train load from the rails and must be durable.\n(3) Correct: ballast stone must be hard and wear-resistant so that it does not crush, and well compacted so that the track is stable.\n(4) Correct: joint gaps (遊間) are adjusted before summer (rails expand → prevents buckling) and winter (rails contract → prevents excessive gaps and broken bolts).\nVocabulary:\n• 軌道 (きどう): Track\n• マクラギ: Sleeper (railroad tie)\n• 道床 (どうしょう): Ballast bed\n• 路盤 (ろばん): Roadbed\n• 遊間 (ゆうかん): Rail joint gap"
+  },
+  {
+    "no": 33,
+    "question_en": "Which of the following statements about safety measures for works on or near operating railway lines (conventional lines) is NOT appropriate?",
+    "options_en": [
+      "When heavy machinery is used, work is done carefully from the approach of a train until it has completely passed.",
+      "A dedicated construction manager is stationed at each work site at all times, and more than one is assigned if necessary.",
+      "If the required sighting distance cannot be secured, a relay lookout is placed where the sighting distance can be secured.",
+      "If train operation may be obstructed because of an accident, etc., train protection measures are taken immediately."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: when heavy machinery is used, work must be SUSPENDED (作業を一時中止) from the approach of a train until it has completely passed, not \"done carefully\". The machine could enter the clearance limit and cause a serious accident.\n(2) Correct: the construction manager (工事管理者) must be dedicated and always present at each site.\n(3) Correct: when a lookout (見張員) cannot see far enough, a relay lookout (中継見張員) must be added so that approaching trains are reported in time.\n(4) Correct: if an accident may obstruct train operation, train protection (列車防護: signals to stop trains, etc.) must be carried out immediately.\nVocabulary:\n• 営業線 (えいぎょうせん): Operating line\n• 近接 (きんせつ): Close proximity\n• 工事管理者 (こうじかんりしゃ): Construction manager\n• 見張員 (みはりいん): Lookout\n• 列車防護 (れっしゃぼうご): Train protection"
+  },
+  {
+    "no": 34,
+    "question_en": "Which of the following statements about the shield tunneling method is NOT appropriate?",
+    "options_en": [
+      "In closed-type shields such as the earth pressure balance and slurry types, the hood section and girder section are separated by a bulkhead.",
+      "The slurry shield method transports the muck as a fluid, so a slurry treatment plant is required.",
+      "During shield driving, pay attention to changes in soil, overburden, etc. and keep the face stable so that not too much soil is taken in.",
+      "After shield driving, a void forms around the outside of the segments, so mortar is injected after the ground has stabilized."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: the void outside the lining (テールボイド) must be filled by backfill grouting (裏込め注入) AT THE SAME TIME AS or IMMEDIATELY AFTER the shield advances, so that the surrounding ground does not collapse into it and cause surface settlement. Waiting for the ground to stabilize is too late.\n(1) Correct: a closed-type shield has a bulkhead (隔壁) between the front chamber (フード部) and the girder section (ガーダー部), and keeps pressure in the chamber to stabilize the face.\n(2) Correct: a slurry shield (泥水式) pumps the excavated soil out through pipes as slurry, so a plant is needed to separate it.\n(3) Correct: taking in too much soil destabilizes the face and causes surface settlement, so the excavated volume must be controlled.\nVocabulary:\n• シールド工法: Shield tunneling method\n• 泥水 (でいすい): Slurry\n• 切羽 (きりは): Tunnel face\n• セグメント: Segment (tunnel lining)\n• 空隙 (くうげき): Void"
+  },
+  {
+    "no": 35,
+    "question_en": "Which of the following statements about laying water supply pipes is NOT appropriate?",
+    "options_en": [
+      "In principle, pipes are laid from low points toward high points.",
+      "When installing steel pipes, good-quality crushed stone is spread on the bed to protect the pipe body.",
+      "Backfill is compacted to a density equal to or higher than that of the existing ground, taking care not to backfill unevenly on one side.",
+      "When PVC pipes are stored horizontally, they are stacked on level ground with care that they do not collapse."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: the bed for steel pipes must be good-quality SAND (良質な砂), spread evenly. The sharp edges of crushed stone would damage the paint or anti-corrosion coating of the pipe.\n(1) Correct: pipes are laid from low to high (with the socket usually facing uphill), which helps drainage and air release and keeps the pipes stable.\n(3) Correct: backfill evenly on both sides (uneven backfill shifts the pipe) and compact layer by layer.\n(4) Correct: PVC pipes are light, roll easily and deform easily, so they are stacked on level ground, chocked against rolling and not piled too high.\nVocabulary:\n• 上水道 (じょうすいどう): Water supply\n• 布設 (ふせつ): Laying (pipes)\n• 鋼管 (こうかん): Steel pipe\n• 埋戻し (うめもどし): Backfilling\n• 片埋め (かたうめ): One-sided backfilling"
+  },
+  {
+    "no": 36,
+    "question_en": "Which combination of method names correctly matches descriptions イ and ロ of sewer pipe rehabilitation methods?\nイ: A factory-made pipe with a diameter smaller than the existing sewer is pulled in, and a filler such as mortar is injected into the gap to form the rehabilitated pipe.\nロ: A material impregnated with a curable resin, or a material formed from thermoplastic resin, is drawn in from a manhole, pressurized, expanded and pressed against the pipe, then cured or cooled and solidified to form the rehabilitated pipe.",
+    "options_en": [
+      "イ: Sliplining method　ロ: Spiral-wound (pipe-making) method",
+      "イ: Forming (close-fit lining) method　ロ: Spiral-wound (pipe-making) method",
+      "イ: Spiral-wound (pipe-making) method　ロ: Forming (close-fit lining) method",
+      "イ: Sliplining method　ロ: Forming (close-fit lining) method"
+    ],
+    "explanation_en": "(4) is the appropriate combination.\nイ = Sliplining method (さや管工法): a finished pipe (plastic, composite, etc.) of smaller diameter is inserted into the old sewer, and mortar fills the gap between the two pipes.\nロ = Forming method (形成工法): a flexible tube impregnated with curable resin (or a thermoplastic pipe) is pulled into the old sewer, expanded against the wall by air or water pressure, and hardened by heat, UV light or cooling.\nSpiral-wound method (製管工法): ribbed plastic strips are wound into a spiral pipe inside the old sewer and mortar is injected into the gap. This matches neither イ (a factory-made pipe) nor ロ.\n→ (1), (2) and (3) each contain 製管工法 or place a method in the wrong position, so they are wrong.\nVocabulary:\n• 管渠 (かんきょ): Sewer pipe, conduit\n• 更生工法 (こうせいこうほう): Rehabilitation method\n• さや管 (さやかん): Sleeve pipe\n• 含浸 (がんしん): Impregnation\n• 熱可塑性樹脂 (ねつかそせいじゅし): Thermoplastic resin"
+  },
+  {
+    "no": 37,
+    "question_en": "Under the Labor Standards Act, which of the following statements about working hours, breaks and leave is INCORRECT?",
+    "options_en": [
+      "In principle, an employer may give breaks during working hours at different starting times for each worker.",
+      "An employer must grant 10 working days of paid leave to a worker who has worked continuously for 6 months from the date of hiring and attended at least 80% of all working days.",
+      "When there is a temporary need due to a disaster or other unavoidable cause, an employer may, with the permission of the administrative agency, extend the working hours set by law.",
+      "In principle, an employer must not have a worker work more than 40 hours per week, excluding breaks."
+    ],
+    "explanation_en": "(1) is the INCORRECT statement.\n(1) Wrong: in principle, breaks must be given to all workers AT THE SAME TIME (一斉に) (Labor Standards Act, Art. 34). Staggered breaks are allowed only with a written agreement with the labor union or workers' representative.\n(2) Correct: annual paid leave: 6 months of continuous service + attendance of 80% or more → 10 days (Art. 39).\n(3) Correct: in case of disaster, etc., working hours may be extended or holiday work ordered with the agency's permission (reported afterward if too urgent) (Art. 33).\n(4) Correct: statutory working hours are at most 40 hours per week and 8 hours per day (Art. 32).\nVocabulary:\n• 労働基準法 (ろうどうきじゅんほう): Labor Standards Act\n• 使用者 (しようしゃ): Employer\n• 休憩時間 (きゅうけいじかん): Break time\n• 有給休暇 (ゆうきゅうきゅうか): Paid leave\n• 行政官庁 (ぎょうせいかんちょう): Administrative agency"
+  },
+  {
+    "no": 38,
+    "question_en": "Under the Labor Standards Act, which of the following statements about accident compensation is CORRECT?",
+    "options_en": [
+      "If a worker receiving medical compensation has not recovered after a specified number of years from the start of treatment, the employer need not provide any further compensation.",
+      "When a worker injured on duty has recovered but a disability remains, the employer must pay disability compensation only if the disability is severe.",
+      "The right to receive compensation for a work-related injury or illness must not be transferred or seized.",
+      "If a worker is injured on duty through gross negligence and the employer has notified the administrative agency of that negligence, the employer need not pay disability compensation."
+    ],
+    "explanation_en": "(3) is the CORRECT statement.\n(3) Correct: the right to compensation cannot be transferred or seized, and it is not affected by the worker's resignation (Art. 83).\n(1) Wrong: if the worker has not recovered 3 years after treatment began, the employer may pay a lump-sum termination compensation (打切補償, 1,200 days of average wages) and is then released from further compensation. The release is not automatic (Art. 81).\n(2) Wrong: disability compensation (障害補償) is paid according to the degree of disability in the official grade table, not only for severe disabilities (Art. 77).\n(4) Wrong: absence compensation (休業補償) or disability compensation may be waived only when the administrative agency has CERTIFIED (認定) the worker's gross negligence. A mere \"notification\" (届出) is not enough (Art. 78).\nVocabulary:\n• 災害補償 (さいがいほしょう): Accident compensation\n• 療養補償 (りょうようほしょう): Medical compensation\n• 障害補償 (しょうがいほしょう): Disability compensation\n• 譲渡 (じょうと): Transfer (of a right)\n• 差し押え (さしおさえ): Seizure"
+  },
+  {
+    "no": 39,
+    "question_en": "Under the Industrial Safety and Health Act, which of the following is work that requires the appointment of an operations chief?",
+    "options_en": [
+      "Excavation of natural ground with an excavation face 1 m or more in height",
+      "Installation or removal of struts or wales of earth retaining supports",
+      "Erection, dismantling or modification of a bridge substructure composed of metal members",
+      "Driving of precast concrete piles"
+    ],
+    "explanation_en": "(2) is CORRECT.\n(2) Correct: installing or removing struts (切りばり) or wales (腹起し) of earth retaining supports requires the appointment of a 「土止め支保工作業主任者」 (operations chief of earth retaining support work).\n(1) Wrong: an operations chief for excavation (地山の掘削作業主任者) is required when the excavation face is 2 m or more in height, not 1 m.\n(3) Wrong: for metal bridges, an operations chief is required for the SUPERSTRUCTURE (上部構造), when its height is 5 m or more or the bridge span is 30 m or more.\n(4) Wrong: driving precast concrete piles is not work for which an operations chief must be appointed.\nVocabulary:\n• 労働安全衛生法 (ろうどうあんぜんえいせいほう): Industrial Safety and Health Act\n• 作業主任者 (さぎょうしゅにんしゃ): Operations chief\n• 地山 (じやま): Natural ground\n• 切りばり (きりばり): Strut\n• 腹起し (はらおこし): Wale"
+  },
+  {
+    "no": 40,
+    "question_en": "Under the Construction Business Act, which of the following statements about the obligations of the prime contractor and securing construction technology is INCORRECT?",
+    "options_en": [
+      "When deciding on work methods, the prime contractor must hear the opinions of the subcontractors in advance.",
+      "For important works on facilities of a public nature, the prime contractor must assign a dedicated chief engineer or supervising engineer to each site regardless of the contract amount.",
+      "Persons engaged in construction work must follow the guidance given by the chief engineer or supervising engineer as part of their duties.",
+      "Construction business operators must endeavor to train and secure construction workers and otherwise secure construction technology."
+    ],
+    "explanation_en": "(2) is the INCORRECT statement.\n(2) Wrong: for important works on facilities of a public nature, the chief engineer (主任技術者) or supervising engineer (監理技術者) must be DEDICATED (専任) only when the contract amount is 45 million yen or more (90 million yen or more for general building works), not \"regardless of the contract amount\".\n(1) Correct: the prime contractor must hear the subcontractors' opinions before deciding the process details, work methods and other matters needed for the work (Art. 24-2).\n(3) Correct: persons engaged in the work must follow the guidance of the chief or supervising engineer (Art. 26-4).\n(4) Correct: construction business operators must endeavor to train and secure workers and construction technology (Art. 25-27).\nVocabulary:\n• 建設業法 (けんせつぎょうほう): Construction Business Act\n• 元請負人 (もとうけおいにん): Prime contractor\n• 下請負人 (したうけおいにん): Subcontractor\n• 主任技術者 (しゅにんぎじゅつしゃ): Chief engineer\n• 監理技術者 (かんりぎじゅつしゃ): Supervising engineer\n• 専任 (せんにん): Dedicated, full-time"
+  },
+  {
+    "no": 41,
+    "question_en": "Under the Construction Business Act, which of the following statements about the duties of the chief engineer and supervising engineer at a construction site is INCORRECT?",
+    "options_en": [
+      "They must provide technical guidance and supervision to the persons engaged in the construction work.",
+      "They must carry out schedule control of the construction work.",
+      "They must prepare the subcontract documents for the construction work.",
+      "They must carry out quality control of the construction work."
+    ],
+    "explanation_en": "(3) is the INCORRECT statement.\n(3) Wrong: preparing subcontract documents (下請契約書) is the job of the company (contract department, representative), not a legal duty of the chief or supervising engineer.\nUnder Art. 26-4 of the Construction Business Act, the duties of the chief engineer and supervising engineer are: preparing the construction plan, schedule control (工程管理), quality control (品質管理) and other technical management, plus technical guidance and supervision (技術上の指導監督) of the persons engaged in the work.\n→ (1), (2) and (4) are correct.\nVocabulary:\n• 職務 (しょくむ): Duties\n• 指導監督 (しどうかんとく): Guidance and supervision\n• 工程管理 (こうていかんり): Schedule control\n• 品質管理 (ひんしつかんり): Quality control\n• 下請契約 (したうけけいやく): Subcontract"
+  },
+  {
+    "no": 42,
+    "question_en": "Under the River Act, which of the following does NOT require the permission of the river administrator within a river area?",
+    "options_en": [
+      "Removing accumulated sediment near the water intake of an agricultural facility in the river area in order to maintain its function",
+      "Collecting accumulated sediment on privately owned land in the river area",
+      "Newly installing a sewer pipe crossing the river underground in the river area by the pipe jacking method",
+      "Installing a power transmission line crossing the river in the air above the river area"
+    ],
+    "explanation_en": "(1) is the act that does NOT require permission.\n(1) No permission needed: removing sediment at a water intake to maintain the function of an already permitted facility is regarded as ordinary maintenance, so no permission to collect sediment is needed.\n(2) Permission needed: collecting soil and sand in a river area (including on private land) requires permission for sediment collection (Art. 25).\n(3) Permission needed: occupying land (including underground) and building a new structure in a river area require permission for land occupancy (Art. 24) and for construction of a structure (Art. 26).\n(4) Permission needed: the space above a river area is also controlled; a power line crossing the river requires permission for land occupancy and construction of a structure.\nVocabulary:\n• 河川法 (かせんほう): River Act\n• 河川区域 (かせんくいき): River area\n• 河川管理者 (かせんかんりしゃ): River administrator\n• 堆積土砂 (たいせきどしゃ): Accumulated sediment\n• 推進工法 (すいしんこうほう): Pipe jacking method"
+  },
+  {
+    "no": 43,
+    "question_en": "Which of the following statements about terms in the Building Standards Act is INCORRECT?",
+    "options_en": [
+      "Floor area ratio means the ratio of the site area to the total floor area of the building.",
+      "A building means a structure fixed to land that has a roof and columns or walls, and any gate or fence attached to it, etc.",
+      "Building equipment means electricity, gas, water supply, drainage, ventilation, heating, cooling, fire extinguishing, smoke exhaust or waste treatment equipment installed in a building, or chimneys, elevators or lightning rods.",
+      "Construction means building a new building, or extending, rebuilding or relocating a building."
+    ],
+    "explanation_en": "(1) is the INCORRECT statement.\n(1) Wrong: it is reversed. The floor area ratio (容積率) is the ratio of the TOTAL FLOOR AREA (延べ面積) to the SITE AREA (敷地面積): 容積率 = 延べ面積 ÷ 敷地面積.\n(2) Correct: definition of 建築物 (Art. 2, item 1).\n(3) Correct: definition of 建築設備 (Art. 2, item 3).\n(4) Correct: 建築 covers four acts: 新築 (new construction), 増築 (extension), 改築 (rebuilding), 移転 (relocation) (Art. 2, item 13).\nVocabulary:\n• 建築基準法 (けんちくきじゅんほう): Building Standards Act\n• 容積率 (ようせきりつ): Floor area ratio (FAR)\n• 敷地面積 (しきちめんせき): Site area\n• 延べ面積 (のべめんせき): Total floor area\n• 建築設備 (けんちくせつび): Building equipment"
+  },
+  {
+    "no": 44,
+    "question_en": "Under the Road Act, which of the following is NOT an item to be stated in the application submitted to the road administrator for permission to occupy a road?",
+    "options_en": [
+      "Purpose of the road occupancy",
+      "Place of the road occupancy",
+      "Method of carrying out the work",
+      "Construction business license number"
+    ],
+    "explanation_en": "(4) is the item that does NOT need to be stated.\n(4) Not needed: the construction business license number (建設業の許可番号) is not an item in the road occupancy application.\nUnder Art. 32 of the Road Act, the application states: ① purpose of occupancy, ② period of occupancy, ③ place of occupancy, ④ structure of the installation or object, ⑤ method of carrying out the work (工事実施の方法), ⑥ timing of the work, ⑦ method of restoring the road.\n→ (1), (2) and (3) are all required items.\nVocabulary:\n• 道路法 (どうろほう): Road Act\n• 占用 (せんよう): Occupancy\n• 道路管理者 (どうろかんりしゃ): Road administrator\n• 申請書 (しんせいしょ): Application form\n• 許可番号 (きょかばんごう): License number"
+  },
+  {
+    "no": 45,
+    "question_en": "Under the Noise Regulation Act, which of the following statements about the regulatory standards for specified construction work in designated areas is INCORRECT?",
+    "options_en": [
+      "The noise level at the boundary of the specified construction work site must not exceed 75 dB.",
+      "In principle, the hours when night work is prohibited are from 7 p.m. to 7 a.m. the next day.",
+      "In principle, working time per day must not exceed 10 hours.",
+      "In principle, specified construction work must not exceed 6 consecutive days at the same place."
+    ],
+    "explanation_en": "(1) is the INCORRECT statement.\n(1) Wrong: the noise standard at the site boundary is 85 dB or less (not 75 dB). (Note: 75 dB is the standard in the Vibration Regulation Act.)\n(2) Correct: in Zone 1, work is prohibited from 19:00 to 7:00 the next day (Zone 2: 22:00 to 6:00).\n(3) Correct: in Zone 1, no more than 10 hours per day (Zone 2: 14 hours per day).\n(4) Correct: no more than 6 consecutive days at the same place; in addition, no work on Sundays and holidays.\nVocabulary:\n• 騒音規制法 (そうおんきせいほう): Noise Regulation Act\n• 特定建設作業 (とくていけんせつさぎょう): Specified construction work\n• 指定地域 (していちいき): Designated area\n• 敷地の境界線 (しきちのきょうかいせん): Site boundary line\n• 規制基準 (きせいきじゅん): Regulatory standard"
+  },
+  {
+    "no": 46,
+    "question_en": "Under the Vibration Regulation Act, which construction machine is subject to the rules on specified construction work? Exclude work that finishes on the day it starts, and assume that the maximum distance moved between two points in one day does not exceed 50 m.",
+    "options_en": [
+      "Bulldozer",
+      "Vibratory roller",
+      "Backhoe",
+      "Giant breaker"
+    ],
+    "explanation_en": "(4) is the machine subject to the rules.\n(4) Correct: work using a breaker (ブレーカー, other than hand-held types) is specified construction work under the Vibration Regulation Act (provided that the maximum distance between two points in one day is 50 m or less).\nThere are 4 kinds of specified construction work under this Act: ① pile drivers and pile extractors (some low-vibration types are excluded); ② demolition with a steel ball (鋼球); ③ pavement breakers (舗装版破砕機); ④ breakers (ブレーカー, except hand-held types).\n(1), (2), (3) Wrong: bulldozers, vibratory rollers and backhoes are not covered by the Vibration Regulation Act. (Bulldozers and backhoes above a certain power are covered by the Noise Regulation Act.)\nVocabulary:\n• 振動規制法 (しんどうきせいほう): Vibration Regulation Act\n• 建設機械 (けんせつきかい): Construction machinery\n• ブルドーザ: Bulldozer\n• 振動ローラ: Vibratory roller\n• ブレーカ: Breaker"
+  },
+  {
+    "no": 47,
+    "question_en": "Under the Act on Port Regulations, which of the following statements about applying for permission is INCORRECT?",
+    "options_en": [
+      "A person who intends to carry out construction or other work in a specified port or near its boundary must notify the Captain of the Port.",
+      "To load, transship or unload dangerous goods in a specified port, a vessel must obtain permission from the Captain of the Port.",
+      "A person who intends to unload bamboo or timber from a vessel onto the water in a specified port must obtain permission from the Captain of the Port.",
+      "When a vessel has entered or intends to leave a specified port, it must notify the Captain of the Port."
+    ],
+    "explanation_en": "(1) is the INCORRECT statement.\n(1) Wrong: construction or other work in or near the boundary of a specified port requires the PERMISSION (許可) of the Captain of the Port, not just a notification (届出) (Act on Port Regulations, Art. 31).\n(2) Correct: loading, transshipping or unloading dangerous goods in a specified port requires permission (Art. 22).\n(3) Correct: unloading bamboo or timber from a vessel onto the water requires permission (Art. 33).\n(4) Correct: entering or leaving a specified port requires only a notification (届出) (Art. 4).\nMemory tip: \"entering/leaving port\" → 届出; \"construction, dangerous goods, bamboo and timber\" → 許可.\nVocabulary:\n• 港則法 (こうそくほう): Act on Port Regulations\n• 特定港 (とくていこう): Specified port\n• 港長 (こうちょう): Captain of the Port\n• 届け出 (とどけで): Notification\n• 危険物 (きけんぶつ): Dangerous goods"
+  },
+  {
+    "no": 48,
+    "question_en": "To find the elevation of new point B, a total station (TS) at B was used to measure the vertical angle and distance to the center of a reflector set up at known point A, giving the results in the table below. Which elevation of new point B is correct? The elevation of known point A is 50.00 m, there is no eccentricity at A or B, and the combined correction for curvature and refraction is ignored. Note that $\\sin(-30^\\circ) = -0.5$.",
+    "options_en": [
+      "147.20 m",
+      "149.80 m",
+      "150.20 m",
+      "152.80 m"
+    ],
+    "explanation_en": "(2) 149.80 m is correct.\nWrite the elevation of the reflector center at A as seen from B:\n$H_B + i_B + L_B \\sin\\alpha_B = H_A + f_A$\nHeight difference along the line of sight: $L_B \\sin\\alpha_B = 200.00 \\times (-0.5) = -100.00$ m (looking down to A).\n$H_B = H_A + f_A - i_B - L_B \\sin\\alpha_B$\n$H_B = 50.00 + 1.30 - 1.50 + 100.00 = 149.80$ m\n(1) 147.20 m: subtracts both $f_A$ and $i_B$ ($50 - 1.30 - 1.50 + 100$).\n(3) 150.20 m: swaps $f_A$ and $i_B$ ($50 - 1.30 + 1.50 + 100$).\n(4) 152.80 m: adds both $f_A$ and $i_B$.\nTip: B is higher than A (negative vertical angle), so $H_B \\approx 50 + 100 = 150$; then add the reflector height $f_A$ and subtract the instrument height $i_B$.\nVocabulary:\n• 標高 (ひょうこう): Elevation\n• 既知点 (きちてん): Known point\n• 鉛直角 (えんちょくかく)・高低角 (こうていかく): Vertical angle\n• 斜距離 (しゃきょり): Slope distance\n• 器械高 (きかいだか): Instrument height\n• 測標高 (そくひょうだか): Reflector (target) height"
+  }
+]

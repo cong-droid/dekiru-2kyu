@@ -1,8 +1,13 @@
+"use client";
+
 /* eslint-disable @next/next/no-img-element -- ảnh tĩnh 6KB, không cần next/image */
+
+import { useLang } from "@/lib/i18n";
 
 // Chân trang dùng chung. Ở màn hình làm bài có thanh thao tác cố định ở đáy ([data-quiz-nav]),
 // nên chừa thêm khoảng trống phía dưới để footer không bị thanh đó che.
 export function Footer() {
+  const { t } = useLang();
   return (
     <footer className="mx-auto w-full max-w-xl px-4 pt-6 pb-[calc(1.25rem+env(safe-area-inset-bottom))] [body:has([data-quiz-nav])_&]:pb-[calc(9.5rem+env(safe-area-inset-bottom))]">
       <div className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 border-t border-line pt-4 text-xs text-muted">
@@ -13,7 +18,7 @@ export function Footer() {
           href="https://www.facebook.com/congkysu"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Minh Công trên Facebook (mở tab mới)"
+          aria-label={t("Minh Công trên Facebook (mở tab mới)", "Minh Công on Facebook (opens in a new tab)")}
           className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-line bg-card py-1 pr-3 pl-1 font-semibold text-fg transition-colors hover:border-safety hover:text-safety focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety"
         >
           <img

@@ -1,0 +1,673 @@
+[
+  {
+    "no": 1,
+    "question_en": "Which of the following statements about construction machines used for earthwork is appropriate?",
+    "options_en": [
+      "A bulldozer is used for excavating and pushing soil and for short-distance hauling.",
+      "A backhoe is mainly used to excavate places higher than the machine position.",
+      "A tractor shovel is mainly used to excavate places higher than the machine position.",
+      "A scraper is used for excavating and pushing soil and for short-distance hauling."
+    ],
+    "explanation_en": "(1) is the appropriate statement.\n(1) Correct: a bulldozer excavates, pushes soil (押土) and hauls it over short distances (under about 60 m); it also spreads and grades soil.\n(2) Wrong: a backhoe mainly digs BELOW its standing level (pits, trenches). The machine for digging above its level is the power shovel (パワーショベル).\n(3) Wrong: a tractor shovel mainly scoops soil and rock and loads it onto trucks (積込み); it is not specialized in digging above its level.\n(4) Wrong: a scraper excavates, loads, hauls and spreads soil over MEDIUM to long distances; \"excavating, pushing and short-distance hauling\" describes a bulldozer.\nVocabulary:\n• 建設機械 (けんせつきかい): Construction machinery\n• 掘削 (くっさく): Excavation\n• 押土 (おしど): Dozing (pushing soil)\n• 短距離 (たんきょり): Short distance\n• 運搬 (うんぱん): Hauling"
+  },
+  {
+    "no": 2,
+    "question_en": "Which combination of slope protection \"Work type\" and \"Purpose\" is NOT appropriate?\n[Work type] [Purpose]",
+    "options_en": [
+      "Seed spraying works … Resisting earth pressure to prevent collapse",
+      "Sodding works … Preventing erosion of cut slope surfaces",
+      "Mortar spraying works … Preventing infiltration of surface water",
+      "Concrete pitching works … Preventing spalling of bedrock"
+    ],
+    "explanation_en": "Correct answer: (1).\n(1) Wrong: 種子吹付け工 (seed spraying) is vegetation work that prevents surface erosion by rain and wind and greens the slope. Works that resist earth pressure to prevent collapse are structures such as retaining walls, cast-in-place concrete frames (現場打ちコンクリート枠工) and ground anchors.\n(2) Correct: 張芝工 (sodding) covers the whole slope right after construction and prevents erosion of cut or fill slopes.\n(3) Correct: モルタル吹付け工 covers easily weathered rock, keeping surface water out and preventing weathering.\n(4) Correct: コンクリート張工 is used on jointed rock slopes to prevent spalling and rockfall.\nVocabulary:\n• 法面保護工 (のりめんほごこう): Slope protection works\n• 種子吹付け工 (しゅしふきつけこう): Seed spraying works\n• 張芝工 (はりしばこう): Sodding works (full turf cover)\n• 浸食防止 (しんしょくぼうし): Erosion prevention\n• 崩壊防止 (ほうかいぼうし): Collapse prevention"
+  },
+  {
+    "no": 3,
+    "question_en": "Which of the following statements about embankment construction for roads is NOT appropriate?",
+    "options_en": [
+      "The purpose of compacting an embankment is to secure the strength, deformation resistance and compression resistance required after completion.",
+      "An embankment must be compacted so that the whole embankment is uniform.",
+      "The spreading thickness of an embankment depends on conditions such as the grading of the material, soil type, construction method and required degree of compaction.",
+      "Compaction of an embankment along the edges of structures must be done with large machines."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: next to structures (abutments, box culverts, retaining walls, etc.), large machines cannot get close and may damage the structure, so thin layers are compacted with SMALL machines such as tampers (タンパ), vibrating plates and small vibratory rollers.\n(1) Correct: compaction reduces voids in the soil and secures the strength and resistance to deformation and compression required after completion.\n(2) Correct: the whole embankment must be compacted evenly; a mix of dense and loose parts causes uneven settlement.\n(3) Correct: the layer thickness is decided by the grading, soil type, construction method (compaction machine) and required degree of compaction.\nVocabulary:\n• 盛土 (もりど): Embankment, fill\n• 締固め (しめかため): Compaction\n• 敷均し (しきならし): Spreading\n• 構造物縁部 (こうぞうぶつえんぶ): Edge of a structure\n• 圧縮抵抗 (あっしゅくていこう): Compression resistance"
+  },
+  {
+    "no": 4,
+    "question_en": "Which of the following statements about improvement methods for soft ground is NOT appropriate?",
+    "options_en": [
+      "The sand mat method is one of the surface treatment methods.",
+      "The vibroflotation method is suited to improving loose sandy ground.",
+      "The deep mixing method is one of the compaction methods.",
+      "The deep well method is suited to improving highly permeable ground."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: the 深層混合処理工法 mixes cement or lime with the soil in place to a great depth to form stabilized columns or blocks; it is a solidification method (固結工法), not a compaction method.\n(1) Correct: a sand mat is a layer of sand spread on soft ground as an upper drainage layer and to secure trafficability for machines; it is a 表層処理工法.\n(2) Correct: vibroflotation inserts a vibrator with water jets into loose sand and compacts it while adding material (締固め工法); it suits loose sandy ground.\n(4) Correct: a deep well lowers the groundwater level with deep wells and pumps and suits highly permeable ground such as sand and gravel (地下水位低下工法).\nVocabulary:\n• 軟弱地盤 (なんじゃくじばん): Soft ground\n• 表層処理工法 (ひょうそうしょりこうほう): Surface treatment method\n• 深層混合処理工法 (しんそうこんごうしょりこうほう): Deep mixing method\n• 締固め工法 (しめかためこうほう): Compaction method\n• 透水性 (とうすいせい): Permeability"
+  },
+  {
+    "no": 5,
+    "question_en": "Which of the following admixtures for concrete is used to reduce the temperature rise caused by the heat of hydration?",
+    "options_en": [
+      "Fly ash",
+      "Silica fume",
+      "Air-entraining and water-reducing agent",
+      "Superplasticizer (added to raise fluidity)"
+    ],
+    "explanation_en": "Correct answer: (1).\n(1) Correct: fly ash replaces part of the cement, and its pozzolanic reaction is slow, so it lowers the heat of hydration and limits thermal cracks in mass concrete; it also improves workability and long-term strength.\n(2) Wrong: silica fume is an ultrafine powder used mainly for dense, high-strength concrete, not for reducing the heat of hydration.\n(3) Wrong: an AE減水剤 forms tiny air bubbles and reduces the mixing water, improving workability and freeze-thaw resistance.\n(4) Wrong: a 流動化剤 is added to raise the fluidity (slump) of concrete, not to reduce the heat of hydration.\nVocabulary:\n• 混和材料 (こんわざいりょう): Admixture (general term)\n• 水和熱 (すいわねつ): Heat of hydration\n• 温度上昇 (おんどじょうしょう): Temperature rise\n• 低減 (ていげん): Reduction\n• 流動化剤 (りゅうどうかざい): Superplasticizer"
+  },
+  {
+    "no": 6,
+    "question_en": "Which of the following statements about the slump test of concrete is NOT appropriate?",
+    "options_en": [
+      "The slump test uses a slump cone 30 cm high.",
+      "In the slump test, concrete is packed into the slump cone in 2 layers of nearly equal amount.",
+      "In the slump test, each layer is rodded evenly 25 times with a tamping rod.",
+      "The slump is measured in units of 0.5 cm."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: the concrete is packed into the cone in THREE layers of nearly equal amount, not 2.\n(1) Correct: the slump cone is 30 cm high (top diameter 10 cm, bottom diameter 20 cm).\n(3) Correct: each layer is rodded evenly 25 times.\n(4) Correct: the slump is measured in units of 0.5 cm (the drop at the center of the concrete after the cone is lifted).\nVocabulary:\n• スランプ試験 (すらんぷしけん): Slump test\n• スランプコーン: Slump cone\n• 突き棒 (つきぼう): Tamping rod\n• 層 (そう): Layer\n• 測定 (そくてい): Measurement"
+  },
+  {
+    "no": 7,
+    "question_en": "Which of the following statements about fresh concrete is NOT appropriate?",
+    "options_en": [
+      "Consistency is the phenomenon in which part of the mixing water separates and rises to the concrete surface.",
+      "Segregation resistance is the resistance to separation of the materials in concrete.",
+      "Workability is the ease of the series of operations from transport to finishing.",
+      "Laitance is a substance that rises to the concrete surface with water and settles there."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: part of the mixing water separating and rising to the surface is bleeding (ブリーディング). Consistency is the degree of resistance of fresh concrete to deformation and flow, governed mainly by the water content (evaluated by the slump).\n(2) Correct: 材料分離抵抗性 is the property of resisting separation of coarse aggregate, mortar and water.\n(3) Correct: workability is how easily concrete can be transported, placed, compacted and finished without segregation.\n(4) Correct: laitance is a layer of fine matter that rises with the bleeding water and settles on the surface; it must be removed before the next layer is placed.\nVocabulary:\n• フレッシュコンクリート: Fresh concrete\n• 練混ぜ水 (ねりまぜみず): Mixing water\n• 遊離 (ゆうり): Separation, being freed\n• 材料分離抵抗性 (ざいりょうぶんりていこうせい): Resistance to segregation\n• 沈殿 (ちんでん): Settling, sedimentation"
+  },
+  {
+    "no": 8,
+    "question_en": "Which of the following statements about fabrication and assembly of reinforcing bars is NOT appropriate?",
+    "options_en": [
+      "In principle, reinforcing bars are bent at normal temperature.",
+      "In principle, bent reinforcing bars are not bent back.",
+      "Important intersections of reinforcing bars are tied together with spacers.",
+      "If assembled reinforcing bars are to be exposed to the air for a long time, the bar surfaces are given anti-rust treatment."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: important intersections are tied with annealed wire of 0.8 mm or more in diameter (焼なまし鉄線) or suitable clips. A spacer (スペーサ) keeps the concrete cover, it does not tie bars.\n(1) Correct: bars are in principle cold bent at normal temperature; heating can change the properties of the steel.\n(2) Correct: bending back a bent bar lowers its quality, so in principle it is not done.\n(4) Correct: if assembled bars are left outdoors for a long time, their surfaces need anti-rust treatment (protective coating, cement paste, etc.).\nVocabulary:\n• 鉄筋 (てっきん): Reinforcing bar\n• 加工 (かこう): Processing, fabrication\n• 組立 (くみたて): Assembly\n• 緊結 (きんけつ): Tying, fastening\n• 防錆処理 (ぼうせいしょり): Rust-proofing"
+  },
+  {
+    "no": 9,
+    "question_en": "Which of the following statements about the construction of precast piles by the driving method is NOT appropriate?",
+    "options_en": [
+      "For a pile group, it is better to drive from the perimeter of the group towards the center.",
+      "The noise and vibration during construction are greater than with the inner excavation pile method.",
+      "Piles are driven into the ground with a drop hammer, hydraulic hammer, etc.",
+      "For driving, it is better to do trial driving, check the pile center position and angle, and then move on to full driving."
+    ],
+    "explanation_en": "(1) is the statement that is NOT appropriate.\n(1) Wrong: if a pile group is driven from the outside in, the soil in the middle is compressed and the center piles are hard to drive. Drive from the CENTER outward (or from one side to the other).\n(2) Correct: driving causes more noise and vibration than the 中掘り杭工法.\n(3) Correct: piles are driven with a drop hammer, hydraulic hammer, etc.\n(4) Correct: trial driving before full driving checks the pile center, angle and ground conditions.\nVocabulary:\n• 打撃工法 (だげきこうほう): Driving method\n• 既製杭 (きせいぐい): Precast pile\n• 群杭 (ぐんくい): Pile group\n• 騒音 (そうおん): Noise\n• 振動 (しんどう): Vibration"
+  },
+  {
+    "no": 10,
+    "question_en": "Which combination of cast-in-place concrete pile \"Method\" and \"Main equipment/material\" is NOT appropriate?\n[Method] [Main equipment/material]",
+    "options_en": [
+      "Reverse circulation method … Bentonite slurry, casing",
+      "Earth drill method … Casing, drilling bucket",
+      "Shinso (deep foundation shaft) method … Rock drill, earth retaining material",
+      "All-casing method … Casing tube, hammer grab"
+    ],
+    "explanation_en": "Correct answer: (1).\n(1) Wrong: the reverse circulation method uses a stand pipe (スタンドパイプ) at the top of the hole and a rotary bit (回転ビット), and holds the wall with the pressure of CLEAR WATER (kept about 2 m or more above the groundwater level); the soil is sucked up with the water. It does not use bentonite slurry or a full-length casing.\n(2) Correct: the earth drill method uses a short casing at the top, a drilling bucket and stabilizing fluid (bentonite).\n(3) Correct: the shinso method digs by hand or machine, with a rock drill for rock and earth retaining material (liner plates, steel rings).\n(4) Correct: the all-casing method holds the hole with casing tubes over its full length and excavates inside with a hammer grab.\nVocabulary:\n• 場所打ち杭 (ばしょうちぐい): Cast-in-place pile\n• ベントナイト水 (べんとないとすい): Bentonite slurry\n• 深礎工法 (しんそこうほう): Shinso (deep foundation shaft) method\n• 削岩機 (さくがんき): Rock drill\n• 土留材 (どどめざい): Earth retaining material"
+  },
+  {
+    "no": 11,
+    "question_en": "Which of the following statements about earth retaining works is NOT appropriate?",
+    "options_en": [
+      "The self-supporting earth retaining method needs no supports.",
+      "Some strut type earth retaining methods use intermediate piles or corner braces.",
+      "Heaving is a phenomenon in which sand spouts up when sandy ground is excavated below the groundwater level.",
+      "Piping is a phenomenon in which boiling occurs in the shape of a pipe through weak parts of sandy soil."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: sand spouting up when sandy ground is excavated below the groundwater level is boiling (ボイリング). Heaving (ヒービング) occurs in SOFT CLAY: the weight of the soil behind the wall pushes the soil at the excavation bottom up.\n(1) Correct: a self-supporting wall resists earth pressure only by its embedment, without supports (支保工); it suits shallow excavation.\n(2) Correct: the strut type (切梁式) uses wales, struts, intermediate piles (中間杭) and corner braces (火打ち梁).\n(4) Correct: in piping, water flows through weak parts of sandy soil and forms pipe-shaped paths where the sand boils.\nVocabulary:\n• 土留め (どどめ): Earth retaining\n• 支保工 (しほこう): Shoring, support\n• 切梁 (きりばり): Strut\n• 火打ち梁 (ひうちばり): Corner brace beam\n• 砂質地盤 (さしつじばん): Sandy ground"
+  },
+  {
+    "no": 12,
+    "question_en": "The figure below shows the relationship between stress and strain for typical steel. Which of the following statements is NOT appropriate?",
+    "options_en": [
+      "Point P is the maximum limit at which stress and strain are proportional.",
+      "Point $Y_{U}$ is the maximum limit of elastic deformation.",
+      "Point U is the point of maximum stress.",
+      "Point B is the failure point."
+    ],
+    "explanation_en": "Correct answer: (2).\n(2) Wrong: the maximum limit of elastic deformation is point E (elastic limit, 弾性限度). Point $Y_{U}$ is the upper yield point (上降伏点).\n(1) Correct: point P is the proportional limit (比例限度); up to here, stress is proportional to strain.\n(3) Correct: point U is the point of maximum stress, corresponding to the tensile strength.\n(4) Correct: point B is the failure point, where the steel breaks.\nVocabulary:\n• 応力度 (おうりょくど): Stress (intensity)\n• 比例限度 (ひれいげんど): Proportional limit\n• 弾性限度 (だんせいげんど): Elastic limit\n• 上降伏点 (じょうこうふくてん): Upper yield point\n• 破壊点 (はかいてん): Failure point"
+  },
+  {
+    "no": 13,
+    "question_en": "Which of the following statements about welded joints of steel is appropriate?",
+    "options_en": [
+      "Weld defects occur easily at the start and end of a groove weld, so a member called a scallop is provided there.",
+      "When welding, the area near the weld line is kept wet.",
+      "In fillet welding, back gouging is in principle carried out.",
+      "After welding is finished, end tabs are removed by gas cutting and the marks are finished with a grinder."
+    ],
+    "explanation_en": "(4) is the appropriate statement.\n(4) Correct: end tabs are temporary pieces that move the defects at the start and end of a weld outside the member; after welding, they are gas cut and ground smooth.\n(1) Wrong: the pieces placed at the start and end of a weld are end tabs (エンドタブ). A scallop is a fan-shaped cutout that keeps weld lines from crossing.\n(2) Wrong: the weld area must be DRY; moisture causes blowholes and hydrogen cracking.\n(3) Wrong: 裏はつり (back gouging) applies to full-penetration groove welds welded from both sides, not to fillet welds.\nVocabulary:\n• 溶接 (ようせつ): Welding\n• 開先溶接 (かいさきようせつ): Groove welding\n• すみ肉溶接 (すみにくようせつ): Fillet welding\n• 溶接欠陥 (ようせつけっかん): Weld defect\n• 裏はつり (うらはつり): Back gouging"
+  },
+  {
+    "no": 14,
+    "question_en": "Which of the following statements about measures to improve the durability of concrete structures is appropriate?",
+    "options_en": [
+      "As a measure against salt damage, the water-cement ratio is made as large as possible.",
+      "As a measure against salt damage, an expansive additive is used.",
+      "As a measure against frost damage, aggregate with high water absorption is used.",
+      "As a measure against frost damage, an air-entraining and water-reducing agent is used."
+    ],
+    "explanation_en": "(4) is the appropriate statement.\n(4) Correct: an AE減水剤 forms tiny, evenly distributed air bubbles that relieve the expansion pressure of freezing water, and it also reduces the water content.\n(1) Wrong: against salt damage, the water-cement ratio must be as SMALL as possible, so that the concrete is dense and chloride ions penetrate slowly.\n(2) Wrong: an expansive additive reduces shrinkage cracks; it is not a main measure against salt damage (blast-furnace slag cement and thicker cover are usual).\n(3) Wrong: aggregate with LOW water absorption must be used; highly absorbent aggregate breaks easily when it freezes.\nVocabulary:\n• 耐久性 (たいきゅうせい): Durability\n• 塩害 (えんがい): Salt damage\n• 凍害 (とうがい): Frost damage\n• 吸水率 (きゅうすいりつ): Water absorption\n• AE減水剤 (エーイーげんすいざい): AE water-reducing agent"
+  },
+  {
+    "no": 15,
+    "question_en": "Which of the following statements about the construction of river levees is NOT appropriate?",
+    "options_en": [
+      "In widening a levee, steps (benches) are cut to improve the bond with the old levee.",
+      "When a levee is set back, the old levee is removed immediately after the new levee is completed.",
+      "In widening a levee, fill is generally added to the back slope of the old levee.",
+      "During embankment construction, a crossfall is provided across the levee body so that rainwater does not pond on or seep into it."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: a new levee needs time to settle and stabilize and for its turf to grow, so the old levee is NOT removed immediately; it is usually kept for some time (about 3 years).\n(1) Correct: benching (段切り) bonds the new soil firmly to the old levee and prevents sliding at the contact surface.\n(3) Correct: widening is usually done on the land side (裏法面) so that the flood flow section is not reduced.\n(4) Correct: a crossfall drains rainwater quickly during construction.\nVocabulary:\n• 腹付け (はらづけ): Levee widening (adding fill to the slope)\n• 段切り (だんぎり): Bench cutting (into a slope)\n• 引堤 (ひきてい): Setback levee\n• 裏法面 (うらのりめん): Land-side slope face\n• 勾配 (こうばい): Gradient, slope"
+  },
+  {
+    "no": 16,
+    "question_en": "Which of the following statements about the construction of river revetments is appropriate?",
+    "options_en": [
+      "Foot protection works are built where the current strikes, etc. to prevent bed scour and protect the foundation works, etc.",
+      "High-water revetments are built in rivers with a single cross section to protect the front slope at high water.",
+      "The top of the revetment foundation is built higher than the planned river bed to protect it from scour.",
+      "Where the levee slope is gentle and the flow velocity is low, slope covering works are built with masonry blocks (kenchi blocks)."
+    ],
+    "explanation_en": "(1) is the appropriate statement.\n(1) Correct: 根固工 in front of the revetment foundation prevent bed scour where the current strikes and keep the foundation and slope covering stable.\n(2) Wrong: high-water revetments are used in rivers with a COMPOUND cross section (複断面) to protect the levee slope above the high-water bed during floods. In a single cross section, a levee revetment (堤防護岸) is used.\n(3) Wrong: the top of the foundation must be LOWER than the planned river bed (allowing for the scour depth) so that it is not undermined.\n(4) Wrong: gentle slopes with slow flow use flat blocks or connected blocks (平板ブロック); 間知ブロック are for steep slopes with fast flow.\nVocabulary:\n• 護岸 (ごがん): Revetment, bank protection\n• 根固工 (ねがためこう): Foot protection works\n• 洗掘 (せんくつ): Scouring\n• 天端 (てんば): Crown (top)\n• 法覆工 (のりおおいこう): Slope covering works"
+  },
+  {
+    "no": 17,
+    "question_en": "Which of the following statements about sabo dams is NOT appropriate?",
+    "options_en": [
+      "The wings do not let floods overflow and are made strong against the impact of debris, etc. flowing down.",
+      "When the foundation ground is bedrock, the dam foundation is usually embedded 0.5 m or more.",
+      "Front apron protection works are structures that prevent scouring of the area in front of the dam by water falling over the main dam.",
+      "The downstream slope of the main dam body is generally about 1:0.2."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: in bedrock, the embedment is usually 1 m or more; in sand and gravel, usually 2 m or more.\n(1) Correct: the wings are designed so that floods do not overflow them and to withstand the impact of rocks and driftwood.\n(3) Correct: 前庭保護工 (sub-dam, apron, etc.) prevent the falling water from scouring the foot of the dam.\n(4) Correct: the downstream slope is steep, about 1:0.2, so that falling debris does not hit the dam face.\nVocabulary:\n• 砂防えん堤 (さぼうえんてい): Sabo dam\n• 袖 (そで): Dam wing\n• 根入れ (ねいれ): Embedment depth\n• 前庭保護工 (ぜんていほごこう): Front apron protection works\n• 岩盤 (がんばん): Bedrock"
+  },
+  {
+    "no": 18,
+    "question_en": "Which of the following statements about landslide prevention works is appropriate?",
+    "options_en": [
+      "Pile works in principle insert piles in the slope at the head of the moving landslide block to raise the stability of the slope.",
+      "Catchment well works collect groundwater with a well and drainage borings, etc., and in principle drain it by pump.",
+      "Horizontal boring works drill towards the aquifer, based on groundwater surveys, etc., to remove groundwater.",
+      "Soil removal works remove the unstable soil mass at the toe of the landslide to reduce the sliding force of the soil mass."
+    ],
+    "explanation_en": "(3) is the appropriate statement.\n(3) Correct: horizontal borings into the aquifer lower the groundwater level and reduce pore water pressure.\n(1) Wrong: piles are usually placed from the middle to the lower part of the landslide block, where good resistance is obtained, not at the head.\n(2) Wrong: water in a catchment well is in principle drained by GRAVITY through drainage borings, not by pump.\n(4) Wrong: soil is removed at the HEAD of the landslide to reduce the sliding force; the toe needs a counterweight fill (押え盛土).\nVocabulary:\n• 地すべり (じすべり): Landslide\n• 杭工 (くいこう): Pile works\n• 集水井工 (しゅうすいせいこう): Drainage well works\n• 帯水層 (たいすいそう): Aquifer\n• 排土工 (はいどこう): Soil removal works"
+  },
+  {
+    "no": 19,
+    "question_en": "Which of the following statements about the construction of the upper base course for asphalt road pavement is NOT appropriate?",
+    "options_en": [
+      "For a mechanically stabilized (graded) base, the standard finished thickness of one layer is 15 cm or less.",
+      "Hot asphalt-stabilized base material is generally spread with a motor grader.",
+      "For a cement-stabilized base, the standard finished thickness of one layer is 10 to 20 cm.",
+      "Lime-stabilized base material is compacted slightly wetter than the optimum water content."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: hot asphalt-stabilized material is usually spread with an asphalt finisher (アスファルトフィニッシャ), not a motor grader.\n(1) Correct: a graded base has a finished thickness of 15 cm or less per layer (up to 20 cm with a vibratory roller).\n(3) Correct: a cement-stabilized base has a finished thickness of 10–20 cm per layer.\n(4) Correct: a lime-stabilized base is best compacted slightly wetter than the optimum water content.\nVocabulary:\n• 上層路盤 (じょうそうろばん): Upper base course\n• 粒度調整 (りゅうどちょうせい): Grading adjustment\n• 敷均し (しきならし): Spreading\n• 石灰安定処理 (せっかいあんていしょり): Lime stabilization\n• 最適含水比 (さいてきがんすいひ): Optimum water content"
+  },
+  {
+    "no": 20,
+    "question_en": "Which of the following statements about laying asphalt mixture for asphalt road pavement is NOT appropriate?",
+    "options_en": [
+      "When the air temperature is 5℃ or lower, work is done after confirming that the specified degree of compaction can be obtained.",
+      "The temperature of the mixture during spreading is generally kept from falling below 110℃.",
+      "The initial rolling temperature is generally 90 to 100℃.",
+      "After rolling, the road is generally opened to traffic once the pavement surface temperature is 50℃ or lower."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: the initial rolling (初転圧) temperature is generally 110–140℃. 70–90℃ is the temperature at which secondary rolling finishes.\n(1) Correct: at 5℃ or lower, the mixture cools fast, so first confirm that the specified compaction can be reached.\n(2) Correct: the spreading temperature is generally not below 110℃.\n(4) Correct: opening at 50℃ or lower prevents early rutting.\nVocabulary:\n• 混合物 (こんごうぶつ): Mixture\n• 初転圧 (しょてんあつ): Initial rolling\n• 締固め度 (しめかためど): Degree of compaction\n• 下回る (したまわる): To fall below\n• 交通開放 (こうつうかいほう): Opening to traffic"
+  },
+  {
+    "no": 21,
+    "question_en": "Which of the following statements about damage to asphalt road pavement is NOT appropriate?",
+    "options_en": [
+      "Settlement rutting is caused by settlement of the subgrade and subbase.",
+      "Linear cracks are long longitudinal or transverse cracks that occur at pavement joints.",
+      "Alligator (tortoise-shell) cracks are caused by reduced bearing capacity of the subgrade and subbase.",
+      "Flow rutting is unevenness in the longitudinal direction of the road with a relatively long wavelength."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: flow rutting is a depression across the road (TRANSVERSE direction) along the wheel paths, caused by plastic flow of the asphalt mixture at high temperature. Long-wavelength unevenness along the road is longitudinal unevenness (縦断方向の凹凸).\n(1) Correct: when the subgrade and subbase settle, the wheel paths sink.\n(2) Correct: linear cracks run along or across the road, often at construction joints.\n(3) Correct: alligator cracks show that the bearing capacity of the subgrade/subbase has dropped (or that the pavement is fatigued).\nVocabulary:\n• 破損 (はそん): Damage\n• わだち掘れ (わだちぼれ): Rutting\n• ひび割れ (ひびわれ): Crack\n• 亀甲状 (きっこうじょう): Alligator pattern\n• 支持力 (しじりょく): Bearing capacity"
+  },
+  {
+    "no": 22,
+    "question_en": "Which of the following statements about concrete road pavement is NOT appropriate?",
+    "options_en": [
+      "Ordinary concrete pavement expands and contracts with temperature changes, so it needs joints.",
+      "Concrete pavement supports traffic loads mainly by the tensile resistance of concrete.",
+      "Ordinary concrete pavement needs a long curing period and partial repair is difficult.",
+      "Concrete pavement is more durable than asphalt pavement."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: the concrete slab supports traffic loads mainly by its BENDING resistance (曲げ抵抗); it is therefore called rigid pavement (剛性舗装).\n(1) Correct: joints are needed to limit thermal cracks.\n(3) Correct: the concrete must reach sufficient strength first, and once hard it is difficult to repair locally.\n(4) Correct: it lasts longer than asphalt pavement and ruts little.\nVocabulary:\n• 舗装 (ほそう): Pavement\n• 目地 (めじ): Joint\n• 曲げ抵抗 (まげていこう): Bending resistance\n• 養生期間 (ようじょうきかん): Curing period\n• 耐久性 (たいきゅうせい): Durability"
+  },
+  {
+    "no": 23,
+    "question_en": "Which of the following statements about dam construction is NOT appropriate?",
+    "options_en": [
+      "River diversion works divert the river flow during construction so that the main dam works can be done reliably and easily.",
+      "For excavating the foundation of the main dam, the breaker method by blasting, which can cope with mass excavation, is generally used.",
+      "For foundation treatment of a concrete gravity dam, consolidation grouting and curtain grouting are generally carried out.",
+      "In the RCD method, concrete is generally hauled by dump truck, spread by bulldozer and compacted with vibratory rollers, etc."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: mass excavation of the foundation generally uses the bench cut method (ベンチカット工法) with blasting. A breaker is a mechanical method, not blasting, and does not suit mass excavation.\n(1) Correct: 転流工 (river diversion) keeps the work area dry.\n(3) Correct: consolidation grouting improves the shallow foundation, and curtain grouting forms a cutoff against seepage.\n(4) Correct: RCD uses very stiff concrete hauled by dump truck, spread by bulldozer and compacted by vibratory roller.\nVocabulary:\n• 転流工 (てんりゅうこう): River diversion works\n• 迂回 (うかい): Detour, diversion\n• 掘削 (くっさく): Excavation\n• 爆破掘削 (ばくはくっさく): Excavation by blasting\n• 基礎処理 (きそしょり): Foundation treatment"
+  },
+  {
+    "no": 24,
+    "question_en": "Which of the following statements about supports in the mountain tunneling method is NOT appropriate?",
+    "options_en": [
+      "Rock bolts fix loosened rock to unloosened ground and prevent it from falling, etc.",
+      "Shotcrete is sprayed so as to remove the unevenness of the ground surface.",
+      "Supports are installed to prevent rock and soil from collapsing and to ensure safe work.",
+      "Steel arch supports are erected before the primary shotcrete is applied."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: steel arch supports are erected AFTER the primary shotcrete (一次吹付け); more shotcrete is then applied to make them one unit.\n(1) Correct: rock bolts \"hang\" loosened rock from the intact ground.\n(2) Correct: a smooth shotcrete surface avoids stress concentration and helps the installation of the waterproofing sheet.\n(3) Correct: this is the basic purpose of tunnel supports.\nVocabulary:\n• 支保工 (しほこう): Shoring, support\n• 地山 (じやま): Natural ground\n• 吹付けコンクリート (ふきつけコンクリート): Shotcrete\n• 凹凸 (おうとつ): Unevenness\n• 建て込む (たてこむ): To erect in position"
+  },
+  {
+    "no": 25,
+    "question_en": "Which of the following statements about wave-dissipating works with concrete armor units for coastal levees is NOT appropriate?",
+    "options_en": [
+      "Concrete armor units reduce wave energy as the waves pass between the blocks.",
+      "Concrete armor units are often used for coastal erosion control as well as for wave-dissipating works of coastal levees.",
+      "Uniform placement arranges the blocks regularly, looks neat and is stable, and the blocks can be set without trouble even if the leveled rubble surface is uneven.",
+      "Randomly placed blocks settle each time they receive high waves in stormy weather, gradually interlock better and become stable."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: uniform placement (層積み) needs a FLAT leveled rubble surface; on an uneven surface the blocks are hard to set correctly. Random placement (乱積み) is less affected by unevenness.\n(1) Correct: waves lose energy as they pass through the gaps between the blocks.\n(2) Correct: armor units are also used for detached breakwaters, groins, etc. to control coastal erosion.\n(4) Correct: random placement is less stable at first, but the blocks settle and interlock under repeated waves.\nVocabulary:\n• 消波工 (しょうはこう): Wave-dissipating works\n• 異形 (いけい): Irregular shape\n• 層積み (そうづみ): Layered placement\n• 乱積み (らんづみ): Random placement\n• 捨石 (すていし): Rubble stone"
+  },
+  {
+    "no": 26,
+    "question_en": "Which of the following statements about grab dredging is appropriate?",
+    "options_en": [
+      "A grab dredger cannot be used for dredging in front of structures such as quay walls or in narrow places.",
+      "The standard fleet for a non-self-propelled grab dredger consists of 2 vessels: the grab dredger and a hopper barge.",
+      "Overdredging is necessary to finish the planned dredging area to a constant water depth.",
+      "An echo sounder cannot be used for the as-built survey after dredging."
+    ],
+    "explanation_en": "(3) is the appropriate statement.\n(3) Correct: a grab bucket does not leave a perfectly flat bottom, so extra dredging (余掘り) is needed for the whole area to reach the planned depth.\n(1) Wrong: a grab dredger is well suited to dredging in front of quay walls and in narrow places.\n(2) Wrong: a non-self-propelled fleet also needs a tugboat (引船), an anchor handling boat, etc., not just 2 vessels.\n(4) Wrong: an echo sounder (音響測深機) is normally used for the survey after dredging.\nVocabulary:\n• 浚渫 (しゅんせつ): Dredging\n• 非航式 (ひこうしき): Non-self-propelled type\n• 土運船 (どうんせん): Soil barge\n• 余掘り (よぼり): Overbreak\n• 音響測深機 (おんきょうそくしんき): Echo sounder"
+  },
+  {
+    "no": 27,
+    "question_en": "Which of the following statements about points to note in constructing the track bed and roadbed in railway works is NOT appropriate?",
+    "options_en": [
+      "A ballast track bed is inexpensive and easy to build and maintain, but the track needs regular adjustment and repair.",
+      "For a ballast track bed, crushed stone with good wear resistance and a small unit weight and angle of shear resistance is selected.",
+      "The roadbed supports the track; it must be strong enough and have suitable elasticity, and drainage must be considered.",
+      "Depending on the material used, roadbeds include reinforced roadbeds of graded crushed stone and earth roadbeds of good soil."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: ballast must have a LARGE unit weight and angle of shear resistance (internal friction) so that the track is stable.\n(1) Correct: a ballast track bed is cheap and easy to maintain but deforms easily, so it needs regular adjustment.\n(3) Correct: the roadbed must be strong enough, suitably elastic and well drained.\n(4) Correct: there are reinforced roadbeds (強化路盤) and earth roadbeds (土路盤).\nVocabulary:\n• 道床 (どうしょう): Ballast bed\n• 軌道 (きどう): Track\n• 耐摩耗性 (たいまもうせい): Wear resistance\n• せん断抵抗角 (せんだんていこうかく): Angle of shear resistance\n• 強化路盤 (きょうかろばん): Reinforced roadbed"
+  },
+  {
+    "no": 28,
+    "question_en": "Which of the following statements about the safety organization for work on or close to operating railway lines (conventional lines) is NOT appropriate?",
+    "options_en": [
+      "A dedicated train lookout must be assigned to each work site.",
+      "A dedicated work supervisor must be assigned full-time to each work site.",
+      "A dedicated person responsible for track work must be assigned to each work site.",
+      "A dedicated track work supervisor must be assigned full-time to each work site."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: a dedicated 軌道作業責任者 (person responsible for track work) is assigned to each WORK GROUP (作業集団ごと), not to each work site.\n(1) Correct: a dedicated train lookout is assigned to each work site.\n(2) Correct: a dedicated 工事管理者 is assigned full-time to each work site.\n(4) Correct: a dedicated 軌道工事管理者 is also assigned full-time to each work site.\nVocabulary:\n• 営業線 (えいぎょうせん): Operating line\n• 列車見張員 (れっしゃみはりいん): Train lookout\n• 専任 (せんにん): Dedicated, full-time\n• 軌道作業責任者 (きどうさぎょうせきにんしゃ): Person responsible for track work\n• 常時配置 (じょうじはいち): Stationed at all times"
+  },
+  {
+    "no": 29,
+    "question_en": "Which of the following statements about the shield tunneling method is NOT appropriate?",
+    "options_en": [
+      "The shield tunneling method is used for sewer works, subway works, etc. in cities where the open-cut method is difficult.",
+      "After the shield advances, mortar, etc. is injected around the outside of the segments to prevent loosening and settlement of the ground.",
+      "The hood section of the shield has the cutting machinery that excavates the tunnel.",
+      "In a closed-type shield, the girder section and tail section are separated by a bulkhead."
+    ],
+    "explanation_en": "(4) is the statement that is NOT appropriate.\n(4) Wrong: a closed-type shield has the bulkhead (隔壁) between the HOOD section (フード部) and the GIRDER section (ガーダー部), forming a chamber for soil or slurry at the face.\n(1) Correct: the shield method suits cities because the road surface is not opened up.\n(2) Correct: backfill grouting (裏込め注入) fills the gap behind the lining and prevents settlement.\n(3) Correct: the hood section is at the face, where the cutting mechanism is placed.\nVocabulary:\n• 開削工法 (かいさくこうほう): Cut-and-cover method\n• 掘進 (くっしん): Driving, advancing (a tunnel)\n• セグメント: Segment (tunnel lining)\n• 隔壁 (かくへき): Partition wall, bulkhead\n• 密閉型 (みっぺいがた): Closed type"
+  },
+  {
+    "no": 30,
+    "question_en": "Which of the following statements about laying water supply pipes is appropriate?",
+    "options_en": [
+      "When steel pipes are transported, they are supported at the unpainted parts of the pipe ends with padding in between.",
+      "Pipes are in principle laid from high places to low places.",
+      "Ductile iron pipes are installed with the marks showing the pipe diameter and year facing down.",
+      "As a standard, both straight cast iron pipes and fittings are cut with a cutting machine."
+    ],
+    "explanation_en": "(1) is the appropriate statement.\n(1) Correct: supporting the unpainted pipe ends with padding avoids damaging the coating.\n(2) Wrong: pipes are in principle laid from LOW places to high places.\n(3) Wrong: the marks for the diameter and year of manufacture must face UP so that they can be checked.\n(4) Wrong: only straight pipes are cut with a cutting machine; fittings (異形管) must not be cut.\nVocabulary:\n• 布設 (ふせつ): Laying (pipes)\n• 非塗装部分 (ひとそうぶぶん): Unpainted part\n• 当て材 (あてざい): Padding material\n• ダクタイル鋳鉄管 (ダクタイルちゅうてつかん): Ductile iron pipe\n• 異形管 (いけいかん): Fitting (special pipe)"
+  },
+  {
+    "no": 31,
+    "question_en": "Which combination of joint names for イ to ハ of the centrifugal reinforced concrete sewer pipes (Hume pipes) shown below is appropriate?",
+    "options_en": [
+      "イ: Collar joint　ロ: Rebated joint (inro joint)　ハ: Socket joint",
+      "イ: Rebated joint (inro joint)　ロ: Socket joint　ハ: Collar joint",
+      "イ: Socket joint　ロ: Collar joint　ハ: Rebated joint (inro joint)",
+      "イ: Rebated joint (inro joint)　ロ: Collar joint　ハ: Socket joint"
+    ],
+    "explanation_en": "Correct answer: (4).\n(4) Correct: (イ) the two pipe ends are stepped and fit into each other → いんろう; (ロ) a short ring wraps the outside of the joint → カラー; (ハ) one flared pipe end receives the end of the other pipe → ソケット.\n(1) Wrong: (イ) has no collar outside, and (ロ) is not a rebated joint.\n(2) Wrong: (ロ) has no flared end, so it is not a socket joint; (ハ) is not a collar joint.\n(3) Wrong: (イ) is not a socket joint, and (ハ) is not a rebated joint.\nVocabulary:\n• 遠心力鉄筋コンクリート管 (えんしんりょくてっきんコンクリートかん): Centrifugal reinforced concrete pipe\n• 継手 (つぎて): Joint\n• いんろう継手 (いんろうつぎて): Spigot-and-socket (inro) joint\n• ソケット継手 (ソケットつぎて): Socket joint\n• 目地 (めじ): Joint"
+  },
+  {
+    "no": 32,
+    "question_en": "Under the Labor Standards Act, which of the following statements about wages is INCORRECT?",
+    "options_en": [
+      "Wages mean everything that an employer pays to a worker as compensation for labor.",
+      "A person with parental authority over a minor, or the minor's guardian, may receive the minor's wages on their behalf.",
+      "Minimum standards for wages are governed by the Minimum Wages Act.",
+      "In principle, wages must be paid in currency, directly to the worker and in full."
+    ],
+    "explanation_en": "(2) is the INCORRECT statement.\n(2) Wrong: under Art. 59 of the Labor Standards Act, a minor may claim wages independently; a person with parental authority (親権者) or a guardian (後見人) must NOT receive the minor's wages on their behalf.\n(1) Correct: Art. 11 defines wages as everything (whether called wage, allowance, bonus, etc.) paid by the employer to the worker as compensation for labor (労働の対償).\n(3) Correct: Art. 28: minimum wage standards are governed by the Minimum Wages Act.\n(4) Correct: Art. 24, the 5 principles of wage payment: in currency (通貨払い), directly (直接払い), in full (全額払い), at least once a month, on a fixed date.\nVocabulary:\n• 賃金 (ちんぎん): Wages\n• 対償 (たいしょう): Remuneration\n• 親権者 (しんけんしゃ): Person with parental authority\n• 後見人 (こうけんにん): Guardian\n• 通貨 (つうか): Currency"
+  },
+  {
+    "no": 33,
+    "question_en": "Under the Labor Standards Act, which of the following statements about accident compensation is INCORRECT?",
+    "options_en": [
+      "When a worker falls ill in the course of duty, the employer must subsidize part of the necessary medical treatment costs.",
+      "The right to receive compensation when a worker is injured or falls ill in the course of duty must not be seized.",
+      "When a worker injured in the course of duty has recovered but a physical disability remains, the employer must pay disability compensation according to its degree.",
+      "When a worker dies in the course of duty, the employer must pay compensation to the surviving family."
+    ],
+    "explanation_en": "(1) is the INCORRECT statement.\n(1) Wrong: under Art. 75 (療養補償), the employer must provide the necessary medical treatment at its own expense or bear ALL the necessary costs, not just \"subsidize part\" of them.\n(2) Correct: Art. 83, paragraph 2: the right to compensation must not be transferred or seized (差し押さえ).\n(3) Correct: Art. 77: disability compensation (障害補償) according to the degree of disability remaining after recovery.\n(4) Correct: Art. 79: compensation to the surviving family (遺族補償) when a worker dies in the course of duty.\nVocabulary:\n• 災害補償 (さいがいほしょう): Accident compensation\n• 療養 (りょうよう): Medical treatment\n• 疾病 (しっぺい): Illness\n• 差し押さえ (さしおさえ): Seizure\n• 遺族 (いぞく): Surviving family"
+  },
+  {
+    "no": 34,
+    "question_en": "Under the Industrial Safety and Health Act, which of the following does NOT require the employer to appoint an operations chief who has completed a skill training course?",
+    "options_en": [
+      "Erecting the superstructure of a concrete bridge 3 m in height",
+      "Assembling or dismantling formwork supports",
+      "Excavation of natural ground with an excavation face 2 m or more in height",
+      "Installing or removing struts or wales of earth retaining supports"
+    ],
+    "explanation_en": "Correct answer: (1).\n(1) Not required: under Art. 6 of the Enforcement Order, erecting, dismantling or modifying the superstructure of a concrete bridge requires a 作業主任者 only when its height is 5 m or more or the span is 30 m or more. A height of 3 m is outside this.\n(2) Required: assembling or dismantling formwork supports (型枠支保工) → 型枠支保工の組立て等作業主任者.\n(3) Required: excavating natural ground with a face 2 m or more high → 地山の掘削作業主任者.\n(4) Required: installing or removing struts and wales of earth retaining supports (土止め支保工) → 土止め支保工作業主任者.\nVocabulary:\n• 作業主任者 (さぎょうしゅにんしゃ): Operations chief\n• 技能講習 (ぎのうこうしゅう): Skill training course\n• 型枠支保工 (かたわくしほこう): Formwork shoring\n• 地山 (じやま): Natural ground\n• 腹起こし (はらおこし): Wale"
+  },
+  {
+    "no": 35,
+    "question_en": "Which of the following statements about the Construction Business Act is INCORRECT?",
+    "options_en": [
+      "A constructor must endeavor to train and secure workers for construction work and to secure other construction techniques.",
+      "When concluding a contract, a constructor makes an estimate with a breakdown of material costs, labor costs, etc. for each type of work.",
+      "Construction business means the business of undertaking the completion of construction work, whether as a prime contractor, subcontractor or under any other name.",
+      "When carrying out contracted work, a constructor must assign a chief engineer in charge of the accounting management of the construction work."
+    ],
+    "explanation_en": "Correct answer: (4).\n(4) Wrong: under Art. 26 and Art. 26-4, the chief engineer (主任技術者) is in charge of the TECHNICAL management (技術上の管理) of the work (construction plan, schedule and quality control, technical guidance, etc.), not of accounting management (経理上の管理).\n(1) Correct: Art. 25-27: a constructor must endeavor to train and secure workers and construction techniques.\n(2) Correct: Art. 20, paragraph 1: estimates are made with a breakdown of material costs, labor costs, etc. for each type of work.\n(3) Correct: Art. 2, paragraph 2: definition of construction business.\nVocabulary:\n• 主任技術者 (しゅにんぎじゅつしゃ): Chief engineer\n• 請負契約 (うけおいけいやく): Contract for work\n• 見積り (みつもり): Estimate, quotation\n• 元請 (もとうけ): Prime contractor\n• 下請 (したうけ): Subcontractor"
+  },
+  {
+    "no": 36,
+    "question_en": "When a structure, object or facility is to be installed on a road and the road is to be used continuously, which of the following must be stated in the application submitted for permission from the road administrator?",
+    "options_en": [
+      "Construction system chart",
+      "Construction business license number",
+      "Name of the chief engineer",
+      "Method of carrying out the work"
+    ],
+    "explanation_en": "Correct answer: (4).\n(4) Correct: Art. 32, paragraph 2 of the Road Act (道路法) requires the application for road occupancy to state the purpose, period and place of occupancy, the structure of the object or facility, the method of carrying out the work (工事実施の方法), the time of the work and the method of restoring the road.\n(1) Wrong: the 施工体系図 is a requirement of the Construction Business Act, not an item of the road occupancy application.\n(2) Wrong: the construction business license number is not a required item.\n(3) Wrong: the name of the chief engineer is not a required item.\nVocabulary:\n• 道路管理者 (どうろかんりしゃ): Road administrator\n• 占用 (せんよう): Occupancy\n• 申請書 (しんせいしょ): Application form\n• 工作物 (こうさくぶつ): Structure\n• 施工体系図 (せこうたいけいず): Construction system chart"
+  },
+  {
+    "no": 37,
+    "question_en": "Which of the following statements about the River Act is INCORRECT?",
+    "options_en": [
+      "In principle, the rivers administered by prefectural governors include rivers under mutatis mutandis application (junyo rivers) in addition to class B rivers.",
+      "The river area includes the area between the levees and the area of land that is the site of river administration facilities.",
+      "A river under the River Act includes river administration facilities such as dams, weirs, sluice gates, groundsills, levees and revetments.",
+      "The purposes of the River Act include improving and conserving the river environment in addition to flood control and water use."
+    ],
+    "explanation_en": "Correct answer: (1).\n(1) Wrong: class A rivers (一級河川) are administered by the Minister of Land, Infrastructure, Transport and Tourism, and class B rivers (二級河川) by prefectural governors, but 準用河川 are administered by the mayors of municipalities (市町村長) (Art. 100).\n(2) Correct: Art. 6: the river area includes the land where water flows continuously, the area between the levees (堤外地) and the sites of river administration facilities.\n(3) Correct: Art. 3: rivers include river administration facilities (dams, weirs, sluice gates, levees, revetments, groundsills, etc.).\n(4) Correct: Art. 1: the purposes are preventing flood damage, proper use of river water, and improving and conserving the river environment (added in 1997).\nVocabulary:\n• 河川区域 (かせんくいき): River area\n• 準用河川 (じゅんようかせん): River to which the River Act applies mutatis mutandis\n• 堤防 (ていぼう): Levee\n• 護岸 (ごがん): Revetment, bank protection\n• 河川管理施設 (かせんかんりしせつ): River management facility"
+  },
+  {
+    "no": 38,
+    "question_en": "Under the Building Standards Act, which of the following is NOT building equipment?",
+    "options_en": [
+      "Chimney",
+      "Drainage equipment",
+      "Stairs",
+      "Heating and cooling equipment"
+    ],
+    "explanation_en": "Correct answer: (3).\n(3) Not included: stairs (階段) are a principal building part (主要構造部, Art. 2, item 5), not building equipment.\n(1), (2), (4) Included: Art. 2, item 3 of the Building Standards Act defines 建築設備 as equipment installed in a building for electricity, gas, water supply, drainage (排水), ventilation, heating, cooling (冷暖房), fire extinguishing, smoke exhaust or sewage treatment (浄化槽), as well as chimneys (煙突), elevators and lightning rods (避雷針).\nVocabulary:\n• 建築設備 (けんちくせつび): Building equipment\n• 煙突 (えんとつ): Chimney\n• 排水 (はいすい): Drainage\n• 階段 (かいだん): Stairs\n• 冷暖房 (れいだんぼう): Heating and cooling"
+  },
+  {
+    "no": 39,
+    "question_en": "Under the Explosives Control Act, which of the following statements about the handling of explosives is INCORRECT?",
+    "options_en": [
+      "When a person who handles explosives loses, or has stolen, explosives they own or possess, a transfer permit, an acquisition permit or a transport certificate, they must report this to the prefectural governor without delay.",
+      "A person who intends to set up or relocate an explosives magazine or change its equipment must, in principle, obtain permission from the prefectural governor.",
+      "A person who intends to transfer or acquire explosives must, in principle, obtain permission from the prefectural governor.",
+      "A person who intends to dispose of explosives must, in principle, obtain permission from the prefectural governor as specified by Ordinance of the Ministry of Economy, Trade and Industry."
+    ],
+    "explanation_en": "(1) is the INCORRECT statement.\n(1) Wrong: under Art. 46, the loss or theft of explosives, transfer/acquisition permits or transport certificates must be reported without delay to a POLICE OFFICER (警察官) or COAST GUARD OFFICER (海上保安官), not the prefectural governor.\n(2) Correct: Art. 12: building or relocating a magazine or changing its equipment requires permission from the prefectural governor.\n(3) Correct: Art. 17: transferring or acquiring explosives requires permission from the prefectural governor.\n(4) Correct: Art. 27: disposing of explosives requires permission from the prefectural governor as specified by Ordinance of the Ministry of Economy, Trade and Industry.\nVocabulary:\n• 火薬類 (かやくるい): Explosives\n• 火薬庫 (かやくこ): Explosives magazine\n• 紛失 (ふんしつ): Loss\n• 盗取 (とうしゅ): Theft\n• 廃棄 (はいき): Disposal"
+  },
+  {
+    "no": 40,
+    "question_en": "Under the Noise Regulation Act, who designates the areas where the living environment of residents needs to be protected?",
+    "options_en": [
+      "The Minister of the Environment",
+      "The Minister of Land, Infrastructure, Transport and Tourism",
+      "The mayor of a town or village",
+      "The prefectural governor or the mayor of a city"
+    ],
+    "explanation_en": "Correct answer: (4).\n(4) Correct: Art. 3 of the Noise Regulation Act: the prefectural governor (都道府県知事), or the mayor (市長) for a city, designates the areas where residents must be protected from noise (指定地域).\n(1) Wrong: the Minister of the Environment sets the noise standards but does not designate the areas.\n(2) Wrong: the Minister of Land, Infrastructure, Transport and Tourism has no such authority.\n(3) Wrong: the mayor of a town or village (町村長) receives notifications of 特定建設作業 but does not designate the areas.\nVocabulary:\n• 騒音規制法 (そうおんきせいほう): Noise Regulation Act\n• 生活環境 (せいかつかんきょう): Living environment\n• 保全 (ほぜん): Conservation\n• 指定 (してい): Designation\n• 都道府県知事 (とどうふけんちじ): Prefectural governor"
+  },
+  {
+    "no": 41,
+    "question_en": "Under the Vibration Regulation Act, which of the following is NOT an item to be notified by a person who intends to carry out specified construction work in a designated area?",
+    "options_en": [
+      "A sketch map of the vicinity of the specified construction work site",
+      "The period of the specified construction work",
+      "The method of preventing vibration from the specified construction work",
+      "The construction organization table of the specified construction work site"
+    ],
+    "explanation_en": "Correct answer: (4).\n(4) Not included: the construction organization table (施工体制表) is not an item to be notified under the Vibration Regulation Act.\n(1), (2), (3) Included: under Art. 14, at least 7 days before the start, the mayor of the municipality must be notified of the name and address, the purpose of the works, the type of work, the place and period (実施期間), the vibration prevention measures (振動防止対策の方法), etc., with a sketch map of the vicinity of the site (見取り図) and the work schedule attached.\nVocabulary:\n• 振動規制法 (しんどうきせいほう): Vibration Regulation Act\n• 特定建設作業 (とくていけんせつさぎょう): Specified construction work\n• 見取り図 (みとりず): Sketch map\n• 実施期間 (じっしきかん): Implementation period\n• 届け出 (とどけで): Notification"
+  },
+  {
+    "no": 42,
+    "question_en": "Under the Act on Port Regulations, which of the following statements about applications for permission is INCORRECT?",
+    "options_en": [
+      "A vessel that intends to transport dangerous goods in a specified port or near its boundary must obtain permission from the Captain of the Port.",
+      "A vessel that intends to load, transship or unload dangerous goods in a specified port must notify the Captain of the Port.",
+      "A person who intends to repair a vessel other than a small vessel (kitei, etc.) in a specified port must notify the Captain of the Port.",
+      "A person who intends to carry out construction or other work in a specified port or near its boundary must obtain permission from the Captain of the Port."
+    ],
+    "explanation_en": "(2) is the INCORRECT statement.\n(2) Wrong: under Art. 22, loading (積込), transshipping (積替) or unloading (荷卸) dangerous goods in a specified port requires PERMISSION (許可) from the Captain of the Port, not just notification (届出).\n(1) Correct: Art. 22: transporting dangerous goods in a specified port or near its boundary requires permission from the Captain of the Port.\n(3) Correct: Art. 25: repairing or laying up (係船) a vessel other than a small vessel in a specified port only requires notification.\n(4) Correct: Art. 31: construction or other work in a specified port or near its boundary requires permission from the Captain of the Port.\nVocabulary:\n• 港長 (こうちょう): Captain of the Port\n• 特定港 (とくていこう): Specified port\n• 危険物 (きけんぶつ): Dangerous goods\n• 荷卸 (におろし): Unloading\n• 修繕 (しゅうぜん): Repair"
+  },
+  {
+    "no": 43,
+    "question_en": "In the closed traverse survey results in the table below, when the azimuth of line AB is 182°50′39″, which is the azimuth of line BC?",
+    "options_en": [
+      "102°51′5″",
+      "102°53′7″",
+      "102°55′10″",
+      "102°57′13″"
+    ],
+    "explanation_en": "Correct answer: (4).\nCheck the angular closure: the interior angles of a pentagon total (5 − 2) × 180° = 540°. The sum of the 5 observed angles is 115°54′38″ + 100°6′34″ + 112°33′39″ + 108°45′25″ + 102°39′44″ = 540°0′0″ → no angular error, so the observed angles are used as they are.\nAzimuth of BA (reverse of AB) = 182°50′39″ − 180° = 2°50′39″ (almost north).\nAt B, turning clockwise from the direction BA by the interior angle ∠B = 100°6′34″ gives the direction BC:\nAzimuth of BC = 2°50′39″ + 100°6′34″ = 102°57′13″.\n(4) Correct: 102°57′13″.\n(1), (2), (3) Wrong: 102°51′5″, 102°53′7″ and 102°55′10″ come from calculation errors (mistakes in adding or subtracting minutes and seconds, or needless angle corrections).\nVocabulary:\n• 閉合トラバース (へいごうトラバース): Closed traverse\n• 方位角 (ほういかく): Azimuth\n• 観測角 (かんそくかく): Observed angle\n• 測線 (そくせん): Survey line\n• 磁北 (じほく): Magnetic north"
+  },
+  {
+    "no": 44,
+    "question_en": "Which of the following statements about the Standard Terms and Conditions of Contract for Public Works is INCORRECT?",
+    "options_en": [
+      "Design documents mean the drawings, specifications, contract document, site explanation document and written answers to questions on the site explanation.",
+      "The site representative is the responsible person who performs duties on behalf of the company that concluded the contract.",
+      "The site representative, supervising engineer, etc. and specialist engineer may be the same person.",
+      "In the completion inspection, the client may destroy the work object to the minimum extent for inspection."
+    ],
+    "explanation_en": "Correct answer: (1).\n(1) Wrong: under Art. 1 of the standard terms, the 設計図書 are the drawings (図面), specifications (仕様書), site explanation document (現場説明書) and written answers to questions (質問回答書). The contract document (契約書) is NOT part of the design documents.\n(2) Correct: the 現場代理人 is stationed at the site and runs and manages it on behalf of the contractor.\n(3) Correct: Art. 10 allows the 現場代理人, 監理技術者等 and 専門技術者 to be the same person.\n(4) Correct: when necessary, the client may, after giving the contractor the reason, destroy the work to the minimum extent for inspection (at the contractor's expense).\nVocabulary:\n• 約款 (やっかん): Terms and conditions\n• 設計図書 (せっけいとしょ): Design documents\n• 現場代理人 (げんばだいりにん): Site representative\n• 兼ねる (かねる): To serve concurrently\n• 完成検査 (かんせいけんさ): Completion inspection"
+  },
+  {
+    "no": 45,
+    "question_en": "The figure below is a cross section of a standard block masonry retaining wall. In which of the following do both combinations of part name and symbol match?",
+    "options_en": [
+      "Vertical height of the wall: L1, backfill concrete: N1",
+      "Vertical height of the wall: L2, backfill concrete: N2",
+      "Vertical height of the wall: L1, backfill material: N1",
+      "Vertical height of the wall: L2, backfill material: N2"
+    ],
+    "explanation_en": "Correct answer: (3).\n• 直高 (vertical height) is the vertical distance from the top of the wall to its bottom (top of the foundation), that is, L1, including the embedded part (根入れ). L2 only reaches the ground surface in front of the wall, so it is not the 直高.\n• Behind the blocks is a thin layer of backfill concrete (裏込めコンクリート): N2. The wider outer layer of crushed stone or rubble (裏込め材) for drainage is N1.\n(3) Correct: L1 = 直高, N1 = 裏込め材.\n(1) Wrong: N1 is the backfill material, not the backfill concrete.\n(2) Wrong: L2 is not the 直高 (although N2 is the backfill concrete).\n(4) Wrong: L2 is not the 直高, and N2 is the backfill concrete, not the backfill material.\nVocabulary:\n• 擁壁 (ようへき): Retaining wall\n• 直高 (ちょくだか): Vertical height\n• 裏込めコンクリート (うらごめコンクリート): Backfill concrete\n• 裏込め材 (うらごめざい): Backfill material\n• 断面図 (だんめんず): Cross-section drawing"
+  },
+  {
+    "no": 46,
+    "question_en": "Which combination of construction machine \"Machine name\" and \"Performance indication\" is appropriate?\n[Machine name] [Performance indication]",
+    "options_en": [
+      "Backhoe … Bucket mass (kg)",
+      "Dump truck … Vehicle weight (t)",
+      "Crane … Boom length (m)",
+      "Bulldozer … Mass (t)"
+    ],
+    "explanation_en": "Correct answer: (4).\n(4) Correct: a bulldozer is rated by its machine mass (t), e.g. a 21 t bulldozer.\n(1) Wrong: a backhoe is rated by its bucket capacity (バケット容量, m³), e.g. 0.8 m³.\n(2) Wrong: a dump truck is rated by its maximum payload (最大積載量, t), e.g. a 10 t truck.\n(3) Wrong: a crane is rated by its maximum lifting load (最大つり上げ荷重, t).\nVocabulary:\n• 性能表示 (せいのうひょうじ): Performance indication\n• バケット容量 (バケットようりょう): Bucket capacity\n• 最大積載量 (さいだいせきさいりょう): Maximum loading capacity\n• 最大つり上げ荷重 (さいだいつりあげかじゅう): Maximum lifting load\n• 質量 (しつりょう): Mass"
+  },
+  {
+    "no": 47,
+    "question_en": "Which of the following statements about preliminary surveys for preparing a construction plan is NOT appropriate?",
+    "options_en": [
+      "To understand the neighboring environment, the surroundings of the site, nearby facilities, traffic volume, etc. are surveyed.",
+      "To understand the contents of the work, the site office land, design documents, specifications, etc. are surveyed.",
+      "To understand the natural conditions of the site, the geology, groundwater, spring water, etc. are surveyed.",
+      "To understand labor, materials and equipment, the supply of labor, sources of materials and equipment, etc. are surveyed."
+    ],
+    "explanation_en": "(2) is the statement that is NOT appropriate.\n(2) Wrong: the contents of the work (工事内容) are understood from the design documents, specifications and contract conditions. Land for the site office (現場事務所用地) belongs to the survey of site conditions (現場条件) / temporary facilities, not to the contents of the work.\n(1) Correct: the survey of the neighboring environment covers the surroundings, nearby facilities and traffic.\n(3) Correct: natural conditions include the geology, groundwater, spring water, weather, etc.\n(4) Correct: the supply of labor and the sources of materials and equipment are surveyed.\nVocabulary:\n• 事前調査 (じぜんちょうさ): Preliminary survey\n• 施工計画 (せこうけいかく): Construction plan\n• 現場事務所 (げんばじむしょ): Site office\n• 湧水 (ゆうすい): Spring water, inflow\n• 調達 (ちょうたつ): Procurement"
+  },
+  {
+    "no": 48,
+    "question_en": "Under the Industrial Safety and Health Act, which of the following statements about measures to prevent dangers to workers is INCORRECT?",
+    "options_en": [
+      "When erecting a steel bridge with a span of 20 m or more, hard hats are worn to prevent dangers from flying or falling objects.",
+      "During open excavation, hard hats are worn to prevent dangers from flying or falling objects.",
+      "When it is difficult to provide a work platform for work at a place 2 m or more in height with a risk of falling, a safety net is stretched and fall-arrest equipment meeting performance requirements is used.",
+      "When assembling or dismantling suspended or cantilever scaffolds, etc., facilities for safely attaching fall-arrest equipment meeting performance requirements are in principle provided, and the equipment is used."
+    ],
+    "explanation_en": "(1) is the INCORRECT statement.\n(1) Wrong: the duty to wear hard hats when erecting a steel bridge applies to a height of 5 m or more or a span (支間) of 30 m or more (Art. 517-10 of the Ordinance on Industrial Safety and Health), not 20 m.\n(2) Correct: during open excavation, workers must wear hard hats against falling objects.\n(3) Correct: where a work platform is difficult to provide at a height of 2 m or more → stretch a safety net (防網) and use fall-arrest equipment.\n(4) Correct: when assembling or dismantling suspended or cantilever scaffolds, attachment facilities must be provided and fall-arrest equipment used.\nVocabulary:\n• 支間 (しかん): Span (between supports)\n• 保護帽 (ほごぼう): Hard hat\n• 明り掘削 (あかりくっさく): Open excavation\n• 墜落制止用器具 (ついらくせいしようきぐ): Fall-arrest equipment\n• 防網 (ぼうもう): Safety net"
+  },
+  {
+    "no": 49,
+    "question_en": "Under the Industrial Safety and Health Act, which of the following statements about what an employer must do to prevent dangers in demolishing concrete structures 5 m or more in height is INCORRECT?",
+    "options_en": [
+      "When danger is expected in carrying out the work because of bad weather such as strong wind, heavy rain or heavy snow, the work must be stopped.",
+      "When pulling down exterior walls, columns, etc., fixed signals must be decided and made known to the workers concerned.",
+      "When raising or lowering equipment, tools, etc., workers must be made to use lifting ropes, lifting bags, etc.",
+      "Within the work area, an area that workers other than those concerned are permitted to enter must be clearly marked."
+    ],
+    "explanation_en": "Correct answer: (4).\n(4) Wrong: Art. 517-15 of the Ordinance on Industrial Safety and Health requires PROHIBITING entry (立入りを禁止) of workers other than those concerned into the work area, not marking an area they may enter.\n(1) Correct: when bad weather causes danger, the work must be stopped.\n(2) Correct: for pulling down walls and columns, signals must be set and made known to the workers concerned.\n(3) Correct: tools must be raised and lowered with lifting ropes or bags so that they do not fall.\nVocabulary:\n• 解体 (かいたい): Demolition\n• 工作物 (こうさくぶつ): Structure\n• 悪天候 (あくてんこう): Bad weather\n• 引倒し (ひきたおし): Pulling down\n• 立入り禁止 (たちいりきんし): No entry"
+  },
+  {
+    "no": 50,
+    "question_en": "Which combination of \"Work type / quality characteristic\" and \"Test method\" in quality control of construction works is NOT appropriate?\n[Work type / quality characteristic] [Test method]",
+    "options_en": [
+      "Earthwork / degree of compaction of embankment … Dry density measurement with an RI gauge",
+      "Asphalt paving / stability … Evenness test",
+      "Concrete work / grading of concrete aggregate … Sieve analysis test",
+      "Earthwork / optimum water content … Soil compaction test by tamping"
+    ],
+    "explanation_en": "Correct answer: (2).\n(2) Wrong: the stability (安定度) of an asphalt mixture is determined by the Marshall stability test (マーシャル安定度試験). The evenness test (平坦性試験) checks the evenness of the road surface.\n(1) Correct: the degree of compaction is checked from the dry density measured with an RI (radioisotope) gauge.\n(3) Correct: the grading of aggregate is determined by a sieve analysis test.\n(4) Correct: the optimum water content is determined by the soil compaction test (突固め試験, similar to the Proctor test).\nVocabulary:\n• 品質特性 (ひんしつとくせい): Quality characteristic\n• 締固め度 (しめかためど): Degree of compaction\n• 安定度 (あんていど): Stability\n• 平坦性 (へいたんせい): Flatness\n• 最適含水比 (さいてきがんすいひ): Optimum water content"
+  },
+  {
+    "no": 51,
+    "question_en": "Which of the following statements about the quality control of ready-mixed concrete (JIS A 5308) is NOT appropriate?",
+    "options_en": [
+      "The upper limit of the slump allowed in the test results of concrete with a slump of 12 cm is 14.5 cm.",
+      "The lower limit of the air content allowed in the test results of concrete with an air content of 5.0% is 3.5%.",
+      "The quality control items are the mass, slump, air content and chloride content.",
+      "The quality inspection of ready-mixed concrete is done at the unloading point."
+    ],
+    "explanation_en": "(3) is the statement that is NOT appropriate.\n(3) Wrong: the quality inspection items of JIS A 5308 are the STRENGTH (強度), slump (or slump flow), air content and chloride content. Mass (質量) is not an inspection item.\n(1) Correct: the tolerance for slumps of 8–18 cm is ±2.5 cm → 12 + 2.5 = 14.5 cm.\n(2) Correct: the tolerance for the air content is ±1.5% → 5.0 − 1.5 = 3.5%.\n(4) Correct: ready-mixed concrete is inspected at the unloading point (荷卸し地点).\nVocabulary:\n• レディーミクストコンクリート: Ready-mixed concrete\n• スランプ: Slump\n• 空気量 (くうきりょう): Air content\n• 塩化物含有量 (えんかぶつがんゆうりょう): Chloride content\n• 荷卸し地点 (におろしちてん): Unloading point"
+  },
+  {
+    "no": 52,
+    "question_en": "Which of the following statements about environmental conservation measures in construction works is appropriate?",
+    "options_en": [
+      "As measures against noise and vibration, lowering their absolute values and extending the period of occurrence are considered.",
+      "As a measure against dust from earthwork such as land development, covering with asphalt is common.",
+      "Noise can be controlled at the source, along the propagation path or at the receiving point; in construction works, measures at the receiving point are widely used.",
+      "To prevent noise and vibration from haulage vehicles, the travel speed is limited as needed according to the road and its surroundings."
+    ],
+    "explanation_en": "(4) is the appropriate statement.\n(4) Correct: limiting the speed of haulage vehicles according to the road and neighborhood reduces noise and vibration.\n(1) Wrong: the absolute values should be lowered and the period of occurrence SHORTENED (短縮), not extended.\n(2) Wrong: dust from earthwork is usually controlled by sprinkling water (散水), sheets, turf, etc.; covering with asphalt is not common.\n(3) Wrong: in construction works, measures at the SOURCE (発生源対策: low-noise machines and methods) are the most widely used.\nVocabulary:\n• 環境保全 (かんきょうほぜん): Environmental conservation\n• 騒音 (そうおん): Noise\n• 振動 (しんどう): Vibration\n• 発生源 (はっせいげん): Source\n• 受音点 (じゅおんてん): Sound receiving point"
+  },
+  {
+    "no": 53,
+    "question_en": "Which of the following is a specified construction material under the Act on Recycling of Construction-Related Materials (Construction Recycling Act)?",
+    "options_en": [
+      "Soil generated by construction",
+      "Waste plastic",
+      "Concrete",
+      "Glass"
+    ],
+    "explanation_en": "Correct answer: (3).\nThe 4 types of specified construction materials under the Act are: concrete; materials made of concrete and iron; wood; asphalt concrete.\n(3) Correct: concrete is a specified construction material.\n(1) Wrong: soil generated by construction (建設発生土) is not waste or a specified construction material (it is a reusable resource under the Act on the Promotion of Effective Utilization of Resources).\n(2) Wrong: waste plastic is not one of the 4 types.\n(4) Wrong: glass is not one of the 4 types.\nVocabulary:\n• 特定建設資材 (とくていけんせつしざい): Specified construction materials\n• 再資源化 (さいしげんか): Recycling\n• 建設発生土 (けんせつはっせいど): Soil generated by construction\n• 廃プラスチック (はいプラスチック): Waste plastic\n• 建設リサイクル法 (けんせつリサイクルほう): Construction Recycling Act"
+  },
+  {
+    "no": 54,
+    "question_en": "Under the Construction Business Act, how many of the four statements ① to ④ about the construction system ledger and construction system chart in public works are correct?\n① When a constructor that has received an order for public works concludes a subcontract, it must prepare a construction system ledger regardless of the amount and submit a copy to the subcontractor.\n② The construction system chart must be kept for 20 years from the delivery of the object of the construction work.\n③ The prepared construction system chart must be displayed in a place easily visible to those concerned with the work and to the public.\n④ When a subcontractor subcontracts its work further, it must notify the client of the name, etc. of the sub-subcontractor to be entered in the construction system ledger.",
+    "options_en": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "explanation_en": "Correct answer: (1).\nOnly 1 statement (③) is correct.\n① Wrong: in public works, a ledger must be prepared for any subcontract regardless of the amount, but the copy is submitted to the CLIENT (発注者), not to the subcontractor.\n② Wrong: the construction system chart is one of the business documents to be kept for 10 years from delivery, not 20 years.\n③ Correct: in public works, the construction system chart must be displayed where those concerned and the public can easily see it.\n④ Wrong: a subcontractor that subcontracts further must notify the prime contractor that prepared the ledger (元請の特定建設業者), not the client.\nVocabulary:\n• 施工体制台帳 (せこうたいせいだいちょう): Construction system ledger\n• 施工体系図 (せこうたいけいず): Construction system chart\n• 下請負人 (したうけおいにん): Subcontractor\n• 再下請 (さいしたうけ): Sub-subcontracting\n• 保存 (ほぞん): Preservation"
+  },
+  {
+    "no": 55,
+    "question_en": "Which combination of values correctly fills blanks [イ] to [ニ] in the formula below for the hourly working capacity (natural ground volume) Q ($\\mathrm{m^3}$/h) when soil (cohesive soil) is hauled by dump truck?\n・Hourly working capacity of the dump truck Q ($\\mathrm{m^3}$/h)\n$$Q = \\frac{\\text{［イ］} \\times \\text{［ロ］} \\times E}{\\text{［ハ］}} \\times 60 = \\text{［ニ］}\\ \\mathrm{m^3/h}$$\nq: load per trip (7 $\\mathrm{m^3}$)\nf: soil volume conversion factor = 1/L (soil volume change ratio L = 1.25)\nE: working efficiency (0.9)\nCm: cycle time (24 minutes)",
+    "options_en": [
+      "イ: 24　ロ: 1.25　ハ: 7　ニ: 231.4",
+      "イ: 7　ロ: 0.8　ハ: 24　ニ: 12.6",
+      "イ: 24　ロ: 0.8　ハ: 7　ニ: 148.1",
+      "イ: 7　ロ: 1.25　ハ: 24　ニ: 19.7"
+    ],
+    "explanation_en": "Correct answer: (2).\nHourly capacity of a dump truck: $Q = \\frac{q \\times f \\times E}{C_m} \\times 60$.\n(イ) = q = 7 $\\mathrm{m^3}$.\n(ロ) = f = 1/L = 1/1.25 = 0.8 (converts the loose soil on the truck to the natural ground volume).\n(ハ) = Cm = 24 minutes (the cycle time is the denominator; × 60 converts minutes to hours).\n(ニ) = $\\frac{7 \\times 0.8 \\times 0.9}{24} \\times 60 = \\frac{5.04}{24} \\times 60 = 12.6\\ \\mathrm{m^3/h}$.\n(1), (3) Wrong: Cm = 24 is in the numerator and q = 7 in the denominator, which is the wrong way round.\n(4) Wrong: it uses f = L = 1.25 instead of 1/L → 7 × 1.25 × 0.9 / 24 × 60 ≈ 19.7, which is wrong.\nVocabulary:\n• 作業量 (さぎょうりょう): Amount of work, output\n• 地山土量 (じやまどりょう): Bank (natural ground) volume\n• 積載量 (せきさいりょう): Load volume\n• 土量換算係数 (どりょうかんさんけいすう): Soil volume conversion factor\n• サイクルタイム: Cycle time"
+  },
+  {
+    "no": 56,
+    "question_en": "Which combination lists ALL and ONLY the appropriate statements among ① to ④ about schedule charts used for schedule control?\n① Curve-type schedule charts include the bar chart, graph-type schedule chart and cumulative progress curve.\n② As in Figure 1, a bar chart has the number of days on the vertical axis and shows the distance needed for the work on the horizontal axis with bars.\n③ As in Figure 2, a graph-type schedule chart has the completed work or work volume ratio on the vertical axis and the number of days on the horizontal axis, and shows the progress of each work type with diagonal lines.\n④ As in Figure 3, a cumulative progress curve has the progress ratio on the vertical axis and the construction period on the horizontal axis, and shows the cumulative progress ratio of the whole work with a curve.",
+    "options_en": [
+      "①②",
+      "②③",
+      "③④",
+      "①④"
+    ],
+    "explanation_en": "Correct answer: (3).\n① Wrong: a bar chart (バーチャート) is a bar-type chart, not a curve-type one. Curve-type charts include the graph-type schedule chart (グラフ式工程表), cumulative progress curve (出来高累計曲線) and banana curve (バナナ曲線).\n② Wrong: Figure 1 (days on the vertical axis, distance on the horizontal axis) is a diagonal-line schedule chart (斜線式工程表), used for linear works such as roads and tunnels. A bar chart has the work types on the vertical axis and the number of days on the horizontal axis.\n③ Correct: in a graph-type chart, the vertical axis is the progress ratio, the horizontal axis is days, and each work type is a diagonal line.\n④ Correct: a cumulative progress curve is ideally S-shaped (S字カーブ).\nVocabulary:\n• 工程表 (こうていひょう): Schedule chart\n• 出来高 (できだか): Work completed (output)\n• 累計曲線 (るいけいきょくせん): Cumulative curve\n• 縦軸 (たてじく): Vertical axis\n• 横軸 (よこじく): Horizontal axis"
+  },
+  {
+    "no": 57,
+    "question_en": "Which combination of words correctly fills blanks [イ] to [ニ] in the following text about the network diagram below? In the figure, A to G between events are activities and the numbers are durations in days.\n・[イ] and [ロ] are activities on the critical path.\n・Even if activity F is delayed by [ハ], the total duration is not affected.\n・The total duration of this schedule is [ニ].",
+    "options_en": [
+      "イ: activity C　ロ: activity D　ハ: 1 day　ニ: 23 days",
+      "イ: activity C　ロ: activity E　ハ: 1 day　ニ: 23 days",
+      "イ: activity B　ロ: activity E　ハ: 2 days　ニ: 22 days",
+      "イ: activity B　ロ: activity D　ハ: 2 days　ニ: 22 days"
+    ],
+    "explanation_en": "Correct answer: (2).\nEarliest start time of each event:\n• ① = A = 5\n• ② = 5 + B(5) = 10\n• ③ = max(5 + C(6) = 11, ② through the dummy = 10) = 11\n• ④ = 11 + F(7) = 18\n• ⑤ = max(10 + D(4) = 14, 11 + E(8) = 19, ④ through the dummy = 18) = 19\n• ⑥ = 19 + G(4) = 23\nCritical path: A → C → E → G = 5 + 6 + 8 + 4 = 23 days → (イ) C, (ロ) E, (ニ) 23 days.\nActivity F: path A→C→F→G = 5 + 6 + 7 + 4 = 22 days → float of F = 23 − 22 = 1 day → (ハ) 1 day.\n(1) Wrong: D is not on the critical path (path A→B→D→G is only 18 days).\n(3), (4) Wrong: B is not on the critical path, and the total duration is 23 days.\nVocabulary:\n• ネットワーク式工程表 (ネットワークしきこうていひょう): Network diagram\n• クリティカルパス: Critical path\n• 作業日数 (さぎょうにっすう): Activity duration (days)\n• 遅延 (ちえん): Delay\n• 工期 (こうき): Construction period, duration"
+  },
+  {
+    "no": 58,
+    "question_en": "How many of the four statements ① to ④ about formwork supports are appropriate?\n① When formwork supports are assembled, an assembly drawing must be prepared and the supports must be assembled according to it.\n② Materials used for formwork supports that have severe damage, deformation or corrosion must be repaired before use.\n③ Formwork supports must have a strong structure suited to the shape of the formwork, the concrete placing method, etc.\n④ Formwork support work must be directly supervised by the operations chief for assembly, etc. of formwork supports.",
+    "options_en": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "explanation_en": "Correct answer: (3).\n3 statements (①, ③, ④) are appropriate.\n① Correct: the Ordinance on Industrial Safety and Health requires an assembly drawing (組立図) and assembly according to it.\n② Wrong: materials with severe damage, deformation or corrosion MUST NOT BE USED (使用してはならない), not repaired and used.\n③ Correct: supports must have a strong structure suited to the formwork shape and the concrete placing method.\n④ Correct: the operations chief (作業主任者) decides the work method and directly supervises the work.\nVocabulary:\n• 型枠支保工 (かたわくしほこう): Formwork shoring\n• 組立図 (くみたてず): Assembly drawing\n• 損傷 (そんしょう): Damage\n• 腐食 (ふしょく): Corrosion\n• 作業主任者 (さぎょうしゅにんしゃ): Operations chief"
+  },
+  {
+    "no": 59,
+    "question_en": "Under the Industrial Safety and Health Act, how many of the four statements ① to ④ about what an employer must do for work using vehicle-type construction machines are correct?\n① When work is done where falling rocks, etc. may endanger workers, the employer must have them use machines fitted with a strong head guard.\n② Where overturning or falling may endanger the operator, the employer must endeavor not to use vehicle-type construction machines other than those with a roll-over protective structure and seat belt.\n③ When a machine is repaired or an attachment is fitted or removed, the employer must appoint a work leader and have them decide the work procedure and direct the work, etc.\n④ When a boom or arm is raised and repairs, etc. are done under it, the employer must have the work leader use safety props, safety blocks, etc. to prevent danger from sudden lowering.",
+    "options_en": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "explanation_en": "Correct answer: (3).\n3 statements (①, ②, ③) are correct.\n① Correct: where rocks may fall, machines with a strong head guard (ヘッドガード) must be used.\n② Correct: where overturning is possible, the employer must endeavor (努めなければならない) to use only machines with a roll-over protective structure (ROPS) and seat belt.\n③ Correct: for repairs and fitting or removing attachments, a work leader must be appointed to decide the procedure and direct the work.\n④ Wrong: it is the WORKERS doing the work under the boom (作業に従事する労働者) who must be made to use safety props, safety blocks, etc., not the work leader.\nVocabulary:\n• 車両系建設機械 (しゃりょうけいけんせつきかい): Vehicle-type construction machine\n• 転倒時保護構造 (てんとうじほごこうぞう): Roll-over protective structure (ROPS)\n• 作業指揮者 (さぎょうしきしゃ): Work supervisor\n• 安全支柱 (あんぜんしちゅう): Safety support post\n• 装着 (そうちゃく): Attaching, wearing"
+  },
+  {
+    "no": 60,
+    "question_en": "How many of the four statements ① to ④ about the $\\bar{x}$-R control chart are appropriate?\n① The $\\bar{x}$-R control chart is a chart made by setting limit lines, based on statistical facts, as a guide to the range of variation.\n② When data plotted on the $\\bar{x}$-R control chart fall outside the control limit lines, an abnormality in the process is suspected.\n③ The $\\bar{x}$-R control chart is usually shown as a continuous bar graph.\n④ In construction works, the $\\bar{x}$-R control chart is often used for discrete values (count data) measured as continuous quantities.",
+    "options_en": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "explanation_en": "Correct answer: (2).\n2 statements (①, ②) are appropriate.\n① Correct: the control chart is based on statistics, with a center line and upper/lower control limits as a guide to the range of variation.\n② Correct: a point outside the control limits → suspect an abnormality in the process and look for the cause.\n③ Wrong: the $\\bar{x}$-R chart is a LINE graph (折れ線グラフ) connecting points, not a bar graph (a continuous bar graph is a histogram).\n④ Wrong: continuous quantities (strength, thickness, slump, etc.) are measured values (計量値), not count values (計数値). The $\\bar{x}$-R chart is used for 計量値.\nVocabulary:\n• 管理図 (かんりず): Control chart\n• 管理限界線 (かんりげんかいせん): Control limit line\n• ばらつき: Variation, scatter\n• 計量値 (けいりょうち): Variable (measured) data\n• 計数値 (けいすうち): Attribute (counted) data"
+  },
+  {
+    "no": 61,
+    "question_en": "Which combination lists ALL and ONLY the appropriate statements among ① to ④ about quality control of embankment compaction?\n① The quality specification system specifies the degree of compaction, etc. of the embankment.\n② The effect and characteristics of embankment compaction do not change with the soil type, water content or construction method.\n③ The water content at which an embankment is compacted best is the one that gives the maximum dry density, called the maximum water content.\n④ Methods of measuring the dry density of soil include the sand replacement method and methods using an RI gauge.",
+    "options_en": [
+      "①④",
+      "②③",
+      "①②④",
+      "②③④"
+    ],
+    "explanation_en": "Correct answer: (1).\n① Correct: the 品質規定方式 specifies the quality to be achieved, such as the degree of compaction, degree of saturation and air void ratio (the 工法規定方式 specifies the type of machine, number of passes, etc.).\n② Wrong: the effect of compaction varies greatly with the soil type, water content and construction method.\n③ Wrong: the water content that gives the maximum dry density is the OPTIMUM water content (最適含水比), not the maximum water content.\n④ Correct: the field dry density is measured by the sand replacement method (砂置換法) or with an RI gauge.\nVocabulary:\n• 品質規定方式 (ひんしつきていほうしき): Quality specification system\n• 最大乾燥密度 (さいだいかんそうみつど): Maximum dry density\n• 最適含水比 (さいてきがんすいひ): Optimum water content\n• 砂置換法 (すなちかんほう): Sand replacement method\n• 締固め (しめかため): Compaction"
+  }
+]
