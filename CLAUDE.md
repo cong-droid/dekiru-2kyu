@@ -32,6 +32,8 @@ bản dịch + giải thích tiếng Việt.
   đăng nhập — khách / đăng xuất / đổi tài khoản → xoá. Thêm khoá localStorage mới chứa dữ liệu người dùng → thêm vào `HISTORY_KEYS`.
 - `src/lib/bookmarks.ts` — câu đã lưu ⭐ (bảng `bookmarks`, bản đệm `dekiru.bookmarks.v1`, thao tác chưa gửi được nằm ở
   `dekiru.bookmarks.pending.v1` và gửi lại ở lần `loadBookmarks` sau). Nút ⭐ trong `QuizClient`, thẻ "Câu đã lưu" ở trang chủ.
+- `src/lib/reports.ts` + `<ReportButton>` — báo lỗi câu hỏi ở cuối khung giải thích (bảng `reports`, khách cũng gửi được, app chỉ có quyền insert,
+  `user_id` do DB tự điền; mỗi máy 1 lần / câu qua `dekiru.reported`). Đọc báo cáo trong Supabase: `select * from report_list`.
 - **Ghi Supabase: `upsert` cần quyền + policy UPDATE.** Bảng chỉ cấp insert/delete (như `bookmarks`) → dùng `insert`
   (lỗi `23505` = đã có) / `delete`, không dùng `upsert` (bị từ chối âm thầm). Bảng mới: ghi quyền đúng với lệnh app dùng.
 - `src/lib/i18n.ts` — ngôn ngữ giao diện Việt (mặc định) / Anh, lưu `dekiru.lang`, nút EN/VI ở header (`LangToggle`).
@@ -82,7 +84,8 @@ bản dịch + giải thích tiếng Việt.
   `wrong_count`, `mode` (`practice` | `timed`), `updated_at`
 - `profiles`: `id` (= auth.users.id), `email`, `full_name`, `created_at`
 - Bảng / cột thêm sau (mỗi cái một file SQL chạy tay, app vẫn chạy khi chưa chạy): `spaced_review.sql`, `daily_activity.sql`,
-  `subcategory.sql`, `bookmarks.sql` (`user_id`, `question_id`, `created_at`; quyền select/insert/delete).
+  `subcategory.sql`, `bookmarks.sql` (`user_id`, `question_id`, `created_at`; quyền select/insert/delete),
+  `reports.sql` (`question_id`, `user_id`, `kind`, `note`, `lang`, `created_at`; chỉ insert).
 - Quyền + RLS: `supabase/setup.sql` (anon đọc exams/questions; user chỉ đọc/ghi progress & profile của mình).
 
 ## Quy tắc giao diện

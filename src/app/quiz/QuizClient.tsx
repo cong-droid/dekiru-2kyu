@@ -53,6 +53,7 @@ import { optionViExtra, toPlainText } from "@/lib/richText";
 import { RichText } from "@/components/RichText";
 import { QuestionImage } from "@/components/QuestionImage";
 import { LoginNudge } from "@/components/LoginNudge";
+import { ReportButton } from "@/components/ReportButton";
 import { examMinutes } from "@/lib/timing";
 import type { EnglishText, Question, QuizStyle } from "@/lib/types";
 import { usePref } from "@/lib/usePref";
@@ -607,6 +608,7 @@ export function QuizClient() {
             ) : (
               <p className="text-[15px] text-muted">{t("Chưa có giải thích cho câu này.", "No explanation for this question yet.")}</p>
             )}
+            {!loaded?.demo && <ReportButton key={q.id} questionId={q.id} shownLang={enText ? "en" : "vi"} />}
           </div>
         )}
       </div>
