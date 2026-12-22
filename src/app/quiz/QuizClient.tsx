@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import {
   Check,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Clock,
@@ -436,10 +437,16 @@ export function QuizClient() {
               {phase === "review" ? t("Xem lại · ", "Review · ") : ""}
               {title}
             </p>
-            <p className="text-sm font-bold">
+            <button
+              type="button"
+              onClick={() => setShowGrid(true)}
+              aria-label={t("Chọn câu", "Pick a question")}
+              className="-mx-1 flex items-center gap-1 rounded-md px-1 text-sm font-bold active:bg-surface"
+            >
               {t("Câu", "Question")} {idx + 1}
               <span className="font-normal text-muted">/{total}</span>
-            </p>
+              <ChevronDown className="size-4 text-muted" />
+            </button>
           </div>
           {style === "timed" && phase === "doing" && (
             <span
@@ -619,16 +626,14 @@ export function QuizClient() {
           <div className="mb-2 flex items-center gap-2">
             <Switch label="Furigana" sub="ふりがな" on={furigana} onChange={setFurigana} />
             <Switch label={t("Tiếng Việt", "English")} icon={<Languages className="size-3.5" />} on={vi} onChange={setVi} />
-            {(style === "timed" || phase === "review") && (
-              <button
-                type="button"
-                onClick={() => setShowGrid(true)}
-                aria-label={t("Danh sách câu", "Question list")}
-                className="ml-auto grid size-9 place-items-center rounded-lg border border-line bg-card"
-              >
-                <Grid3x3 className="size-4" />
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={() => setShowGrid(true)}
+              aria-label={t("Chọn câu", "Pick a question")}
+              className="ml-auto grid size-9 shrink-0 place-items-center rounded-lg border border-line bg-card"
+            >
+              <Grid3x3 className="size-4" />
+            </button>
           </div>
           <div className="flex gap-2">
             <button
@@ -699,6 +704,7 @@ export function QuizClient() {
           answers={answers}
           questions={questions}
           review={phase === "review"}
+          practice={style === "practice"}
           sections={examSections}
           onPick={goTo}
           onClose={() => setShowGrid(false)}
@@ -783,6 +789,7 @@ function QuestionGrid({
   answers,
   questions,
   review,
+  practice,
   sections,
   onPick,
   onClose,
@@ -792,24 +799,42 @@ function QuestionGrid({
   answers: Record<number, number>;
   questions: Question[];
   review: boolean;
+  /** Luyện từng câu: câu đã làm hiện luôn đúng/sai (đáp án đã được mở). */
+  practice?: boolean;
   /** Làm theo một đề: chia bảng theo nhóm 必須/選択, đếm số câu đã làm mỗi nhóm. */
   sections?: ExamSection[] | null;
   onPick: (i: number) => void;
   onClose: () => void;
 }) {
   const { t } = useLang();
+  const currentRef = useRef<HTMLButtonElement>(null);
+  const [jump, setJump] = useState("");
+  useEffect(() => {
+    currentRef.current?.scrollIntoView({ block: "center" });
+  }, []);
+  /** Số hiển thị trên ô: theo đề → số câu trong đề, còn lại → thứ tự trong bài. */
+  const label = (i: number) => (sections ? (questions[i].question_number ?? i + 1) : i + 1);
+  const goJump = () => {
+    const n = Number(jump);
+    if (!Number.isInteger(n)) return;
+    const i = sections ? questions.findIndex((qq, k) => label(k) === n) : n - 1;
+    if (i >= 0 && i < total) onPick(i);
+  };
+  const firstOpen = Array.from({ length: total }, (_, i) => i).find((i) => answers[i] === undefined);
   const cell = (i: number) => {
     const a = answers[i];
     let cls = "border-line bg-surface";
-    if (review) cls = a === questions[i].correct_answer ? "border-ok bg-ok text-white" : "border-ng bg-ng/80 text-white";
+    if (review || (practice && a !== undefined))
+      cls = a === questions[i].correct_answer ? "border-ok bg-ok text-white" : "border-ng bg-ng/80 text-white";
     else if (a !== undefined) cls = "border-safety bg-safety text-charcoal";
     return (
       <button
         key={i}
+        ref={i === current ? currentRef : undefined}
         onClick={() => onPick(i)}
         className={`h-11 rounded-xl border-2 text-sm font-bold ${cls} ${i === current ? "ring-2 ring-warning ring-offset-2 ring-offset-card" : ""}`}
       >
-        {sections ? (questions[i].question_number ?? i + 1) : i + 1}
+        {label(i)}
       </button>
     );
   };
@@ -827,11 +852,45 @@ function QuestionGrid({
       <button className="absolute inset-0 bg-black/50" aria-label={t("Đóng", "Close")} onClick={onClose} />
       <div className="animate-sheet relative max-h-[75dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
         <div className="mb-3 flex items-center justify-between">
-          <h2 className="font-bold">{t("Danh sách câu", "Question list")}</h2>
+          <h2 className="font-bold">{t("Chọn câu", "Pick a question")}</h2>
           <span className="text-sm text-muted">
             {t("Đã làm", "Answered")} {Object.keys(answers).length}/{total}
           </span>
         </div>
+        {!review && (
+          <div className="mb-4 flex gap-2">
+            <form
+              className="flex min-w-0 flex-1 gap-2"
+              onSubmit={(e) => {
+                e.preventDefault();
+                goJump();
+              }}
+            >
+              <input
+                type="number"
+                inputMode="numeric"
+                min={1}
+                value={jump}
+                onChange={(e) => setJump(e.target.value)}
+                placeholder={t("Số câu…", "No.…")}
+                aria-label={t("Đi tới câu số", "Go to question number")}
+                className="h-11 min-w-0 flex-1 rounded-xl border border-line bg-surface px-3 text-base"
+              />
+              <button type="submit" className="h-11 shrink-0 rounded-xl bg-safety px-4 text-sm font-bold text-charcoal">
+                {t("Đi", "Go")}
+              </button>
+            </form>
+            {firstOpen !== undefined && firstOpen !== current && (
+              <button
+                type="button"
+                onClick={() => onPick(firstOpen)}
+                className="h-11 shrink-0 rounded-xl border border-line bg-card px-3 text-sm font-semibold"
+              >
+                {t("Câu chưa làm", "Next unanswered")}
+              </button>
+            )}
+          </div>
+        )}
         {groups.map(({ s, idxs }) => {
           const done = idxs.filter((i) => answers[i] !== undefined).length;
           const need = s.required ? sectionSize(s) : (s.pick ?? 0);
