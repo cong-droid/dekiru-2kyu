@@ -333,20 +333,25 @@ export function QuizClient() {
   }, [deadline, phase, submit]);
 
   /* ----- Thao tác ----- */
+  /** Cuộn để khung giải thích hiện trên thanh dưới đáy (không đẩy mất câu hỏi quá nhiều). false = không cần cuộn nữa. */
+  const scrollToExplain = () => {
+    const el = explainRef.current;
+    if (!el) return false;
+    const r = el.getBoundingClientRect();
+    const room = document.documentElement.scrollHeight - window.innerHeight - window.scrollY;
+    const step = Math.min(r.bottom - (window.innerHeight - 150), r.top - 130, room);
+    if (step <= 8) return false;
+    window.scrollBy({ top: step, behavior: "smooth" });
+    return true;
+  };
+
   const choose = (opt: number) => {
     if (!q || phase !== "doing") return;
     if (style === "practice") {
       if (selected !== undefined) return;
       setAnswers((a) => ({ ...a, [idx]: opt }));
       void recordAnswers([{ questionId: q.id, selected: opt, isCorrect: opt === q.correct_answer }], "practice", user?.id);
-      // Cuộn để khung giải thích hiện trên thanh thao tác dưới đáy (nhưng không đẩy mất câu hỏi quá nhiều)
-      setTimeout(() => {
-        const el = explainRef.current;
-        if (!el) return;
-        const r = el.getBoundingClientRect();
-        const overflow = r.bottom - (window.innerHeight - 150);
-        if (overflow > 0) window.scrollBy({ top: Math.min(overflow, r.top - 130), behavior: "smooth" });
-      }, 60);
+      setTimeout(scrollToExplain, 60);
     } else {
       setAnswers((a) => ({ ...a, [idx]: opt }));
     }
@@ -363,6 +368,46 @@ export function QuizClient() {
     if (phase === "doing" && style === "timed") persist();
     router.push(source === "exam" ? "/exams" : source === "topic" ? "/topics" : source === "wrong" ? "/wrong" : "/");
   };
+
+  /* ----- Phím tắt (máy tính): 1–4 chọn đáp án · ←/→ chuyển câu · Enter xem giải thích rồi sang câu sau ----- */
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!q || phase === "result" || e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      const el = e.target instanceof HTMLElement ? e.target : null;
+      // Đang gõ chữ, hoặc đang mở bảng chọn câu / báo lỗi…
+      if (el?.closest("input, textarea, select, [contenteditable=true]") || document.querySelector("[role=dialog]")) return;
+      const last = idx === total - 1;
+      const move = (i: number) => {
+        // Bỏ focus khỏi đáp án vừa bấm: nút này dùng lại cho câu mới, Enter tiếp theo sẽ chọn nhầm.
+        if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
+        goTo(i);
+      };
+      if (e.key === "ArrowLeft") {
+        if (idx > 0) move(idx - 1);
+      } else if (e.key === "ArrowRight") {
+        if (!last) move(idx + 1);
+      } else if (/^[1-9]$/.test(e.key)) {
+        if (e.repeat || Number(e.key) > q.options.length) return;
+        choose(Number(e.key));
+      } else if (e.key === "Enter") {
+        if (e.repeat) return;
+        // Đang focus một nút / link khác → để trình duyệt bấm nút đó; đáp án đã chọn rồi thì Enter = đi tiếp.
+        const control = el?.closest("button, a");
+        if (control && control.getAttribute("aria-checked") !== "true") return;
+        if (control?.getAttribute("role") === "switch") return;
+        if (style === "practice" && phase === "doing" && selected === undefined) return;
+        e.preventDefault();
+        if (reveal && scrollToExplain()) return;
+        if (!last) move(idx + 1);
+        else if (phase === "review") setPhase("result");
+        else if (style === "practice") submit();
+        // Câu cuối bài thi thử: không nộp bằng phím, phải bấm nút Nộp.
+      } else return;
+      if (e.key !== "Enter") e.preventDefault();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
 
   /* ----- Kết quả ----- */
   const score = useMemo(
@@ -594,6 +639,17 @@ export function QuizClient() {
           })}
         </div>
 
+        {/* Chỉ hiện trên máy có chuột (điện thoại không có phím) */}
+        <p className="hidden text-center text-xs text-muted [@media(hover:hover)_and_(pointer:fine)]:block">
+          {phase === "doing" && (
+            <>
+              <Key>1</Key>–<Key>{q.options.length}</Key> {t("chọn đáp án", "answer")} ·{" "}
+            </>
+          )}
+          <Key>←</Key> <Key>→</Key> {t("chuyển câu", "move")} · <Key>Enter</Key>{" "}
+          {phase === "doing" && style === "timed" ? t("câu sau", "next") : t("giải thích / câu sau", "explanation / next")}
+        </p>
+
         {reveal && (
           <div
             ref={explainRef}
@@ -728,6 +784,10 @@ export function QuizClient() {
 /** Đang dùng tiếng Anh nhưng câu này chưa có bản dịch → nội dung bên dưới là tiếng Việt. */
 function UntranslatedNote() {
   return <p className="mb-1 text-xs font-semibold text-muted">No English translation yet — showing Vietnamese.</p>;
+}
+
+function Key({ children }: { children: React.ReactNode }) {
+  return <kbd className="rounded border border-line bg-card px-1.5 py-0.5 font-sans font-semibold">{children}</kbd>;
 }
 
 function MainBtn({

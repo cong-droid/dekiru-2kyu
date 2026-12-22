@@ -102,5 +102,7 @@ bản dịch + giải thích tiếng Việt.
 - Mobile-first: thiết kế cho 360–430px trước, nội dung giới hạn `max-w-xl` trên màn hình lớn.
 - Màn hình làm bài: thao tác chính (đáp án, Trước/Sau, nộp bài) nằm ở nửa dưới, vùng chạm ≥ 48px,
   thanh điều hướng dính đáy có `pb-[env(safe-area-inset-bottom)]`.
+- Phím tắt màn làm bài (`QuizClient`): 1–4 chọn, ←/→ chuyển câu, Enter = xem giải thích rồi sang câu sau; tự tắt khi đang gõ chữ hoặc có `[role=dialog]` mở
+  (bảng mới phải có `role="dialog"`). Không nộp bài thi thử bằng phím. Gợi ý phím chỉ hiện trên máy có chuột.
 - Văn bản giao diện có đủ tiếng Việt + tiếng Anh (`t(vi, en)`); nội dung đề giữ tiếng Nhật. Hoạ tiết sọc vàng-đen (`.hazard-stripe`) dùng tiết chế.
 - Không bắt đăng nhập để làm bài, nhưng chỉ người đăng nhập mới được lưu lịch sử; nút "Đăng nhập bằng Google" ở header.
