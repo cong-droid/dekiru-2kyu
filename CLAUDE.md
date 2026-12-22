@@ -29,7 +29,12 @@ bản dịch + giải thích tiếng Việt.
   không phụ thuộc unique index) + bản đệm localStorage. Khách làm bài được nhưng không lưu gì (tiến độ, kho câu sai,
   mục tiêu ngày `daily.ts`, bài làm dở `resume.ts`); giao diện hiện `<LoginNudge>` thay cho lịch sử.
   `src/lib/localStore.ts` (`syncLocalOwner`, gọi trong `AuthProvider`): bản đệm trên máy thuộc về đúng tài khoản đang
-  đăng nhập — khách / đăng xuất / đổi tài khoản → xoá.
+  đăng nhập — khách / đăng xuất / đổi tài khoản → xoá. Thêm khoá localStorage mới chứa dữ liệu người dùng → thêm vào `HISTORY_KEYS`.
+- `src/lib/bookmarks.ts` — câu đã lưu ⭐ (bảng `bookmarks`, bản đệm `dekiru.bookmarks.v1`, thao tác chưa gửi được nằm ở
+  `dekiru.bookmarks.pending.v1` và gửi lại ở lần `loadBookmarks` sau). Nút ⭐ trong `QuizClient`, thẻ "Câu đã lưu" ở trang chủ.
+- **Ghi Supabase: `upsert` cần quyền + policy UPDATE.** Bảng chỉ cấp insert/delete (như `bookmarks`) → dùng `insert`
+  (lỗi `23505` = đã có) / `delete`, không dùng `upsert` (bị từ chối âm thầm). Bảng mới: ghi quyền đúng với lệnh app dùng.
+- `src/components/ShareButton.tsx` — nút chia sẻ ở header (Web Share API → chép link); Open Graph khai báo trong `layout.tsx`.
 - `src/components/AuthProvider.tsx` — context session Supabase, đăng nhập Google OAuth
   (`redirectTo = window.location.origin`), upsert `profiles` sau khi đăng nhập.
 - Mọi nội dung câu hỏi / đáp án / bản dịch / giải thích PHẢI render qua `<RichText>` (`src/components/RichText.tsx`):
@@ -58,9 +63,9 @@ bản dịch + giải thích tiếng Việt.
 | `/exams` | Danh sách đề (nhóm theo `year_label`) → bottom sheet chọn "Luyện từng câu" / "Thi thử bấm giờ" |
 | `/topics` | 4 chuyên đề (土木一般, 専門土木, 法規, 施工管理) → chọn chế độ |
 | `/wrong` | Kho câu hay sai (sắp theo số lần sai) |
-| `/quiz?source=exam&id=…&style=practice\|timed` · `source=topic&cat=…` · `source=random` · `source=wrong` | Màn hình làm bài |
+| `/quiz?source=exam&id=…&style=practice\|timed` · `source=topic&cat=…` · `source=random` · `source=wrong` · `source=bookmark` | Màn hình làm bài |
 
-## Supabase — 4 bảng (đã có sẵn, KHÔNG đổi tên cột)
+## Supabase — 4 bảng gốc (đã có sẵn, KHÔNG đổi tên cột)
 - `exams`: `id`, `title`, `year_label`, `total_questions`, `time_limit_minutes`, `order_index`, `grade`, `exam_stage`, `is_free`, `created_at`
 - `questions`: `id`, `exam_id` → exams.id, `question_number`, `category` (土木一般 / 専門土木 / 法規 / 施工管理),
   `question_ja` (HTML, có `<ruby>` + KaTeX `$…$`), `question_vi`, `options` (jsonb `[{ja, vi}]`), `correct_answer` (0-based),
@@ -68,6 +73,8 @@ bản dịch + giải thích tiếng Việt.
 - `user_progress`: `id`, `user_id` → auth.users.id, `question_id`, `selected_answer`, `is_correct`,
   `wrong_count`, `mode` (`practice` | `timed`), `updated_at`
 - `profiles`: `id` (= auth.users.id), `email`, `full_name`, `created_at`
+- Bảng / cột thêm sau (mỗi cái một file SQL chạy tay, app vẫn chạy khi chưa chạy): `spaced_review.sql`, `daily_activity.sql`,
+  `subcategory.sql`, `bookmarks.sql` (`user_id`, `question_id`, `created_at`; quyền select/insert/delete).
 - Quyền + RLS: `supabase/setup.sql` (anon đọc exams/questions; user chỉ đọc/ghi progress & profile của mình).
 
 ## Quy tắc giao diện
