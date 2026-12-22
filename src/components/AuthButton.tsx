@@ -27,11 +27,11 @@ export function AuthButton() {
         type="button"
         onClick={signInWithGoogle}
         aria-label="Đăng nhập bằng Google"
-        className="flex h-10 items-center gap-2 rounded-xl border border-line bg-card px-3 text-sm font-semibold text-fg transition active:scale-95"
+        className="flex h-10 shrink-0 items-center gap-1.5 rounded-xl border border-line bg-card px-2.5 text-sm font-semibold whitespace-nowrap min-[400px]:gap-2 min-[400px]:px-3 text-fg transition active:scale-95"
       >
         <GoogleIcon />
-        <span className="hidden min-[400px]:inline">Đăng nhập bằng Google</span>
-        <span className="min-[400px]:hidden">Đăng nhập</span>
+        <span className="hidden min-[480px]:inline">Đăng nhập bằng Google</span>
+        <span className="min-[480px]:hidden">Đăng nhập</span>
       </button>
     );
   }

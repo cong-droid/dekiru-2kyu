@@ -28,6 +28,21 @@ export const metadata: Metadata = {
   description:
     "Ôn thi 2級土木施工管理技士 第一次検定 cho kỹ sư & tokutei người Việt: đề theo năm, chuyên đề, Furigana, dịch và giải thích tiếng Việt.",
   applicationName: "Dekiru 2kyu",
+  // Link chia sẻ (Facebook, Zalo, LINE…) hiện tiêu đề + ảnh xem trước. Trên Vercel lấy tên miền production.
+  metadataBase: new URL(
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3000",
+  ),
+  openGraph: {
+    type: "website",
+    siteName: "Dekiru 2kyu",
+    locale: "vi_VN",
+    title: "Dekiru 2kyu — Ôn thi 2級土木施工管理技士",
+    description: "Đề theo năm, chuyên đề, Furigana, dịch và giải thích tiếng Việt. Miễn phí, dùng ngay trên điện thoại.",
+    images: [{ url: "/icons/icon-512.png", width: 512, height: 512, alt: "Dekiru 2kyu" }],
+  },
+  twitter: { card: "summary" },
   appleWebApp: { capable: true, title: "Dekiru 2kyu", statusBarStyle: "black-translucent" },
   icons: {
     icon: [
