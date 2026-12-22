@@ -5,9 +5,9 @@
  */
 const OWNER_KEY = "dekiru.owner";
 /** Các khoá chứa lịch sử làm bài trên máy. */
-const HISTORY_KEYS = ["dekiru.progress.v1", "dekiru.daily.v1", "dekiru.resume", "dekiru.loginNudge"];
+const HISTORY_KEYS = ["dekiru.progress.v1", "dekiru.daily.v1", "dekiru.resume", "dekiru.loginNudge", "dekiru.bookmarks.v1"];
 /** Sự kiện để các màn hình đang mở đọc lại dữ liệu. */
-const EVENTS = ["storage", "dekiru-daily", "dekiru-resume"];
+const EVENTS = ["storage", "dekiru-daily", "dekiru-resume", "dekiru-bookmarks"];
 
 /** Gọi khi biết chắc trạng thái đăng nhập: `userId` = null là khách. */
 export function syncLocalOwner(userId: string | null) {

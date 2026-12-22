@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import {
   Check,
   ChevronLeft,
@@ -14,6 +14,7 @@ import {
   Lightbulb,
   RotateCcw,
   Send,
+  Star,
   Trophy,
   X,
 } from "lucide-react";
@@ -44,6 +45,7 @@ import {
   type ExamSection,
 } from "@/lib/examSections";
 import { getWrongBank, recordAnswers } from "@/lib/progress";
+import { bookmarkSnapshot, loadBookmarks, parseBookmarks, subscribeBookmarks, toggleBookmark } from "@/lib/bookmarks";
 import { clearResume, loadResume, quizHref, resumeHref, saveResume, type ResumeState } from "@/lib/resume";
 import { optionViExtra, toPlainText } from "@/lib/richText";
 import { RichText } from "@/components/RichText";
@@ -98,6 +100,11 @@ export function QuizClient() {
   const [pending, setPending] = useState<ResumeState | null>(null);
 
   const [furigana, setFurigana] = usePref("furigana", true);
+  /** Câu đã lưu ⭐ (bản đệm trên máy của tài khoản đang đăng nhập). */
+  const bookmarkSnap = useSyncExternalStore(subscribeBookmarks, bookmarkSnapshot, () => null);
+  const bookmarked = useMemo(() => parseBookmarks(user ? bookmarkSnap : null), [user, bookmarkSnap]);
+  /** Khách bấm ⭐ → hiện lời nhắc đăng nhập. */
+  const [starHint, setStarHint] = useState(false);
   /** Thi thử (lúc đang làm): tuỳ chọn riêng, mặc định tắt — bản dịch đáp án dễ lộ đáp án đúng. */
   const [vi, setVi] = usePref(style === "timed" && phase === "doing" ? "vi.timed" : "vi", false);
   /** exam_id → "R7前期" + year_label: ghi nguồn đề, tra nhóm 必須/選択. */
@@ -110,7 +117,7 @@ export function QuizClient() {
 
   /* ----- Tải câu hỏi ----- */
   useEffect(() => {
-    if (source === "wrong" && !ready) return;
+    if ((source === "wrong" || source === "bookmark") && !ready) return;
     let alive = true;
     (async () => {
       let res: Loaded<Question[]>;
@@ -163,6 +170,12 @@ export function QuizClient() {
         const order = new Map(bank.map((b, i) => [b.questionId, i]));
         res = { ...r, data: [...r.data].sort((a, b) => (order.get(String(a.id)) ?? 0) - (order.get(String(b.id)) ?? 0)) };
         t = "Kho câu hay sai";
+      } else if (source === "bookmark") {
+        const ids = await loadBookmarks(user?.id);
+        const r = await fetchQuestionsByIds(ids);
+        const order = new Map(ids.map((id, i) => [id, i]));
+        res = { ...r, data: [...r.data].sort((a, b) => (order.get(String(a.id)) ?? 0) - (order.get(String(b.id)) ?? 0)) };
+        t = "Câu đã lưu";
       } else {
         res = await fetchRandomQuestions(10);
         t = "Luyện nhanh 10 câu";
@@ -347,7 +360,11 @@ export function QuizClient() {
             ? user
               ? "Kho câu hay sai đang trống."
               : "Đăng nhập Google để lưu câu làm sai và ôn lại."
-            : "Đề này chưa có dữ liệu."}</p>
+            : source === "bookmark"
+              ? user
+                ? "Chưa lưu câu nào. Bấm ⭐ ở câu bất kỳ để lưu lại."
+                : "Đăng nhập Google để lưu câu và luyện lại."
+              : "Đề này chưa có dữ liệu."}</p>
         <Link href="/" className="rounded-xl bg-safety px-5 py-3 font-bold text-charcoal">
           Về trang chủ
         </Link>
@@ -468,7 +485,19 @@ export function QuizClient() {
                 {q.category} · {subOf.get(String(q.id)) ?? categoryVi(q.category)}
               </span>
             )}
+            <BookmarkStar
+              saved={bookmarked.has(String(q.id))}
+              onToggle={() => {
+                if (!user) setStarHint(true);
+                else void toggleBookmark(q.id, user.id);
+              }}
+            />
           </div>
+          {starHint && !user && (
+            <p role="status" className="mb-2 rounded-xl bg-safety/10 px-3 py-2 text-sm">
+              Đăng nhập Google để lưu câu này và luyện lại sau.
+            </p>
+          )}
           <RichText as="div" jp text={q.question_ja} className="text-[17px] font-medium" />
           <QuestionImage url={q.image_url} />
           {vi && q.question_vi && (
@@ -921,5 +950,21 @@ function ResultView({
         })}
       </ul>
     </div>
+  );
+}
+
+/** Nút ⭐ lưu câu: vùng chạm 48px, phần thừa chồng lên lề thẻ để không làm cao dòng nhãn. */
+function BookmarkStar({ saved, onToggle }: { saved: boolean; onToggle: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-pressed={saved}
+      aria-label={saved ? "Bỏ lưu câu này" : "Lưu câu này"}
+      title={saved ? "Bỏ lưu" : "Lưu câu"}
+      className="-my-3 -mr-3 ml-auto grid size-12 shrink-0 place-items-center rounded-xl transition active:scale-90"
+    >
+      <Star className={`size-6 ${saved ? "fill-safety text-safety" : "text-muted"}`} strokeWidth={2.2} />
+    </button>
   );
 }

@@ -1,14 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useSyncExternalStore, type ReactNode } from "react";
-import { CalendarDays, ChevronRight, Layers, PlayCircle, RotateCcw, Zap } from "lucide-react";
+import { useEffect, useSyncExternalStore, type ReactNode } from "react";
+import { CalendarDays, ChevronRight, Layers, PlayCircle, RotateCcw, Star, Zap } from "lucide-react";
 import { progressSnapshot, statsFromSnapshot, subscribeProgress } from "@/lib/progress";
 import { useAuth } from "@/components/AuthProvider";
 import { DailyGoal } from "@/components/DailyGoal";
 import { ExamCountdown } from "@/components/ExamCountdown";
 import { LoginNudge } from "@/components/LoginNudge";
 import { supabaseConfigError } from "@/lib/supabase";
+import { bookmarkSnapshot, loadBookmarks, parseBookmarks, subscribeBookmarks } from "@/lib/bookmarks";
 import { resumeFromSnapshot, resumeHref, resumeSnapshot, subscribeResume } from "@/lib/resume";
 
 /** Mốc phút hiện tại — để đếm câu đến hạn ôn mà không gọi Date.now() trong lúc render. */
@@ -31,6 +32,12 @@ export default function Home() {
   const resumeSnap = useSyncExternalStore(subscribeResume, resumeSnapshot, () => null);
   const resume = user ? resumeFromSnapshot(resumeSnap, nowMs) : null;
   const rate = stats.answered ? Math.round((stats.correct / stats.answered) * 100) : 0;
+  const bookmarkSnap = useSyncExternalStore(subscribeBookmarks, bookmarkSnapshot, () => null);
+  const savedCount = user ? parseBookmarks(bookmarkSnap).size : 0;
+  // Lấy câu đã lưu từ tài khoản (máy khác có thể đã thêm / bỏ lưu) → cập nhật bản đệm, thẻ tự vẽ lại.
+  useEffect(() => {
+    if (user) void loadBookmarks(user.id);
+  }, [user]);
 
   return (
     <div className="flex flex-col gap-5 px-4 py-5">
@@ -124,6 +131,19 @@ export default function Home() {
           }
           tone="warning"
           badge={stats.due || undefined}
+        />
+        <ModeCard
+          href="/quiz?source=bookmark&style=practice"
+          icon={<Star className="size-7" />}
+          title={savedCount ? `Câu đã lưu (${savedCount})` : "Câu đã lưu"}
+          desc={
+            !user
+              ? "Đăng nhập để lưu câu khó và luyện lại"
+              : savedCount
+                ? "Luyện lại các câu bạn đã đánh dấu ⭐"
+                : "Bấm ⭐ ở câu bất kỳ để lưu lại"
+          }
+          tone="safety"
         />
       </section>
     </div>
