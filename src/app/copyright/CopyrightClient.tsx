@@ -1,6 +1,6 @@
 "use client";
 
-import { Ban, BookOpen, Info, Mail, PenLine } from "lucide-react";
+import { Ban, BookOpen, Info, Mail, PenLine, TriangleAlert } from "lucide-react";
 import type { ReactNode } from "react";
 import { PageTitle } from "@/components/ui";
 import { useLang } from "@/lib/i18n";
@@ -69,6 +69,21 @@ export function CopyrightClient() {
             {t(
               "Trang này không có quyền cấp phép sử dụng đề thi. Muốn dùng lại đề, hãy hỏi trực tiếp chủ sở hữu.",
               "This site cannot license the exam material. To reuse it, please ask the rights holder directly.",
+            )}
+          </p>
+        </Card>
+
+        <Card wide icon={<TriangleAlert className="size-5" />} title={t("Miễn trừ trách nhiệm", "Disclaimer")}>
+          <p>
+            {t(
+              "Đáp án, bản dịch và lời giải thích có thể sai hoặc không còn đúng với luật, tiêu chuẩn hiện hành. Hãy tự đối chiếu với đề gốc và tài liệu chính thức. Lịch thi, hồ sơ và điều kiện dự thi luôn theo thông báo của đơn vị tổ chức.",
+              "Answers, translations and explanations may contain errors or be out of date with current laws and standards. Please check them against the original papers and official materials. For exam dates, applications and eligibility, always follow the organiser's announcements.",
+            )}
+          </p>
+          <p>
+            {t(
+              "Trang không bảo đảm kết quả thi và không chịu trách nhiệm về thiệt hại phát sinh từ việc sử dụng nội dung, trong phạm vi pháp luật cho phép.",
+              "This site does not guarantee exam results and, to the extent permitted by law, accepts no liability for any loss arising from use of its content.",
             )}
           </p>
         </Card>
