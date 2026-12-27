@@ -543,7 +543,13 @@ export function QuizClient() {
       {phase === "doing" && <LoginNudge compact />}
 
       {/* Nội dung câu hỏi: trên cùng; đáp án dồn xuống nửa dưới */}
-      <div className="flex min-h-[calc(100dvh-15rem)] flex-1 flex-col gap-4 px-4 pt-4 pb-4">
+      <div className="flex min-h-[calc(100dvh-15rem)] flex-1 flex-col gap-4 px-4 pt-4 pb-4 pc:grid pc:grid-cols-2 pc:content-start pc:items-start pc:gap-6">
+        {/* Máy tính: đề bên trái (đứng yên khi cuộn), đáp án + giải thích bên phải. Điện thoại: `contents` = xếp dọc.
+            key: sang câu khác thì khung bên trái cuộn lại từ đầu */}
+        <div
+          key={String(q.id)}
+          className="contents pc:sticky pc:top-36 pc:flex pc:max-h-[calc(100dvh-15.5rem)] pc:min-w-0 pc:flex-col pc:gap-4 pc:overflow-y-auto"
+        >
         {examSections && qSection && q.question_number === qSection.from && (
           <p className="rounded-xl border-l-4 border-warning bg-warning/10 px-3 py-2 text-sm font-semibold">
             {sectionGuide(qSection, lang)}
@@ -582,10 +588,10 @@ export function QuizClient() {
               {t("Đăng nhập Google để lưu câu này và luyện lại sau.", "Sign in with Google to save this question for later.")}
             </p>
           )}
-          <RichText as="div" jp text={q.question_ja} className="text-[17px] font-medium" />
+          <RichText as="div" jp text={q.question_ja} className="text-[17px] pc:text-xl font-medium" />
           <QuestionImage url={q.image_url} />
           {vi && tl?.question && (
-            <div className="mt-3 rounded-xl border-l-4 border-safety bg-safety/10 p-3 text-[15px] leading-relaxed">
+            <div className="mt-3 rounded-xl border-l-4 border-safety bg-safety/10 p-3 text-[15px] pc:text-[17px] leading-relaxed">
               {untranslated && <UntranslatedNote />}
               <p>
                 {/* Nhãn chữ, không dùng emoji cờ: Windows hiện cờ thành "GB" / "VN" */}
@@ -597,8 +603,10 @@ export function QuizClient() {
             </div>
           )}
         </article>
+        </div>
 
-        <div className="mt-auto grid grid-cols-1 gap-2.5" role="radiogroup" aria-label={t("Các đáp án", "Answer choices")}>
+        <div className="contents pc:flex pc:min-w-0 pc:flex-col pc:gap-4">
+        <div className="mt-auto pc:mt-0 grid grid-cols-1 gap-2.5" role="radiogroup" aria-label={t("Các đáp án", "Answer choices")}>
           {q.options.map((opt, i) => {
             const n = i + 1;
             const isSel = selected === n;
@@ -629,9 +637,9 @@ export function QuizClient() {
                   {reveal && isAns ? <Check className="size-4" /> : reveal && isSel ? <X className="size-4" /> : n}
                 </span>
                 <span className="min-w-0 flex-1 pt-0.5">
-                  <RichText jp text={opt.ja} className="block text-[15px]" />
+                  <RichText jp text={opt.ja} className="block text-[15px] pc:text-lg" />
                   {vi && optionViExtra(opt.ja, tl?.options[i]) && (
-                    <RichText text={optionViExtra(opt.ja, tl?.options[i])} className="mt-0.5 block text-sm leading-snug text-muted" />
+                    <RichText text={optionViExtra(opt.ja, tl?.options[i])} className="mt-0.5 block text-sm pc:text-base leading-snug text-muted" />
                   )}
                 </span>
               </button>
@@ -653,7 +661,7 @@ export function QuizClient() {
         {reveal && (
           <div
             ref={explainRef}
-            className={`scroll-mb-44 rounded-2xl border-2 p-4 ${
+            className={`scroll-mb-44 pc:scroll-mb-28 rounded-2xl border-2 p-4 ${
               selected === q.correct_answer ? "border-ok/60 bg-ok/5" : "border-warning/60 bg-warning/5"
             }`}
           >
@@ -676,19 +684,20 @@ export function QuizClient() {
             {loadingEnglish ? (
               <p className="text-[15px] text-muted">{t("Đang tải…", "Loading…")}</p>
             ) : tl?.explanation ? (
-              <RichText as="div" text={tl.explanation} className="text-[15px] leading-relaxed" />
+              <RichText as="div" text={tl.explanation} className="text-[15px] pc:text-[17px] leading-relaxed" />
             ) : (
               <p className="text-[15px] text-muted">{t("Chưa có giải thích cho câu này.", "No explanation for this question yet.")}</p>
             )}
             {!loaded?.demo && <ReportButton key={q.id} questionId={q.id} shownLang={enText ? "en" : "vi"} />}
           </div>
         )}
+        </div>
       </div>
 
       {/* Thanh thao tác dính đáy — vùng ngón cái */}
       <div data-quiz-nav className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-bg/95 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur">
-        <div className="mx-auto max-w-xl px-4 pt-2">
-          <div className="mb-2 flex items-center gap-2">
+        <div className="mx-auto max-w-xl px-4 pt-2 pc:flex pc:max-w-wide pc:items-center pc:gap-6 pc:px-8">
+          <div className="mb-2 pc:mb-0 pc:flex-1 flex items-center gap-2">
             <Switch label="Furigana" sub="ふりがな" on={furigana} onChange={setFurigana} />
             <Switch label={t("Tiếng Việt", "English")} icon={<Languages className="size-3.5" />} on={vi} onChange={setVi} />
             <button
@@ -700,7 +709,7 @@ export function QuizClient() {
               <Grid3x3 className="size-4" />
             </button>
           </div>
-          <div className="flex gap-2">
+          <div className="flex gap-2 pc:flex-1">
             <button
               type="button"
               onClick={() => goTo(idx - 1)}
@@ -917,9 +926,9 @@ function QuestionGrid({
   const rest = all.filter((i) => !grouped.has(i));
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50 flex items-end justify-center pc:items-center" role="dialog" aria-modal="true">
       <button className="absolute inset-0 bg-black/50" aria-label={t("Đóng", "Close")} onClick={onClose} />
-      <div className="animate-sheet relative max-h-[75dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
+      <div className="animate-sheet relative max-h-[75dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl pc:max-w-2xl pc:rounded-b-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
         <div className="mb-3 flex items-center justify-between">
           <h2 className="font-bold">{t("Chọn câu", "Pick a question")}</h2>
           <span className="text-sm text-muted">
@@ -1076,6 +1085,7 @@ function ResultView({
 
   return (
     <div className="flex flex-col gap-4 px-4 py-5">
+      <div className="contents pc:grid pc:grid-cols-2 pc:items-start pc:gap-4">
       <section
         className={`relative overflow-hidden rounded-3xl p-6 text-center shadow-lg ${
           passed ? "bg-safety text-charcoal" : "bg-charcoal text-white dark:ring-1 dark:ring-line"
@@ -1120,9 +1130,10 @@ function ResultView({
       </div>
 
       <LoginNudge />
+      </div>
 
       <h2 className="mt-2 text-sm font-bold tracking-wider text-muted uppercase">{t("Xem lại từng câu", "Review each question")}</h2>
-      <ul className="grid grid-cols-1 gap-2 pb-8">
+      <ul className="grid grid-cols-1 gap-2 pb-8 pc:grid-cols-2">
         {questions.map((qq, i) => {
           const a = answers[i];
           const ok = a === qq.correct_answer;

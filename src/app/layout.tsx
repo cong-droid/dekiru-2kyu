@@ -64,8 +64,9 @@ export const viewport: Viewport = {
 };
 
 // Đặt class dark/light trước khi vẽ trang để không bị nháy màu.
+// Đã chọn giao diện điện thoại trên máy tính: đặt lại class phone-view (ViewToggle).
 // Đã chọn tiếng Anh: HTML tĩnh là tiếng Việt → ẩn tới khi React vẽ lại (LangToggle bỏ data-lang-wait; quá 2 giây tự hiện).
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;var e=document.documentElement;e.classList.toggle('dark',d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',d?'#111827':'#F9FAFB');if(localStorage.getItem('dekiru.lang')==='en'){e.lang='en';e.setAttribute('data-lang-wait','');setTimeout(function(){e.removeAttribute('data-lang-wait')},2000);}}catch(_){}})();`;
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;var e=document.documentElement;e.classList.toggle('dark',d);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',d?'#111827':'#F9FAFB');if(localStorage.getItem('dekiru.view')==='phone')e.classList.add('phone-view');if(localStorage.getItem('dekiru.lang')==='en'){e.lang='en';e.setAttribute('data-lang-wait','');setTimeout(function(){e.removeAttribute('data-lang-wait')},2000);}}catch(_){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -76,7 +77,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col overflow-x-hidden font-sans">
         <AuthProvider>
           <Header />
-          <main className="mx-auto flex w-full max-w-xl min-w-0 flex-1 flex-col">{children}</main>
+          <main className="mx-auto flex w-full max-w-xl min-w-0 pc:max-w-wide pc:px-4 flex-1 flex-col">{children}</main>
           <Footer />
         </AuthProvider>
         <SwRegister />

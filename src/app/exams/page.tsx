@@ -71,7 +71,7 @@ export default function ExamsPage() {
       ) : (
         <>
           {res.demo && <DemoBanner error={res.error} />}
-          <div className="flex flex-col gap-5 px-4 pt-2 pb-8">
+          <div className="flex flex-col gap-5 px-4 pt-2 pb-8 pc:grid pc:grid-cols-2 pc:gap-x-4">
             {groups.map(([year, exams]) => (
               <section key={year}>
                 <h2 className="mb-2 flex items-center gap-2 text-sm font-bold text-muted">

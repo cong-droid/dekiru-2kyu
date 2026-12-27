@@ -91,9 +91,9 @@ export function ModePicker({
   if (!open) return null;
   const go = (style: string) => router.push(`/quiz?${baseQuery}&style=${style}`);
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50 flex items-end justify-center pc:items-center" role="dialog" aria-modal="true">
       <button className="absolute inset-0 bg-black/50" aria-label={t("Đóng", "Close")} onClick={onClose} />
-      <div className="animate-sheet relative max-h-[90dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl">
+      <div className="animate-sheet relative max-h-[90dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl pc:max-w-2xl pc:rounded-b-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl">
         <div className="mx-auto mb-4 h-1.5 w-12 rounded-full bg-line" />
         <div className="mb-4 flex items-start gap-3">
           <div className="min-w-0 flex-1">

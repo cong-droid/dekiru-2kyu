@@ -9,7 +9,7 @@ import { useLang } from "@/lib/i18n";
 export function Footer() {
   const { t } = useLang();
   return (
-    <footer className="mx-auto w-full max-w-xl px-4 pt-6 pb-[calc(1.25rem+env(safe-area-inset-bottom))] [body:has([data-quiz-nav])_&]:pb-[calc(9.5rem+env(safe-area-inset-bottom))]">
+    <footer className="mx-auto w-full max-w-xl pc:max-w-wide px-4 pt-6 pb-[calc(1.25rem+env(safe-area-inset-bottom))] [body:has([data-quiz-nav])_&]:pb-[calc(9.5rem+env(safe-area-inset-bottom))] pc:[body:has([data-quiz-nav])_&]:pb-[calc(6.5rem+env(safe-area-inset-bottom))]">
       <div className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 border-t border-line pt-4 text-xs text-muted">
         <span>
           Dekiru <span className="font-semibold text-safety">2kyu</span> • Crafted by

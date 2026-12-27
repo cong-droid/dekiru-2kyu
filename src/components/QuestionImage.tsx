@@ -65,10 +65,10 @@ function LoadedImage({ src }: { src: string }) {
     // Trong lúc tải: khung giữ chỗ (skeleton) cùng chỗ với ảnh để các đáp án không bị đẩy xuống khi ảnh hiện ra.
     // Ảnh lỗi → bỏ hẳn khung. Không dùng loading="lazy" để ảnh tải ngay.
     <figure
-      className={`relative mt-3 overflow-hidden rounded-xl border border-line ${loading ? "animate-pulse bg-surface" : "bg-white"}`}
+      className={`relative mt-3 overflow-hidden rounded-xl border border-line ${loading ? "max-h-[60dvh] animate-pulse bg-surface pc:max-h-[40dvh]" : "bg-white"}`}
       style={
         loading
-          ? { aspectRatio: knownRatios.get(src) ?? ratioFromUrl(src) ?? FALLBACK_RATIO, maxHeight: "60dvh" }
+          ? { aspectRatio: knownRatios.get(src) ?? ratioFromUrl(src) ?? FALLBACK_RATIO }
           : undefined
       }
       aria-busy={loading || undefined}
@@ -84,7 +84,7 @@ function LoadedImage({ src }: { src: string }) {
         className={
           loading
             ? "absolute inset-0 h-full w-full object-contain opacity-0"
-            : "mx-auto block h-auto max-h-[60dvh] w-full object-contain"
+            : "mx-auto block h-auto max-h-[60dvh] w-full object-contain pc:max-h-[40dvh]"
         }
       />
     </figure>

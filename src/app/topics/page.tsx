@@ -50,7 +50,7 @@ export default function TopicsPage() {
       <PageTitle title={t("Luyện theo Chuyên đề", "By topic")} subtitle={t("4 nhóm kiến thức của đề thi", "The exam's 4 subject areas")} />
       {res?.demo && <DemoBanner error={res.error} />}
       <CategoryStats />
-      <div className="grid grid-cols-2 gap-3 px-4 pt-2 pb-8">
+      <div className="grid grid-cols-2 gap-3 px-4 pt-2 pb-8 pc:grid-cols-[repeat(auto-fit,minmax(13rem,1fr))]">
         {CATEGORIES.map((c, i) => {
           const Icon = ICONS[i];
           const n = count(c.key);

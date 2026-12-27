@@ -3,6 +3,16 @@
 /* Dark mode theo class .dark trên <html> (nút gạt Sáng/Tối) */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Giao diện máy tính: cửa sổ đủ rộng và không chọn "Điện thoại" (ViewToggle đặt .phone-view trên <html>).
+   Không có `pc:` = giao diện dọc của điện thoại. */
+@custom-variant pc {
+  @media (width >= 56rem) {
+    &:where(html:not(.phone-view) *) {
+      @slot;
+    }
+  }
+}
+
 :root {
   --bg: #f9fafb;
   --card: #ffffff;
@@ -30,6 +40,7 @@
   --color-charcoal: #111827; /* Than tối */
   --color-ok: #16a34a;
   --color-ng: #dc2626;
+  --container-wide: 112rem; /* bề rộng tối đa của giao diện máy tính */
 }
 
 @theme inline {

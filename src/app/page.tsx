@@ -42,7 +42,9 @@ export default function Home() {
   }, [user]);
 
   return (
-    <div className="flex flex-col gap-5 px-4 py-5">
+    <div className="flex flex-col gap-5 px-4 py-5 pc:grid pc:grid-cols-[2fr_3fr] pc:items-start">
+      {/* Máy tính: cột trái tiến độ, cột phải chế độ luyện tập. Điện thoại: `contents` = xếp dọc như thường */}
+      <div className="contents pc:flex pc:min-w-0 pc:flex-col pc:gap-5">
       <section className="relative overflow-hidden rounded-3xl bg-charcoal p-5 text-white shadow-lg dark:ring-1 dark:ring-line">
         <div className="hazard-stripe absolute -top-6 -right-10 h-14 w-48 rotate-12 opacity-80" />
         <p className="text-xs font-bold tracking-widest text-safety uppercase">2級土木施工管理技士 · 第一次検定</p>
@@ -108,8 +110,10 @@ export default function Home() {
         </p>
       )}
 
-      <section className="grid grid-cols-1 gap-3">
-        <h2 className="text-sm font-bold tracking-wider text-muted uppercase">{t("Chế độ luyện tập", "Practice modes")}</h2>
+      </div>
+
+      <section className="grid grid-cols-1 gap-3 xl:pc:grid-cols-2">
+        <h2 className="xl:pc:col-span-2 text-sm font-bold tracking-wider text-muted uppercase">{t("Chế độ luyện tập", "Practice modes")}</h2>
         <ModeCard
           href="/exams"
           icon={<CalendarDays className="size-7" />}

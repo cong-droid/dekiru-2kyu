@@ -115,7 +115,7 @@ function WrongSection({ title, items }: { title: string; items: Item[] }) {
       <h2 className="text-sm font-bold tracking-wider text-muted uppercase">
         {title} <span className="font-normal">({items.length})</span>
       </h2>
-      <ul className="grid grid-cols-1 gap-2">
+      <ul className="grid grid-cols-1 gap-2 pc:grid-cols-2">
         {items.map((it) => (
           <li key={it.questionId} className={`rounded-2xl border border-line bg-card p-3 ${it.due ? "" : "opacity-75"}`}>
             <div className="mb-1 flex flex-wrap items-center gap-2 text-xs">

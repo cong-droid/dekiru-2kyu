@@ -32,8 +32,8 @@ export function AuthButton() {
         className="flex h-10 shrink-0 items-center gap-1.5 rounded-xl border border-line bg-card px-2 text-sm font-semibold whitespace-nowrap min-[400px]:gap-2 min-[400px]:px-3 text-fg transition active:scale-95"
       >
         <GoogleIcon />
-        <span className="hidden min-[560px]:inline">{t("Đăng nhập bằng Google", "Sign in with Google")}</span>
-        <span className="min-[560px]:hidden">{t("Đăng nhập", "Sign in")}</span>
+        <span className="hidden pc:inline">{t("Đăng nhập bằng Google", "Sign in with Google")}</span>
+        <span className="pc:hidden">{t("Đăng nhập", "Sign in")}</span>
       </button>
     );
   }

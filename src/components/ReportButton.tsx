@@ -61,9 +61,9 @@ export function ReportButton({ questionId, shownLang }: { questionId: Id; shownL
       </button>
 
       {open && (
-        <div className="fixed inset-0 z-50 flex items-end justify-center" role="dialog" aria-modal="true" aria-labelledby="report-title">
+        <div className="fixed inset-0 z-50 flex items-end justify-center pc:items-center" role="dialog" aria-modal="true" aria-labelledby="report-title">
           <button type="button" className="absolute inset-0 bg-black/50" aria-label={t("Đóng", "Close")} onClick={() => setOpen(false)} />
-          <div className="animate-sheet relative max-h-[90dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
+          <div className="animate-sheet relative max-h-[90dvh] w-full max-w-xl overflow-y-auto rounded-t-3xl pc:max-w-2xl pc:rounded-b-3xl border-t-4 border-safety bg-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
             <div className="mb-3 flex items-center justify-between gap-3">
               <h2 id="report-title" className="text-lg font-bold">
                 {t("Câu này sai ở đâu?", "What is wrong with this question?")}
