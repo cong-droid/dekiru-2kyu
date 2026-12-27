@@ -2,6 +2,7 @@
 
 /* eslint-disable @next/next/no-img-element -- ảnh tĩnh 6KB, không cần next/image */
 
+import Link from "next/link";
 import { useLang } from "@/lib/i18n";
 
 // Chân trang dùng chung. Ở màn hình làm bài có thanh thao tác cố định ở đáy ([data-quiz-nav]),
@@ -31,6 +32,15 @@ export function Footer() {
           Minh Công
         </a>
       </div>
+      <p className="mt-1 text-center text-xs text-muted">
+        {t("Trang ôn thi cá nhân, miễn phí, không chính thức.", "A free, unofficial, personally run study site.")}{" "}
+        <Link
+          href="/copyright"
+          className="inline-flex min-h-12 items-center px-1 font-semibold text-fg underline underline-offset-2 hover:text-safety"
+        >
+          {t("Về bản quyền", "Copyright")}
+        </Link>
+      </p>
     </footer>
   );
 }

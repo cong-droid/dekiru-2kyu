@@ -688,6 +688,12 @@ export function QuizClient() {
             ) : (
               <p className="text-[15px] text-muted">{t("Chưa có giải thích cho câu này.", "No explanation for this question yet.")}</p>
             )}
+            {!loaded?.demo && (
+              <p className="mt-3 text-xs text-muted">
+                <span lang="ja">出典：全国建設研修センター 2級土木 第一次検定 {examOf(q)?.short}</span>
+                {t(" · Bản dịch và giải thích không chính thức", " · Unofficial translation and explanation")}
+              </p>
+            )}
             {!loaded?.demo && <ReportButton key={q.id} questionId={q.id} shownLang={enText ? "en" : "vi"} />}
           </div>
         )}

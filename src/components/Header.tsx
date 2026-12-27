@@ -5,7 +5,6 @@ import { HardHat } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { AuthButton } from "./AuthButton";
 import { LangToggle } from "./LangToggle";
-import { ShareButton } from "./ShareButton";
 import { ThemeToggle } from "./ThemeToggle";
 import { ViewToggle } from "./ViewToggle";
 
@@ -25,7 +24,6 @@ export function Header() {
         </Link>
         <AuthButton />
         <ViewToggle />
-        <ShareButton />
         <LangToggle />
         <ThemeToggle />
       </div>

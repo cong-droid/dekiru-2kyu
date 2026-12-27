@@ -46,7 +46,7 @@ bản dịch + giải thích tiếng Việt.
   Bản dịch viết ở `scripts/data/<đề>/en_*.json` (`no`, `question_en`, `options_en`, `explanation_en`), rồi `python scripts/export_en_sql.py --exam R8-1`
   đối chiếu với DB (chỉ đọc) → `supabase/<đề>_en.sql` (tự thêm 3 cột) để chạy tay. Đã dịch + xuất SQL: cả 8 đề R5-1 → R8-2. Từ vựng dùng chung ở `scripts/data/en_glossary.json`. Giải thích mở đầu bằng số đáp án,
   cuối là `Vocabulary:` cùng các từ với bản Việt; lựa chọn sai dịch đúng như đề, không tự sửa.
-- `src/components/ShareButton.tsx` — nút chia sẻ ở header (Web Share API → chép link); Open Graph khai báo trong `layout.tsx`.
+- `src/components/ShareButton.tsx` — nút chia sẻ (Web Share API → chép link), **đã bỏ khỏi header** vì web chỉ dành cho nhóm học riêng, không gửi link ra ngoài; Open Graph khai báo trong `layout.tsx`.
 - `src/components/AuthProvider.tsx` — context session Supabase, đăng nhập Google OAuth
   (`redirectTo = window.location.origin`), upsert `profiles` sau khi đăng nhập.
 - Mọi nội dung câu hỏi / đáp án / bản dịch / giải thích PHẢI render qua `<RichText>` (`src/components/RichText.tsx`):
@@ -76,6 +76,7 @@ bản dịch + giải thích tiếng Việt.
 | `/topics` | 4 chuyên đề (土木一般, 専門土木, 法規, 施工管理) → chọn chế độ |
 | `/wrong` | Kho câu hay sai (sắp theo số lần sai) |
 | `/quiz?source=exam&id=…&style=practice\|timed` · `source=topic&cat=…` · `source=random` · `source=wrong` · `source=bookmark` | Màn hình làm bài |
+| `/copyright` | Về bản quyền: nguồn đề, điều kiện sử dụng, liên hệ gỡ nội dung (link ở footer). Chỉ ghi điều đúng thực tế; thêm quảng cáo / thu phí thì phải sửa trang này |
 
 ## Supabase — 4 bảng gốc (đã có sẵn, KHÔNG đổi tên cột)
 - `exams`: `id`, `title`, `year_label`, `total_questions`, `time_limit_minutes`, `order_index`, `grade`, `exam_stage`, `is_free`, `created_at`
