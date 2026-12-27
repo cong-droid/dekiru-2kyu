@@ -1,0 +1,110 @@
+[
+  {
+    "no": 1,
+    "question_ja": "<ruby>土<rt>つち</rt></ruby>の<ruby>構<rt>こう</rt></ruby><ruby>成<rt>せい</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>した<ruby>模<rt>も</rt></ruby><ruby>式<rt>しき</rt></ruby><ruby>図<rt>ず</rt></ruby>の<ruby>記<rt>き</rt></ruby><ruby>号<rt>ごう</rt></ruby>を<ruby>用<rt>もち</rt></ruby>いて，「<ruby>飽<rt>ほう</rt></ruby><ruby>和<rt>わ</rt></ruby><ruby>度<rt>ど</rt></ruby> $S_r$」を<ruby>求<rt>もと</rt></ruby>める<ruby>式<rt>しき</rt></ruby>として，<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>はどれか。",
+    "options_ja": [
+      "$S_r = \\frac{V_w}{V_v} \\times 100$",
+      "$S_r = \\frac{m_w}{m_s} \\times 100$",
+      "$S_r = \\frac{V_v}{V} \\times 100$",
+      "$S_r = \\frac{m_s}{V_s} \\times 100$"
+    ],
+    "question_vi": "Sử dụng các ký hiệu trong sơ đồ mô phỏng cấu tạo của đất, công thức nào sau đây là đúng để tính \"độ bão hòa $S_r$\"?",
+    "options_vi": [
+      "$S_r = \\frac{V_w}{V_v} \\times 100$ (thể tích nước / thể tích lỗ rỗng)",
+      "$S_r = \\frac{m_w}{m_s} \\times 100$ (khối lượng nước / khối lượng hạt đất)",
+      "$S_r = \\frac{V_v}{V} \\times 100$ (thể tích lỗ rỗng / thể tích tổng)",
+      "$S_r = \\frac{m_s}{V_s} \\times 100$ (khối lượng hạt đất / thể tích hạt đất)"
+    ],
+    "explanation_vi": "Đáp án đúng: (1).\\nĐộ bão hòa $S_r$ cho biết bao nhiêu phần trăm thể tích lỗ rỗng $V_v$ (= $V_a + V_w$) bị nước lấp đầy: $S_r = \\\\frac{V_w}{V_v} \\\\times 100$ (%). $S_r = 100\\\\%$: đất bão hòa hoàn toàn; $S_r = 0\\\\%$: đất khô hoàn toàn.\\n(2) Sai: $\\\\frac{m_w}{m_s} \\\\times 100$ là độ ẩm $w$ (含水比), tính theo khối lượng, không phải độ bão hòa.\\n(3) Sai: $\\\\frac{V_v}{V} \\\\times 100$ là độ rỗng $n$ (間隙率).\\n(4) Sai: $\\\\frac{m_s}{V_s}$ là khối lượng riêng của hạt đất $\\\\rho_s$ (土粒子の密度), đơn vị $\\\\text{g/cm}^3$, không nhân 100.\\nTừ vựng:\\n• 飽和度 (ほうわど): Độ bão hòa\\n• 間隙 (かんげき): Lỗ rỗng\\n• 含水比 (がんすいひ): Độ ẩm\\n• 間隙率 (かんげきりつ): Độ rỗng\\n• 土粒子 (どりゅうし): Hạt đất"
+  },
+  {
+    "no": 2,
+    "question_ja": "<ruby>土<rt>つち</rt></ruby>の<ruby>粒<rt>りゅう</rt></ruby><ruby>径<rt>けい</rt></ruby><ruby>加<rt>か</rt></ruby><ruby>積<rt>せき</rt></ruby><ruby>曲<rt>きょく</rt></ruby><ruby>線<rt>せん</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>文<rt>ぶん</rt></ruby><ruby>章<rt>しょう</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>の［　］のイ～ニに<ruby>当<rt>あ</rt></ruby>てはまる<ruby>語<rt>ご</rt></ruby><ruby>句<rt>く</rt></ruby>の<ruby>組<rt>くみ</rt></ruby><ruby>合<rt>あわ</rt></ruby>せとして，<strong><ruby>適<rt>てき</rt></ruby><ruby>当<rt>とう</rt></ruby>なもの</strong>はどれか。\\n・<ruby>曲<rt>きょく</rt></ruby><ruby>線<rt>せん</rt></ruby>①のような<ruby>土<rt>つち</rt></ruby>は，<ruby>曲<rt>きょく</rt></ruby><ruby>線<rt>せん</rt></ruby>の<ruby>傾<rt>かたむ</rt></ruby>きが<ruby>緩<rt>ゆる</rt></ruby>やかであれば，<ruby>広<rt>こう</rt></ruby><ruby>範<rt>はん</rt></ruby><ruby>囲<rt>い</rt></ruby>の<ruby>粒<rt>りゅう</rt></ruby><ruby>径<rt>けい</rt></ruby>の<ruby>土<rt>ど</rt></ruby><ruby>粒<rt>りゅう</rt></ruby><ruby>子<rt>し</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む<ruby>土<rt>つち</rt></ruby>で，<ruby>土<rt>ど</rt></ruby><ruby>粒<rt>りゅう</rt></ruby><ruby>子<rt>し</rt></ruby>がつくる<ruby>間<rt>かん</rt></ruby><ruby>隙<rt>げき</rt></ruby>をより<ruby>小<rt>ちい</rt></ruby>さな<ruby>土<rt>ど</rt></ruby><ruby>粒<rt>りゅう</rt></ruby><ruby>子<rt>し</rt></ruby>が<ruby>埋<rt>う</rt></ruby>めていき，<ruby>大<rt>おお</rt></ruby>きな<ruby>密<rt>みつ</rt></ruby><ruby>度<rt>ど</rt></ruby>を<ruby>得<rt>え</rt></ruby>ることができるので，<ruby>粒<rt>りゅう</rt></ruby><ruby>度<rt>ど</rt></ruby><ruby>分<rt>ぶん</rt></ruby><ruby>布<rt>ぷ</rt></ruby>が［イ］<ruby>土<rt>つち</rt></ruby>である。\\n・<ruby>曲<rt>きょく</rt></ruby><ruby>線<rt>せん</rt></ruby>②のような<ruby>土<rt>つち</rt></ruby>は，<ruby>狭<rt>せま</rt></ruby>い<ruby>粒<rt>りゅう</rt></ruby><ruby>径<rt>けい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で，<ruby>曲<rt>きょく</rt></ruby><ruby>線<rt>せん</rt></ruby>が<ruby>立<rt>た</rt></ruby>っているような<ruby>土<rt>つち</rt></ruby>で，<ruby>粒<rt>りゅう</rt></ruby><ruby>径<rt>けい</rt></ruby>がそろっていて，<ruby>間<rt>かん</rt></ruby><ruby>隙<rt>げき</rt></ruby>が<ruby>詰<rt>つ</rt></ruby>まりにくいので，<ruby>粒<rt>りゅう</rt></ruby><ruby>度<rt>ど</rt></ruby><ruby>分<rt>ぶん</rt></ruby><ruby>布<rt>ぷ</rt></ruby>が［ロ］<ruby>土<rt>つち</rt></ruby>である。\\n・<ruby>均<rt>きん</rt></ruby><ruby>等<rt>とう</rt></ruby><ruby>係<rt>けい</rt></ruby><ruby>数<rt>すう</rt></ruby> $U_c$ は<ruby>曲<rt>きょく</rt></ruby><ruby>線<rt>せん</rt></ruby>の<ruby>傾<rt>かたむ</rt></ruby>きを<ruby>示<rt>しめ</rt></ruby>し，$U_c = \\\\frac{D_{60}}{D_{10}}$ で<ruby>求<rt>もと</rt></ruby>める。この<ruby>値<rt>あたい</rt></ruby>が［ハ］ほど<ruby>広<rt>こう</rt></ruby><ruby>範<rt>はん</rt></ruby><ruby>囲<rt>い</rt></ruby>の<ruby>粒<rt>りゅう</rt></ruby><ruby>径<rt>けい</rt></ruby>の<ruby>粒<rt>りゅう</rt></ruby><ruby>子<rt>し</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>み，［ニ］ほど<ruby>粒<rt>りゅう</rt></ruby><ruby>径<rt>けい</rt></ruby>がそろっていることを<ruby>示<rt>しめ</rt></ruby>す。",
+    "options_ja": [
+      "イ：よい　ロ：<ruby>悪<rt>わる</rt></ruby>い　ハ：<ruby>大<rt>おお</rt></ruby>きい　ニ：<ruby>小<rt>ちい</rt></ruby>さい",
+      "イ：<ruby>悪<rt>わる</rt></ruby>い　ロ：よい　ハ：<ruby>小<rt>ちい</rt></ruby>さい　ニ：<ruby>大<rt>おお</rt></ruby>きい",
+      "イ：<ruby>悪<rt>わる</rt></ruby>い　ロ：よい　ハ：<ruby>大<rt>おお</rt></ruby>きい　ニ：<ruby>小<rt>ちい</rt></ruby>さい",
+      "イ：よい　ロ：<ruby>悪<rt>わる</rt></ruby>い　ハ：<ruby>小<rt>ちい</rt></ruby>さい　ニ：<ruby>大<rt>おお</rt></ruby>きい"
+    ],
+    "question_vi": "Tổ hợp từ ngữ nào sau đây là phù hợp để điền vào các ô trống (イ)～(ニ) trong đoạn văn về đường cong cấp phối hạt của đất?\\n・Đất như đường cong ①: nếu độ dốc đường cong thoải thì là đất chứa hạt có cỡ hạt trải rộng; các hạt nhỏ hơn lấp đầy lỗ rỗng do các hạt lớn tạo ra nên đạt được khối lượng riêng lớn, vì vậy là đất có cấp phối [イ].\\n・Đất như đường cong ②: đường cong dựng đứng trong phạm vi cỡ hạt hẹp, cỡ hạt đồng đều, lỗ rỗng khó được lấp kín, nên là đất có cấp phối [ロ].\\n・Hệ số đồng nhất $U_c$ biểu thị độ dốc của đường cong, tính bằng $U_c = \\\\frac{D_{60}}{D_{10}}$. Giá trị này càng [ハ] thì đất càng chứa hạt có cỡ hạt trải rộng, càng [ニ] thì cỡ hạt càng đồng đều.",
+    "options_vi": [
+      "イ: tốt　ロ: xấu　ハ: lớn　ニ: nhỏ",
+      "イ: xấu　ロ: tốt　ハ: nhỏ　ニ: lớn",
+      "イ: xấu　ロ: tốt　ハ: lớn　ニ: nhỏ",
+      "イ: tốt　ロ: xấu　ハ: nhỏ　ニ: lớn"
+    ],
+    "explanation_vi": "Đáp án đúng: (1).\\n・(イ) Đường cong ① thoải: cỡ hạt trải rộng, hạt nhỏ chèn vào lỗ rỗng giữa hạt lớn → dễ đầm chặt, khối lượng riêng lớn → cấp phối TỐT (よい).\\n・(ロ) Đường cong ② dựng đứng: cỡ hạt đồng đều, lỗ rỗng khó lấp kín → cấp phối XẤU (悪い).\\n・(ハ)(ニ) $U_c = \\\\frac{D_{60}}{D_{10}}$ ($D_{60}$, $D_{10}$: cỡ hạt ứng với 60% và 10% lượng lọt sàng). $U_c$ càng LỚN thì cỡ hạt càng trải rộng (大きい), càng NHỎ thì cỡ hạt càng đồng đều (小さい). Thông thường $U_c \\\\geq 10$ được coi là cấp phối tốt.\\n(2), (3) Sai vì đảo ngược đánh giá tốt/xấu của đường cong ① và ②; (2), (4) Sai vì đảo ngược ý nghĩa lớn/nhỏ của $U_c$.\\nTừ vựng:\\n• 粒径加積曲線 (りゅうけいかせききょくせん): Đường cong cấp phối hạt\\n• 粒度分布 (りゅうどぶんぷ): Phân bố cỡ hạt, cấp phối\\n• 均等係数 (きんとうけいすう): Hệ số đồng nhất\\n• 間隙 (かんげき): Lỗ rỗng\\n• 締固め (しめかため): Đầm nén"
+  },
+  {
+    "no": 3,
+    "question_ja": "<ruby>下<rt>か</rt></ruby><ruby>図<rt>ず</rt></ruby>の<ruby>単<rt>たん</rt></ruby><ruby>純<rt>じゅん</rt></ruby><ruby>梁<rt>ばり</rt></ruby>に<ruby>等<rt>とう</rt></ruby><ruby>分<rt>ぶん</rt></ruby><ruby>布<rt>ぷ</rt></ruby><ruby>荷<rt>か</rt></ruby><ruby>重<rt>じゅう</rt></ruby> $w$ が<ruby>作<rt>さ</rt></ruby><ruby>用<rt>よう</rt></ruby>した<ruby>場<rt>ば</rt></ruby><ruby>合<rt>あい</rt></ruby>の<ruby>曲<rt>ま</rt></ruby>げモーメント<ruby>図<rt>ず</rt></ruby>として，<strong><ruby>適<rt>てき</rt></ruby><ruby>当<rt>とう</rt></ruby>なもの</strong>はどれか。\\nただし，<ruby>梁<rt>はり</rt></ruby>の<ruby>自<rt>じ</rt></ruby><ruby>重<rt>じゅう</rt></ruby>は<ruby>考<rt>こう</rt></ruby><ruby>慮<rt>りょ</rt></ruby>しないものとする。",
+    "options_ja": [
+      "<ruby>図<rt>ず</rt></ruby>⑴",
+      "<ruby>図<rt>ず</rt></ruby>⑵",
+      "<ruby>図<rt>ず</rt></ruby>⑶",
+      "<ruby>図<rt>ず</rt></ruby>⑷"
+    ],
+    "question_vi": "Biểu đồ mô men uốn nào sau đây là phù hợp khi tải trọng phân bố đều $w$ tác dụng lên dầm đơn giản như hình dưới?\\nTrong đó, không xét đến trọng lượng bản thân của dầm.",
+    "options_vi": [
+      "Hình (1): biểu đồ đường thẳng, đầu A dương (+), đầu B âm (−)",
+      "Hình (2): biểu đồ gấp khúc, hai đầu âm (−), giữa nhịp dương (+)",
+      "Hình (3): biểu đồ hình thang, dương (+), bằng 0 tại hai gối",
+      "Hình (4): biểu đồ đường cong parabol, dương (+), lớn nhất tại giữa nhịp"
+    ],
+    "explanation_vi": "Đáp án đúng: (4).\\nDầm đơn giản nhịp $L$ chịu tải phân bố đều $w$: phản lực gối $R_A = R_B = \\\\frac{wL}{2}$. Mô men tại mặt cắt cách A một đoạn $x$: $M(x) = \\\\frac{wL}{2}x - \\\\frac{w x^2}{2}$ → hàm bậc 2 (parabol), $M = 0$ tại hai gối, lớn nhất tại giữa nhịp $M_{max} = \\\\frac{wL^2}{8}$, mang dấu dương (thớ dưới chịu kéo).\\n(1) Sai: mô men tại gối A, B khác 0 và đổi dấu — trái với gối khớp/gối di động của dầm đơn giản (M = 0).\\n(2) Sai: có mô men âm tại hai đầu, đây là dạng của dầm hai đầu ngàm, không phải dầm đơn giản; hơn nữa đường thẳng gấp khúc không phải parabol.\\n(3) Sai: biểu đồ hình thang (đường thẳng) là của dầm chịu 2 tải trọng tập trung đối xứng; tải phân bố đều cho đường cong.\\nTừ vựng:\\n• 単純梁 (たんじゅんばり): Dầm đơn giản\\n• 等分布荷重 (とうぶんぷかじゅう): Tải trọng phân bố đều\\n• 曲げモーメント図 (まげモーメントず): Biểu đồ mô men uốn\\n• 反力 (はんりょく): Phản lực\\n• 放物線 (ほうぶつせん): Đường parabol"
+  },
+  {
+    "no": 4,
+    "question_ja": "<ruby>下<rt>か</rt></ruby><ruby>図<rt>ず</rt></ruby>においてシーソーが<ruby>釣<rt>つ</rt></ruby>り<ruby>合<rt>あ</rt></ruby>うとき，<ruby>作<rt>さ</rt></ruby><ruby>用<rt>よう</rt></ruby><ruby>点<rt>てん</rt></ruby>の<ruby>荷<rt>か</rt></ruby><ruby>重<rt>じゅう</rt></ruby> $P_1$ として，<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>はどれか。",
+    "options_ja": [
+      "$P_1 = 15$ kN",
+      "$P_1 = 20$ kN",
+      "$P_1 = 25$ kN",
+      "$P_1 = 30$ kN"
+    ],
+    "question_vi": "Trong hình dưới, khi bập bênh ở trạng thái cân bằng, tải trọng $P_1$ tại điểm tác dụng là giá trị nào?",
+    "options_vi": [
+      "$P_1 = 15$ kN",
+      "$P_1 = 20$ kN",
+      "$P_1 = 25$ kN",
+      "$P_1 = 30$ kN"
+    ],
+    "explanation_vi": "Đáp án đúng: (2).\\nBước 1: Đọc hình. $P_1$ cách điểm tựa (支点) 2 m về bên trái; $P_2 = 10$ kN cách điểm tựa 2 m về bên phải; $P_3 = 5$ kN cách điểm tựa 2 + 2 = 4 m về bên phải.\\nBước 2: Điều kiện cân bằng mô men quanh điểm tựa: mô men quay ngược chiều kim đồng hồ = mô men quay cùng chiều kim đồng hồ.\\n$P_1 \\\\times 2 = P_2 \\\\times 2 + P_3 \\\\times 4$\\nBước 3: Thay số: $P_1 \\\\times 2 = 10 \\\\times 2 + 5 \\\\times 4 = 20 + 20 = 40$ (kN·m) → $P_1 = \\\\frac{40}{2} = 20$ kN.\\n(1) 15 kN: mô men 30 kN·m < 40 kN·m, bên phải sẽ đi xuống. (3) 25 kN và (4) 30 kN: mô men 50, 60 kN·m > 40 kN·m, bên trái sẽ đi xuống → không cân bằng.\\nTừ vựng:\\n• 釣り合い (つりあい): Cân bằng\\n• 支点 (してん): Điểm tựa\\n• 作用点 (さようてん): Điểm tác dụng\\n• 力点 (りきてん): Điểm đặt lực\\n• モーメント: Mô men"
+  },
+  {
+    "no": 5,
+    "question_ja": "<ruby>下<rt>か</rt></ruby><ruby>図<rt>ず</rt></ruby>の<ruby>定<rt>てい</rt></ruby><ruby>常<rt>じょう</rt></ruby><ruby>流<rt>りゅう</rt></ruby>の<ruby>流<rt>なが</rt></ruby>れの<ruby>管<rt>かん</rt></ruby>を<ruby>通<rt>つう</rt></ruby><ruby>過<rt>か</rt></ruby>する<ruby>水<rt>みず</rt></ruby>の<ruby>流<rt>りゅう</rt></ruby><ruby>速<rt>そく</rt></ruby> $v_1 = 3.0$ m/s であるとき，$v_2$ として，<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>はどれか。\\nただし，<ruby>断<rt>だん</rt></ruby><ruby>面<rt>めん</rt></ruby>の<ruby>拡<rt>かく</rt></ruby><ruby>大<rt>だい</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>うエネルギーの<ruby>損<rt>そん</rt></ruby><ruby>失<rt>しつ</rt></ruby>は<ruby>考<rt>こう</rt></ruby><ruby>慮<rt>りょ</rt></ruby>しないものとする。",
+    "options_ja": [
+      "$v_2 = 0.16$ m/s",
+      "$v_2 = 0.32$ m/s",
+      "$v_2 = 0.60$ m/s",
+      "$v_2 = 0.75$ m/s"
+    ],
+    "question_vi": "Nước chảy ổn định qua đường ống như hình dưới. Khi vận tốc dòng chảy $v_1 = 3.0$ m/s thì $v_2$ bằng bao nhiêu?\\nTrong đó, không xét đến tổn thất năng lượng do mở rộng tiết diện.",
+    "options_vi": [
+      "$v_2 = 0.16$ m/s",
+      "$v_2 = 0.32$ m/s",
+      "$v_2 = 0.60$ m/s",
+      "$v_2 = 0.75$ m/s"
+    ],
+    "explanation_vi": "Đáp án đúng: (4).\\nBước 1: Dòng chảy ổn định → lưu lượng không đổi (phương trình liên tục): $Q = A_1 v_1 = A_2 v_2$.\\nBước 2: Tiết diện tròn $A = \\\\frac{\\\\pi D^2}{4}$ nên $\\\\frac{A_1}{A_2} = \\\\left(\\\\frac{D_1}{D_2}\\\\right)^2 = \\\\left(\\\\frac{10}{20}\\\\right)^2 = \\\\frac{1}{4}$.\\nBước 3: $v_2 = v_1 \\\\times \\\\frac{A_1}{A_2} = 3.0 \\\\times \\\\frac{1}{4} = 0.75$ m/s.\\n(3) 0.60 m/s, (2) 0.32 m/s, (1) 0.16 m/s đều sai: không khớp kết quả tính; lỗi thường gặp là lấy tỷ lệ đường kính $\\\\frac{10}{20}$ (→ 1.5 m/s) thay vì tỷ lệ diện tích (bình phương đường kính).\\nTừ vựng:\\n• 定常流 (ていじょうりゅう): Dòng chảy ổn định\\n• 流速 (りゅうそく): Vận tốc dòng chảy\\n• 流量 (りゅうりょう): Lưu lượng\\n• 断面積 (だんめんせき): Diện tích tiết diện\\n• 連続の式 (れんぞくのしき): Phương trình liên tục"
+  },
+  {
+    "no": 6,
+    "question_ja": "<ruby>土<rt>ど</rt></ruby><ruby>工<rt>こう</rt></ruby>の<ruby>作<rt>さ</rt></ruby><ruby>業<rt>ぎょう</rt></ruby>に<ruby>使<rt>し</rt></ruby><ruby>用<rt>よう</rt></ruby>する<ruby>建<rt>けん</rt></ruby><ruby>設<rt>せつ</rt></ruby><ruby>機<rt>き</rt></ruby><ruby>械<rt>かい</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>記<rt>き</rt></ruby><ruby>述<rt>じゅつ</rt></ruby>のうち，<strong><ruby>適<rt>てき</rt></ruby><ruby>当<rt>とう</rt></ruby>でないもの</strong>はどれか。",
+    "options_ja": [
+      "バックホウは，<ruby>機<rt>き</rt></ruby><ruby>械<rt>かい</rt></ruby>の<ruby>位<rt>い</rt></ruby><ruby>置<rt>ち</rt></ruby>より<ruby>低<rt>ひく</rt></ruby>い<ruby>場<rt>ば</rt></ruby><ruby>所<rt>しょ</rt></ruby>の<ruby>掘<rt>くっ</rt></ruby><ruby>削<rt>さく</rt></ruby>に<ruby>適<rt>てき</rt></ruby>している。",
+      "ローディングショベルは，<ruby>機<rt>き</rt></ruby><ruby>械<rt>かい</rt></ruby>の<ruby>位<rt>い</rt></ruby><ruby>置<rt>ち</rt></ruby>より<ruby>高<rt>たか</rt></ruby>い<ruby>場<rt>ば</rt></ruby><ruby>所<rt>しょ</rt></ruby>の<ruby>掘<rt>くっ</rt></ruby><ruby>削<rt>さく</rt></ruby>に<ruby>適<rt>てき</rt></ruby>している。",
+      "ロードローラは，タイヤの<ruby>接<rt>せっ</rt></ruby><ruby>地<rt>ち</rt></ruby><ruby>圧<rt>あつ</rt></ruby>を<ruby>変<rt>へん</rt></ruby><ruby>化<rt>か</rt></ruby>させることができる。",
+      "<ruby>振<rt>しん</rt></ruby><ruby>動<rt>どう</rt></ruby>ローラは，<ruby>振<rt>しん</rt></ruby><ruby>動<rt>どう</rt></ruby><ruby>機<rt>き</rt></ruby><ruby>構<rt>こう</rt></ruby>で<ruby>発<rt>はっ</rt></ruby><ruby>生<rt>せい</rt></ruby>する<ruby>起<rt>き</rt></ruby><ruby>振<rt>しん</rt></ruby><ruby>力<rt>りょく</rt></ruby>によって<ruby>自<rt>じ</rt></ruby><ruby>重<rt>じゅう</rt></ruby><ruby>以<rt>い</rt></ruby><ruby>上<rt>じょう</rt></ruby>の<ruby>転<rt>てん</rt></ruby><ruby>圧<rt>あつ</rt></ruby>ができる。"
+    ],
+    "question_vi": "Trong các mô tả về máy xây dựng dùng cho công tác đất, mô tả nào KHÔNG phù hợp?",
+    "options_vi": [
+      "Máy đào gầu nghịch (backhoe) thích hợp đào ở vị trí thấp hơn vị trí đứng của máy.",
+      "Máy xúc gầu thuận (loading shovel) thích hợp đào ở vị trí cao hơn vị trí đứng của máy.",
+      "Xe lu bánh thép (road roller) có thể thay đổi áp lực tiếp đất của lốp.",
+      "Xe lu rung có thể lu lèn với hiệu quả vượt trọng lượng bản thân nhờ lực kích rung do cơ cấu rung tạo ra."
+    ],
+    "explanation_vi": "Đáp án (3) là mô tả KHÔNG phù hợp.\\n(3) Sai: máy có thể thay đổi áp lực tiếp đất bằng cách điều chỉnh áp suất hơi lốp và tải trọng dằn (バラスト) là xe lu bánh lốp (タイヤローラ). Xe lu bánh thép (ロードローラ: loại Macadam, loại Tandem) dùng bánh thép, không có lốp.\\n(1) Đúng: backhoe có gầu hướng về phía máy, đào kéo về → hợp đào thấp hơn mặt đứng máy (đào móng, đào rãnh).\\n(2) Đúng: loading shovel có gầu hướng ra phía trước, đào đẩy lên → hợp đào ở vị trí cao hơn mặt đứng máy (đào mái, khai thác).\\n(4) Đúng: xe lu rung dùng lực kích rung nên đầm được mạnh hơn so với trọng lượng bản thân, hiệu quả với đất cát, cấp phối đá dăm.\\nTừ vựng:\\n• 掘削 (くっさく): Đào\\n• 転圧 (てんあつ): Lu lèn\\n• 接地圧 (せっちあつ): Áp lực tiếp đất\\n• 起振力 (きしんりょく): Lực kích rung\\n• 自重 (じじゅう): Trọng lượng bản thân"
+  }
+]

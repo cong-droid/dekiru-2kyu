@@ -99,7 +99,12 @@ bản dịch + giải thích tiếng Việt.
   Không hard-code màu khác; xanh lá/đỏ chỉ dùng cho đúng/sai.
 - Dark mode theo class `.dark` trên `<html>` (custom variant `dark:`), lưu `localStorage.theme`,
   script chống nháy trong `layout.tsx`. Nút đổi Sáng/Tối ở góc trên bên phải header.
-- Mobile-first: thiết kế cho 360–430px trước, nội dung giới hạn `max-w-xl` trên màn hình lớn.
+- Mobile-first: thiết kế cho 360–430px trước; kiểu Điện thoại giới hạn nội dung `max-w-xl` trên màn hình lớn.
+- Hai kiểu hiển thị, đổi bằng `ViewToggle` ở header, nhớ ở `dekiru.view` (`phone` | `pc`): **Điện thoại** (một cột dọc) và
+  **Máy tính** (rộng hết màn hình, mặc định khi cửa sổ ≥ 56rem). Hẹp hơn 56rem thì luôn là kiểu Điện thoại và ẩn nút.
+- Kiểu Máy tính viết bằng biến thể `pc:` (khai báo trong `globals.css`), không dùng `md:` / `lg:` để dàn trang. Class không có `pc:`
+  là giao diện điện thoại. Chọn Điện thoại → `<html>` có class `phone-view`, script trong `layout.tsx` đặt lại trước khi vẽ trang.
+- Sửa màn hình nào thì xem lại cả hai kiểu.
 - Màn hình làm bài: thao tác chính (đáp án, Trước/Sau, nộp bài) nằm ở nửa dưới, vùng chạm ≥ 48px,
   thanh điều hướng dính đáy có `pb-[env(safe-area-inset-bottom)]`.
 - Phím tắt màn làm bài (`QuizClient`): 1–4 chọn, ←/→ chuyển câu, Enter = xem giải thích rồi sang câu sau; tự tắt khi đang gõ chữ hoặc có `[role=dialog]` mở
